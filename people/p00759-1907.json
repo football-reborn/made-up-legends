@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Sándor Csizmár", "given": "Sándor", "family": "Csizmár" },
+  "born": "1907",
+  "nationality": "HUN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1930,
+    "mainClub": "c1795-1897",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 80,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 156,
+        "ambition": 80,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1924/25", "clubName": "Associação Jacuópolis", "apps": 8, "goals": 0 },
+      { "season": "1925/26", "clubName": "Associação Jacuópolis", "apps": 1, "goals": 0 },
+      { "season": "1925/26", "clubName": "Petrolul Valeova", "apps": 29, "goals": 6 },
+      { "season": "1926/27", "clubName": "Associação Jacuópolis", "apps": 1, "goals": 0 },
+      { "season": "1926/27", "club": "c0014-1913", "apps": 0, "goals": 0 },
+      { "season": "1927/28", "clubName": "SC Veenloo", "apps": 31, "goals": 0 },
+      { "season": "1928/29", "clubName": "SC Veenloo", "apps": 31, "goals": 1 },
+      { "season": "1929/30", "club": "c0013-1926", "apps": 20, "goals": 0 },
+      { "season": "1930/31", "club": "c0013-1926", "apps": 16, "goals": 0 },
+      { "season": "1930/31", "club": "c1712-1908", "apps": 14, "goals": 0 },
+      { "season": "1931/32", "club": "c1712-1908", "apps": 31, "goals": 2 },
+      { "season": "1932/33", "club": "c1712-1908", "apps": 33, "goals": 2 },
+      { "season": "1933/34", "club": "c1795-1897", "apps": 31, "goals": 0 },
+      { "season": "1934/35", "club": "c1795-1897", "apps": 31, "goals": 3 },
+      { "season": "1935/36", "club": "c1795-1897", "apps": 30, "goals": 1 },
+      { "season": "1936/37", "club": "c1795-1897", "apps": 35, "goals": 2 },
+      { "season": "1937/38", "club": "c1795-1897", "apps": 30, "goals": 2 },
+      { "season": "1938/39", "club": "c1795-1897", "apps": 1, "goals": 0 },
+      { "season": "1938/39", "club": "c0979-1927", "apps": 24, "goals": 1 },
+      { "season": "1939/40", "club": "c1712-1908", "apps": 19, "goals": 1 },
+      { "season": "1940/41", "club": "c1712-1908", "apps": 20, "goals": 1 },
+      { "season": "1941/42", "club": "c1712-1908", "apps": 18, "goals": 0 },
+      { "season": "1942/43", "club": "c1712-1908", "apps": 2, "goals": 0 },
+      { "season": "1943/44", "club": "c1712-1908", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "squad": "U20", "from": 1926, "to": 1926 },
+      { "team": "HUN", "squad": "U20", "from": 1927, "to": 1927 },
+      { "team": "HUN", "squad": "U20", "from": 1928, "to": 1928 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SWK" }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Gheorghe Sebestyén", "given": "Gheorghe", "family": "Sebestyén" },
+  "born": "1953",
+  "nationality": "ROU",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1976,
+    "mainClub": "c0143-1932",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 42,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1971/72", "club": "c0109-1909", "apps": 8, "goals": 0 },
+      { "season": "1972/73", "club": "c0109-1909", "apps": 7, "goals": 0 },
+      { "season": "1973/74", "club": "c0109-1909", "apps": 26, "goals": 1 },
+      { "season": "1974/75", "club": "c0109-1909", "apps": 18, "goals": 1 },
+      { "season": "1975/76", "club": "c0109-1909", "apps": 4, "goals": 0 },
+      { "season": "1975/76", "club": "c0143-1932", "apps": 1, "goals": 0 },
+      { "season": "1976/77", "club": "c0143-1932", "apps": 5, "goals": 0 },
+      { "season": "1977/78", "club": "c0143-1932", "apps": 29, "goals": 0 },
+      { "season": "1978/79", "club": "c0143-1932", "apps": 25, "goals": 0 },
+      { "season": "1979/80", "club": "c1379-1950", "apps": 32, "goals": 1 },
+      { "season": "1980/81", "club": "c1379-1950", "apps": 17, "goals": 1 },
+      { "season": "1981/82", "club": "c1379-1950", "apps": 30, "goals": 3 },
+      { "season": "1982/83", "club": "c1379-1950", "apps": 23, "goals": 0 },
+      { "season": "1983/84", "club": "c1377-1953", "apps": 10, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "squad": "U19", "from": 1972, "to": 1972 },
+      { "team": "ROU", "squad": "U21", "from": 1972, "to": 1972 },
+      { "team": "ROU", "squad": "U20", "from": 1973, "to": 1973 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GNW" }
+  }
+}

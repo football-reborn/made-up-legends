@@ -1,0 +1,17 @@
+{
+  "name": "Entente Rosville",
+  "shortName": "RSV",
+  "country": "FRA",
+  "founded": "1910",
+  "colours": { "primary": "#1b1712", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "pons" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#3a72c8", "socks": "#1b1712" },
+      "away": { "shirt": "#3a72c8", "shorts": "#1b1712", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Quercaria Rosarum", "cloneShortName": "QAR" }
+  }
+}

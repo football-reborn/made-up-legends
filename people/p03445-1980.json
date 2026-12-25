@@ -1,0 +1,151 @@
+{
+  "name": { "known": "Bruno Cuello", "given": "Bruno", "family": "Cuello" },
+  "born": "1980",
+  "nationality": "ARG",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2006,
+    "mainClub": "c0002-1898",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 194,
+        "shortPassing": 250,
+        "longPassing": 232,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 250,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "c1553-1901", "apps": 34, "goals": 10 },
+      { "season": "1999/00", "club": "c1553-1901", "apps": 34, "goals": 10 },
+      { "season": "2000/01", "club": "c1553-1901", "apps": 33, "goals": 8 },
+      { "season": "2001/02", "club": "c1553-1901", "apps": 28, "goals": 14 },
+      { "season": "2002/03", "club": "c0002-1898", "apps": 32, "goals": 8 },
+      { "season": "2003/04", "club": "c0002-1898", "apps": 20, "goals": 8 },
+      { "season": "2004/05", "club": "c0002-1898", "apps": 25, "goals": 6 },
+      { "season": "2005/06", "club": "c0002-1898", "apps": 24, "goals": 2 },
+      { "season": "2006/07", "club": "c0002-1898", "apps": 32, "goals": 5 },
+      { "season": "2007/08", "club": "c0002-1898", "apps": 15, "goals": 1 },
+      { "season": "2008/09", "club": "c1553-1901", "apps": 26, "goals": 1 },
+      { "season": "2009/10", "club": "c1553-1901", "apps": 30, "goals": 3 },
+      { "season": "2010/11", "club": "c1553-1901", "apps": 33, "goals": 2 },
+      { "season": "2011/12", "club": "c1553-1901", "apps": 29, "goals": 1 },
+      { "season": "2012/13", "club": "c1553-1901", "apps": 16, "goals": 2 },
+      { "season": "2013/14", "club": "c1553-1901", "apps": 23, "goals": 1 },
+      { "season": "2014/15", "club": "c1553-1901", "apps": 4, "goals": 0 },
+      { "season": "2015/16", "club": "c1553-1901", "apps": 4, "goals": 0 },
+      { "season": "2016/17", "club": "c1553-1901", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U18", "from": 1997, "to": 1997 },
+      { "team": "ARG", "squad": "U18", "from": 1998, "to": 1998 },
+      { "team": "ARG", "squad": "U21", "from": 1998, "to": 1998 },
+      { "team": "ARG", "squad": "U21", "from": 1999, "to": 1999 },
+      { "team": "ARG", "from": 1998, "to": 1998 },
+      { "team": "ARG", "from": 1999, "to": 1999 },
+      { "team": "ARG", "from": 2000, "to": 2000 },
+      { "team": "ARG", "from": 2001, "to": 2001 },
+      { "team": "ARG", "from": 2002, "to": 2002 },
+      { "team": "ARG", "from": 2003, "to": 2003 },
+      { "team": "ARG", "from": 2004, "to": 2004 },
+      { "team": "ARG", "from": 2005, "to": 2005 },
+      { "team": "ARG", "from": 2006, "to": 2006, "caps": 3, "goals": 1 },
+      { "team": "ARG", "from": 2007, "to": 2007, "caps": 3, "goals": 0 },
+      { "team": "ARG", "from": 2008, "to": 2008 },
+      { "team": "ARG", "from": 2009, "to": 2009 },
+      { "team": "ARG", "from": 2010, "to": 2010 },
+      { "team": "ARG", "from": 2011, "to": 2011, "caps": 3, "goals": 1 },
+      { "team": "ARG", "from": 2012, "to": 2012, "caps": 10, "goals": 0 },
+      { "team": "ARG", "from": 1998, "to": 1998, "caps": 1, "goals": 0 },
+      { "team": "ARG", "from": 1999, "to": 1999, "caps": 5, "goals": 0 },
+      { "team": "ARG", "from": 2000, "to": 2000, "caps": 6, "goals": 0 },
+      { "team": "ARG", "from": 2001, "to": 2001, "caps": 8, "goals": 1 },
+      { "team": "ARG", "from": 2002, "to": 2002, "caps": 8, "goals": 2 },
+      { "team": "ARG", "from": 2003, "to": 2003, "caps": 0, "goals": 0 },
+      { "team": "ARG", "from": 2004, "to": 2004, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BGF" }
+  }
+}

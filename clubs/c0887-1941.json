@@ -1,0 +1,17 @@
+{
+  "name": "Linvang IK",
+  "shortName": "LNV",
+  "country": "SWE",
+  "founded": "1941",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-saltire", "charge": "clavis" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#dc3a2c", "socks": "#ecc42a" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#ecc42a", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Virum Fulminum", "cloneShortName": "DZR" }
+  }
+}

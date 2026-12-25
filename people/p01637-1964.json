@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Steve Bettney", "given": "Steve", "family": "Bettney" },
+  "born": "1964",
+  "nationality": "ENG",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1990,
+    "mainClub": "c0493-1913",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1985/86", "club": "c1322-1917" },
+      { "season": "1986/87", "clubName": "Soke Albion" },
+      { "season": "1987/88", "club": "c1699-1902" },
+      { "season": "1988/89", "club": "c0450-1940" },
+      { "season": "1989/90", "club": "c0450-1940" },
+      { "season": "1990/91", "club": "c0450-1940" },
+      { "season": "1991/92", "club": "c0450-1940" },
+      { "season": "1992/93", "club": "c0493-1913", "apps": 34, "goals": 2 },
+      { "season": "1993/94", "club": "c0493-1913", "apps": 33, "goals": 2 },
+      { "season": "1994/95", "club": "c0493-1913", "apps": 34, "goals": 2 },
+      { "season": "1995/96", "club": "c0780-1929", "apps": 23, "goals": 1 },
+      { "season": "1995/96", "club": "c1186-1910" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1991, "to": 1991 },
+      { "team": "ENG", "from": 1992, "to": 1992 },
+      { "team": "ENG", "from": 1993, "to": 1993 },
+      { "team": "ENG", "from": 1994, "to": 1994 },
+      { "team": "ENG", "from": 1995, "to": 1995 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LLS" }
+  }
+}

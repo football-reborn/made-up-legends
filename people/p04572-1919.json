@@ -1,0 +1,31 @@
+{
+  "name": { "known": "Jaime Conceição", "given": "Jaime", "family": "Conceição" },
+  "born": "1919",
+  "nationality": "POR",
+  "coach": {
+    "stature": 175,
+    "formation": "4-2-3-1",
+    "otherFormations": ["4-3-2-1", "4-4-1-1", "3-3-1-3", "1-3-3-3", "4-5-1"],
+    "characteristics": { "mentality": 3, "discipline": 2, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Tadby City", "from": 1954, "to": 1956 },
+      { "teamName": "Sporting Sarrasano", "from": 1957, "to": 1957 },
+      { "teamName": "Unirea Braani", "from": 1957, "to": 1957 },
+      { "teamName": "Polonia Kamnik", "from": 1958, "to": 1960 },
+      { "team": "c0469-1911", "from": 1960, "to": 1960 },
+      { "team": "c1472-1908", "from": 1961, "to": 1962 },
+      { "teamName": "Polonia Kamnik", "from": 1962, "to": 1962 },
+      { "team": "PAR", "from": 1963, "to": 1969 },
+      { "team": "c0273-1906", "from": 1970, "to": 1970 },
+      { "team": "c0280-1902", "from": 1970, "to": 1971 },
+      { "team": "ARG", "from": 1971, "to": 1973 },
+      { "team": "c0416-2017", "from": 1973, "to": 1976 },
+      { "team": "MEX", "from": 1976, "to": 1980 },
+      { "teamName": "Bir Khadra Club", "from": 1981, "to": 1982 },
+      { "team": "c0416-2017", "from": 1983, "to": 1984 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "COC" }
+  }
+}

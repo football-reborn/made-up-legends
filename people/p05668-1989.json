@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Romeu Lima Dantas", "given": "Romeu", "family": "Lima Dantas" },
+  "born": "1989",
+  "nationality": "BRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2015,
+    "mainClub": "c0504-1974",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 194,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 80,
+        "crossing": 23,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 99,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 175,
+        "gkPositioning": 232,
+        "distribution": 156,
+        "sweeping": 156,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c0547-1943" },
+      { "season": "2010/11", "club": "c0547-1943" },
+      { "season": "2011/12", "club": "c0547-1943" },
+      { "season": "2012/13", "club": "c1195-1948" },
+      { "season": "2014/15", "club": "c1327-1954" },
+      { "season": "2015/16", "club": "c1093-1953" },
+      { "season": "2016/17", "club": "c1093-1953" },
+      { "season": "2018/19", "club": "c0504-1974", "apps": 11, "goals": 0 },
+      { "season": "2019/20", "club": "c0504-1974", "apps": 8, "goals": 0 },
+      { "season": "2020/21", "club": "c0504-1974", "apps": 3, "goals": 0 },
+      { "season": "2021/22", "club": "c0504-1974", "apps": 8, "goals": 0 },
+      { "season": "2022/23", "club": "c0504-1974", "apps": 16, "goals": 0 },
+      { "season": "2023/24", "club": "c0504-1974", "apps": 12, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2010, "to": 2010 },
+      { "team": "BRA", "from": 2011, "to": 2011 },
+      { "team": "BRA", "from": 2012, "to": 2012 },
+      { "team": "BRA", "from": 2013, "to": 2013 },
+      { "team": "BRA", "from": 2014, "to": 2014 },
+      { "team": "BRA", "from": 2015, "to": 2015 },
+      { "team": "BRA", "from": 2016, "to": 2016 },
+      { "team": "BRA", "from": 2017, "to": 2017 },
+      { "team": "BRA", "from": 2018, "to": 2018 },
+      { "team": "BRA", "from": 2019, "to": 2019 },
+      { "team": "BRA", "from": 2020, "to": 2020 },
+      { "team": "BRA", "from": 2021, "to": 2021 },
+      { "team": "BRA", "from": 2022, "to": 2022 },
+      { "team": "BRA", "from": 2023, "to": 2023 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZUE" }
+  }
+}

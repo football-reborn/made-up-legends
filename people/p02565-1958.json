@@ -1,0 +1,150 @@
+{
+  "name": { "known": "Reece Lusher", "given": "Reece", "family": "Lusher" },
+  "born": "1958",
+  "nationality": "ENG",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1984,
+    "mainClub": "c0140-1904",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 250,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 250,
+        "vision": 175,
+        "decisions": 250,
+        "communication": 250,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 213,
+        "injuryResistance": 232,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1977", "club": "c0140-1904" },
+      { "season": "1978", "club": "c0140-1904" },
+      { "season": "1979", "club": "c0140-1904" },
+      { "season": "1980", "club": "c0140-1904" },
+      { "season": "1981", "club": "c0140-1904" },
+      { "season": "1982", "club": "c0140-1904" },
+      { "season": "1983", "club": "c0140-1904" },
+      { "season": "1984", "club": "c0140-1904" },
+      { "season": "1985", "club": "c0140-1904" },
+      { "season": "1986", "club": "c0808-1906", "apps": 50, "goals": 11 },
+      { "season": "1987", "club": "c0808-1906", "apps": 45, "goals": 2 },
+      { "season": "1988", "club": "c0808-1906", "apps": 10, "goals": 0 },
+      { "season": "1989", "club": "c0808-1906", "apps": 22, "goals": 0 },
+      { "season": "1990", "club": "c0348-1908" },
+      { "season": "1991/92", "club": "c0348-1908" },
+      { "season": "1992/93", "club": "c0348-1908" },
+      { "season": "1993/94", "club": "c0348-1908" },
+      { "season": "1994/95", "club": "c0348-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1982, "to": 1982 },
+      { "team": "ENG", "from": 1983, "to": 1983 },
+      { "team": "ENG", "from": 1984, "to": 1984 },
+      { "team": "ENG", "from": 1985, "to": 1985 },
+      { "team": "ENG", "from": 1986, "to": 1986 },
+      { "team": "ENG", "from": 1987, "to": 1987 },
+      { "team": "ENG", "from": 1988, "to": 1988 }
+    ]
+  },
+  "coach": {
+    "stature": 156,
+    "formation": "3-4-2-1",
+    "characteristics": { "mentality": 3, "discipline": -1, "reading": 0, "developing": 0, "motivating": 2 },
+    "spells": [
+      { "team": "c0791-1896", "from": 1995, "to": 1997 },
+      { "team": "c1692-1879", "from": 1997, "to": 1998 },
+      { "team": "c0539-1924", "from": 1998, "to": 2001 },
+      { "team": "c0791-1896", "from": 2001, "to": 2001 },
+      { "team": "c0791-1896", "from": 2001, "to": 2002 },
+      { "team": "EGY", "from": 2004, "to": 2005 },
+      { "team": "c1186-1910", "from": 2008, "to": 2009 },
+      { "teamName": "IK Holköping", "from": 2011, "to": 2013 },
+      { "team": "CIV", "from": 2013, "to": 2014 },
+      { "teamName": "Brenese Calcio", "from": 2014, "to": 2015 },
+      { "teamName": "Brenese Calcio", "from": 2016, "to": 2018 },
+      { "teamName": "Brenese Calcio", "from": 2018, "to": 2019 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MAY" }
+  }
+}

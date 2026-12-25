@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Nam-sik Bae", "given": "Nam-sik", "family": "Bae" },
+  "born": "1978",
+  "nationality": "KOR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2004,
+    "mainClub": "c0248-1927",
+    "categories": {
+      "technical": 61,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 213,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 23,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 99,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 250,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 250,
+        "vision": 175,
+        "decisions": 232,
+        "communication": 232,
+        "gameReading": 250,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 232,
+        "oneOnOnes": 250,
+        "gkPositioning": 232,
+        "distribution": 156,
+        "sweeping": 194,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 80,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1997/98", "club": "c0467-1896", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "1998/99", "club": "c0467-1896", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "1999/00", "club": "c0467-1896", "apps": 6, "goals": 0, "conceded": 5 },
+      { "season": "2000/01", "club": "c0467-1896", "apps": 36, "goals": 0, "conceded": 31 },
+      { "season": "2001/02", "club": "c0467-1896", "apps": 26, "goals": 0, "conceded": 27 },
+      { "season": "2002/03", "club": "c0019-1899", "apps": 23, "goals": 0, "conceded": 33 },
+      { "season": "2003/04", "club": "c0248-1927", "apps": 16, "goals": 0, "conceded": 29 },
+      { "season": "2004/05", "club": "c0467-1896", "apps": 34, "goals": 0, "conceded": 31 },
+      { "season": "2005/06", "club": "c0019-1899", "apps": 2, "goals": 0, "conceded": 2 },
+      { "season": "2005/06", "club": "c1158-1903", "apps": 14, "goals": 0, "conceded": 16 },
+      { "season": "2006/07", "club": "c0019-1899", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2006/07", "club": "c1799-1910", "apps": 1, "goals": 0 },
+      { "season": "2007/08", "club": "c1799-1910", "apps": 4, "goals": 0, "conceded": 1 },
+      { "season": "2008/09", "club": "c1799-1910", "apps": 1, "goals": 0, "conceded": 1 },
+      { "season": "2009/10", "club": "c1799-1910", "apps": 2, "goals": 0, "conceded": 4 },
+      { "season": "2010/11", "club": "c1799-1910", "apps": 1, "goals": 0, "conceded": 2 },
+      { "season": "2011/12", "club": "c1214-1943", "apps": 5, "goals": 0, "conceded": 6 },
+      { "season": "2012/13", "club": "c1214-1943", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2012", "club": "c0469-1911", "apps": 34, "goals": 0, "conceded": 36 }
+    ],
+    "nationalTeam": [
+      { "team": "KOR", "squad": "U17", "from": 1995, "to": 1995 },
+      { "team": "KOR", "squad": "U20", "from": 1998, "to": 1998 },
+      { "team": "KOR", "from": 2001, "to": 2001, "caps": 1, "goals": 0, "conceded": 1 },
+      { "team": "KOR", "from": 2002, "to": 2002, "caps": 5, "goals": 0, "conceded": 4 },
+      { "team": "KOR", "from": 2003, "to": 2003, "caps": 3, "goals": 0, "conceded": 6 },
+      { "team": "KOR", "from": 2004, "to": 2004 },
+      { "team": "KOR", "from": 2005, "to": 2005, "caps": 3, "goals": 0, "conceded": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FUU" }
+  }
+}

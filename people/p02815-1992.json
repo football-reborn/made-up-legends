@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Carlos Luis Tirado", "given": "Carlos", "family": "Luis Tirado" },
+  "born": "1992",
+  "nationality": "MEX",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2018,
+    "mainClub": "c1577-1999",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 99,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2009", "club": "c1577-1999" },
+      { "season": "2010", "club": "c1577-1999" },
+      { "season": "2011", "club": "c1577-1999" },
+      { "season": "2012", "club": "c1577-1999" },
+      { "season": "2013", "club": "c1479-1920" },
+      { "season": "2014", "club": "c1479-1920" },
+      { "season": "2014", "club": "c1577-1999" },
+      { "season": "2015", "club": "c1577-1999" },
+      { "season": "2015", "clubName": "Sluishoven" },
+      { "season": "2016", "clubName": "Sluishoven" },
+      { "season": "2016", "club": "c0634-1911" },
+      { "season": "2017", "club": "c0689-1920" },
+      { "season": "2018", "club": "c0281-1998" },
+      { "season": "2018", "club": "c1577-1999" },
+      { "season": "2019", "club": "c1577-1999" },
+      { "season": "2020", "club": "c1577-1999" },
+      { "season": "2020", "clubName": "Operário de Jacujaí" },
+      { "season": "2021", "clubName": "Sportul Caraeşti" },
+      { "season": "2022", "clubName": "Kaju Stars" },
+      { "season": "2023", "clubName": "Kaju Stars" },
+      { "season": "2024", "clubName": "Kaju Stars" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "squad": "U20", "from": 2011, "to": 2011 },
+      { "team": "MEX", "squad": "U20", "from": 2012, "to": 2012 },
+      { "team": "MEX", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RSH" }
+  }
+}

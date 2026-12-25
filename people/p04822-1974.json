@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Nicolás Echezarreta", "given": "Nicolás", "family": "Echezarreta" },
+  "born": "1974",
+  "nationality": "ARG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2001,
+    "mainClub": "c0445-1909",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1996/97", "club": "c0445-1909" },
+      { "season": "1997/98", "club": "c0445-1909" },
+      { "season": "1998/99", "club": "c0445-1909" },
+      { "season": "1999/00", "club": "c0445-1909" },
+      { "season": "2000/01", "club": "c0445-1909" },
+      { "season": "2001/02", "clubName": "Rosby BK" },
+      { "season": "2002/03", "clubName": "Rosby BK" },
+      { "season": "2003/04", "clubName": "Rosby BK" },
+      { "season": "2004/05", "clubName": "Rosby BK" },
+      { "season": "2007/08", "club": "c1083-1891" },
+      { "season": "2007/08", "clubName": "Académico de Barroinha" },
+      { "season": "2008/09", "club": "c1083-1891" },
+      { "season": "2008/09", "clubName": "Académico de Barroinha" },
+      { "season": "2009/10", "club": "c1320-2007" },
+      { "season": "2010/11", "club": "c1320-2007" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1997, "to": 1997 },
+      { "team": "ARG", "from": 1998, "to": 1998 },
+      { "team": "ARG", "from": 1999, "to": 1999 },
+      { "team": "ARG", "from": 2000, "to": 2000 },
+      { "team": "ARG", "from": 2001, "to": 2001 },
+      { "team": "ARG", "from": 2002, "to": 2002 },
+      { "team": "ARG", "from": 2003, "to": 2003 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DEJ" }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Salvador Alzamora", "given": "Salvador", "family": "Alzamora" },
+  "born": "1898",
+  "nationality": "PER",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1926,
+    "mainClub": "c1563-1898",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 194,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1916/17", "club": "c1563-1898" },
+      { "season": "1917/18", "club": "c1563-1898" },
+      { "season": "1918/19", "club": "c1563-1898" },
+      { "season": "1919/20", "club": "c1563-1898" },
+      { "season": "1920/21", "club": "c1563-1898" },
+      { "season": "1921/22", "club": "c1563-1898" },
+      { "season": "1922/23", "club": "c1563-1898" },
+      { "season": "1923/24", "club": "c1563-1898" },
+      { "season": "1924/25", "club": "c1563-1898" },
+      { "season": "1925/26", "club": "c1563-1898" },
+      { "season": "1926/27", "club": "c1555-1909", "apps": 29, "goals": 26 },
+      { "season": "1927/28", "club": "c1555-1909", "apps": 26, "goals": 17 },
+      { "season": "1928/29", "club": "c1555-1909", "apps": 20, "goals": 18 },
+      { "season": "1929/30", "club": "c1555-1909", "apps": 19, "goals": 9 },
+      { "season": "1930/31", "club": "c1555-1909", "apps": 26, "goals": 11 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 1918, "to": 1918 },
+      { "team": "PER", "from": 1919, "to": 1919 },
+      { "team": "PER", "from": 1920, "to": 1920 },
+      { "team": "PER", "from": 1921, "to": 1921 },
+      { "team": "PER", "from": 1922, "to": 1922 },
+      { "team": "PER", "from": 1923, "to": 1923 },
+      { "team": "PER", "from": 1924, "to": 1924 },
+      { "team": "PER", "from": 1925, "to": 1925 },
+      { "team": "PER", "from": 1926, "to": 1926 },
+      { "team": "PER", "from": 1927, "to": 1927 },
+      { "team": "PER", "from": 1928, "to": 1928 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DMT" }
+  }
+}

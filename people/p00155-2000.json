@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Ragnar Axelsson", "given": "Ragnar", "family": "Axelsson" },
+  "born": "2000",
+  "nationality": "SWE",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2023,
+    "mainClub": "c0873-1900",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 250,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 250,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 250,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 156,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c0568-1996", "apps": 9, "goals": 1 },
+      { "season": "2019/20", "club": "c0568-1996", "apps": 11, "goals": 3 },
+      { "season": "2019/20", "club": "c0106-1891", "apps": 14, "goals": 0 },
+      { "season": "2020/21", "club": "c0106-1891", "apps": 25, "goals": 2 },
+      { "season": "2021/22", "club": "c1171-1898", "apps": 7, "goals": 5 },
+      { "season": "2021/22", "club": "c0173-1905", "apps": 19, "goals": 0 },
+      { "season": "2022/23", "club": "c0106-1891", "apps": 27, "goals": 5 },
+      { "season": "2023/24", "club": "c0873-1900", "apps": 26, "goals": 3 },
+      { "season": "2024/25", "club": "c0873-1900", "apps": 31, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "U16", "from": 2017, "to": 2017 },
+      { "team": "SWE", "squad": "U17", "from": 2017, "to": 2017 },
+      { "team": "SWE", "squad": "U18", "from": 2018, "to": 2018 },
+      { "team": "SWE", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "SWE", "squad": "U21", "from": 2021, "to": 2021 },
+      { "team": "SWE", "squad": "U21", "from": 2022, "to": 2022 },
+      { "team": "SWE", "from": 2023, "to": 2023, "caps": 9, "goals": 2 },
+      { "team": "SWE", "from": 2024, "to": 2024, "caps": 4, "goals": 3 },
+      { "team": "SWE", "from": 2025, "to": 2025, "caps": 10, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UQZ" }
+  }
+}

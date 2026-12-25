@@ -1,0 +1,19 @@
+{
+  "name": { "known": "Martí Pallarès", "given": "Martí", "family": "Pallarès" },
+  "born": "1893",
+  "nationality": "ESP",
+  "coach": {
+    "stature": 99,
+    "formation": "2-3-5",
+    "characteristics": { "mentality": 5, "developing": -1, "motivating": 0 },
+    "spells": [
+      { "team": "c0509-1919", "from": 1925, "to": 1931 },
+      { "team": "c0873-1900", "from": 1932, "to": 1933 },
+      { "team": "c0791-1896", "from": 1934, "to": 1937 },
+      { "team": "FRA", "from": 1937, "to": 1950 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BQT" }
+  }
+}

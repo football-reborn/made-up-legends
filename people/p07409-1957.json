@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Carlos Pereira da Silva", "given": "Carlos", "family": "Pereira da Silva" },
+  "born": "1957",
+  "nationality": "BRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1981,
+    "mainClub": "c0467-1896",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1974/75", "club": "c0467-1896" },
+      { "season": "1975/76", "club": "c0467-1896" },
+      { "season": "1976/77", "club": "c0467-1896", "apps": 14, "goals": 1 },
+      { "season": "1977/78", "club": "c0467-1896", "apps": 33, "goals": 2 },
+      { "season": "1978/79", "club": "c0467-1896", "apps": 34, "goals": 1 },
+      { "season": "1979/80", "club": "c0467-1896", "apps": 29 },
+      { "season": "1980/81", "club": "c0467-1896", "apps": 32 },
+      { "season": "1981/82", "club": "c0467-1896", "apps": 28 },
+      { "season": "1982/83", "club": "c0467-1896", "apps": 23 },
+      { "season": "1983/84", "club": "c0467-1896", "apps": 34, "goals": 1 },
+      { "season": "1984/85", "club": "c0467-1896", "apps": 21 },
+      { "season": "1985/86", "club": "c0467-1896", "apps": 27 },
+      { "season": "1986/87", "club": "c0467-1896", "apps": 16, "goals": 1 },
+      { "season": "1987", "club": "c0686-1898", "apps": 6, "goals": 0 },
+      { "season": "1988/89", "club": "c0467-1896" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1978, "to": 1978 },
+      { "team": "BRA", "from": 1979, "to": 1979 },
+      { "team": "BRA", "from": 1980, "to": 1980 },
+      { "team": "BRA", "from": 1981, "to": 1981 },
+      { "team": "BRA", "from": 1982, "to": 1982 },
+      { "team": "BRA", "from": 1983, "to": 1983 },
+      { "team": "BRA", "from": 1984, "to": 1984 },
+      { "team": "BRA", "from": 1985, "to": 1985 },
+      { "team": "BRA", "from": 1986, "to": 1986 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FVT" }
+  }
+}

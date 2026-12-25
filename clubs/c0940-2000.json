@@ -1,0 +1,17 @@
+{
+  "name": "Metalist Gorets",
+  "shortName": "GOT",
+  "country": "CZE",
+  "founded": "2000",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend-sinister", "charge": "rosa" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#dc3a2c", "socks": "#ecc42a" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#ecc42a", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Albium Stellarum", "cloneShortName": "WDZ" }
+  }
+}

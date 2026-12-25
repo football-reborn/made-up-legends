@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Aron Ásmundsson", "given": "Aron", "family": "Ásmundsson" },
+  "born": "1987",
+  "nationality": "ISL",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2013,
+    "mainClub": "c1028-1947",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006/07", "clubName": "Ethnikos Megaissa" },
+      { "season": "2007/08", "clubName": "Radnik Novoino" },
+      { "season": "2008/09", "clubName": "Radnik Novoino" },
+      { "season": "2009/10", "club": "c1028-1947" },
+      { "season": "2010/11", "club": "c1028-1947" },
+      { "season": "2011/12", "club": "c1028-1947" },
+      { "season": "2012/13", "club": "c1028-1947" },
+      { "season": "2013/14", "club": "c1018-1917" },
+      { "season": "2014/15", "club": "c1018-1917" },
+      { "season": "2015/16", "club": "c0222-1969" },
+      { "season": "2016/17", "club": "c1870-1917" },
+      { "season": "2016", "club": "c1169-1996", "apps": 26, "goals": 4 },
+      { "season": "2017/18", "club": "c0216-1939" },
+      { "season": "2018/19", "club": "c0216-1939" },
+      { "season": "2019", "clubName": "Pirauna FC" },
+      { "season": "2020", "clubName": "Pirauna FC" },
+      { "season": "2021", "clubName": "Pirauna FC" },
+      { "season": "2022/23", "club": "c1611-1926" },
+      { "season": "2023/24", "club": "c1611-1926" },
+      { "season": "2024/25", "club": "c1611-1926" }
+    ],
+    "nationalTeam": [
+      { "team": "ISL", "from": 2014, "to": 2014 },
+      { "team": "ISL", "from": 2015, "to": 2015 },
+      { "team": "ISL", "from": 2016, "to": 2016 },
+      { "team": "ISL", "from": 2017, "to": 2017 },
+      { "team": "ISL", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IIF" }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "name": { "known": "Bernard Célestine", "given": "Bernard", "family": "Célestine" },
+  "born": "2005",
+  "nationality": "FRA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "c1240-1880",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 99,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2022/23", "club": "c0572-1995", "apps": 7, "goals": 1 },
+      { "season": "2023/24", "club": "c0572-1995", "apps": 10, "goals": 1 },
+      { "season": "2024/25", "club": "c0572-1995", "apps": 30, "goals": 2 },
+      { "season": "2025/26", "club": "c0572-1995", "apps": 2, "goals": 0 },
+      { "season": "2025/26", "club": "c1240-1880", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 2024, "to": 2024, "caps": 7, "goals": 1 },
+      { "team": "FRA", "from": 2025, "to": 2025, "caps": 6, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LNF" }
+  }
+}

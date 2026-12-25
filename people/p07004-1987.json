@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Gonçalo Costa", "given": "Gonçalo", "family": "Costa" },
+  "born": "1987",
+  "nationality": "POR",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "CDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2013,
+    "mainClub": "c0201-1999",
+    "categories": {
+      "technical": 80,
+      "physical": 156,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 194,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 23,
+        "shortPassing": 80,
+        "longPassing": 99,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 213,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 61,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 232,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 175,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2010", "club": "c0201-1999" },
+      { "season": "2011", "club": "c0201-1999", "apps": 5, "goals": 0 },
+      { "season": "2012", "club": "c0201-1999", "apps": 30, "goals": 0 },
+      { "season": "2013", "club": "c0201-1999", "apps": 17, "goals": 0 },
+      { "season": "2014", "club": "c0622-1990", "apps": 8, "goals": 0 },
+      { "season": "2015", "club": "c0622-1990", "apps": 29, "goals": 0 },
+      { "season": "2016", "club": "c0622-1990", "apps": 12, "goals": 0 },
+      { "season": "2017", "clubName": "Asteras Megaia", "apps": 19, "goals": 0 },
+      { "season": "2017/18", "club": "c0484-1939", "apps": 5, "goals": 0 },
+      { "season": "2018/19", "clubName": "Union Sportive Yatufi", "apps": 32, "goals": 0 },
+      { "season": "2019/20", "clubName": "Union Sportive Yatufi", "apps": 14, "goals": 0 },
+      { "season": "2019/20", "clubName": "Haldale Athletic", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 2012, "to": 2012 },
+      { "team": "POR", "from": 2013, "to": 2013 },
+      { "team": "POR", "from": 2014, "to": 2014 },
+      { "team": "POR", "from": 2015, "to": 2015 },
+      { "team": "POR", "from": 2016, "to": 2016 },
+      { "team": "POR", "from": 2017, "to": 2017 },
+      { "team": "POR", "from": 2018, "to": 2018 },
+      { "team": "POR", "from": 2019, "to": 2019 },
+      { "team": "POR", "from": 2020, "to": 2020 },
+      { "team": "POR", "from": 2021, "to": 2021 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BRW" }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Héctor Valencia", "given": "Héctor", "family": "Valencia" },
+  "born": "1984",
+  "nationality": "ARG",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2010,
+    "mainClub": "c0768-1980",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 232,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 194,
+        "balance": 232,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 250,
+        "stability": 175,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 137,
+        "gameReading": 213,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2003", "club": "c0352-1893" },
+      { "season": "2004", "club": "c0352-1893" },
+      { "season": "2005", "club": "c0352-1893" },
+      { "season": "2006", "club": "c0353-1915", "apps": 27, "goals": 13 },
+      { "season": "2007", "club": "c0768-1980" },
+      { "season": "2008", "club": "c0768-1980" },
+      { "season": "2009", "club": "c0768-1980" },
+      { "season": "2010", "club": "c0768-1980" },
+      { "season": "2011", "club": "c0768-1980" },
+      { "season": "2012", "club": "c0768-1980" },
+      { "season": "2013", "club": "c1706-1910" },
+      { "season": "2013", "clubName": "Mezőegyház SC" },
+      { "season": "2014", "clubName": "Mezőegyház SC" },
+      { "season": "2015", "clubName": "Mezőegyház SC" },
+      { "season": "2015", "club": "c0685-1912", "apps": 10, "goals": 3 },
+      { "season": "2016", "clubName": "Atromitos Megaissa" },
+      { "season": "2016/17", "club": "c0475-1926", "apps": 19, "goals": 1 },
+      { "season": "2017", "club": "c1202-1922" },
+      { "season": "2017/18", "club": "c1209-1969" },
+      { "season": "2018", "club": "c0352-1893" },
+      { "season": "2019", "club": "c1174-1956" },
+      { "season": "2019", "clubName": "Mezőegyház SC", "apps": 22, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2004, "to": 2004, "caps": 1, "goals": 0 },
+      { "team": "ARG", "from": 2005, "to": 2005 },
+      { "team": "ARG", "from": 2006, "to": 2006 },
+      { "team": "ARG", "from": 2007, "to": 2007, "caps": 5, "goals": 1 },
+      { "team": "ARG", "from": 2008, "to": 2008, "caps": 12, "goals": 6 },
+      { "team": "ARG", "from": 2009, "to": 2009, "caps": 2, "goals": 0 },
+      { "team": "ARG", "from": 2010, "to": 2010, "caps": 13, "goals": 4 },
+      { "team": "ARG", "from": 2011, "to": 2011 },
+      { "team": "ARG", "from": 2012, "to": 2012, "caps": 6, "goals": 2 },
+      { "team": "ARG", "from": 2013, "to": 2013 },
+      { "team": "ARG", "from": 2014, "to": 2014, "caps": 19, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IIM" }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Moumi Egbe", "given": "Moumi", "family": "Egbe" },
+  "born": "1995",
+  "nationality": "CMR",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2021,
+    "mainClub": "c1350-1987",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 250,
+        "longPassing": 232,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 232,
+        "determination": 232,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 156,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2014/15", "clubName": "Atletico Matunmo", "apps": 10, "goals": 0 },
+      { "season": "2015/16", "clubName": "Atletico Matunmo", "apps": 20, "goals": 3 },
+      { "season": "2016/17", "club": "c1350-1987", "apps": 6, "goals": 0 },
+      { "season": "2017/18", "club": "c1350-1987", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c1000-1978", "apps": 27, "goals": 2 },
+      { "season": "2018/19", "club": "c1350-1987", "apps": 29, "goals": 2 },
+      { "season": "2019/20", "club": "c1350-1987", "apps": 16, "goals": 3 },
+      { "season": "2019/20", "club": "c0999-1908", "apps": 13, "goals": 2 },
+      { "season": "2020/21", "club": "c0999-1908", "apps": 18, "goals": 3 },
+      { "season": "2021/22", "club": "c0999-1908", "apps": 21, "goals": 0 },
+      { "season": "2022/23", "club": "c0999-1908", "apps": 20, "goals": 1 },
+      { "season": "2023/24", "club": "c0999-1908", "apps": 17, "goals": 1 },
+      { "season": "2024/25", "clubName": "Doxa Lefkchori", "apps": 10, "goals": 3 },
+      { "season": "2025/26", "clubName": "Olympique Belleonne", "apps": 21, "goals": 0 },
+      { "season": "2025", "clubName": "Sártelek FC", "apps": 15, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 2020, "to": 2020, "caps": 1, "goals": 3 },
+      { "team": "CMR", "from": 2021, "to": 2021, "caps": 0, "goals": 0 },
+      { "team": "CMR", "from": 2022, "to": 2022, "caps": 13, "goals": 0 },
+      { "team": "CMR", "from": 2023, "to": 2023, "caps": 12, "goals": 1 },
+      { "team": "CMR", "from": 2024, "to": 2024, "caps": 9, "goals": 3 },
+      { "team": "CMR", "from": 2025, "to": 2025, "caps": 12, "goals": 0 },
+      { "team": "CMR", "from": 2026, "to": 2026, "caps": 9, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KKG" }
+  }
+}

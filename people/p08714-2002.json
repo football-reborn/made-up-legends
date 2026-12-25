@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Doğan Bürgi", "given": "Doğan", "family": "Bürgi" },
+  "born": "2002",
+  "nationality": "TUR",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2022,
+    "mainClub": "c0691-1900",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 213,
+        "consistency": 175,
+        "ambition": 232,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2021", "club": "c0691-1900", "apps": 2, "goals": 0 },
+      { "season": "2022", "club": "c0691-1900", "apps": 4, "goals": 1 },
+      { "season": "2023", "club": "c0691-1900", "apps": 24, "goals": 1 },
+      { "season": "2024", "club": "c0691-1900", "apps": 34, "goals": 14 },
+      { "season": "2024/25", "club": "c0312-1895", "apps": 15, "goals": 5 },
+      { "season": "2025", "club": "c0691-1900", "apps": 1, "goals": 2 },
+      { "season": "2025/26", "club": "c0312-1895", "apps": 6, "goals": 1 },
+      { "season": "2026/27", "club": "c0312-1895", "apps": 3, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 2025, "to": 2025, "caps": 7, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LMI" }
+  }
+}

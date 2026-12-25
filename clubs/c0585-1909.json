@@ -1,0 +1,17 @@
+{
+  "name": "FK Linås",
+  "shortName": "LNA",
+  "country": "NOR",
+  "founded": "1909",
+  "colours": { "primary": "#ecc42a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#efe6d4", "socks": "#ecc42a" },
+      "away": { "shirt": "#efe6d4", "shorts": "#ecc42a", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Dorium Falconum", "cloneShortName": "OZK" }
+  }
+}

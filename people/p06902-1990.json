@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Martín Zumalde", "given": "Martín", "family": "Zumalde" },
+  "born": "1990",
+  "nationality": "ESP",
+  "appearance": { "height": 195 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "CDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2016,
+    "mainClub": "c1479-1920",
+    "categories": {
+      "technical": 61,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 213,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 118,
+        "crossing": 7,
+        "heading": 99,
+        "tackling": 23,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 232,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 250,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 175,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 232,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 194,
+        "sweeping": 175,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 99,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2010", "club": "c1479-1920" },
+      { "season": "2011", "club": "c1479-1920" },
+      { "season": "2012", "club": "c1479-1920" },
+      { "season": "2013", "club": "c1479-1920" },
+      { "season": "2014", "club": "c1479-1920" },
+      { "season": "2015", "club": "c1479-1920" },
+      { "season": "2016", "club": "c1479-1920" },
+      { "season": "2017", "club": "c1479-1920" },
+      { "season": "2018", "club": "c1479-1920" },
+      { "season": "2018", "club": "c0377-1903" },
+      { "season": "2019", "club": "c1686-2015" },
+      { "season": "2020", "club": "c0335-1936" },
+      { "season": "2021", "club": "c0281-1998" },
+      { "season": "2022", "clubName": "Virtus Dornamonte" },
+      { "season": "2023", "clubName": "Germania Hasseltal" },
+      { "season": "2024", "clubName": "Germania Hasseltal" },
+      { "season": "2025", "clubName": "Germania Hasseltal" },
+      { "season": "2026", "clubName": "Germania Hasseltal" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U20", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZLR" }
+  }
+}

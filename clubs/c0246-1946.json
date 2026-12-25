@@ -1,0 +1,17 @@
+{
+  "name": "CD Talazal",
+  "shortName": "TAZ",
+  "country": "ARG",
+  "founded": "1946",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "apis" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" },
+      "away": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Arvona Rosarum", "cloneShortName": "AVO" }
+  }
+}

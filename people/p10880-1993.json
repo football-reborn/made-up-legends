@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Abdelmoumene Ouarab", "given": "Abdelmoumene", "family": "Ouarab" },
+  "born": "1993",
+  "nationality": "ALG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2018,
+    "mainClub": "c0852-1928",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 156,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 118,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 42,
+        "anticipation": 194,
+        "vision": 80,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 194,
+        "handling": 156,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 156,
+        "gkPositioning": 175,
+        "distribution": 118,
+        "sweeping": 137,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006/07", "clubName": "Germania Erlenberg" },
+      { "season": "2007/08", "clubName": "Germania Erlenberg" },
+      { "season": "2008/09", "clubName": "Germania Erlenberg" },
+      { "season": "2009/10", "club": "c0109-1909", "apps": 0, "goals": 0 },
+      { "season": "2010/11", "club": "c0109-1909", "apps": 12, "goals": 0, "conceded": 14 },
+      { "season": "2011/12", "club": "c0109-1909", "apps": 1, "goals": 0, "conceded": 2 },
+      { "season": "2012/13", "club": "c0109-1909", "apps": 33, "goals": 0, "conceded": 23 },
+      { "season": "2013/14", "club": "c1776-1910", "apps": 2, "goals": 0, "conceded": 6 },
+      { "season": "2014/15", "club": "c0852-1928", "apps": 3, "goals": 0, "conceded": 2 },
+      { "season": "2015/16", "club": "c0852-1928", "apps": 18, "goals": 0, "conceded": 8 },
+      { "season": "2016/17", "club": "c0852-1928", "apps": 5, "goals": 0, "conceded": 6 },
+      { "season": "2016/17", "club": "c0430-1860", "apps": 4, "goals": 0, "conceded": 5 },
+      { "season": "2017/18", "club": "c1510-1894", "apps": 1, "goals": 0, "conceded": 1 },
+      { "season": "2018/19", "club": "c1510-1894", "apps": 1, "goals": 0, "conceded": 2 },
+      { "season": "2019/20", "club": "c1510-1894", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2019/20", "clubName": "Libertas Vescaago", "apps": 18, "goals": 0 },
+      { "season": "2020/21", "clubName": "VfL Schöntal", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "clubName": "VfL Schöntal", "apps": 5, "goals": 0 },
+      { "season": "2021/22", "clubName": "Hegytelek TE", "apps": 4, "goals": 0 },
+      { "season": "2022/23", "club": "c0479-1929", "apps": 20, "goals": 0 },
+      { "season": "2023/24", "club": "c0623-1899", "apps": 33, "goals": 0 },
+      { "season": "2024/25", "club": "c0623-1899", "apps": 37, "goals": 0 },
+      { "season": "2025/26", "clubName": "AC Bredora", "apps": 3, "goals": 0 },
+      { "season": "2026/27", "clubName": "AC Bredora", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ALG", "squad": "U17", "from": 2008, "to": 2008 },
+      { "team": "ALG", "squad": "U17", "from": 2009, "to": 2009 },
+      { "team": "ALG", "squad": "U17", "from": 2010, "to": 2010 },
+      { "team": "ALG", "squad": "U19", "from": 2010, "to": 2010 },
+      { "team": "ALG", "squad": "U19", "from": 2011, "to": 2011 },
+      { "team": "ALG", "squad": "U19", "from": 2012, "to": 2012 },
+      { "team": "ALG", "from": 2010, "to": 2010, "caps": 2, "goals": 0, "conceded": 2 },
+      { "team": "ALG", "from": 2012, "to": 2012, "caps": 0, "goals": 0 },
+      { "team": "ALG", "from": 2013, "to": 2013, "caps": 0, "goals": 0, "conceded": 0 },
+      { "team": "ALG", "from": 2014, "to": 2014, "caps": 2, "goals": 0, "conceded": 0 },
+      { "team": "ALG", "from": 2015, "to": 2015, "caps": 3, "goals": 0, "conceded": 5 },
+      { "team": "ALG", "from": 2016, "to": 2016, "caps": 1, "goals": 0, "conceded": 1 },
+      { "team": "ALG", "from": 2020, "to": 2020, "caps": 1, "goals": 0 },
+      { "team": "ALG", "squad": "U21", "from": 2011, "to": 2011 },
+      { "team": "ALG", "squad": "U21", "from": 2012, "to": 2012 },
+      { "team": "ALG", "squad": "U20", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LGN" }
+  }
+}

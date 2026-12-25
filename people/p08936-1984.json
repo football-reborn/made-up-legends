@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Gabriel Gutiérrez", "given": "Gabriel", "family": "Gutiérrez" },
+  "born": "1984",
+  "nationality": "MEX",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "c0260-1896",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2005", "club": "c1211-1906" },
+      { "season": "2006", "club": "c1211-1906" },
+      { "season": "2007", "club": "c1211-1906" },
+      { "season": "2008", "club": "c1211-1906" },
+      { "season": "2008", "club": "c0260-1896", "apps": 9, "goals": 1 },
+      { "season": "2009", "club": "c0260-1896", "apps": 9, "goals": 0 },
+      { "season": "2010", "club": "c0260-1896", "apps": 32, "goals": 3 },
+      { "season": "2011", "club": "c0260-1896", "apps": 38, "goals": 2 },
+      { "season": "2012", "club": "c0260-1896", "apps": 29, "goals": 4 },
+      { "season": "2013", "club": "c0768-1980" },
+      { "season": "2014", "club": "c0768-1980" },
+      { "season": "2015", "club": "c0768-1980" },
+      { "season": "2016", "club": "c0768-1980" },
+      { "season": "2017", "club": "c0768-1980" },
+      { "season": "2018", "club": "c0768-1980" },
+      { "season": "2019", "club": "c0768-1980" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 2009, "to": 2009 },
+      { "team": "MEX", "from": 2010, "to": 2010 },
+      { "team": "MEX", "from": 2011, "to": 2011 },
+      { "team": "MEX", "from": 2012, "to": 2012 },
+      { "team": "MEX", "from": 2013, "to": 2013 },
+      { "team": "MEX", "from": 2014, "to": 2014 },
+      { "team": "MEX", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HHU" }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Martin Fonkou", "given": "Martin", "family": "Fonkou" },
+  "born": "1958",
+  "nationality": "CMR",
+  "appearance": { "height": 194 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1984,
+    "mainClub": "c1075-1908",
+    "categories": {
+      "technical": 61,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 232,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 99,
+        "longPassing": 118,
+        "crossing": 61,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 213,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 250,
+        "flexibility": 250,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 250,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 250,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 232,
+        "parrying": 232,
+        "aerialCommand": 250,
+        "oneOnOnes": 250,
+        "gkPositioning": 250,
+        "distribution": 194,
+        "sweeping": 213,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 250,
+        "versatility": 137,
+        "adaptability": 250,
+        "injuryResistance": 194,
+        "sportsmanship": 250,
+        "roleLearning": 194,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1978/79", "club": "c1075-1908" },
+      { "season": "1979/80", "club": "c1075-1908" },
+      { "season": "1980", "club": "c1075-1908" },
+      { "season": "1981", "club": "c1075-1908" },
+      { "season": "1982/83", "club": "c1075-1908" },
+      { "season": "1983/84", "club": "c1075-1908" },
+      { "season": "1984/85", "club": "c1075-1908" },
+      { "season": "1985/86", "club": "c1373-1943" },
+      { "season": "1986/87", "club": "c1373-1943" },
+      { "season": "1987/88", "club": "c1373-1943" },
+      { "season": "1988/89", "club": "c1373-1943" },
+      { "season": "1989/90", "club": "c1373-1943" },
+      { "season": "1990/91", "club": "c1761-1897" },
+      { "season": "1991/92", "club": "c1761-1897" },
+      { "season": "1992/93", "club": "c1761-1897" },
+      { "season": "1993/94", "clubName": "Nishimoto SC" },
+      { "season": "1993/94", "clubName": "SC Umm Zahra" },
+      { "season": "1993/94", "clubName": "Entente Qasr Nur" }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 1980, "to": 1980 },
+      { "team": "CMR", "from": 1981, "to": 1981 },
+      { "team": "CMR", "from": 1982, "to": 1982 },
+      { "team": "CMR", "from": 1983, "to": 1983 },
+      { "team": "CMR", "from": 1984, "to": 1984 },
+      { "team": "CMR", "from": 1985, "to": 1985 },
+      { "team": "CMR", "from": 1986, "to": 1986 },
+      { "team": "CMR", "from": 1987, "to": 1987 },
+      { "team": "CMR", "from": 1988, "to": 1988 },
+      { "team": "CMR", "from": 1989, "to": 1989 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EPD" }
+  }
+}

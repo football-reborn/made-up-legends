@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Teddy Andersson", "given": "Teddy", "family": "Andersson" },
+  "born": "1994",
+  "nationality": "SWE",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c1711-2003",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2014", "club": "c1711-2003" },
+      { "season": "2014", "clubName": "Mokri United" },
+      { "season": "2015", "clubName": "Mokri United" },
+      { "season": "2016", "club": "c0634-1911" },
+      { "season": "2017", "club": "c0634-1911" },
+      { "season": "2018", "club": "c0634-1911" },
+      { "season": "2019", "club": "c0634-1911" },
+      { "season": "2019", "clubName": "Nituka Swifts" },
+      { "season": "2020", "club": "c0634-1911" },
+      { "season": "2021", "club": "c0634-1911" },
+      { "season": "2022", "club": "c0634-1911" },
+      { "season": "2022", "clubName": "Metalist Brodava" },
+      { "season": "2023", "clubName": "Metalist Brodava" },
+      { "season": "2023", "club": "c1174-1956" },
+      { "season": "2024", "club": "c1174-1956" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "U15", "from": 2012, "to": 2012 },
+      { "team": "SWE", "from": 2020, "to": 2020, "caps": 4, "goals": 0 },
+      { "team": "SWE", "from": 2021, "to": 2021, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YLR" }
+  }
+}

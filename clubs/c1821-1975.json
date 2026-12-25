@@ -1,0 +1,17 @@
+{
+  "name": "Yatunwa Town",
+  "shortName": "YAT",
+  "country": "NGA",
+  "founded": "1975",
+  "colours": { "primary": "#2e3d7a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "porta" },
+  "kits": [
+    {
+      "home": { "shirt": "#2e3d7a", "shorts": "#dc3a2c", "socks": "#2e3d7a" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#2e3d7a", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Tarvia Silvarum", "cloneShortName": "TRV" }
+  }
+}

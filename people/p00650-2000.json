@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Jude Grogan", "given": "Jude", "family": "Grogan" },
+  "born": "2000",
+  "nationality": "ENG",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2023,
+    "mainClub": "c0044-1939",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 213,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0722-1966", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "club": "c1339-2005" },
+      { "season": "2020/21", "club": "c0722-1966", "apps": 3, "goals": 0 },
+      { "season": "2020/21", "club": "c1339-2005" },
+      { "season": "2021/22", "club": "c0722-1966", "apps": 4, "goals": 0 },
+      { "season": "2021/22", "club": "c1339-2005" },
+      { "season": "2022/23", "club": "c0044-1939" },
+      { "season": "2023/24", "club": "c0044-1939" },
+      { "season": "2024/25", "club": "c1584-1924" },
+      { "season": "2024/25", "club": "c0857-1916" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PNW" }
+  }
+}

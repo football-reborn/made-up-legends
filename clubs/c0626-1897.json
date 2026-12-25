@@ -1,0 +1,17 @@
+{
+  "name": "Germania Grüningen",
+  "shortName": "GUI",
+  "country": "SUI",
+  "founded": "1897",
+  "colours": { "primary": "#1b1712", "secondary": "#50b04a" },
+  "crest": { "partition": "bordure", "charge": "aquila" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#50b04a", "socks": "#1b1712" },
+      "away": { "shirt": "#50b04a", "shorts": "#1b1712", "socks": "#50b04a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Quercanum Cervorum", "cloneShortName": "QAU" }
+  }
+}

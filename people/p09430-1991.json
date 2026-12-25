@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Jonas Larsson", "given": "Jonas", "family": "Larsson" },
+  "born": "1991",
+  "nationality": "SWE",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "c0367-1979",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2015/16", "clubName": "Shelmore Town", "apps": 32, "goals": 10 },
+      { "season": "2016/17", "club": "c0645-1926", "apps": 35, "goals": 12 },
+      { "season": "2017/18", "club": "c0367-1979", "apps": 37, "goals": 3 },
+      { "season": "2018/19", "club": "c0367-1979", "apps": 15, "goals": 1 },
+      { "season": "2019/20", "club": "c0367-1979", "apps": 7, "goals": 0 },
+      { "season": "2020/21", "club": "c0766-1920", "apps": 31, "goals": 9 },
+      { "season": "2021/22", "club": "c0766-1920", "apps": 2, "goals": 0 },
+      { "season": "2025/26", "club": "c1251-1930", "apps": 1, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 2018, "to": 2018, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ESH" }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": { "known": "Ian Potts", "given": "Ian", "family": "Potts" },
+  "born": "1912",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 99,
+    "formation": "4-4-2",
+    "characteristics": { "mentality": 3, "developing": 1, "motivating": -1 },
+    "spells": [
+      { "team": "c0868-1897", "from": 1950, "to": 1952 },
+      { "team": "c1795-1897", "from": 1952, "to": 1952 },
+      { "team": "c0106-1891", "from": 1955, "to": 1957 },
+      { "team": "c1728-1916", "from": 1957, "to": 1958 },
+      { "team": "c1712-1908", "from": 1961, "to": 1962 },
+      { "team": "c1132-1911", "from": 1962, "to": 1963 },
+      { "team": "c1131-1917", "from": 1963, "to": 1965 },
+      { "teamName": "Sporting Yanggol", "from": 1966, "to": 1967 },
+      { "teamName": "Sporting Yanggol", "from": 1970, "to": 1970 },
+      { "team": "c1444-1898", "from": 1974, "to": 1975 },
+      { "team": "c1127-1925", "from": 1976, "to": 1977 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PTT" }
+  }
+}

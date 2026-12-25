@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Frederik Jørgensen", "given": "Frederik", "family": "Jørgensen" },
+  "born": "1944",
+  "nationality": "DEN",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1968,
+    "mainClub": "c1370-1935",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 118,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 80,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1963", "club": "c1857-1933", "apps": 8, "goals": 3 },
+      { "season": "1964", "club": "c1857-1933", "apps": 30, "goals": 15 },
+      { "season": "1965", "club": "c1857-1933", "apps": 20, "goals": 14 },
+      { "season": "1966", "club": "c1370-1935" },
+      { "season": "1967", "club": "c1370-1935" },
+      { "season": "1968", "club": "c1370-1935" },
+      { "season": "1968", "club": "c1149-1908" },
+      { "season": "1969", "club": "c1370-1935" },
+      { "season": "1970", "club": "c1370-1935" },
+      { "season": "1971", "club": "c1370-1935" },
+      { "season": "1972", "club": "c1370-1935" },
+      { "season": "1973", "club": "c0393-1920" },
+      { "season": "1974", "club": "c0393-1920" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 1967, "to": 1967 },
+      { "team": "DEN", "from": 1968, "to": 1968 },
+      { "team": "DEN", "from": 1969, "to": 1969 },
+      { "team": "DEN", "from": 1970, "to": 1970 },
+      { "team": "DEN", "from": 1971, "to": 1971 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DNU" }
+  }
+}

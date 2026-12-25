@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Takahiro Kumagai", "given": "Takahiro", "family": "Kumagai" },
+  "born": "1965",
+  "nationality": "JPN",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1990,
+    "mainClub": "c0393-1920",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 80,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1984", "club": "c0393-1920" },
+      { "season": "1985", "club": "c0393-1920" },
+      { "season": "1986", "club": "c0393-1920" },
+      { "season": "1987", "club": "c0393-1920" },
+      { "season": "1988", "club": "c0393-1920" },
+      { "season": "1989", "club": "c0393-1920" },
+      { "season": "1990", "club": "c0393-1920" },
+      { "season": "1991", "club": "c0393-1920" },
+      { "season": "1992", "club": "c0393-1920" },
+      { "season": "1993", "club": "c0393-1920" },
+      { "season": "1994", "club": "c0393-1920" },
+      { "season": "1995", "club": "c0393-1920" },
+      { "season": "1996", "club": "c0393-1920" },
+      { "season": "1997", "club": "c0393-1920" }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 1986, "to": 1986 },
+      { "team": "JPN", "from": 1987, "to": 1987 },
+      { "team": "JPN", "from": 1988, "to": 1988 },
+      { "team": "JPN", "from": 1989, "to": 1989 },
+      { "team": "JPN", "from": 1990, "to": 1990 },
+      { "team": "JPN", "from": 1991, "to": 1991 },
+      { "team": "JPN", "from": 1992, "to": 1992 },
+      { "team": "JPN", "from": 1993, "to": 1993 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ADS" }
+  }
+}

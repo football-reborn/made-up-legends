@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Hyun-soo Moon", "given": "Hyun-soo", "family": "Moon" },
+  "born": "2001",
+  "nationality": "KOR",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "c0895-1889",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 194,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 80,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "c0895-1889", "apps": 23, "goals": 3 },
+      { "season": "2021/22", "club": "c0895-1889", "apps": 30, "goals": 2 },
+      { "season": "2022/23", "club": "c0895-1889", "apps": 23, "goals": 2 },
+      { "season": "2022/23", "clubName": "FC Montignac", "apps": 5, "goals": 0 },
+      { "season": "2023/24", "club": "c0895-1889", "apps": 21, "goals": 4 },
+      { "season": "2024/25", "club": "c0630-1886", "apps": 31, "goals": 3 },
+      { "season": "2025/26", "club": "c1195-1948", "apps": 21, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "KOR", "from": 2025, "to": 2025, "caps": 4, "goals": 2 },
+      { "team": "KOR", "from": 2026, "to": 2026, "caps": 2, "goals": 2 },
+      { "team": "KOR", "from": 2025, "to": 2025, "caps": 5, "goals": 3 },
+      { "team": "KOR", "from": 2026, "to": 2026, "caps": 2, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EYS" }
+  }
+}

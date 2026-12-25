@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Benjamin Pečar", "given": "Benjamin", "family": "Pečar" },
+  "born": "1989",
+  "nationality": "SVN",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2022,
+    "mainClub": "c0423-1903",
+    "categories": {
+      "technical": 61,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 213,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 61,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 250,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 61,
+        "anticipation": 232,
+        "vision": 99,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 232,
+        "parrying": 175,
+        "aerialCommand": 213,
+        "oneOnOnes": 175,
+        "gkPositioning": 232,
+        "distribution": 175,
+        "sweeping": 156,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 137,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2010/11", "club": "c1761-1897", "apps": 5, "goals": 0, "conceded": 7 },
+      { "season": "2011/12", "club": "c1761-1897", "apps": 10, "goals": 0, "conceded": 20 },
+      { "season": "2012/13", "club": "c1638-1906", "apps": 0, "goals": 0, "conceded": 24 },
+      { "season": "2012/13", "clubName": "VfL Rosenhof", "apps": 14, "goals": 0 },
+      { "season": "2013/14", "club": "c1638-1906", "apps": 2, "goals": 0, "conceded": 3 },
+      { "season": "2013/14", "clubName": "VfL Rosenhof", "apps": 3, "goals": 0 },
+      { "season": "2014/15", "club": "c1638-1906", "apps": 1, "goals": 0, "conceded": 9 },
+      { "season": "2014/15", "clubName": "VfL Rosenhof", "apps": 8, "goals": 0 },
+      { "season": "2015/16", "club": "c1774-1898", "apps": 37, "goals": 1 },
+      { "season": "2016/17", "club": "c1774-1898", "apps": 31, "goals": 0, "conceded": 52 },
+      { "season": "2017/18", "club": "c0423-1903", "apps": 1, "goals": 0, "conceded": 1 },
+      { "season": "2018/19", "club": "c0423-1903", "apps": 10, "goals": 0, "conceded": 14 },
+      { "season": "2019/20", "club": "c0423-1903", "apps": 3, "goals": 0 },
+      { "season": "2019/20", "club": "c1285-1980", "apps": 3, "goals": 0 },
+      { "season": "2020/21", "club": "c0423-1903", "apps": 32, "goals": 0, "conceded": 39 },
+      { "season": "2021/22", "club": "c0423-1903", "apps": 34, "goals": 0, "conceded": 44 },
+      { "season": "2022/23", "club": "c0311-1884", "apps": 37, "goals": 0, "conceded": 63 },
+      { "season": "2023/24", "club": "c0311-1884", "apps": 37, "goals": 0, "conceded": 55 },
+      { "season": "2024/25", "club": "c0010-1909", "apps": 24, "goals": 0, "conceded": 38 },
+      { "season": "2025/26", "club": "c0010-1909", "apps": 8, "goals": 0, "conceded": 8 }
+    ],
+    "nationalTeam": [
+      { "team": "SVN", "from": 2021, "to": 2021, "caps": 5, "goals": 0, "conceded": 7 },
+      { "team": "SVN", "from": 2022, "to": 2022, "caps": 2, "goals": 0, "conceded": 2 },
+      { "team": "SVN", "from": 2023, "to": 2023, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "SVN", "from": 2024, "to": 2024, "caps": 3, "goals": 0, "conceded": 1 },
+      { "team": "SVN", "from": 2025, "to": 2025, "caps": 2, "goals": 0, "conceded": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OOJ" }
+  }
+}

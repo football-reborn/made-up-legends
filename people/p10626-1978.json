@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Dmitri Vedernikov", "given": "Dmitri", "family": "Vedernikov" },
+  "born": "1978",
+  "nationality": "RUS",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2005,
+    "mainClub": "c0378-1895",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 232,
+        "longShots": 232,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 250,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 232,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 250,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1995", "club": "c0134-1898" },
+      { "season": "1996", "club": "c0134-1898", "apps": 7, "goals": 2 },
+      { "season": "1997", "club": "c0134-1898", "apps": 5, "goals": 1 },
+      { "season": "1998", "club": "c0134-1898", "apps": 15, "goals": 15 },
+      { "season": "1998/99", "club": "c0794-1905", "apps": 7, "goals": 0 },
+      { "season": "1999/00", "club": "c0794-1905", "apps": 4, "goals": 0 },
+      { "season": "1999", "club": "c1839-1925", "apps": 22, "goals": 9 },
+      { "season": "2000", "club": "c1839-1925", "apps": 23, "goals": 19 },
+      { "season": "2001", "club": "c1839-1925", "apps": 34, "goals": 29 },
+      { "season": "2002", "club": "c1839-1925", "apps": 8, "goals": 6 },
+      { "season": "2002/03", "club": "c0106-1891", "apps": 22, "goals": 3 },
+      { "season": "2003/04", "club": "c0378-1895", "apps": 23, "goals": 5 },
+      { "season": "2004/05", "club": "c0378-1895", "apps": 26, "goals": 10 },
+      { "season": "2005/06", "club": "c0378-1895", "apps": 30, "goals": 24 },
+      { "season": "2006/07", "club": "c0378-1895", "apps": 26, "goals": 8 },
+      { "season": "2007/08", "club": "c0378-1895", "apps": 23, "goals": 15 },
+      { "season": "2008/09", "club": "c0378-1895", "apps": 21, "goals": 10 },
+      { "season": "2009", "club": "c1839-1925", "apps": 10, "goals": 6 },
+      { "season": "2010", "club": "c1839-1925", "apps": 22, "goals": 17 },
+      { "season": "2011", "club": "c1839-1925", "apps": 24, "goals": 6 },
+      { "season": "2012", "club": "c1839-1925", "apps": 23, "goals": 9 },
+      { "season": "2013", "club": "c1839-1925", "apps": 22, "goals": 8 },
+      { "season": "2014", "club": "c0507-1997", "apps": 28, "goals": 22 },
+      { "season": "2015", "club": "c0691-1900", "apps": 12, "goals": 5 }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "from": 2001, "to": 2001, "caps": 3, "goals": 1 },
+      { "team": "RUS", "from": 2002, "to": 2002, "caps": 10, "goals": 4 },
+      { "team": "RUS", "from": 2003, "to": 2003 },
+      { "team": "RUS", "from": 2004, "to": 2004 },
+      { "team": "RUS", "from": 2005, "to": 2005, "caps": 3, "goals": 3 },
+      { "team": "RUS", "from": 2006, "to": 2006, "caps": 10, "goals": 7 },
+      { "team": "RUS", "from": 2007, "to": 2007, "caps": 13, "goals": 10 },
+      { "team": "RUS", "from": 2008, "to": 2008, "caps": 8, "goals": 3 },
+      { "team": "RUS", "from": 2009, "to": 2009 },
+      { "team": "RUS", "from": 2010, "to": 2010, "caps": 2, "goals": 0 },
+      { "team": "RUS", "from": 2011, "to": 2011, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TXV" }
+  }
+}

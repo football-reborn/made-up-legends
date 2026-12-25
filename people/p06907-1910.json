@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Alejandro Lewis", "given": "Alejandro", "family": "Lewis" },
+  "born": "1910",
+  "nationality": "USA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1936,
+    "mainClub": "c1505-1895",
+    "categories": {
+      "technical": 99,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 156,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 80,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 61,
+        "gameReading": 137,
+        "tacticalDiscipline": 80,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1927/28", "club": "c1761-1897", "apps": 6, "goals": 0 },
+      { "season": "1928/29", "club": "c1761-1897", "apps": 18, "goals": 4 },
+      { "season": "1929/30", "club": "c1505-1895" },
+      { "season": "1930/31", "club": "c1505-1895" },
+      { "season": "1931/32", "club": "c1505-1895" },
+      { "season": "1932/33", "club": "c1505-1895" },
+      { "season": "1933/34", "club": "c1505-1895" },
+      { "season": "1934/35", "club": "c1505-1895" },
+      { "season": "1935/36", "club": "c0002-1898" },
+      { "season": "1936/37", "club": "c0002-1898" },
+      { "season": "1937/38", "club": "c0002-1898" },
+      { "season": "1938/39", "club": "c0002-1898" },
+      { "season": "1939/40", "club": "c0002-1898" },
+      { "season": "1940/41", "club": "c0530-1891" }
+    ],
+    "nationalTeam": [
+      { "team": "USA", "squad": "U18", "from": 1928, "to": 1928 },
+      { "team": "USA", "squad": "U18", "from": 1929, "to": 1929 },
+      { "team": "USA", "squad": "B", "from": 1933, "to": 1933 },
+      { "team": "USA", "squad": "B", "from": 1934, "to": 1934 },
+      { "team": "USA", "squad": "B", "from": 1935, "to": 1935 },
+      { "team": "USA", "squad": "B", "from": 1936, "to": 1936 },
+      { "team": "USA", "from": 1935, "to": 1935 },
+      { "team": "USA", "squad": "Olympic", "from": 1938, "to": 1938 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WTT" }
+  }
+}

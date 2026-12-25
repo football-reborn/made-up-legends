@@ -1,0 +1,33 @@
+{
+  "name": { "known": "Unai Villacampa", "given": "Unai", "family": "Villacampa" },
+  "born": "1955",
+  "nationality": "ESP",
+  "coach": {
+    "stature": 137,
+    "formation": "1-2-5-2",
+    "otherFormations": ["3-3-1-3", "5-3-2", "4-4-1-1", "4-1-4-1", "4-3-1-2"],
+    "characteristics": { "mentality": 3, "developing": -1, "motivating": 0 },
+    "spells": [
+      { "team": "c0279-1987", "from": 1987, "to": 1993 },
+      { "teamName": "FK Fjellsund", "from": 1989, "to": 1991 },
+      { "teamName": "Nagyháza FC", "from": 1990, "to": 1991 },
+      { "teamName": "Hartgate Town", "from": 1992, "to": 1994 },
+      { "team": "c0257-1911", "from": 1995, "to": 1996 },
+      { "team": "c1685-1936", "from": 1997, "to": 1998 },
+      { "team": "c0382-1901", "from": 1996, "to": 1999 },
+      { "team": "c1441-1944", "from": 1998, "to": 1999 },
+      { "team": "c0382-1901", "from": 1999, "to": 2000 },
+      { "teamName": "Halberg FF", "from": 2000, "to": 2000 },
+      { "teamName": "FC Umm Khadra", "from": 2002, "to": 2003 },
+      { "teamName": "Linfors AIF", "from": 2003, "to": 2004 },
+      { "team": "c0135-1965", "from": 2006, "to": 2007 },
+      { "team": "MEX", "from": 2007, "to": 2007 },
+      { "team": "c1251-1930", "from": 2008, "to": 2008 },
+      { "team": "c1454-1915", "from": 2008, "to": 2009 },
+      { "teamName": "Linfors AIF", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CUT" }
+  }
+}

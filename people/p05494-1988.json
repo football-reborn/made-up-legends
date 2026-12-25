@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Emmanuel Kareem", "given": "Emmanuel", "family": "Kareem" },
+  "born": "1988",
+  "nationality": "NGA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2012,
+    "mainClub": "c1069-1906",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 232,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 250,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c0895-1889", "apps": 0, "goals": 0 },
+      { "season": "2008/09", "club": "c1069-1906", "apps": 19, "goals": 2 },
+      { "season": "2009/10", "clubName": "Thornwick United", "apps": 3, "goals": 0 },
+      { "season": "2010/11", "club": "c0905-1900", "apps": 25, "goals": 9 },
+      { "season": "2011/12", "club": "c0936-1998" },
+      { "season": "2012/13", "club": "c0936-1998" },
+      { "season": "2013/14", "club": "c1069-1906" },
+      { "season": "2014/15", "club": "c1069-1906" },
+      { "season": "2015/16", "club": "c1069-1906" },
+      { "season": "2016/17", "club": "c1069-1906" },
+      { "season": "2016/17", "club": "c0425-1969" },
+      { "season": "2017/18", "club": "c1308-1909", "apps": 54, "goals": 5 },
+      { "season": "2019/20", "club": "c0362-1972", "apps": 40, "goals": 4 },
+      { "season": "2020/21", "club": "c0044-1939", "apps": 16, "goals": 2 },
+      { "season": "2021/22", "club": "c1393-1956", "apps": 13, "goals": 1 },
+      { "season": "2021/22", "club": "c1864-1922" },
+      { "season": "2022/23", "club": "c1864-1922" }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "from": 2015, "to": 2015 },
+      { "team": "NGA", "from": 2016, "to": 2016 },
+      { "team": "NGA", "from": 2017, "to": 2017 },
+      { "team": "NGA", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BEH" }
+  }
+}

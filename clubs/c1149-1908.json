@@ -1,0 +1,17 @@
+{
+  "name": "Polonia Starany",
+  "shortName": "SRN",
+  "country": "RUS",
+  "founded": "1908",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#1b1712", "socks": "#dc3a2c" },
+      "away": { "shirt": "#1b1712", "shorts": "#dc3a2c", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Tarvium Silvarum", "cloneShortName": "ZVJ" }
+  }
+}

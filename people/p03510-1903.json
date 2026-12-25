@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Ján Bobula", "given": "Ján", "family": "Bobula" },
+  "born": "1903",
+  "nationality": "TCH",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1930,
+    "mainClub": "c1060-1912",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 232,
+        "agility": 175,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1918/19", "club": "c1059-1922" },
+      { "season": "1919/20", "club": "c1059-1922" },
+      { "season": "1920/21", "club": "c1059-1922" },
+      { "season": "1921/22", "club": "c1118-1924" },
+      { "season": "1922/23", "club": "c1502-1915" },
+      { "season": "1923/24", "club": "c0278-1917" },
+      { "season": "1923/24", "club": "c0521-1931" },
+      { "season": "1924/25", "club": "c0521-1931" },
+      { "season": "1925/26", "club": "c0278-1917" },
+      { "season": "1926/27", "club": "c0278-1917" },
+      { "season": "1927/28", "club": "c1060-1912" },
+      { "season": "1928/29", "club": "c1060-1912" },
+      { "season": "1929/30", "club": "c1060-1912" },
+      { "season": "1930/31", "club": "c0521-1931" },
+      { "season": "1931/32", "club": "c0521-1931" },
+      { "season": "1932/33", "club": "c0521-1931" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1921, "to": 1921 },
+      { "team": "TCH", "from": 1922, "to": 1922 },
+      { "team": "TCH", "from": 1923, "to": 1923 },
+      { "team": "TCH", "from": 1924, "to": 1924 },
+      { "team": "TCH", "from": 1925, "to": 1925 },
+      { "team": "TCH", "from": 1926, "to": 1926 },
+      { "team": "TCH", "from": 1927, "to": 1927 },
+      { "team": "TCH", "from": 1928, "to": 1928 },
+      { "team": "TCH", "from": 1929, "to": 1929 },
+      { "team": "TCH", "from": 1930, "to": 1930 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SWJ" }
+  }
+}

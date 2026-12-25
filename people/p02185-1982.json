@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Julius Jones", "given": "Julius", "family": "Jones" },
+  "born": "1982",
+  "nationality": "USA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "c1738-1907",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2000/01", "club": "c1738-1907", "apps": 0, "goals": 0 },
+      { "season": "2001/02", "club": "c1738-1907", "apps": 0, "goals": 0 },
+      { "season": "2002/03", "club": "c1738-1907", "apps": 0, "goals": 0 },
+      { "season": "2003/04", "club": "c0307-1913", "apps": 35, "goals": 2 },
+      { "season": "2004/05", "club": "c0307-1913", "apps": 37, "goals": 0 },
+      { "season": "2005/06", "club": "c1738-1907", "apps": 25, "goals": 0 },
+      { "season": "2006/07", "club": "c1738-1907", "apps": 26, "goals": 1 },
+      { "season": "2007/08", "club": "c1738-1907", "apps": 29, "goals": 1 },
+      { "season": "2008/09", "club": "c1738-1907", "apps": 19, "goals": 1 },
+      { "season": "2009/10", "club": "c0168-1930" },
+      { "season": "2010/11", "club": "c0303-1927" },
+      { "season": "2011/12", "club": "c0303-1927" },
+      { "season": "2012/13", "club": "c0303-1927" },
+      { "season": "2013/14", "club": "c0303-1927" },
+      { "season": "2014/15", "club": "c0303-1927" },
+      { "season": "2015/16", "club": "c0306-1916" },
+      { "season": "2016/17", "club": "c0103-1939" },
+      { "season": "2017/18", "club": "c0103-1939" },
+      { "season": "2018/19", "club": "c0103-1939" }
+    ],
+    "nationalTeam": [
+      { "team": "USA", "squad": "U21", "from": 2004, "to": 2004 },
+      { "team": "USA", "from": 2006, "to": 2006 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GFD" }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Ricardo Cruz", "given": "Ricardo", "family": "Cruz" },
+  "born": "1995",
+  "nationality": "URU",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "c1075-1908",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 118,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2013/14", "clubName": "Nagyfalva Vasutas" },
+      { "season": "2013/14", "club": "c1075-1908", "apps": 0, "goals": 0 },
+      { "season": "2014/15", "club": "c1075-1908", "apps": 13, "goals": 6 },
+      { "season": "2015/16", "club": "c1075-1908", "apps": 23, "goals": 1 },
+      { "season": "2016/17", "club": "c1075-1908", "apps": 20, "goals": 1 },
+      { "season": "2017/18", "club": "c1075-1908", "apps": 19, "goals": 0 },
+      { "season": "2018/19", "club": "c1075-1908", "apps": 21, "goals": 3 },
+      { "season": "2019/20", "club": "c1075-1908", "apps": 19, "goals": 0 },
+      { "season": "2020/21", "club": "c0080-1889" },
+      { "season": "2021/22", "club": "c0080-1889" },
+      { "season": "2022/23", "club": "c0080-1889" },
+      { "season": "2023/24", "club": "c0514-1910" },
+      { "season": "2024/25", "club": "c0514-1910" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 2015, "to": 2015 },
+      { "team": "URU", "from": 2018, "to": 2018 },
+      { "team": "URU", "from": 2019, "to": 2019 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VEB" }
+  }
+}

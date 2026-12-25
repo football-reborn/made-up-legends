@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Hamit Gürel", "given": "Hamit", "family": "Gürel" },
+  "born": "1978",
+  "nationality": "TUR",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2004,
+    "mainClub": "c1342-1994",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 232,
+        "balance": 232,
+        "strength": 250,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 250,
+        "flair": 137,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 250,
+        "communication": 250,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 232,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "2000", "club": "c1342-1994", "apps": 5, "goals": 0 },
+      { "season": "2001", "club": "c1342-1994", "apps": 16, "goals": 0 },
+      { "season": "2002", "club": "c1342-1994", "apps": 34, "goals": 0 },
+      { "season": "2003", "club": "c1342-1994", "apps": 36, "goals": 2 },
+      { "season": "2004", "club": "c1342-1994", "apps": 19, "goals": 0 },
+      { "season": "2005", "club": "c1342-1994", "apps": 35, "goals": 2 },
+      { "season": "2006", "club": "c1342-1994", "apps": 16, "goals": 1 },
+      { "season": "2006", "club": "c0973-2017", "apps": 6, "goals": 0 },
+      { "season": "2007", "club": "c0973-2017", "apps": 17, "goals": 0 },
+      { "season": "2008", "club": "c1342-1994", "apps": 17, "goals": 1 },
+      { "season": "2008", "club": "c0973-2017", "apps": 3, "goals": 0 },
+      { "season": "2009", "club": "c1005-1985", "apps": 27, "goals": 0 },
+      { "season": "2010", "club": "c1340-1984", "apps": 9, "goals": 0 },
+      { "season": "2011", "club": "c1456-2005", "apps": 6, "goals": 0 },
+      { "season": "2012", "club": "c0538-1995", "apps": 20, "goals": 0 },
+      { "season": "2013", "club": "c0538-1995", "apps": 0, "goals": 0 },
+      { "season": "2014", "club": "c0538-1995", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 2005, "to": 2005, "caps": 2, "goals": 1 },
+      { "team": "TUR", "from": 2006, "to": 2006 },
+      { "team": "TUR", "from": 2007, "to": 2007, "caps": 1, "goals": 0 },
+      { "team": "TUR", "from": 2008, "to": 2008, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MGZ" }
+  }
+}

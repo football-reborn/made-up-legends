@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Carlos Zea", "given": "Carlos", "family": "Zea" },
+  "born": "2004",
+  "nationality": "MEX",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2026,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 232,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c0370-1909" },
+      { "season": "2015/16", "club": "c0370-1909" },
+      { "season": "2016/17", "club": "c0370-1909" },
+      { "season": "2017/18", "club": "c0370-1909" },
+      { "season": "2018/19", "club": "c0376-1907" },
+      { "season": "2019/20", "club": "c0376-1907" },
+      { "season": "2020/21", "club": "c0376-1907" },
+      { "season": "2021/22", "club": "c0717-1877" },
+      { "season": "2022/23", "club": "c0717-1877" },
+      { "season": "2023/24", "club": "c1238-1879", "apps": 39, "goals": 0 },
+      { "season": "2024/25", "club": "c0717-1877", "apps": 0, "goals": 0 },
+      { "season": "2024/25", "club": "c0345-1930", "apps": 13, "goals": 0 },
+      { "season": "2024/25", "club": "c1738-1907", "apps": 11, "goals": 1 },
+      { "season": "2025/26", "club": "c1738-1907", "apps": 32, "goals": 3 },
+      { "season": "2025/26", "club": "c0376-1907", "apps": 28, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "squad": "U17", "from": 2020, "to": 2020 },
+      { "team": "MEX", "squad": "U21", "from": 2024, "to": 2024 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VTL" }
+  }
+}

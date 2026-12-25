@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Guillermo Raygada", "given": "Guillermo", "family": "Raygada" },
+  "born": "1905",
+  "nationality": "PER",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1931,
+    "mainClub": "c0911-1905",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1925/26", "club": "c0911-1905" },
+      { "season": "1926/27", "club": "c0911-1905" },
+      { "season": "1927/28", "club": "c0911-1905" },
+      { "season": "1928/29", "club": "c0911-1905" },
+      { "season": "1929/30", "club": "c0911-1905" },
+      { "season": "1930/31", "club": "c0911-1905" },
+      { "season": "1931/32", "club": "c0911-1905" },
+      { "season": "1932/33", "club": "c0911-1905" },
+      { "season": "1933/34", "club": "c0911-1905" },
+      { "season": "1934/35", "club": "c0911-1905" },
+      { "season": "1935/36", "club": "c0911-1905" }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 1932, "to": 1932 },
+      { "team": "PER", "from": 1933, "to": 1933 },
+      { "team": "PER", "from": 1934, "to": 1934 },
+      { "team": "PER", "from": 1935, "to": 1935 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "INE" }
+  }
+}

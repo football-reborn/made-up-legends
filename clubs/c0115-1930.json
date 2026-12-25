@@ -1,0 +1,17 @@
+{
+  "name": "Atlético Arapetinga",
+  "shortName": "ARA",
+  "country": "BRA",
+  "founded": "1930",
+  "colours": { "primary": "#1b1712", "secondary": "#ec7820" },
+  "crest": { "partition": "quarterly", "charge": "gallus" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#ec7820", "socks": "#1b1712" },
+      "away": { "shirt": "#ec7820", "shorts": "#1b1712", "socks": "#ec7820" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Nervacum Apium", "cloneShortName": "NEC" }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Jock Lawrence", "given": "Jock", "family": "Lawrence" },
+  "born": "1960",
+  "nationality": "SCO",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1986,
+    "mainClub": "c1641-1903",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 232,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 137,
+        "gameReading": 213,
+        "tacticalDiscipline": 156,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1979/80", "club": "c1641-1903" },
+      { "season": "1979/80", "club": "c1709-1908" },
+      { "season": "1980/81", "club": "c1641-1903" },
+      { "season": "1980/81", "club": "c1709-1908" },
+      { "season": "1981/82", "club": "c1641-1903" },
+      { "season": "1981/82", "club": "c1709-1908" },
+      { "season": "1982/83", "club": "c1641-1903" },
+      { "season": "1982/83", "club": "c1709-1908" },
+      { "season": "1983/84", "club": "c1641-1903" },
+      { "season": "1983/84", "club": "c1709-1908" },
+      { "season": "1984/85", "club": "c1641-1903" },
+      { "season": "1984/85", "club": "c1709-1908" },
+      { "season": "1985/86", "club": "c1641-1903" },
+      { "season": "1985/86", "club": "c1709-1908" },
+      { "season": "1986/87", "club": "c1641-1903" },
+      { "season": "1986/87", "club": "c1709-1908" },
+      { "season": "1987/88", "club": "c1641-1903" },
+      { "season": "1987/88", "club": "c1709-1908" },
+      { "season": "1988/89", "club": "c1641-1903" },
+      { "season": "1988/89", "club": "c1709-1908" },
+      { "season": "1989/90", "club": "c1641-1903" },
+      { "season": "1989/90", "club": "c1709-1908" },
+      { "season": "1990/91", "club": "c1641-1903" },
+      { "season": "1990/91", "club": "c1709-1908" },
+      { "season": "1995/96", "club": "c0004-1913" }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1979, "to": 1979 },
+      { "team": "SCO", "from": 1980, "to": 1980 },
+      { "team": "SCO", "from": 1981, "to": 1981 },
+      { "team": "SCO", "from": 1982, "to": 1982 },
+      { "team": "SCO", "from": 1983, "to": 1983 },
+      { "team": "SCO", "from": 1984, "to": 1984 },
+      { "team": "SCO", "from": 1985, "to": 1985 },
+      { "team": "SCO", "from": 1986, "to": 1986 },
+      { "team": "SCO", "from": 1987, "to": 1987 },
+      { "team": "SCO", "from": 1988, "to": 1988 },
+      { "team": "SCO", "from": 1989, "to": 1989 },
+      { "team": "SCO", "from": 1990, "to": 1990 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SEL" }
+  }
+}

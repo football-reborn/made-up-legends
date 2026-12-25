@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Mauro Imbriani", "given": "Mauro", "family": "Imbriani" },
+  "born": "1910",
+  "nationality": "ITA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1936,
+    "mainClub": "c1373-1943",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 156,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1928/29", "clubName": "Sazowa Town", "apps": 31, "goals": 19 },
+      { "season": "1929/30", "clubName": "Sazowa Town", "apps": 31, "goals": 20 },
+      { "season": "1930/31", "clubName": "Sazowa Town", "apps": 26, "goals": 12 },
+      { "season": "1931/32", "clubName": "Sazowa Town", "apps": 29, "goals": 17 },
+      { "season": "1932/33", "clubName": "Sazowa Town", "apps": 30, "goals": 13 },
+      { "season": "1933/34", "club": "c1373-1943" },
+      { "season": "1934/35", "club": "c1373-1943", "apps": 32, "goals": 25 },
+      { "season": "1935/36", "club": "c1373-1943", "apps": 32, "goals": 34 },
+      { "season": "1936/37", "club": "c1373-1943", "apps": 28, "goals": 25 },
+      { "season": "1937/38", "club": "c1799-1910", "apps": 12, "goals": 1 },
+      { "season": "1938/39", "club": "c1799-1910", "apps": 0, "goals": 0 },
+      { "season": "1938/39", "clubName": "Taştepe İdman Yurdu", "apps": 10, "goals": 2 },
+      { "season": "1938/39", "club": "c1759-1898", "apps": 10, "goals": 2 },
+      { "season": "1939/40", "club": "c1799-1910", "apps": 7, "goals": 2 },
+      { "season": "1940/41", "club": "c0530-1891", "apps": 14, "goals": 2 },
+      { "season": "1941/42", "club": "c0606-1913", "apps": 4, "goals": 0 },
+      { "season": "1942/43", "club": "c0606-1913", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1929, "to": 1929, "caps": 4, "goals": 0 },
+      { "team": "ITA", "from": 1930, "to": 1930, "caps": 1, "goals": 1 },
+      { "team": "ITA", "from": 1931, "to": 1931 },
+      { "team": "ITA", "from": 1932, "to": 1932, "caps": 2, "goals": 2 },
+      { "team": "ITA", "from": 1933, "to": 1933, "caps": 1, "goals": 0 },
+      { "team": "ITA", "from": 1934, "to": 1934, "caps": 3, "goals": 3 },
+      { "team": "ITA", "from": 1935, "to": 1935, "caps": 10, "goals": 7 },
+      { "team": "ITA", "from": 1936, "to": 1936, "caps": 8, "goals": 6 },
+      { "team": "ITA", "from": 1938, "to": 1938, "caps": 2, "goals": 1 },
+      { "team": "ITA", "from": 1939, "to": 1939, "caps": 3, "goals": 0 },
+      { "team": "ITA", "from": 1940, "to": 1940, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BQU" }
+  }
+}

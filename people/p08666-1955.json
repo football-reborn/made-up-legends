@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Thiago Brodecki", "given": "Thiago", "family": "Brodecki" },
+  "born": "1955",
+  "nationality": "POL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1979,
+    "mainClub": "c1809-1876",
+    "categories": {
+      "technical": 7,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 7,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 80,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 80,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 42,
+        "anticipation": 175,
+        "vision": 42,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 156,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 80,
+        "sweeping": 23,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1974/75", "club": "c1811-1904" },
+      { "season": "1975/76", "club": "c1811-1904" },
+      { "season": "1976/77", "club": "c1811-1904" },
+      { "season": "1976/77", "clubName": "Aranema FC" },
+      { "season": "1976/77", "club": "c0312-1895" },
+      { "season": "1977/78", "club": "c1811-1904" },
+      { "season": "1978/79", "club": "c1811-1904" },
+      { "season": "1979/80", "club": "c1811-1904" },
+      { "season": "1980/81", "club": "c1811-1904" },
+      { "season": "1981/82", "club": "c1809-1876" },
+      { "season": "1982/83", "club": "c1809-1876" },
+      { "season": "1983/84", "club": "c1809-1876" },
+      { "season": "1983/84", "club": "c0566-1878" },
+      { "season": "1983/84", "club": "c0429-1889" },
+      { "season": "1984/85", "club": "c0429-1889" },
+      { "season": "1985/86", "club": "c0429-1889" },
+      { "season": "1986/87", "club": "c1240-1880" },
+      { "season": "1987/88", "club": "c1240-1880" },
+      { "season": "1988/89", "club": "c1240-1880" },
+      { "season": "1989/90", "club": "c0720-1879" },
+      { "season": "1990/91", "club": "c0720-1879" },
+      { "season": "1991/92", "club": "c0720-1879" },
+      { "season": "1992/93", "club": "c0720-1879" },
+      { "season": "1993/94", "club": "c0429-1889" }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "squad": "U18", "from": 1973, "to": 1973 },
+      { "team": "POL", "squad": "U21", "from": 1975, "to": 1975 },
+      { "team": "POL", "squad": "U21", "from": 1976, "to": 1976 },
+      { "team": "POL", "squad": "U21", "from": 1977, "to": 1977 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LMC" }
+  }
+}

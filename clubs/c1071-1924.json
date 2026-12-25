@@ -1,0 +1,17 @@
+{
+  "name": "Olimpija Novoica",
+  "shortName": "NOC",
+  "country": "BIH",
+  "founded": "1924",
+  "colours": { "primary": "#3a72c8", "secondary": "#ec729c" },
+  "crest": { "partition": "quarterly", "charge": "noctua" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#ec729c", "socks": "#3a72c8" },
+      "away": { "shirt": "#ec729c", "shorts": "#3a72c8", "socks": "#ec729c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Clarum Rosarum", "cloneShortName": "AIX" }
+  }
+}

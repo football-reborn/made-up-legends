@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Vedran Kuštrak", "given": "Vedran", "family": "Kuštrak" },
+  "born": "1998",
+  "nationality": "CRO",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "LMF", "level": 1 },
+      { "position": "RMF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2024,
+    "mainClub": "c0177-1917",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 194,
+        "strength": 250,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2015", "club": "c0247-1939", "apps": 0, "goals": 0 },
+      { "season": "2016", "club": "c0247-1939", "apps": 1, "goals": 0 },
+      { "season": "2017", "club": "c0247-1939", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c0247-1939", "apps": 5, "goals": 0 },
+      { "season": "2019/20", "club": "c0247-1939", "apps": 23, "goals": 2 },
+      { "season": "2020/21", "club": "c0247-1939", "apps": 26, "goals": 1 },
+      { "season": "2021", "club": "c0247-1939" },
+      { "season": "2021/22", "club": "c0177-1917", "apps": 19, "goals": 0 },
+      { "season": "2022/23", "club": "c0177-1917", "apps": 23, "goals": 2 },
+      { "season": "2023/24", "club": "c0177-1917", "apps": 1, "goals": 0 },
+      { "season": "2023/24", "club": "c0509-1919", "apps": 20, "goals": 2 },
+      { "season": "2024/25", "club": "c0509-1919", "apps": 28, "goals": 5 },
+      { "season": "2025/26", "club": "c0509-1919", "apps": 26, "goals": 0 },
+      { "season": "2026/27", "club": "c0509-1919", "apps": 26, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "squad": "U20", "from": 2016, "to": 2016 },
+      { "team": "CRO", "from": 2021, "to": 2021, "caps": 4, "goals": 1 },
+      { "team": "CRO", "from": 2022, "to": 2022, "caps": 10, "goals": 1 },
+      { "team": "CRO", "from": 2023, "to": 2023, "caps": 11, "goals": 1 },
+      { "team": "CRO", "from": 2024, "to": 2024, "caps": 2, "goals": 0 },
+      { "team": "CRO", "from": 2025, "to": 2025, "caps": 12, "goals": 1 },
+      { "team": "CRO", "from": 2026, "to": 2026, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BIR" }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "John Hoogveld", "given": "John", "family": "Hoogveld" },
+  "born": "1996",
+  "nationality": "GHA",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2022,
+    "mainClub": "c0436-1891",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c0279-1987", "apps": 0, "goals": 0 },
+      { "season": "2015/16", "club": "c0279-1987", "apps": 1, "goals": 0 },
+      { "season": "2016/17", "club": "c0024-1966", "apps": 11, "goals": 0 },
+      { "season": "2017/18", "club": "c0024-1966", "apps": 9, "goals": 0 },
+      { "season": "2018/19", "club": "c0911-1905", "apps": 9, "goals": 0 },
+      { "season": "2018", "club": "c0208-1994", "apps": 33, "goals": 6 },
+      { "season": "2019/20", "club": "c0911-1905", "apps": 38, "goals": 6 },
+      { "season": "2020/21", "club": "c0911-1905", "apps": 15, "goals": 0 },
+      { "season": "2020/21", "club": "c0475-1926", "apps": 20, "goals": 2 },
+      { "season": "2021/22", "club": "c0475-1926", "apps": 35, "goals": 8 },
+      { "season": "2022/23", "club": "c0475-1926", "apps": 37, "goals": 14 },
+      { "season": "2023/24", "club": "c0475-1926", "apps": 5, "goals": 0 },
+      { "season": "2023/24", "club": "c0135-1965", "apps": 29, "goals": 0 },
+      { "season": "2024/25", "club": "c0135-1965", "apps": 14, "goals": 0 },
+      { "season": "2024/25", "club": "c0383-1955", "apps": 20, "goals": 3 },
+      { "season": "2025/26", "club": "c0383-1955", "apps": 14, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GHA", "squad": "U20", "from": 2016, "to": 2016 },
+      { "team": "GHA", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "GHA", "from": 2018, "to": 2018, "caps": 13, "goals": 8 },
+      { "team": "GHA", "from": 2019, "to": 2019, "caps": 3, "goals": 0 },
+      { "team": "GHA", "from": 2020, "to": 2020, "caps": 12, "goals": 1 },
+      { "team": "GHA", "from": 2021, "to": 2021, "caps": 12, "goals": 2 },
+      { "team": "GHA", "from": 2022, "to": 2022, "caps": 17, "goals": 5 },
+      { "team": "GHA", "from": 2023, "to": 2023, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KZR" }
+  }
+}

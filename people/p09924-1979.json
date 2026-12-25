@@ -1,0 +1,133 @@
+{
+  "name": { "known": "André Kourouma", "given": "André", "family": "Kourouma" },
+  "born": "1979",
+  "nationality": "FRA",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2006,
+    "mainClub": "c0791-1896",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "c0078-1908" },
+      { "season": "1999/00", "club": "c0078-1908" },
+      { "season": "2000/01", "club": "c0078-1908" },
+      { "season": "2001/02", "club": "c0078-1908" },
+      { "season": "2002/03", "club": "c0078-1908" },
+      { "season": "2003/04", "club": "c1692-1879", "apps": 26, "goals": 8 },
+      { "season": "2004/05", "club": "c0078-1908" },
+      { "season": "2005/06", "club": "c0791-1896" },
+      { "season": "2006/07", "club": "c0791-1896" },
+      { "season": "2007/08", "club": "c0791-1896" },
+      { "season": "2008/09", "club": "c0450-1940" },
+      { "season": "2009/10", "club": "c0450-1940" },
+      { "season": "2010/11", "club": "c1692-1879", "apps": 34, "goals": 9 },
+      { "season": "2011/12", "club": "c0489-1930" },
+      { "season": "2012/13", "club": "c0606-1913" },
+      { "season": "2013/14", "club": "c0078-1908" },
+      { "season": "2013/14", "club": "c0606-1913" },
+      { "season": "2014/15", "club": "c0078-1908" },
+      { "season": "2014/15", "club": "c0989-1959" },
+      { "season": "2014/15", "club": "c1351-1955" },
+      { "season": "2015/16", "club": "c1508-1906" },
+      { "season": "2016/17", "club": "c1508-1906" },
+      { "season": "2017/18", "club": "c1508-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 2000, "to": 2000 },
+      { "team": "FRA", "from": 2001, "to": 2001 },
+      { "team": "FRA", "from": 2002, "to": 2002 },
+      { "team": "FRA", "from": 2003, "to": 2003 },
+      { "team": "FRA", "from": 2004, "to": 2004 },
+      { "team": "FRA", "from": 2005, "to": 2005 },
+      { "team": "FRA", "from": 2006, "to": 2006 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HIN" }
+  }
+}

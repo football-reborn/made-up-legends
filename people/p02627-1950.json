@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Hans Abossolo", "given": "Hans", "family": "Abossolo" },
+  "born": "1950",
+  "nationality": "GER",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1976,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1966/67", "club": "c0964-1884" },
+      { "season": "1967/68", "club": "c0964-1884" },
+      { "season": "1968/69", "club": "c0964-1884", "apps": 4, "goals": 1 },
+      { "season": "1969/70", "club": "c0964-1884", "apps": 41, "goals": 19 },
+      { "season": "1970/71", "club": "c0964-1884", "apps": 37, "goals": 12 },
+      { "season": "1971/72", "club": "c0964-1884", "apps": 34, "goals": 9 },
+      { "season": "1972/73", "club": "c0964-1884", "apps": 42, "goals": 12 },
+      { "season": "1973/74", "club": "c0865-1887", "apps": 25, "goals": 5 },
+      { "season": "1974/75", "club": "c0865-1887", "apps": 30, "goals": 6 },
+      { "season": "1975/76", "club": "c0865-1887", "apps": 41, "goals": 7 },
+      { "season": "1976/77", "club": "c0865-1887", "apps": 41, "goals": 4 },
+      { "season": "1977/78", "club": "c0865-1887", "apps": 42, "goals": 10 },
+      { "season": "1978/79", "club": "c0865-1887", "apps": 40, "goals": 9 },
+      { "season": "1979/80", "club": "c0865-1887", "apps": 41, "goals": 8 },
+      { "season": "1980/81", "club": "c0865-1887", "apps": 15, "goals": 2 },
+      { "season": "1980/81", "club": "c0413-1907", "apps": 17, "goals": 2 },
+      { "season": "1981/82", "club": "c0413-1907", "apps": 21, "goals": 0 },
+      { "season": "1981/82", "club": "c0832-1905", "apps": 23, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1975, "to": 1975, "caps": 5, "goals": 2 },
+      { "team": "GER", "from": 1976, "to": 1976, "caps": 8, "goals": 2 },
+      { "team": "GER", "from": 1977, "to": 1977, "caps": 0, "goals": 0 },
+      { "team": "GER", "from": 1978, "to": 1978, "caps": 2, "goals": 0 },
+      { "team": "GER", "from": 1979, "to": 1979, "caps": 6, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KHZ" }
+  }
+}

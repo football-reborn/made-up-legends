@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Danilo Savić", "given": "Danilo", "family": "Savić" },
+  "born": "1989",
+  "nationality": "SRB",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2015,
+    "mainClub": "c0804-1973",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2008", "club": "c0652-1928" },
+      { "season": "2008/09", "club": "c1128-1926", "apps": 19, "goals": 5 },
+      { "season": "2009/10", "club": "c0020-1923", "apps": 19, "goals": 0 },
+      { "season": "2010", "clubName": "Estudiantes de Miraalta", "apps": 15, "goals": 1 },
+      { "season": "2011", "club": "c1256-1902", "apps": 12, "goals": 1 },
+      { "season": "2011/12", "club": "c0804-1973", "apps": 27, "goals": 3 },
+      { "season": "2012/13", "club": "c0804-1973", "apps": 29, "goals": 5 },
+      { "season": "2012/13", "club": "c0035-1938", "apps": 5, "goals": 0 },
+      { "season": "2013/14", "club": "c0260-1896", "apps": 14, "goals": 2 },
+      { "season": "2014/15", "club": "c0260-1896", "apps": 26, "goals": 7 },
+      { "season": "2015", "club": "c0260-1896", "apps": 5, "goals": 1 },
+      { "season": "2015", "clubName": "Atletico Yape", "apps": 6, "goals": 0 },
+      { "season": "2016", "club": "c0652-1928", "apps": 18, "goals": 0 },
+      { "season": "2017", "club": "c0247-1939", "apps": 20, "goals": 5 },
+      { "season": "2018", "club": "c0247-1939", "apps": 12, "goals": 4 },
+      { "season": "2018", "club": "c0686-1898", "apps": 12, "goals": 1 },
+      { "season": "2019", "club": "c0686-1898", "apps": 2, "goals": 1 },
+      { "season": "2019/20", "club": "c0822-1911", "apps": 15, "goals": 2 },
+      { "season": "2020/21", "club": "c0822-1911", "apps": 12, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "squad": "U20", "from": 2009, "to": 2009 },
+      { "team": "SRB", "from": 2015, "to": 2015, "caps": 4, "goals": 2 },
+      { "team": "SRB", "from": 2016, "to": 2016, "caps": 1, "goals": 0 },
+      { "team": "SRB", "from": 2017, "to": 2017, "caps": 4, "goals": 0 },
+      { "team": "SRB", "from": 2018, "to": 2018, "caps": 5, "goals": 1 },
+      { "team": "SRB", "from": 2019, "to": 2019, "caps": 6, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ACR" }
+  }
+}

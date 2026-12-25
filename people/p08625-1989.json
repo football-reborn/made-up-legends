@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Jaroslav Burda", "given": "Jaroslav", "family": "Burda" },
+  "born": "1989",
+  "nationality": "CZE",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "CFW", "level": 2 },
+      { "position": "LMF", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2017,
+    "mainClub": "c1764-1896",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 194,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 250,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 232,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 175,
+        "versatility": 232,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2007/08", "club": "c1764-1896" },
+      { "season": "2008/09", "clubName": "Yangbong SC" },
+      { "season": "2008/09", "clubName": "AS Ratunnu" },
+      { "season": "2011/12", "club": "c1764-1896" },
+      { "season": "2012/13", "club": "c1764-1896" },
+      { "season": "2013/14", "club": "c1764-1896" },
+      { "season": "2014/15", "club": "c1764-1896" },
+      { "season": "2015/16", "club": "c1764-1896" },
+      { "season": "2016/17", "club": "c1764-1896" },
+      { "season": "2017/18", "club": "c1764-1896" },
+      { "season": "2018/19", "club": "c1764-1896" },
+      { "season": "2019/20", "club": "c1764-1896" },
+      { "season": "2020/21", "club": "c1764-1896" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2015, "to": 2015 },
+      { "team": "CZE", "from": 2016, "to": 2016 },
+      { "team": "CZE", "from": 2017, "to": 2017 },
+      { "team": "CZE", "from": 2018, "to": 2018 },
+      { "team": "CZE", "from": 2019, "to": 2019 },
+      { "team": "CZE", "from": 2020, "to": 2020 },
+      { "team": "CZE", "squad": "B", "from": 2021, "to": 2021 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RHB" }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Keith Bleakley", "given": "Keith", "family": "Bleakley" },
+  "born": "1974",
+  "nationality": "NIR",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "both",
+    "stature": 137,
+    "primeYear": 1999,
+    "mainClub": "c0202-1880",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1991/92", "club": "c1815-1882" },
+      { "season": "1992/93", "club": "c1815-1882" },
+      { "season": "1993/94", "club": "c1815-1882" },
+      { "season": "1994/95", "club": "c1815-1882" },
+      { "season": "1995/96", "club": "c1815-1882" },
+      { "season": "1996/97", "club": "c1815-1882" },
+      { "season": "1997/98", "club": "c0202-1880", "apps": 42, "goals": 2 },
+      { "season": "1998/99", "club": "c0202-1880", "apps": 40, "goals": 1 },
+      { "season": "1999/00", "club": "c0202-1880", "apps": 39, "goals": 5 },
+      { "season": "2000/01", "club": "c0202-1880", "apps": 41, "goals": 2 },
+      { "season": "2001/02", "club": "c0202-1880", "apps": 41, "goals": 1 },
+      { "season": "2002/03", "club": "c0202-1880", "apps": 41, "goals": 4 },
+      { "season": "2003/04", "club": "c0202-1880", "apps": 41, "goals": 6 },
+      { "season": "2004/05", "club": "c0202-1880", "apps": 18, "goals": 3 },
+      { "season": "2005/06", "club": "c1815-1882", "apps": 40, "goals": 8 },
+      { "season": "2006/07", "club": "c1815-1882", "apps": 40, "goals": 2 },
+      { "season": "2007/08", "club": "c1815-1882", "apps": 42, "goals": 9 },
+      { "season": "2008/09", "club": "c1815-1882", "apps": 37, "goals": 4 },
+      { "season": "2009/10", "clubName": "Strandköping IF" },
+      { "season": "2010/11", "clubName": "Strandköping IF" }
+    ],
+    "nationalTeam": [
+      { "team": "NIR", "from": 1997, "to": 1997 },
+      { "team": "NIR", "from": 1998, "to": 1998 },
+      { "team": "NIR", "from": 1999, "to": 1999 },
+      { "team": "NIR", "from": 2000, "to": 2000 },
+      { "team": "NIR", "from": 2001, "to": 2001 },
+      { "team": "NIR", "from": 2002, "to": 2002 },
+      { "team": "NIR", "from": 2003, "to": 2003 },
+      { "team": "NIR", "from": 2004, "to": 2004 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NNF" }
+  }
+}

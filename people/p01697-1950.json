@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Leopold Gstrein", "given": "Leopold", "family": "Gstrein" },
+  "born": "1950",
+  "nationality": "AUT",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1976,
+    "mainClub": "c1411-1913",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 232,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 80,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 7,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 137,
+        "agility": 194,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 137,
+        "leadership": 175,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 232,
+        "parrying": 232,
+        "aerialCommand": 250,
+        "oneOnOnes": 250,
+        "gkPositioning": 250,
+        "distribution": 194,
+        "sweeping": 213,
+        "penaltySaving": 232
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1963", "club": "c0949-1944" },
+      { "season": "1969/70", "club": "c0949-1944" },
+      { "season": "1970/71", "club": "c0949-1944" },
+      { "season": "1971/72", "club": "c0949-1944" },
+      { "season": "1972/73", "club": "c0902-1920", "apps": 6, "goals": 0 },
+      { "season": "1973/74", "club": "c0902-1920", "apps": 13, "goals": 0 },
+      { "season": "1974/75", "club": "c1411-1913", "apps": 25, "goals": 0 },
+      { "season": "1975/76", "club": "c1411-1913", "apps": 22, "goals": 1 },
+      { "season": "1976/77", "club": "c1411-1913", "apps": 27, "goals": 0 },
+      { "season": "1977/78", "club": "c1411-1913", "apps": 21, "goals": 0 },
+      { "season": "1978/79", "club": "c1411-1913", "apps": 30, "goals": 0 },
+      { "season": "1979/80", "club": "c1411-1913", "apps": 30, "goals": 0 },
+      { "season": "1980/81", "clubName": "Entente Walodor" },
+      { "season": "1980/81", "club": "c0084-1900" },
+      { "season": "1981/82", "clubName": "Entente Walodor" },
+      { "season": "1981/82", "club": "c0084-1900" },
+      { "season": "1982/83", "clubName": "Entente Walodor" },
+      { "season": "1982/83", "club": "c0084-1900" },
+      { "season": "1983/84", "club": "c0344-1921", "apps": 12, "goals": 0 },
+      { "season": "1984/85", "club": "c1411-1913" }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 1973, "to": 1973 },
+      { "team": "AUT", "from": 1974, "to": 1974 },
+      { "team": "AUT", "from": 1975, "to": 1975 },
+      { "team": "AUT", "from": 1976, "to": 1976 },
+      { "team": "AUT", "from": 1977, "to": 1977 },
+      { "team": "AUT", "from": 1978, "to": 1978 },
+      { "team": "AUT", "from": 1979, "to": 1979 },
+      { "team": "AUT", "from": 1980, "to": 1980 },
+      { "team": "AUT", "from": 1981, "to": 1981 },
+      { "team": "AUT", "from": 1982, "to": 1982 },
+      { "team": "AUT", "from": 1983, "to": 1983 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PET" }
+  }
+}

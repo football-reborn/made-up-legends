@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Francisco Herrada", "given": "Francisco", "family": "Herrada" },
+  "born": "1905",
+  "nationality": "CHI",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1928,
+    "mainClub": "c0794-1905",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 156,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 118,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1923/24", "clubName": "SC Umm Khadra", "apps": 3, "goals": 1 },
+      { "season": "1923/24", "club": "c0794-1905", "apps": 9, "goals": 1 },
+      { "season": "1924/25", "club": "c0794-1905", "apps": 20, "goals": 2 },
+      { "season": "1925/26", "clubName": "Oakmore Wanderers", "apps": 1, "goals": 0 },
+      { "season": "1925/26", "club": "c0794-1905", "apps": 21, "goals": 7 },
+      { "season": "1926/27", "clubName": "Oakmore Wanderers", "apps": 32, "goals": 3 },
+      { "season": "1926/27", "club": "c0794-1905", "apps": 1, "goals": 1 },
+      { "season": "1927/28", "clubName": "Oakmore Wanderers", "apps": 24, "goals": 0 },
+      { "season": "1927/28", "club": "c0794-1905", "apps": 4, "goals": 0 },
+      { "season": "1928/29", "clubName": "Oakmore Wanderers", "apps": 20, "goals": 0 },
+      { "season": "1928/29", "club": "c0794-1905", "apps": 0, "goals": 0 },
+      { "season": "1929/30", "clubName": "Oakmore Wanderers", "apps": 7, "goals": 0 },
+      { "season": "1929/30", "club": "c0794-1905", "apps": 1, "goals": 0 },
+      { "season": "1930/31", "club": "c0794-1905", "apps": 0, "goals": 0 },
+      { "season": "1930/31", "club": "c0314-1874", "apps": 11, "goals": 0 },
+      { "season": "1931/32", "club": "c1661-1938", "apps": 22, "goals": 3 },
+      { "season": "1932/33", "club": "c1661-1938", "apps": 0, "goals": 0 },
+      { "season": "1932/33", "club": "c1831-1924", "apps": 9, "goals": 0 },
+      { "season": "1932/33", "clubName": "FC Steinfeld", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1923, "to": 1923, "caps": 5, "goals": 0 },
+      { "team": "CHI", "from": 1930, "to": 1930, "caps": 7, "goals": 0 },
+      { "team": "CHI", "from": 1931, "to": 1931, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JPP" }
+  }
+}

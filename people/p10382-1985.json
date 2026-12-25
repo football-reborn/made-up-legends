@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Nathan Coleman", "given": "Nathan", "family": "Coleman" },
+  "born": "1985",
+  "nationality": "WAL",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2014,
+    "mainClub": "c0002-1898",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2000/01", "club": "c1047-1910" },
+      { "season": "2001/02", "club": "c1047-1910" },
+      { "season": "2003/04", "clubName": "Viktoria Steinbrück" },
+      { "season": "2004/05", "clubName": "Viktoria Steinbrück" },
+      { "season": "2004/05", "club": "c0002-1898" },
+      { "season": "2005/06", "clubName": "Viktoria Steinbrück" },
+      { "season": "2006/07", "clubName": "Viktoria Steinbrück" },
+      { "season": "2006/07", "club": "c1509-1887" },
+      { "season": "2006/07", "clubName": "VfL Schöntal", "apps": 0, "goals": 0 },
+      { "season": "2007/08", "clubName": "Viktoria Steinbrück" },
+      { "season": "2008/09", "clubName": "Viktoria Steinbrück" },
+      { "season": "2009/10", "clubName": "Viktoria Steinbrück" },
+      { "season": "2010/11", "clubName": "Viktoria Steinbrück" },
+      { "season": "2011/12", "clubName": "Viktoria Steinbrück" },
+      { "season": "2012/13", "clubName": "Viktoria Steinbrück" },
+      { "season": "2013/14", "clubName": "Viktoria Steinbrück" },
+      { "season": "2014/15", "clubName": "Viktoria Steinbrück" },
+      { "season": "2015/16", "clubName": "Viktoria Steinbrück" },
+      { "season": "2016/17", "clubName": "Viktoria Steinbrück" },
+      { "season": "2017/18", "clubName": "Viktoria Steinbrück" },
+      { "season": "2019/20", "clubName": "Achilles Wesdijk" },
+      { "season": "2020/21", "clubName": "Achilles Wesdijk" },
+      { "season": "2020/21", "club": "c1504-1907" }
+    ],
+    "nationalTeam": [
+      { "team": "WAL", "squad": "U23", "from": 2003, "to": 2003 },
+      { "team": "WAL", "from": 2003, "to": 2003 },
+      { "team": "WAL", "from": 2004, "to": 2004 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EOU" }
+  }
+}

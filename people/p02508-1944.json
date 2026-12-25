@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Antal Kranz", "given": "Antal", "family": "Kranz" },
+  "born": "1944",
+  "nationality": "HUN",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1970,
+    "mainClub": "c0173-1905",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1965/66", "clubName": "Holworth", "apps": 34, "goals": 22 },
+      { "season": "1965/66", "club": "c1801-1961", "apps": 33, "goals": 23 },
+      { "season": "1966/67", "club": "c1801-1961", "apps": 32, "goals": 30 },
+      { "season": "1967/68", "club": "c0173-1905", "apps": 32, "goals": 23 },
+      { "season": "1968/69", "club": "c0173-1905", "apps": 29, "goals": 18 },
+      { "season": "1969/70", "club": "c0173-1905", "apps": 23, "goals": 16 },
+      { "season": "1970/71", "clubName": "Wynport County", "apps": 27, "goals": 20 },
+      { "season": "1971/72", "clubName": "Wynport County", "apps": 31, "goals": 10 },
+      { "season": "1972/73", "club": "c0379-1922", "apps": 19, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1967, "to": 1967, "caps": 3, "goals": 0 },
+      { "team": "HUN", "from": 1968, "to": 1968, "caps": 3, "goals": 1 },
+      { "team": "HUN", "from": 1969, "to": 1969, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VIK" }
+  }
+}

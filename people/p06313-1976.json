@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Diogo Martins", "given": "Diogo", "family": "Martins" },
+  "born": "1976",
+  "nationality": "POR",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDM", "level": 1 },
+      { "position": "CDM", "level": 1 },
+      { "position": "RDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2002,
+    "mainClub": "c0873-1900",
+    "categories": {
+      "technical": 42,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 213,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 213,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 232,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 250,
+        "handling": 232,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 232,
+        "distribution": 175,
+        "sweeping": 175,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 61,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1994/95", "clubName": "Oakby Rangers", "apps": 0, "goals": 0 },
+      { "season": "1994/95", "club": "c1799-1910", "apps": 0, "goals": 0 },
+      { "season": "1995/96", "clubName": "Oakby Rangers", "apps": 30, "conceded": 18 },
+      { "season": "1996/97", "clubName": "Rosville FC", "apps": 7, "conceded": 3 },
+      { "season": "1997/98", "club": "c1797-1917", "apps": 33, "conceded": 20 },
+      { "season": "1998/99", "clubName": "Kenuju Athletic", "apps": 38, "conceded": 31 },
+      { "season": "1999/00", "club": "c1729-1910", "apps": 30, "conceded": 33 },
+      { "season": "2000/01", "club": "c1729-1910", "apps": 30, "conceded": 26 },
+      { "season": "2001/02", "club": "c1729-1910", "apps": 30, "conceded": 34 },
+      { "season": "2002/03", "club": "c0873-1900", "apps": 23, "conceded": 22 },
+      { "season": "2003/04", "club": "c0873-1900", "apps": 12, "conceded": 16 },
+      { "season": "2004/05", "club": "c0873-1900", "apps": 30, "conceded": 17 },
+      { "season": "2005/06", "club": "c0873-1900", "apps": 30, "conceded": 27 },
+      { "season": "2006/07", "club": "c0873-1900", "apps": 30, "conceded": 28 },
+      { "season": "2007/08", "club": "c0873-1900", "apps": 34, "conceded": 36 },
+      { "season": "2008/09", "club": "c0873-1900", "apps": 33, "conceded": 36 },
+      { "season": "2009/10", "club": "c0873-1900", "apps": 34, "conceded": 32 },
+      { "season": "2010/11", "club": "c0873-1900", "apps": 28, "conceded": 17 },
+      { "season": "2011/12", "club": "c1444-1898", "apps": 11, "conceded": 24 },
+      { "season": "2012/13", "club": "c1444-1898", "apps": 20, "conceded": 21 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 2006, "to": 2006, "caps": 2, "goals": 0, "conceded": 2 },
+      { "team": "POR", "from": 2007, "to": 2007, "caps": 1, "goals": 0, "conceded": 0 },
+      { "team": "POR", "from": 2008, "to": 2008, "caps": 2, "goals": 0, "conceded": 0 },
+      { "team": "POR", "from": 2009, "to": 2009, "caps": 1, "goals": 0, "conceded": 0 },
+      { "team": "POR", "from": 2010, "to": 2010, "caps": 0, "goals": 0, "conceded": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MZE" }
+  }
+}

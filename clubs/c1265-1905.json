@@ -1,0 +1,17 @@
+{
+  "name": "Ripavento FC",
+  "shortName": "RIP",
+  "country": "ITA",
+  "founded": "1905",
+  "colours": { "primary": "#50b04a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "falco" },
+  "kits": [
+    {
+      "home": { "shirt": "#50b04a", "shorts": "#dc3a2c", "socks": "#50b04a" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#50b04a", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Silaria Coronarum", "cloneShortName": "SIR" }
+  }
+}

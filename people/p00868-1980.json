@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Matías López", "given": "Matías", "family": "López" },
+  "born": "1980",
+  "nationality": "PAR",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2007,
+    "mainClub": "c0601-1897",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1999/00", "club": "c1230-1914" },
+      { "season": "1999/00", "club": "c1856-1951", "apps": 20, "goals": 6 },
+      { "season": "2000/01", "club": "c1230-1914" },
+      { "season": "2001/02", "club": "c1230-1914" },
+      { "season": "2003/04", "club": "c1864-1922" },
+      { "season": "2004/05", "clubName": "Shanzhou City" },
+      { "season": "2005/06", "club": "c0601-1897", "apps": 21, "goals": 3 },
+      { "season": "2006/07", "club": "c0601-1897", "apps": 24, "goals": 4 },
+      { "season": "2007/08", "club": "c0151-1915", "apps": 2, "goals": 0 },
+      { "season": "2009/10", "club": "c0151-1915", "apps": 18, "goals": 2 },
+      { "season": "2009/10", "club": "c0939-1944" },
+      { "season": "2010/11", "clubName": "Shanzhou City", "apps": 23, "goals": 5 },
+      { "season": "2010/11", "club": "c1728-1916" },
+      { "season": "2011/12", "club": "c1375-1922", "apps": 29, "goals": 4 },
+      { "season": "2012/13", "club": "c1375-1922", "apps": 29, "goals": 7 },
+      { "season": "2013/14", "club": "c1375-1922", "apps": 19, "goals": 2 },
+      { "season": "2014/15", "club": "c1375-1922", "apps": 5, "goals": 0 },
+      { "season": "2014/15", "club": "c1140-1924" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 2004, "to": 2004, "caps": 0, "goals": 0 },
+      { "team": "PAR", "from": 2005, "to": 2005, "caps": 1, "goals": 1 },
+      { "team": "PAR", "from": 2006, "to": 2006, "caps": 9, "goals": 2 },
+      { "team": "PAR", "from": 2007, "to": 2007, "caps": 6, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AOM" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Fortuna Steinbrück",
+  "shortName": "SEB",
+  "country": "GER",
+  "founded": "1897",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-chevron", "charge": "turris" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" },
+      "away": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Virium Falconum", "cloneShortName": "PGT" }
+  }
+}

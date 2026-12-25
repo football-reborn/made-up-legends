@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Eduard Brovarsky", "given": "Eduard", "family": "Brovarsky" },
+  "born": "1959",
+  "nationality": "URS",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1987,
+    "mainClub": "c0633-1897",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 232,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1979", "club": "c0270-1925" },
+      { "season": "1980", "club": "c0270-1925" },
+      { "season": "1981", "club": "c0270-1925" },
+      { "season": "1982", "club": "c0270-1925" },
+      { "season": "1983", "club": "c0270-1925" },
+      { "season": "1983", "club": "c0633-1897" },
+      { "season": "1984", "club": "c0633-1897" },
+      { "season": "1985", "club": "c0633-1897" },
+      { "season": "1986", "club": "c0633-1897" },
+      { "season": "1987", "club": "c0633-1897" },
+      { "season": "1987/88", "club": "c0475-1926", "apps": 37, "goals": 6 },
+      { "season": "1988/89", "club": "c0475-1926", "apps": 35, "goals": 2 },
+      { "season": "1989/90", "club": "c0239-1953", "apps": 38, "goals": 2 },
+      { "season": "1989/90", "clubName": "Club Calarosa" },
+      { "season": "1991", "club": "c1462-1923" },
+      { "season": "1992", "club": "c1476-1906" },
+      { "season": "1992", "club": "c0255-1916" },
+      { "season": "1993", "club": "c0633-1897", "apps": 20, "goals": 1 },
+      { "season": "1994/95", "clubName": "Caldedora FC" },
+      { "season": "1995", "club": "c1671-1929" },
+      { "season": "1996", "club": "c0255-1916" },
+      { "season": "1996", "club": "c1671-1929" },
+      { "season": "1997", "club": "c0770-1907", "apps": 18, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "URS", "squad": "U20", "from": 1978, "to": 1978 },
+      { "team": "URS", "from": 1982, "to": 1982 },
+      { "team": "URS", "from": 1983, "to": 1983 },
+      { "team": "URS", "from": 1984, "to": 1984 },
+      { "team": "URS", "from": 1985, "to": 1985 },
+      { "team": "URS", "from": 1986, "to": 1986 },
+      { "team": "URS", "from": 1987, "to": 1987 },
+      { "team": "URS", "from": 1988, "to": 1988 },
+      { "team": "URS", "from": 1989, "to": 1989 },
+      { "team": "URS", "from": 1990, "to": 1990 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VEI" }
+  }
+}

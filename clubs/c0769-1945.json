@@ -1,0 +1,17 @@
+{
+  "name": "Independiente Palador",
+  "shortName": "PAO",
+  "country": "COL",
+  "founded": "1945",
+  "colours": { "primary": "#1b1712", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-chevron", "charge": "noctua" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#dc3a2c", "socks": "#1b1712" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#1b1712", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Solona Corvorum", "cloneShortName": "FEB" }
+  }
+}

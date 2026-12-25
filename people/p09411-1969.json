@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Marcelino Dávila", "given": "Marcelino", "family": "Dávila" },
+  "born": "1969",
+  "nationality": "MEX",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1993,
+    "mainClub": "c0667-1930",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1988", "club": "c0935-1966" },
+      { "season": "1989", "club": "c0935-1966" },
+      { "season": "1990", "club": "c0935-1966" },
+      { "season": "1991", "club": "c0935-1966" },
+      { "season": "1992", "club": "c0667-1930" },
+      { "season": "1993", "club": "c0667-1930" },
+      { "season": "1994", "club": "c0667-1930" },
+      { "season": "1995", "club": "c0667-1930" },
+      { "season": "1996", "club": "c0667-1930" },
+      { "season": "1997", "club": "c0667-1930" },
+      { "season": "1998", "club": "c0667-1930" },
+      { "season": "1999", "club": "c0667-1930" },
+      { "season": "2000", "club": "c0667-1930" },
+      { "season": "2001", "club": "c0667-1930" },
+      { "season": "2002/03", "clubName": "Atromitos Limaki" },
+      { "season": "2002/03", "club": "c1254-1939", "apps": 32, "goals": 3 },
+      { "season": "2003/04", "club": "c1254-1939", "apps": 20, "goals": 0 },
+      { "season": "2004/05", "club": "c1254-1939", "apps": 10, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1992, "to": 1992 },
+      { "team": "MEX", "from": 1993, "to": 1993 },
+      { "team": "MEX", "from": 1994, "to": 1994 },
+      { "team": "MEX", "from": 1995, "to": 1995 },
+      { "team": "MEX", "from": 1996, "to": 1996 },
+      { "team": "MEX", "from": 1997, "to": 1997 },
+      { "team": "MEX", "from": 1998, "to": 1998 },
+      { "team": "MEX", "from": 1999, "to": 1999 },
+      { "team": "MEX", "from": 2000, "to": 2000 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UKE" }
+  }
+}

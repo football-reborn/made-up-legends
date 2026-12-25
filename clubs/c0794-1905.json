@@ -1,0 +1,17 @@
+{
+  "name": "Jeunesse Vermont",
+  "shortName": "VEM",
+  "country": "FRA",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "chief", "charge": "spica" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#ecc42a", "socks": "#dc3a2c" },
+      "away": { "shirt": "#ecc42a", "shorts": "#dc3a2c", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Verbacum Delphinorum", "cloneShortName": "VCM" }
+  }
+}

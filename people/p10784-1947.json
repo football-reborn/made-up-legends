@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Paddy Tormey", "given": "Paddy", "family": "Tormey" },
+  "born": "1947",
+  "nationality": "IRL",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1973,
+    "mainClub": "c0393-1920",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1965", "club": "c0393-1920" },
+      { "season": "1966", "club": "c0393-1920" },
+      { "season": "1967", "club": "c0393-1920" },
+      { "season": "1968", "club": "c0393-1920" },
+      { "season": "1969", "club": "c0393-1920" },
+      { "season": "1970", "club": "c0393-1920" },
+      { "season": "1971", "club": "c0393-1920" },
+      { "season": "1972", "club": "c0393-1920" },
+      { "season": "1973", "club": "c0393-1920" },
+      { "season": "1974", "club": "c0393-1920" },
+      { "season": "1975", "club": "c0393-1920" },
+      { "season": "1976", "clubName": "Pyeonggol United" },
+      { "season": "1977", "clubName": "Pyeonggol United" }
+    ],
+    "nationalTeam": [
+      { "team": "IRL", "from": 1972, "to": 1972 },
+      { "team": "IRL", "from": 1973, "to": 1973 },
+      { "team": "IRL", "from": 1974, "to": 1974 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VTG" }
+  }
+}

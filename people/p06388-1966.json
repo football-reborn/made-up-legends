@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Freddy Daza", "given": "Freddy", "family": "Daza" },
+  "born": "1966",
+  "nationality": "COL",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1988,
+    "mainClub": "c1209-1969",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1983/84", "club": "c1209-1969", "apps": 4, "goals": 0 },
+      { "season": "1984/85", "club": "c1209-1969", "apps": 4, "goals": 1 },
+      { "season": "1985/86", "clubName": "FC Kitata", "apps": 0, "goals": 0 },
+      { "season": "1985/86", "club": "c1209-1969", "apps": 0, "goals": 0 },
+      { "season": "1986/87", "club": "c1209-1969", "apps": 25, "goals": 6 },
+      { "season": "1987/88", "club": "c1209-1969", "apps": 26, "goals": 3 },
+      { "season": "1988/89", "club": "c1209-1969", "apps": 23, "goals": 4 },
+      { "season": "1989/90", "club": "c1209-1969", "apps": 18, "goals": 3 },
+      { "season": "1990/91", "club": "c1209-1969", "apps": 28, "goals": 6 },
+      { "season": "1991/92", "clubName": "Zorya Lugovsk", "apps": 33, "goals": 16 },
+      { "season": "1992/93", "clubName": "Defensor Rivedor", "apps": 31, "goals": 4 },
+      { "season": "1993/94", "clubName": "Defensor Rivedor", "apps": 36, "goals": 7 },
+      { "season": "1994/95", "clubName": "Defensor Rivedor", "apps": 27, "goals": 7 },
+      { "season": "1995", "club": "c0333-1949", "apps": 10, "goals": 1 },
+      { "season": "1996", "club": "c0333-1949", "apps": 26, "goals": 4 },
+      { "season": "1997", "club": "c0333-1949", "apps": 10, "goals": 6 },
+      { "season": "1998", "club": "c1101-1911", "apps": 20, "goals": 5 },
+      { "season": "1999", "club": "c1101-1911", "apps": 9, "goals": 1 },
+      { "season": "1999", "club": "c0462-1929", "apps": 17, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 1987, "to": 1987, "caps": 7, "goals": 1 },
+      { "team": "COL", "from": 1988, "to": 1988, "caps": 15, "goals": 2 },
+      { "team": "COL", "from": 1989, "to": 1989, "caps": 6, "goals": 0 },
+      { "team": "COL", "from": 1990, "to": 1990 },
+      { "team": "COL", "from": 1991, "to": 1991, "caps": 3, "goals": 0 },
+      { "team": "COL", "from": 1992, "to": 1992, "caps": 3, "goals": 0 },
+      { "team": "COL", "from": 1993, "to": 1993, "caps": 2, "goals": 0 },
+      { "team": "COL", "from": 1995, "to": 1995, "caps": 3, "goals": 0 },
+      { "team": "COL", "from": 1996, "to": 1996, "caps": 9, "goals": 0 },
+      { "team": "COL", "from": 1997, "to": 1997, "caps": 11, "goals": 0 },
+      { "team": "COL", "from": 1998, "to": 1998, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YUT" }
+  }
+}

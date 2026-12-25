@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Marlos Díaz", "given": "Marlos", "family": "Díaz" },
+  "born": "1912",
+  "nationality": "COL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1938,
+    "mainClub": "c0014-1913",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1928/29", "club": "c1796-1899", "apps": 1 },
+      { "season": "1929/30", "club": "c1796-1899", "apps": 1 },
+      { "season": "1930/31", "club": "c1796-1899", "apps": 33, "goals": 9 },
+      { "season": "1931/32", "club": "c0979-1927", "apps": 29, "goals": 15 },
+      { "season": "1932/33", "club": "c0979-1927", "apps": 32, "goals": 21 },
+      { "season": "1933/34", "club": "c0979-1927", "apps": 22, "goals": 10 },
+      { "season": "1934/35", "club": "c0979-1927", "apps": 18, "goals": 9 },
+      { "season": "1935/36", "club": "c0122-2004", "apps": 25, "goals": 10 },
+      { "season": "1936/37", "club": "c0122-2004", "apps": 38, "goals": 20 },
+      { "season": "1937/38", "club": "c0014-1913", "apps": 22, "goals": 6 },
+      { "season": "1938/39", "club": "c0014-1913", "apps": 14, "goals": 3 },
+      { "season": "1939/40", "club": "c1797-1917", "apps": 25, "goals": 9 },
+      { "season": "1940/41", "club": "c1797-1917", "apps": 26, "goals": 15 },
+      { "season": "1941/42", "club": "c1797-1917", "apps": 20, "goals": 1 },
+      { "season": "1941/42", "clubName": "Audace Albidora", "apps": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 1932, "to": 1932, "caps": 2, "goals": 0 },
+      { "team": "COL", "from": 1933, "to": 1933, "caps": 4, "goals": 2 },
+      { "team": "COL", "from": 1934, "to": 1934, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GRA" }
+  }
+}

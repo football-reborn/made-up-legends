@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Manuel Ferrer Villanueva", "given": "Manuel", "family": "Ferrer Villanueva" },
+  "born": "1987",
+  "nationality": "ESP",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2017,
+    "mainClub": "c0289-1934",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c0289-1934" },
+      { "season": "2006/07", "club": "c0810-1936" },
+      { "season": "2007/08", "club": "c0672-1916" },
+      { "season": "2007/08", "clubName": "Wafi FC" },
+      { "season": "2008/09", "club": "c0810-1936" },
+      { "season": "2009/10", "club": "c0810-1936" },
+      { "season": "2010/11", "club": "c0810-1936" },
+      { "season": "2011/12", "club": "c0810-1936" },
+      { "season": "2012/13", "club": "c0810-1936" },
+      { "season": "2013/14", "club": "c0810-1936" },
+      { "season": "2014/15", "club": "c0810-1936" },
+      { "season": "2015/16", "clubName": "Dar Tawil FC" },
+      { "season": "2016/17", "clubName": "Dar Tawil FC" },
+      { "season": "2017/18", "clubName": "Dar Tawil FC" },
+      { "season": "2018/19", "club": "c1579-1915" },
+      { "season": "2019/20", "club": "c1579-1915" },
+      { "season": "2020/21", "club": "c0810-1936" },
+      { "season": "2021/22", "club": "c0810-1936" },
+      { "season": "2022/23", "club": "c0810-1936" },
+      { "season": "2023/24", "club": "c0810-1936" },
+      { "season": "2024/25", "club": "c0810-1936" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U20", "from": 2006, "to": 2006 },
+      { "team": "ESP", "from": 2007, "to": 2007 },
+      { "team": "ESP", "from": 2008, "to": 2008 },
+      { "team": "ESP", "from": 2009, "to": 2009 },
+      { "team": "ESP", "from": 2010, "to": 2010 },
+      { "team": "ESP", "from": 2011, "to": 2011 },
+      { "team": "ESP", "from": 2012, "to": 2012 },
+      { "team": "ESP", "from": 2013, "to": 2013 },
+      { "team": "ESP", "from": 2014, "to": 2014 },
+      { "team": "ESP", "from": 2015, "to": 2015 },
+      { "team": "ESP", "from": 2016, "to": 2016 },
+      { "team": "ESP", "from": 2017, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HUV" }
+  }
+}

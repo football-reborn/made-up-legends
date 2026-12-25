@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Dean Keane", "given": "Dean", "family": "Keane" },
+  "born": "1991",
+  "nationality": "ENG",
+  "appearance": { "height": 165 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2018,
+    "mainClub": "c1526-1940",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 156,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2010/11", "club": "c1483-1902" },
+      { "season": "2011/12", "club": "c1483-1902" },
+      { "season": "2012/13", "club": "c1727-1915", "apps": 10, "goals": 0 },
+      { "season": "2013/14", "club": "c1727-1915", "apps": 34, "goals": 5 },
+      { "season": "2014/15", "club": "c1727-1915", "apps": 31, "goals": 1 },
+      { "season": "2015/16", "club": "c1727-1915", "apps": 36, "goals": 2 },
+      { "season": "2017/18", "club": "c1526-1940" },
+      { "season": "2018/19", "club": "c1526-1940" },
+      { "season": "2019/20", "club": "c1526-1940" },
+      { "season": "2020/21", "club": "c1526-1940" },
+      { "season": "2021/22", "club": "c1526-1940" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 2012, "to": 2012, "caps": 1, "goals": 1 },
+      { "team": "ENG", "from": 2013, "to": 2013, "caps": 2, "goals": 1 },
+      { "team": "ENG", "from": 2015, "to": 2015, "caps": 3, "goals": 1 },
+      { "team": "ENG", "from": 2016, "to": 2016, "caps": 1, "goals": 0 },
+      { "team": "ENG", "from": 2017, "to": 2017, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RTI" }
+  }
+}

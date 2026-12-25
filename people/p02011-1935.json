@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Momčilo Matijević", "given": "Momčilo", "family": "Matijević" },
+  "born": "1935",
+  "nationality": "YUG",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1961,
+    "mainClub": "c0676-1901",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1954/55", "clubName": "Shimashiro United" },
+      { "season": "1955/56", "club": "c0455-1918" },
+      { "season": "1956/57", "club": "c0455-1918" },
+      { "season": "1957/58", "club": "c0455-1918" },
+      { "season": "1958/59", "club": "c0676-1901" },
+      { "season": "1959/60", "club": "c0676-1901" },
+      { "season": "1960/61", "club": "c0676-1901" },
+      { "season": "1961/62", "club": "c0676-1901" },
+      { "season": "1962/63", "club": "c0676-1901" },
+      { "season": "1963/64", "club": "c0676-1901" },
+      { "season": "1964/65", "club": "c0676-1901" },
+      { "season": "1965/66", "club": "c0676-1901" },
+      { "season": "1966/67", "club": "c0676-1901" },
+      { "season": "1967/68", "club": "c0676-1901" },
+      { "season": "1968/69", "club": "c0676-1901" },
+      { "season": "1970/71", "club": "c0386-1938" },
+      { "season": "1971/72", "club": "c0386-1938" },
+      { "season": "1972/73", "club": "c1658-1947" }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "from": 1966, "to": 1966 },
+      { "team": "YUG", "from": 1967, "to": 1967 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MUG" }
+  }
+}

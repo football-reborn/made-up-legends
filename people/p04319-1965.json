@@ -1,0 +1,36 @@
+{
+  "name": { "known": "Igor Ivanov", "given": "Igor", "family": "Ivanov" },
+  "born": "1965",
+  "nationality": "URS",
+  "coach": {
+    "stature": 175,
+    "formation": "4-2-3-1",
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 3,
+      "discipline": 0,
+      "reading": 1,
+      "developing": 1,
+      "motivating": 1
+    },
+    "spells": [
+      { "teamName": "FC Umm Khadra", "from": 2006, "to": 2009 },
+      { "team": "c1484-1909", "from": 2009, "to": 2009 },
+      { "team": "c1472-1908", "from": 2009, "to": 2010 },
+      { "team": "c1174-1956", "from": 2010, "to": 2013 },
+      { "team": "c1472-1908", "from": 2013, "to": 2014 },
+      { "team": "c1844-1928", "from": 2014, "to": 2014 },
+      { "team": "c0989-1959", "from": 2015, "to": 2017 },
+      { "team": "c1844-1928", "from": 2018, "to": 2019 },
+      { "teamName": "Erdere Belediyespor", "from": 2022, "to": 2022 },
+      { "team": "c1839-1925", "from": 2022, "to": 2023 },
+      { "team": "ARG", "from": 2023, "to": 2023 },
+      { "team": "UAE", "from": 2023, "to": 2023 },
+      { "team": "KSA", "from": 2023, "to": 2023 },
+      { "teamName": "FC Umm Khadra", "from": 2026, "to": 2026 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IAO" }
+  }
+}

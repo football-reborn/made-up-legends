@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Craig Moorhead", "given": "Craig", "family": "Moorhead" },
+  "born": "1941",
+  "nationality": "NIR",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1967,
+    "mainClub": "c1795-1897",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1959/60", "club": "c1712-1908", "apps": 0, "goals": 0 },
+      { "season": "1960/61", "club": "c1712-1908", "apps": 4, "goals": 0 },
+      { "season": "1960/61", "club": "c1444-1898", "apps": 12, "goals": 0 },
+      { "season": "1962/63", "club": "c1444-1898", "apps": 33, "goals": 3 },
+      { "season": "1963/64", "club": "c1444-1898", "apps": 34, "goals": 5 },
+      { "season": "1964/65", "club": "c1444-1898", "apps": 29, "goals": 0 },
+      { "season": "1965/66", "club": "c1444-1898", "apps": 0, "goals": 0 },
+      { "season": "1965/66", "club": "c1795-1897", "apps": 28, "goals": 0 },
+      { "season": "1966/67", "club": "c1795-1897", "apps": 41, "goals": 2 },
+      { "season": "1967/68", "club": "c1795-1897", "apps": 24, "goals": 1 },
+      { "season": "1968/69", "club": "c1795-1897", "apps": 23, "goals": 2 },
+      { "season": "1969/70", "club": "c0019-1899", "apps": 24, "goals": 2 },
+      { "season": "1970/71", "club": "c0019-1899", "apps": 24, "goals": 2 },
+      { "season": "1971/72", "club": "c0019-1899", "apps": 0, "goals": 0 },
+      { "season": "1971/72", "club": "c1265-1905", "apps": 11, "goals": 1 },
+      { "season": "1973/74", "club": "c1265-1905", "apps": 15, "goals": 0 },
+      { "season": "1974/75", "club": "c1712-1908", "apps": 1, "goals": 0 },
+      { "season": "1975/76", "club": "c1712-1908", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NIR", "squad": "U17", "from": 1958, "to": 1958 },
+      { "team": "NIR", "squad": "U19", "from": 1958, "to": 1958 },
+      { "team": "NIR", "squad": "U19", "from": 1959, "to": 1959 },
+      { "team": "NIR", "squad": "U18", "from": 1958, "to": 1958 },
+      { "team": "NIR", "squad": "U18", "from": 1959, "to": 1959 },
+      { "team": "NIR", "squad": "U21", "from": 1961, "to": 1961 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FAA" }
+  }
+}

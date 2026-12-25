@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Vítor Raposo", "given": "Vítor", "family": "Raposo" },
+  "born": "1933",
+  "nationality": "POR",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1957,
+    "mainClub": "c0150-1903",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 80,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 118,
+        "sweeping": 99,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1950/51", "club": "c1265-1905" },
+      { "season": "1951/52", "clubName": "SV Aalhout", "apps": 15, "goals": 0 },
+      { "season": "1952/53", "club": "c1265-1905", "apps": 0, "goals": 0 },
+      { "season": "1953/54", "club": "c1796-1899" },
+      { "season": "1954/55", "club": "c1158-1903" },
+      { "season": "1955/56", "club": "c1265-1905" },
+      { "season": "1956/57", "clubName": "Polisportiva Albinone" },
+      { "season": "1957/58", "club": "c0150-1903" },
+      { "season": "1958/59", "club": "c0150-1903" },
+      { "season": "1959/60", "club": "c1483-1902" },
+      { "season": "1960/61", "club": "c1483-1902" },
+      { "season": "1961/62", "club": "c1483-1902" },
+      { "season": "1962/63", "club": "c0868-1897", "apps": 23, "goals": 0 },
+      { "season": "1963/64", "club": "c0868-1897", "apps": 25, "goals": 0 },
+      { "season": "1964/65", "club": "c1265-1905" },
+      { "season": "1965/66", "club": "c1265-1905" },
+      { "season": "1966/67", "club": "c1717-1930" },
+      { "season": "1967/68", "clubName": "Körpatak SE" },
+      { "season": "1968/69", "clubName": "Körpatak SE" },
+      { "season": "1969/70", "clubName": "Körpatak SE" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "STS" }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Yannis Karamanoglou", "given": "Yannis", "family": "Karamanoglou" },
+  "born": "1993",
+  "nationality": "GRE",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2019,
+    "mainClub": "c0430-1860",
+    "categories": {
+      "technical": 42,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 175,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 118,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 42,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 175,
+        "distribution": 137,
+        "sweeping": 80,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2014", "clubName": "FC Kitahama" },
+      { "season": "2015", "club": "c1237-1996", "apps": 7, "goals": 0, "conceded": 3 },
+      { "season": "2015", "club": "c1235-1999", "apps": 0, "goals": 0 },
+      { "season": "2016", "club": "c1237-1996", "apps": 20, "goals": 0, "conceded": 24 },
+      { "season": "2016", "club": "c1235-1999", "apps": 0, "goals": 0 },
+      { "season": "2017", "club": "c1235-1999", "apps": 27, "goals": 0, "conceded": 42 },
+      { "season": "2018", "club": "c1235-1999", "apps": 20, "goals": 0, "conceded": 27 },
+      { "season": "2019", "club": "c1235-1999", "apps": 22, "goals": 0, "conceded": 23 },
+      { "season": "2020", "club": "c1235-1999", "apps": 28, "goals": 0, "conceded": 35 },
+      { "season": "2021", "club": "c1235-1999", "apps": 5, "goals": 0, "conceded": 7 },
+      { "season": "2021/22", "club": "c0964-1884", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2022/23", "club": "c0430-1860", "apps": 17, "goals": 0, "conceded": 28 },
+      { "season": "2023/24", "club": "c1305-1901", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2024", "club": "c1235-1999", "apps": 10, "goals": 0 },
+      { "season": "2025", "club": "c1235-1999", "apps": 30, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 2020, "to": 2020, "caps": 12, "goals": 0, "conceded": 5 },
+      { "team": "GRE", "from": 2021, "to": 2021, "caps": 12, "goals": 0, "conceded": 8 },
+      { "team": "GRE", "from": 2022, "to": 2022, "caps": 13, "goals": 0, "conceded": 10 },
+      { "team": "GRE", "from": 2023, "to": 2023, "caps": 11, "goals": 0, "conceded": 13 },
+      { "team": "GRE", "from": 2024, "to": 2024, "caps": 4, "goals": 0, "conceded": 7 },
+      { "team": "GRE", "from": 2025, "to": 2025, "caps": 2, "goals": 0, "conceded": 9 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MIV" }
+  }
+}

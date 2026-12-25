@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Wolfgang Rosenmüller", "given": "Wolfgang", "family": "Rosenmüller" },
+  "born": "1987",
+  "nationality": "GER",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CAM", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2013,
+    "mainClub": "c1346-1941",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 232,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2007/08", "club": "c1346-1941" },
+      { "season": "2008/09", "club": "c1346-1941" },
+      { "season": "2009/10", "club": "c1346-1941" },
+      { "season": "2010/11", "club": "c1346-1941" },
+      { "season": "2011/12", "club": "c1346-1941" },
+      { "season": "2012/13", "club": "c1346-1941" },
+      { "season": "2013/14", "club": "c1346-1941" },
+      { "season": "2014/15", "club": "c1346-1941" },
+      { "season": "2015/16", "club": "c1346-1941" },
+      { "season": "2016/17", "club": "c1346-1941" },
+      { "season": "2017/18", "club": "c1346-1941" },
+      { "season": "2018/19", "club": "c1346-1941" },
+      { "season": "2019/20", "club": "c1346-1941" },
+      { "season": "2020/21", "club": "c1346-1941" },
+      { "season": "2021/22", "club": "c1346-1941" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 2007, "to": 2007 },
+      { "team": "GER", "from": 2008, "to": 2008 },
+      { "team": "GER", "from": 2009, "to": 2009 },
+      { "team": "GER", "from": 2010, "to": 2010 },
+      { "team": "GER", "from": 2011, "to": 2011 },
+      { "team": "GER", "from": 2012, "to": 2012 },
+      { "team": "GER", "from": 2013, "to": 2013 },
+      { "team": "GER", "from": 2014, "to": 2014 },
+      { "team": "GER", "from": 2015, "to": 2015 },
+      { "team": "GER", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TEE" }
+  }
+}

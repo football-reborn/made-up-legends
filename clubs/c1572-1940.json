@@ -1,0 +1,17 @@
+{
+  "name": "Tahani United",
+  "shortName": "THA",
+  "country": "RSA",
+  "founded": "1940",
+  "colours": { "primary": "#7fbcdc", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-saltire", "charge": "aper" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#2e3d7a", "socks": "#7fbcdc" },
+      "away": { "shirt": "#2e3d7a", "shorts": "#7fbcdc", "socks": "#2e3d7a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Beletum Turrium", "cloneShortName": "BLE" }
+  }
+}

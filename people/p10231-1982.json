@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Adrian Rezzonico", "given": "Adrian", "family": "Rezzonico" },
+  "born": "1982",
+  "nationality": "SUI",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2011,
+    "mainClub": "c0691-1900",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 213,
+        "heading": 213,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 194,
+        "gameReading": 250,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 250,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 175,
+        "sportsmanship": 232,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "2001", "clubName": "Fucheng SC" },
+      { "season": "2001/02", "club": "c0826-1965" },
+      { "season": "2002/03", "club": "c0826-1965" },
+      { "season": "2003", "club": "c1096-1904", "apps": 12, "goals": 3 },
+      { "season": "2004", "club": "c1096-1904", "apps": 8, "goals": 4 },
+      { "season": "2005", "club": "c0064-1903", "apps": 17, "goals": 0 },
+      { "season": "2006", "club": "c0064-1903", "apps": 13, "goals": 1 },
+      { "season": "2007", "club": "c0064-1903", "apps": 23, "goals": 4 },
+      { "season": "2008", "club": "c0686-1898", "apps": 4, "goals": 2 },
+      { "season": "2008", "club": "c0691-1900", "apps": 0, "goals": 0 },
+      { "season": "2009", "club": "c0121-1986", "apps": 15, "goals": 5 },
+      { "season": "2010", "club": "c0968-1989", "apps": 32, "goals": 17 },
+      { "season": "2011", "club": "c0121-1986", "apps": 8, "goals": 1 },
+      { "season": "2012", "club": "c0552-1965", "apps": 10, "goals": 3 },
+      { "season": "2013", "club": "c1096-1904", "apps": 3, "goals": 0 },
+      { "season": "2014", "club": "c0121-1986", "apps": 10, "goals": 0 },
+      { "season": "2015", "club": "c0688-1916" },
+      { "season": "2017", "club": "c0519-2008" },
+      { "season": "2018", "club": "c0519-2008" },
+      { "season": "2020/21", "clubName": "Sporting Castizal" },
+      { "season": "2020", "club": "c1841-1914" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CKR" }
+  }
+}

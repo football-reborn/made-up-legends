@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Karlo Mustapić", "given": "Karlo", "family": "Mustapić" },
+  "born": "1977",
+  "nationality": "CRO",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2002,
+    "mainClub": "c0013-1926",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 156,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 250,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1997/98", "club": "c0137-1903", "apps": 8, "goals": 0 },
+      { "season": "1997/98", "club": "c0873-1900", "apps": 0, "goals": 0 },
+      { "season": "1998/99", "club": "c0137-1903", "apps": 11, "goals": 1 },
+      { "season": "1999/00", "clubName": "Real Monzal", "apps": 18, "goals": 0 },
+      { "season": "2000/01", "clubName": "Real Monzal", "apps": 27, "goals": 2 },
+      { "season": "2001/02", "club": "c0013-1926", "apps": 32, "goals": 2 },
+      { "season": "2002/03", "club": "c0013-1926", "apps": 33, "goals": 0 },
+      { "season": "2003/04", "club": "c1134-1909", "apps": 12, "goals": 1 },
+      { "season": "2004/05", "club": "c1483-1902", "apps": 31, "goals": 3 },
+      { "season": "2005/06", "club": "c1156-1909", "apps": 25, "goals": 0 },
+      { "season": "2006/07", "club": "c1156-1909", "apps": 22, "goals": 4 },
+      { "season": "2007/08", "club": "c1156-1909", "apps": 31, "goals": 1 },
+      { "season": "2008/09", "club": "c1156-1909", "apps": 27, "goals": 0 },
+      { "season": "2009/10", "club": "c1156-1909", "apps": 19, "goals": 0 },
+      { "season": "2010/11", "club": "c1445-1910", "apps": 26, "goals": 1 },
+      { "season": "2011/12", "club": "c0215-1900", "apps": 23, "goals": 2 },
+      { "season": "2012/13", "club": "c0126-1908", "apps": 25, "goals": 1 },
+      { "season": "2012/13", "club": "c1724-1913", "apps": 22, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KMI" }
+  }
+}

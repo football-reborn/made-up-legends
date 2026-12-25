@@ -1,0 +1,123 @@
+{
+  "name": { "known": "David Holland", "given": "David", "family": "Holland" },
+  "born": "1977",
+  "nationality": "IRL",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 3 },
+      { "position": "LDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2003,
+    "mainClub": "c1839-1925",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 118,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 118,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1994", "club": "c0134-1898" },
+      { "season": "1995", "club": "c0134-1898" },
+      { "season": "1996", "club": "c0134-1898" },
+      { "season": "1997", "club": "c0134-1898" },
+      { "season": "1998", "club": "c1839-1925" },
+      { "season": "1999", "club": "c1839-1925" },
+      { "season": "2000", "club": "c1839-1925" },
+      { "season": "2001", "club": "c1839-1925" },
+      { "season": "2002", "club": "c1839-1925" },
+      { "season": "2003", "club": "c1839-1925" },
+      { "season": "2004", "club": "c1839-1925" },
+      { "season": "2004", "club": "c0690-1915" },
+      { "season": "2005", "club": "c0690-1915" },
+      { "season": "2006", "club": "c0690-1915" },
+      { "season": "2007", "club": "c0690-1915" },
+      { "season": "2008", "club": "c0690-1915" },
+      { "season": "2010", "clubName": "Virtus Dornatino" },
+      { "season": "2011", "clubName": "Virtus Dornatino" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NGZ" }
+  }
+}

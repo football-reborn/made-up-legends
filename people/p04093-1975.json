@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Roger Tiapé", "given": "Roger", "family": "Tiapé" },
+  "born": "1975",
+  "nationality": "CIV",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2002,
+    "mainClub": "c1802-1917",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1995/96", "club": "c1800-1897" },
+      { "season": "1996/97", "club": "c1800-1897" },
+      { "season": "1997/98", "club": "c1800-1897" },
+      { "season": "1998/99", "club": "c0172-1973" },
+      { "season": "1999/00", "club": "c1802-1917" },
+      { "season": "2000/01", "club": "c1802-1917" },
+      { "season": "2001/02", "club": "c0496-1898" },
+      { "season": "2002/03", "club": "c0496-1898" },
+      { "season": "2003/04", "club": "c0172-1973" },
+      { "season": "2004/05", "club": "c0172-1973" },
+      { "season": "2005/06", "club": "c0172-1973" },
+      { "season": "2006/07", "club": "c1800-1897" },
+      { "season": "2007/08", "club": "c1800-1897" },
+      { "season": "2008/09", "club": "c1800-1897" },
+      { "season": "2009/10", "club": "c1800-1897" },
+      { "season": "2010/11", "club": "c1800-1897" },
+      { "season": "2011/12", "club": "c1800-1897" },
+      { "season": "2012/13", "club": "c1800-1897" },
+      { "season": "2013/14", "club": "c1800-1897" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CCU" }
+  }
+}

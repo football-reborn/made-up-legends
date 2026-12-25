@@ -1,0 +1,127 @@
+{
+  "name": { "known": "David Hepple", "given": "David", "family": "Hepple" },
+  "born": "1981",
+  "nationality": "ENG",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "c0464-1924",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2001/02", "club": "c1435-1927" },
+      { "season": "2002/03", "clubName": "Polisportiva Brenese" },
+      { "season": "2003/04", "clubName": "Asteras Chalos" },
+      { "season": "2004/05", "clubName": "Asteras Chalos" },
+      { "season": "2005/06", "clubName": "Racing Club Courville" },
+      { "season": "2005/06", "club": "c0464-1924" },
+      { "season": "2006/07", "club": "c0464-1924" },
+      { "season": "2006/07", "clubName": "FK Liposk", "apps": 39, "goals": 0 },
+      { "season": "2007/08", "club": "c0464-1924" },
+      { "season": "2007/08", "club": "c0645-1926", "apps": 29, "goals": 1 },
+      { "season": "2008/09", "club": "c0464-1924" },
+      { "season": "2009/10", "club": "c0464-1924" },
+      { "season": "2010/11", "club": "c0464-1924" },
+      { "season": "2011/12", "club": "c0464-1924" },
+      { "season": "2012/13", "club": "c0464-1924" },
+      { "season": "2013/14", "club": "c0464-1924" },
+      { "season": "2014/15", "club": "c0464-1924" },
+      { "season": "2015/16", "club": "c0464-1924" },
+      { "season": "2016/17", "club": "c0647-1905", "apps": 33, "goals": 0 },
+      { "season": "2017/18", "club": "c0647-1905", "apps": 26, "goals": 0 },
+      { "season": "2018/19", "club": "c0464-1924", "apps": 15, "goals": 0 },
+      { "season": "2019/20", "club": "c0311-1884", "apps": 1, "goals": 0 },
+      { "season": "2020/21", "club": "c0311-1884", "apps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GDT" }
+  }
+}

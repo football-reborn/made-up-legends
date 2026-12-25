@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Erich Kröpfl", "given": "Erich", "family": "Kröpfl" },
+  "born": "1989",
+  "nationality": "AUT",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2015,
+    "mainClub": "c1533-1918",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 137,
+        "concentration": 99,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 99,
+        "offTheBall": 137,
+        "anticipation": 99,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2005", "club": "c0393-1920", "apps": 0, "goals": 0 },
+      { "season": "2006", "club": "c0393-1920", "apps": 1, "goals": 0 },
+      { "season": "2007", "club": "c0393-1920", "apps": 0, "goals": 0 },
+      { "season": "2008", "club": "c0393-1920", "apps": 14, "goals": 1 },
+      { "season": "2009", "club": "c0393-1920", "apps": 26, "goals": 0 },
+      { "season": "2010", "club": "c0393-1920", "apps": 13, "goals": 0 },
+      { "season": "2011", "club": "c1862-1937", "apps": 25, "goals": 0 },
+      { "season": "2012", "club": "c0393-1920", "apps": 0, "goals": 0 },
+      { "season": "2012", "club": "c1533-1918", "apps": 15, "goals": 0 },
+      { "season": "2013/14", "club": "c1533-1918", "apps": 41, "goals": 3 },
+      { "season": "2014/15", "club": "c1533-1918", "apps": 20, "goals": 0 },
+      { "season": "2015/16", "club": "c1533-1918", "apps": 24, "goals": 2 },
+      { "season": "2016/17", "club": "c1533-1918", "apps": 23, "goals": 0 },
+      { "season": "2017/18", "club": "c1533-1918", "apps": 19, "goals": 0 },
+      { "season": "2018/19", "club": "c1533-1918", "apps": 11, "goals": 0 },
+      { "season": "2018/19", "club": "c1429-2010", "apps": 6, "goals": 0 },
+      { "season": "2018/19", "clubName": "Sandley Harriers", "apps": 20, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "AUT", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "AUT", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "AUT", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "AUT", "from": 2009, "to": 2009, "caps": 1, "goals": 1 },
+      { "team": "AUT", "from": 2010, "to": 2010, "caps": 0, "goals": 0 },
+      { "team": "AUT", "from": 2011, "to": 2011, "caps": 0, "goals": 0 },
+      { "team": "AUT", "from": 2012, "to": 2012, "caps": 1, "goals": 1 },
+      { "team": "AUT", "from": 2013, "to": 2013, "caps": 7, "goals": 0 },
+      { "team": "AUT", "from": 2017, "to": 2017, "caps": 3, "goals": 1 },
+      { "team": "AUT", "from": 2018, "to": 2018, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BSY" }
+  }
+}

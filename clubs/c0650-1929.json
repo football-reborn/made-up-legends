@@ -1,0 +1,17 @@
+{
+  "name": "Gimnasia Talalejo",
+  "shortName": "TAJ",
+  "country": "COL",
+  "founded": "1929",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "clavis" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#efe6d4", "socks": "#1b1712" },
+      "away": { "shirt": "#efe6d4", "shorts": "#1b1712", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Belaria Montium", "cloneShortName": "BER" }
+  }
+}

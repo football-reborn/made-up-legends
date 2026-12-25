@@ -1,0 +1,114 @@
+{
+  "name": { "known": "Robert Ritzl", "given": "Robert", "family": "Ritzl" },
+  "born": "1907",
+  "nationality": "AUT",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1927,
+    "mainClub": "c0994-1908",
+    "categories": {
+      "technical": 80,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 175,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 118,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 80,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 42,
+        "decisions": 99,
+        "communication": 61,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1923/24", "club": "c0999-1908" },
+      { "season": "1924/25", "club": "c0999-1908" },
+      { "season": "1925/26", "club": "c0999-1908" },
+      { "season": "1926/27", "club": "c0999-1908" },
+      { "season": "1927/28", "club": "c0999-1908" },
+      { "season": "1928/29", "club": "c0999-1908" },
+      { "season": "1929/30", "club": "c0999-1908" },
+      { "season": "1930/31", "club": "c0999-1908" },
+      { "season": "1931/32", "club": "c0999-1908" },
+      { "season": "1932/33", "club": "c0999-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 1927, "to": 1927 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BNW" }
+  }
+}

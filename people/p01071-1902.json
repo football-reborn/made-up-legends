@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Matías Hernández", "given": "Matías", "family": "Hernández" },
+  "born": "1902",
+  "nationality": "URU",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1926,
+    "mainClub": "c1127-1925",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 61,
+        "agility": 118,
+        "balance": 99,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 118,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 23,
+        "offTheBall": 42,
+        "anticipation": 175,
+        "vision": 80,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 175,
+        "handling": 175,
+        "parrying": 156,
+        "aerialCommand": 194,
+        "oneOnOnes": 175,
+        "gkPositioning": 175,
+        "distribution": 156,
+        "sweeping": 99,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1920/21", "clubName": "FK Dobrany", "apps": 34, "conceded": 41 },
+      { "season": "1921", "clubName": "Hegytelek VSC", "apps": 0, "conceded": 0 },
+      { "season": "1921/22", "club": "c1127-1925", "apps": 0, "conceded": 0 },
+      { "season": "1922/23", "club": "c1127-1925", "apps": 3, "conceded": 0 },
+      { "season": "1923/24", "club": "c1127-1925", "apps": 35, "conceded": 34 },
+      { "season": "1924/25", "club": "c1127-1925", "apps": 36, "conceded": 31 },
+      { "season": "1925/26", "club": "c1127-1925", "apps": 30, "conceded": 48 },
+      { "season": "1926/27", "club": "c1127-1925", "apps": 31, "conceded": 46 },
+      { "season": "1927/28", "club": "c1127-1925", "apps": 28, "conceded": 35 },
+      { "season": "1928/29", "club": "c1127-1925", "apps": 33, "conceded": 49 },
+      { "season": "1929/30", "club": "c1127-1925", "apps": 2, "conceded": 1 },
+      { "season": "1929/30", "club": "c0019-1899", "apps": 6, "conceded": 7 },
+      { "season": "1930/31", "club": "c1127-1925", "apps": 37, "conceded": 39 },
+      { "season": "1931/32", "club": "c0014-1913", "apps": 33, "conceded": 43 },
+      { "season": "1932/33", "club": "c0014-1913", "apps": 28, "conceded": 34 },
+      { "season": "1933/34", "club": "c0014-1913", "apps": 34, "conceded": 48 },
+      { "season": "1934/35", "club": "c0014-1913", "apps": 0, "conceded": 0 },
+      { "season": "1934/35", "club": "c1477-1921", "apps": 17, "conceded": 16 },
+      { "season": "1935/36", "club": "c1477-1921", "apps": 38, "conceded": 39 },
+      { "season": "1936/37", "club": "c1477-1921", "apps": 27, "conceded": 35 },
+      { "season": "1937/38", "club": "c1724-1913", "apps": 30 },
+      { "season": "1938/39", "club": "c1724-1913", "apps": 8 },
+      { "season": "1939", "clubName": "Kenuju Athletic", "apps": 14 },
+      { "season": "1939/40", "clubName": "Viktoria Altenhof", "apps": 32 },
+      { "season": "1940/41", "club": "c1728-1916", "apps": 18, "conceded": 27 },
+      { "season": "1941/42", "clubName": "Borussia Steinwald", "apps": 14 },
+      { "season": "1942/43", "clubName": "Bjørborg FF", "apps": 6 },
+      { "season": "1943/44", "clubName": "Bjørborg FF", "apps": 7 }
+    ]
+  },
+  "referee": {},
+  "extensions": {
+    "footballReborn": { "dnaCode": "FRH" }
+  }
+}

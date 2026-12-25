@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Liam Kostiuk", "given": "Liam", "family": "Kostiuk" },
+  "born": "1995",
+  "nationality": "CAN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 250,
+    "primeYear": 2019,
+    "mainClub": "c1700-1885",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 250,
+        "finishing": 232,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 232,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 232,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 250,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 232,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 232,
+        "roleLearning": 250,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2017", "clubName": "Stade Sauac", "apps": 10, "goals": 1 },
+      { "season": "2017", "club": "c1043-1908", "apps": 16, "goals": 4 },
+      { "season": "2018", "clubName": "Stade Sauac", "apps": 4, "goals": 2 },
+      { "season": "2018", "club": "c1043-1908", "apps": 29, "goals": 3 },
+      { "season": "2019", "club": "c1043-1908", "apps": 14, "goals": 6 },
+      { "season": "2019/20", "club": "c0026-1915", "apps": 25, "goals": 9 },
+      { "season": "2020/21", "club": "c1149-1908", "apps": 25, "goals": 5 },
+      { "season": "2021/22", "club": "c1149-1908", "apps": 30, "goals": 5 },
+      { "season": "2022/23", "club": "c1509-1887", "apps": 20, "goals": 0 },
+      { "season": "2023/24", "club": "c1700-1885", "apps": 29, "goals": 4 },
+      { "season": "2024/25", "club": "c0378-1895", "apps": 25, "goals": 2 },
+      { "season": "2025/26", "club": "c0378-1895", "apps": 19, "goals": 1 },
+      { "season": "2026/27", "club": "c0378-1895", "apps": 8, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CAN", "from": 2020, "to": 2020, "caps": 1, "goals": 1 },
+      { "team": "CAN", "from": 2021, "to": 2021, "caps": 4, "goals": 0 },
+      { "team": "CAN", "from": 2022, "to": 2022, "caps": 4, "goals": 1 },
+      { "team": "CAN", "from": 2025, "to": 2025, "caps": 3, "goals": 1 },
+      { "team": "CAN", "from": 2026, "to": 2026, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YBS" }
+  }
+}

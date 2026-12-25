@@ -1,0 +1,17 @@
+{
+  "name": "Bjørfors AIF",
+  "shortName": "BJR",
+  "country": "DEN",
+  "founded": "1913",
+  "colours": { "primary": "#1b1712", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend", "charge": "leo" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" },
+      "away": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Sabum Montium", "cloneShortName": "SAM" }
+  }
+}

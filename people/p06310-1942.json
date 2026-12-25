@@ -1,0 +1,118 @@
+{
+  "name": { "known": "José Hatzivasileiou", "given": "José", "family": "Hatzivasileiou" },
+  "born": "1942",
+  "nationality": "GRE",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1970,
+    "mainClub": "c0667-1930",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1961", "clubName": "Atlético Ceride" },
+      { "season": "1962", "clubName": "Eintracht Erlenhof" },
+      { "season": "1963", "clubName": "Eintracht Erlenhof" },
+      { "season": "1964", "clubName": "Atlético Ceride" },
+      { "season": "1964", "club": "c0667-1930", "apps": 14, "goals": 0 },
+      { "season": "1965", "club": "c0667-1930", "apps": 28, "goals": 1 },
+      { "season": "1966", "club": "c0667-1930", "apps": 29, "goals": 0 },
+      { "season": "1967", "club": "c0667-1930", "apps": 30, "goals": 1 },
+      { "season": "1968", "club": "c0667-1930", "apps": 29, "goals": 0 },
+      { "season": "1969", "club": "c0667-1930", "apps": 19, "goals": 3 },
+      { "season": "1970", "club": "c0667-1930", "apps": 14, "goals": 0 },
+      { "season": "1971", "club": "c0667-1930", "apps": 25, "goals": 2 },
+      { "season": "1972", "club": "c1226-1914", "apps": 21, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 1965, "to": 1965 },
+      { "team": "GRE", "from": 1966, "to": 1966 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LVR" }
+  }
+}

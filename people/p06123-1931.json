@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Slava Mamulashvili", "given": "Slava", "family": "Mamulashvili" },
+  "born": "1931",
+  "nationality": "URS",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 2 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1959,
+    "mainClub": "c0106-1891",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 194,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1952", "clubName": "Lanhe City" },
+      { "season": "1953", "club": "c0691-1900", "apps": 2, "goals": 0 },
+      { "season": "1954", "club": "c0690-1915", "apps": 19, "goals": 6 },
+      { "season": "1955", "club": "c0690-1915", "apps": 1, "goals": 1 },
+      { "season": "1955", "club": "c1488-1974", "apps": 13, "goals": 5 },
+      { "season": "1956", "club": "c0690-1915", "apps": 24, "goals": 4 },
+      { "season": "1956", "club": "c1488-1974", "apps": 9, "goals": 3 },
+      { "season": "1957", "club": "c0690-1915", "apps": 0, "goals": 0 },
+      { "season": "1957/58", "club": "c0106-1891", "apps": 21, "goals": 1 },
+      { "season": "1958", "club": "c0062-1903", "apps": 18, "goals": 1 },
+      { "season": "1959", "club": "c0071-1916", "apps": 0, "goals": 0 },
+      { "season": "1960", "club": "c0071-1916", "apps": 18, "goals": 4 },
+      { "season": "1961", "club": "c1838-1912", "apps": 6, "goals": 2 },
+      { "season": "1962", "club": "c0221-1912", "apps": 13, "goals": 1 },
+      { "season": "1962/63", "club": "c1349-1941", "apps": 0, "goals": 0 },
+      { "season": "1963", "club": "c0689-1920", "apps": 13, "goals": 4 },
+      { "season": "1963/64", "club": "c0165-1970", "apps": 12, "goals": 3 },
+      { "season": "1964/65", "club": "c0165-1970", "apps": 9, "goals": 0 },
+      { "season": "1965/66", "club": "c0850-1964" },
+      { "season": "1965", "clubName": "Kawamoto United" },
+      { "season": "1966", "clubName": "Kawamoto United" },
+      { "season": "1966", "clubName": "Atletico Kema" },
+      { "season": "1967", "clubName": "Atletico Kema" },
+      { "season": "1968/69", "clubName": "Makeldor United" },
+      { "season": "1968", "clubName": "FC Hamgol" },
+      { "season": "1969", "clubName": "FC Hamgol" },
+      { "season": "1970", "clubName": "Holmore Albion" },
+      { "season": "1971", "clubName": "Holmore Albion" }
+    ],
+    "nationalTeam": [
+      { "team": "URS", "from": 1957, "to": 1957 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MGR" }
+  }
+}

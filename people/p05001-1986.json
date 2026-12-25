@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Dmitri Oleynik", "given": "Dmitri", "family": "Oleynik" },
+  "born": "1986",
+  "nationality": "RUS",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2012,
+    "mainClub": "c1827-1901",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "c1308-1909", "apps": 1, "goals": 0 },
+      { "season": "2003/04", "club": "c1308-1909", "apps": 1, "goals": 0 },
+      { "season": "2004/05", "clubName": "Sporting Wapedor", "apps": 12, "goals": 1 },
+      { "season": "2005/06", "clubName": "Sporting Wapedor", "apps": 26, "goals": 1 },
+      { "season": "2006/07", "club": "c1308-1909", "apps": 12, "goals": 1 },
+      { "season": "2007/08", "club": "c1308-1909", "apps": 27, "goals": 2 },
+      { "season": "2008/09", "club": "c1308-1909", "apps": 30, "goals": 1 },
+      { "season": "2009/10", "club": "c1308-1909", "apps": 12, "goals": 0 },
+      { "season": "2009/10", "club": "c1827-1901", "apps": 16, "goals": 0 },
+      { "season": "2010/11", "club": "c1827-1901", "apps": 5, "goals": 0 },
+      { "season": "2011/12", "club": "c1827-1901", "apps": 10, "goals": 0 },
+      { "season": "2012/13", "club": "c1829-1972", "apps": 26, "goals": 1 },
+      { "season": "2013/14", "club": "c1829-1972", "apps": 18, "goals": 0 },
+      { "season": "2014/15", "club": "c0856-1965" },
+      { "season": "2015/16", "club": "c0856-1965" },
+      { "season": "2016/17", "clubName": "Ras Rimal Club" },
+      { "season": "2017/18", "club": "c0823-1966" }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "squad": "U18", "from": 2003, "to": 2003 },
+      { "team": "RUS", "squad": "U16", "from": 2003, "to": 2003 },
+      { "team": "RUS", "squad": "U17", "from": 2003, "to": 2003 },
+      { "team": "RUS", "squad": "U19", "from": 2004, "to": 2004 },
+      { "team": "RUS", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "RUS", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "RUS", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "RUS", "from": 2010, "to": 2010 },
+      { "team": "RUS", "from": 2011, "to": 2011 },
+      { "team": "RUS", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VLX" }
+  }
+}

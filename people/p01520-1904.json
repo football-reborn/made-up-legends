@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Michel Verelst", "given": "Michel", "family": "Verelst" },
+  "born": "1904",
+  "nationality": "BEL",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1932,
+    "mainClub": "c1372-1945",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1921", "club": "c1221-1921" },
+      { "season": "1922/23", "club": "c1221-1921" },
+      { "season": "1923/24", "club": "c1372-1945" },
+      { "season": "1924/25", "club": "c1372-1945" },
+      { "season": "1925/26", "club": "c1372-1945" },
+      { "season": "1926/27", "club": "c1372-1945" },
+      { "season": "1927/28", "club": "c1372-1945" },
+      { "season": "1928/29", "club": "c1372-1945" },
+      { "season": "1929/30", "club": "c1372-1945" },
+      { "season": "1930/31", "club": "c1372-1945" },
+      { "season": "1931/32", "club": "c1372-1945" },
+      { "season": "1932/33", "club": "c1372-1945" },
+      { "season": "1933/34", "club": "c1372-1945" },
+      { "season": "1934/35", "club": "c1372-1945" },
+      { "season": "1935/36", "club": "c1372-1945" },
+      { "season": "1936/37", "club": "c1372-1945" },
+      { "season": "1937/38", "club": "c1372-1945" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1926, "to": 1926 },
+      { "team": "BEL", "from": 1927, "to": 1927 },
+      { "team": "BEL", "from": 1928, "to": 1928 },
+      { "team": "BEL", "from": 1929, "to": 1929 },
+      { "team": "BEL", "from": 1930, "to": 1930 },
+      { "team": "BEL", "from": 1931, "to": 1931 },
+      { "team": "BEL", "from": 1932, "to": 1932 },
+      { "team": "BEL", "from": 1933, "to": 1933 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HER" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Ulvdal SK",
+  "shortName": "ULD",
+  "country": "SWE",
+  "founded": "1930",
+  "colours": { "primary": "#3a72c8", "secondary": "#88282e" },
+  "crest": { "partition": "per-chevron", "charge": "luna" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#88282e", "socks": "#3a72c8" },
+      "away": { "shirt": "#88282e", "shorts": "#3a72c8", "socks": "#88282e" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Nervaria Fulminum", "cloneShortName": "NVR" }
+  }
+}

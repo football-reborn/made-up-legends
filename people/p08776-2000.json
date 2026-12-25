@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Jonathan Musa", "given": "Jonathan", "family": "Musa" },
+  "born": "2000",
+  "nationality": "NGA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2026,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 250,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 137,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 137,
+        "anticipation": 250,
+        "vision": 194,
+        "decisions": 250,
+        "communication": 232,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "2017/18", "clubName": "Shabab Umm Tawil", "apps": 9, "goals": 1 },
+      { "season": "2017/18", "club": "c1740-1932", "apps": 12, "goals": 1 },
+      { "season": "2018/19", "club": "c0193-2008", "apps": 16, "goals": 0 },
+      { "season": "2019/20", "club": "c0193-2008", "apps": 28, "goals": 1 },
+      { "season": "2020/21", "club": "c0193-2008", "apps": 8, "goals": 0 },
+      { "season": "2021/22", "club": "c0193-2008", "apps": 14, "goals": 1 },
+      { "season": "2022/23", "club": "c0865-1887", "apps": 11, "goals": 0 },
+      { "season": "2023/24", "club": "c0865-1887", "apps": 18, "goals": 0 },
+      { "season": "2024/25", "club": "c0865-1887", "apps": 22, "goals": 0 },
+      { "season": "2025/26", "club": "c0865-1887", "apps": 31, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "squad": "U16", "from": 2015, "to": 2015 },
+      { "team": "NGA", "squad": "U16", "from": 2016, "to": 2016 },
+      { "team": "NGA", "squad": "U17", "from": 2016, "to": 2016 },
+      { "team": "NGA", "squad": "U17", "from": 2017, "to": 2017 },
+      { "team": "NGA", "squad": "U19", "from": 2018, "to": 2018 },
+      { "team": "NGA", "squad": "U20", "from": 2019, "to": 2019 },
+      { "team": "NGA", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "NGA", "squad": "U21", "from": 2021, "to": 2021 },
+      { "team": "NGA", "squad": "U21", "from": 2022, "to": 2022 },
+      { "team": "NGA", "from": 2023, "to": 2023, "caps": 7, "goals": 0 },
+      { "team": "NGA", "from": 2024, "to": 2024, "caps": 6, "goals": 0 },
+      { "team": "NGA", "from": 2025, "to": 2025, "caps": 7, "goals": 1 },
+      { "team": "NGA", "from": 2026, "to": 2026, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JSH" }
+  }
+}

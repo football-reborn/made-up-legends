@@ -1,0 +1,17 @@
+{
+  "name": "FC Steinbach",
+  "shortName": "STE",
+  "country": "AUT",
+  "founded": "1907",
+  "colours": { "primary": "#8054c0", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "aper" },
+  "kits": [
+    {
+      "home": { "shirt": "#8054c0", "shorts": "#ecc42a", "socks": "#8054c0" },
+      "away": { "shirt": "#ecc42a", "shorts": "#8054c0", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Cervanum Stellarum", "cloneShortName": "CEA" }
+  }
+}

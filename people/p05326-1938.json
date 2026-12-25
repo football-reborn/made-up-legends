@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Yuhei Sakai", "given": "Yuhei", "family": "Sakai" },
+  "born": "1938",
+  "nationality": "JPN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1964,
+    "mainClub": "c1738-1907",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 175,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1954/55", "club": "c0851-1900", "apps": 8, "goals": 2 },
+      { "season": "1955/56", "club": "c0851-1900", "apps": 29, "goals": 8 },
+      { "season": "1956/57", "club": "c0851-1900", "apps": 25, "goals": 13 },
+      { "season": "1957/58", "club": "c0106-1891", "apps": 5, "goals": 0 },
+      { "season": "1958/59", "club": "c0106-1891", "apps": 5, "goals": 1 },
+      { "season": "1958/59", "club": "c0568-1996", "apps": 4, "goals": 1 },
+      { "season": "1958/59", "club": "c0304-1906", "apps": 14, "goals": 5 },
+      { "season": "1959/60", "club": "c1453-1925", "apps": 26, "goals": 14 },
+      { "season": "1959/60", "club": "c0106-1891" },
+      { "season": "1959/60", "club": "c0568-1996" },
+      { "season": "1960/61", "club": "c0568-1996", "apps": 3, "goals": 1 },
+      { "season": "1960/61", "club": "c0106-1891" },
+      { "season": "1961/62", "club": "c1738-1907", "apps": 17, "goals": 4 },
+      { "season": "1962/63", "club": "c1738-1907", "apps": 13, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "squad": "U21", "from": 1955, "to": 1955 },
+      { "team": "JPN", "squad": "U21", "from": 1956, "to": 1956 },
+      { "team": "JPN", "squad": "U21", "from": 1957, "to": 1957 },
+      { "team": "JPN", "squad": "U21", "from": 1958, "to": 1958 },
+      { "team": "JPN", "squad": "U21", "from": 1959, "to": 1959 },
+      { "team": "JPN", "from": 1957, "to": 1957, "caps": 4, "goals": 0 },
+      { "team": "JPN", "from": 1958, "to": 1958, "caps": 4, "goals": 1 },
+      { "team": "JPN", "from": 1959, "to": 1959, "caps": 4, "goals": 4 },
+      { "team": "JPN", "from": 1960, "to": 1960, "caps": 3, "goals": 0 },
+      { "team": "JPN", "from": 1961, "to": 1961, "caps": 6, "goals": 1 },
+      { "team": "JPN", "from": 1962, "to": 1962, "caps": 4, "goals": 0 },
+      { "team": "JPN", "from": 1963, "to": 1963 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JZK" }
+  }
+}

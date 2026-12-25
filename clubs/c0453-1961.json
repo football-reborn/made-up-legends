@@ -1,0 +1,17 @@
+{
+  "name": "Erova FK",
+  "shortName": "ERO",
+  "country": "TUR",
+  "founded": "1961",
+  "colours": { "primary": "#dc3a2c", "secondary": "#a59c8c" },
+  "crest": { "partition": "per-fess", "charge": "falco" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#a59c8c", "socks": "#dc3a2c" },
+      "away": { "shirt": "#a59c8c", "shorts": "#dc3a2c", "socks": "#a59c8c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Castium Fulminum", "cloneShortName": "SQY" }
+  }
+}

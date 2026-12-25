@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Balázs Kocsis", "given": "Balázs", "family": "Kocsis" },
+  "born": "1997",
+  "nationality": "HUN",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2023,
+    "mainClub": "c0056-1917",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 250,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 232,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 232,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2014", "club": "c0056-1917", "apps": 7, "goals": 0 },
+      { "season": "2015", "club": "c0056-1917", "apps": 13, "goals": 1 },
+      { "season": "2016", "club": "c0056-1917", "apps": 28, "goals": 2 },
+      { "season": "2017", "club": "c0056-1917", "apps": 11, "goals": 0 },
+      { "season": "2017", "club": "c0586-1910", "apps": 6, "goals": 0 },
+      { "season": "2018", "club": "c0056-1917", "apps": 29, "goals": 7 },
+      { "season": "2019", "club": "c0056-1917", "apps": 18, "goals": 14 },
+      { "season": "2019/20", "club": "c0868-1897", "apps": 18, "goals": 2 },
+      { "season": "2020/21", "club": "c1512-1898", "apps": 26, "goals": 2 },
+      { "season": "2021/22", "club": "c0542-1965", "apps": 19, "goals": 0 },
+      { "season": "2022", "club": "c0056-1917" },
+      { "season": "2022/23", "club": "c1512-1898", "apps": 10, "goals": 0 },
+      { "season": "2023", "club": "c0056-1917", "apps": 28, "goals": 8 },
+      { "season": "2024", "club": "c0056-1917", "apps": 28, "goals": 8 },
+      { "season": "2025", "club": "c0056-1917", "apps": 11, "goals": 5 },
+      { "season": "2026", "club": "c0056-1917", "apps": 11, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 2019, "to": 2019, "caps": 0, "goals": 0 },
+      { "team": "HUN", "from": 2020, "to": 2020, "caps": 8, "goals": 1 },
+      { "team": "HUN", "from": 2021, "to": 2021, "caps": 1, "goals": 0 },
+      { "team": "HUN", "from": 2023, "to": 2023, "caps": 0, "goals": 0 },
+      { "team": "HUN", "from": 2024, "to": 2024, "caps": 1, "goals": 0 },
+      { "team": "HUN", "from": 2025, "to": 2025, "caps": 4, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PDT" }
+  }
+}

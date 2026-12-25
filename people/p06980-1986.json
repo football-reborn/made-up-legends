@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Aldo Jara", "given": "Aldo", "family": "Jara" },
+  "born": "1986",
+  "nationality": "MEX",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "RDM", "level": 1 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2012,
+    "mainClub": "c0911-1905",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 175,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "c0911-1905" },
+      { "season": "2003/04", "club": "c0911-1905" },
+      { "season": "2004/05", "club": "c0911-1905" },
+      { "season": "2005/06", "club": "c0911-1905" },
+      { "season": "2006/07", "club": "c0911-1905" },
+      { "season": "2007/08", "club": "c0911-1905" },
+      { "season": "2008/09", "club": "c0911-1905" },
+      { "season": "2009/10", "club": "c0911-1905" },
+      { "season": "2010/11", "club": "c0911-1905" },
+      { "season": "2011/12", "club": "c0911-1905" },
+      { "season": "2012/13", "club": "c0911-1905" },
+      { "season": "2013/14", "club": "c0911-1905" },
+      { "season": "2014/15", "club": "c0911-1905" },
+      { "season": "2015/16", "club": "c0911-1905" },
+      { "season": "2016/17", "club": "c0911-1905" },
+      { "season": "2017/18", "club": "c0049-1919", "apps": 31, "goals": 3 },
+      { "season": "2018/19", "clubName": "Atlético Guaraópolis", "apps": 35, "goals": 3 },
+      { "season": "2019/20", "clubName": "Atlético Guaraópolis", "apps": 15, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 2011, "to": 2011 },
+      { "team": "MEX", "from": 2012, "to": 2012 },
+      { "team": "MEX", "from": 2013, "to": 2013 },
+      { "team": "MEX", "from": 2014, "to": 2014 },
+      { "team": "MEX", "from": 2015, "to": 2015 },
+      { "team": "MEX", "from": 2016, "to": 2016 },
+      { "team": "MEX", "from": 2017, "to": 2017 },
+      { "team": "MEX", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SJK" }
+  }
+}

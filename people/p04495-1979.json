@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Matthew Davidson", "given": "Matthew", "family": "Davidson" },
+  "born": "1979",
+  "nationality": "AUS",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2005,
+    "mainClub": "c0630-1886",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2000", "club": "c1039-1884" },
+      { "season": "2001/02", "club": "c1039-1884" },
+      { "season": "2002/03", "club": "c1039-1884" },
+      { "season": "2003/04", "club": "c0630-1886", "apps": 5, "goals": 0 },
+      { "season": "2004/05", "club": "c1039-1884" },
+      { "season": "2004/05", "club": "c0630-1886", "apps": 3, "goals": 0 },
+      { "season": "2004/05", "club": "c0428-1884" },
+      { "season": "2005/06", "club": "c1039-1884" },
+      { "season": "2006/07", "club": "c1039-1884" },
+      { "season": "2007/08", "club": "c0428-1884" },
+      { "season": "2007/08", "club": "c1774-1898", "apps": 12 },
+      { "season": "2008/09", "club": "c1774-1898", "apps": 28 },
+      { "season": "2009/10", "club": "c1774-1898", "apps": 29, "goals": 2 },
+      { "season": "2010/11", "club": "c1039-1884" },
+      { "season": "2010/11", "club": "c0630-1886", "apps": 28, "goals": 2 },
+      { "season": "2011/12", "club": "c0630-1886", "apps": 20 },
+      { "season": "2012/13", "club": "c0558-1871" },
+      { "season": "2013", "club": "c0507-1997" },
+      { "season": "2014/15", "club": "c1039-1884" },
+      { "season": "2015", "club": "c0593-1942" },
+      { "season": "2016/17", "club": "c0740-2001" }
+    ],
+    "nationalTeam": [
+      { "team": "AUS", "squad": "U21", "from": 2000, "to": 2000 },
+      { "team": "AUS", "squad": "U21", "from": 2001, "to": 2001 },
+      { "team": "AUS", "squad": "U21", "from": 2002, "to": 2002 },
+      { "team": "AUS", "from": 2003, "to": 2003, "caps": 2, "goals": 0 },
+      { "team": "AUS", "from": 2004, "to": 2004 },
+      { "team": "AUS", "from": 2005, "to": 2005 },
+      { "team": "AUS", "from": 2006, "to": 2006, "caps": 0, "goals": 0 },
+      { "team": "AUS", "from": 2007, "to": 2007 },
+      { "team": "AUS", "from": 2008, "to": 2008, "caps": 3, "goals": 1 },
+      { "team": "AUS", "from": 2009, "to": 2009, "caps": 11, "goals": 2 },
+      { "team": "AUS", "from": 2010, "to": 2010, "caps": 9, "goals": 0 },
+      { "team": "AUS", "from": 2011, "to": 2011, "caps": 9, "goals": 1 },
+      { "team": "AUS", "from": 2012, "to": 2012, "caps": 7, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MKV" }
+  }
+}

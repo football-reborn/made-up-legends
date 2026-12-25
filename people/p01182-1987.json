@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Jean-Philippe Gnonka", "given": "Jean-Philippe", "family": "Gnonka" },
+  "born": "1987",
+  "nationality": "CIV",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2013,
+    "mainClub": "c0964-1884",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2004/05", "clubName": "Progresul Caraţa", "apps": 0, "goals": 0 },
+      { "season": "2005/06", "clubName": "Progresul Caraţa", "apps": 1, "goals": 0 },
+      { "season": "2006/07", "clubName": "Progresul Caraţa", "apps": 11, "goals": 1 },
+      { "season": "2007/08", "clubName": "Progresul Caraţa", "apps": 26, "goals": 0 },
+      { "season": "2008/09", "clubName": "Progresul Caraţa", "apps": 8, "goals": 0 },
+      { "season": "2008/09", "club": "c0446-1910", "apps": 26, "goals": 0 },
+      { "season": "2009/10", "clubName": "Progresul Caraţa", "apps": 1, "goals": 0 },
+      { "season": "2009/10", "club": "c0446-1910", "apps": 23, "goals": 0 },
+      { "season": "2010/11", "club": "c0446-1910", "apps": 38, "goals": 0 },
+      { "season": "2011/12", "club": "c0964-1884", "apps": 29, "goals": 1 },
+      { "season": "2012/13", "club": "c0964-1884", "apps": 35, "goals": 0 },
+      { "season": "2013/14", "club": "c0964-1884", "apps": 35, "goals": 0 },
+      { "season": "2014/15", "club": "c0964-1884", "apps": 33, "goals": 1 },
+      { "season": "2015/16", "club": "c0964-1884", "apps": 21, "goals": 1 },
+      { "season": "2016/17", "club": "c0964-1884", "apps": 25, "goals": 0 },
+      { "season": "2017/18", "club": "c0964-1884", "apps": 35, "goals": 1 },
+      { "season": "2018/19", "club": "c0436-1891", "apps": 9, "goals": 0 },
+      { "season": "2019/20", "club": "c0436-1891", "apps": 28, "goals": 0 },
+      { "season": "2020/21", "club": "c0436-1891", "apps": 17, "goals": 0 },
+      { "season": "2021/22", "club": "c1157-1934", "apps": 13, "goals": 1 },
+      { "season": "2022", "club": "c1355-2006", "apps": 9, "goals": 1 },
+      { "season": "2023", "club": "c1355-2006", "apps": 17, "goals": 1 },
+      { "season": "2024", "club": "c1355-2006", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "CIV", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "CIV", "squad": "U21", "from": 2010, "to": 2010 },
+      { "team": "CIV", "from": 2011, "to": 2011, "caps": 2, "goals": 0 },
+      { "team": "CIV", "from": 2012, "to": 2012, "caps": 3, "goals": 1 },
+      { "team": "CIV", "from": 2013, "to": 2013, "caps": 11, "goals": 1 },
+      { "team": "CIV", "from": 2014, "to": 2014, "caps": 11, "goals": 0 },
+      { "team": "CIV", "from": 2015, "to": 2015, "caps": 7, "goals": 1 },
+      { "team": "CIV", "from": 2016, "to": 2016, "caps": 1, "goals": 1 },
+      { "team": "CIV", "from": 2017, "to": 2017, "caps": 7, "goals": 0 },
+      { "team": "CIV", "from": 2018, "to": 2018, "caps": 7, "goals": 0 },
+      { "team": "CIV", "from": 2019, "to": 2019, "caps": 8, "goals": 0 },
+      { "team": "CIV", "from": 2020, "to": 2020, "caps": 11, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WAN" }
+  }
+}

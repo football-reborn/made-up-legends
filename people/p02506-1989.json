@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Lazaros Barbagiannis", "given": "Lazaros", "family": "Barbagiannis" },
+  "born": "1989",
+  "nationality": "GRE",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2015,
+    "mainClub": "c0078-1908",
+    "categories": {
+      "technical": 118,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 118,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c0078-1908" },
+      { "season": "2005/06", "club": "c0078-1908" },
+      { "season": "2006/07", "club": "c0078-1908" },
+      { "season": "2007/08", "club": "c0078-1908" },
+      { "season": "2008/09", "club": "c0078-1908" },
+      { "season": "2009/10", "club": "c0078-1908" },
+      { "season": "2010/11", "club": "c0078-1908" },
+      { "season": "2011/12", "club": "c0078-1908" },
+      { "season": "2012/13", "club": "c0078-1908" },
+      { "season": "2013/14", "club": "c0078-1908" },
+      { "season": "2014/15", "club": "c0078-1908" },
+      { "season": "2015/16", "club": "c0018-1943" },
+      { "season": "2016/17", "club": "c0978-1924" },
+      { "season": "2017/18", "club": "c0978-1924" },
+      { "season": "2018/19", "club": "c1740-1932" },
+      { "season": "2019/20", "club": "c1740-1932" },
+      { "season": "2020/21", "club": "c1740-1932" },
+      { "season": "2021/22", "clubName": "AS Roserre" }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 2007, "to": 2007 },
+      { "team": "GRE", "from": 2008, "to": 2008 },
+      { "team": "GRE", "from": 2009, "to": 2009 },
+      { "team": "GRE", "from": 2010, "to": 2010 },
+      { "team": "GRE", "from": 2011, "to": 2011 },
+      { "team": "GRE", "from": 2012, "to": 2012 },
+      { "team": "GRE", "from": 2013, "to": 2013 },
+      { "team": "GRE", "from": 2014, "to": 2014 },
+      { "team": "GRE", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EIA" }
+  }
+}

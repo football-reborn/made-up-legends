@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Pantelis Mastoras", "given": "Pantelis", "family": "Mastoras" },
+  "born": "1957",
+  "nationality": "GRE",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1983,
+    "mainClub": "c1667-1894",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 213,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 250,
+        "flair": 213,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 213,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 250,
+        "decisions": 213,
+        "communication": 250,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 213,
+        "adaptability": 250,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 250,
+        "consistency": 250,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1976", "clubName": "Pemo Rangers" },
+      { "season": "1976", "club": "c0469-1911" },
+      { "season": "1977", "clubName": "Pemo Rangers" },
+      { "season": "1977", "club": "c0469-1911" },
+      { "season": "1978", "clubName": "Pemo Rangers" },
+      { "season": "1978", "club": "c0469-1911" },
+      { "season": "1978/79", "club": "c1669-2001" },
+      { "season": "1979/80", "club": "c1669-2001" },
+      { "season": "1980/81", "club": "c1669-2001" },
+      { "season": "1981/82", "club": "c1669-2001" },
+      { "season": "1982/83", "club": "c1667-1894" },
+      { "season": "1984", "club": "c1202-1922" },
+      { "season": "1985", "club": "c0469-1911" },
+      { "season": "1986", "club": "c0469-1911" },
+      { "season": "1987", "club": "c0716-1994", "apps": 13, "goals": 1 },
+      { "season": "1988", "club": "c0469-1911" },
+      { "season": "1988/89", "club": "c1684-1940", "apps": 12, "goals": 1 },
+      { "season": "1989", "club": "c0340-2016" },
+      { "season": "1990", "club": "c1476-1906" },
+      { "season": "1991", "club": "c0469-1911", "apps": 14, "goals": 2 },
+      { "season": "1991", "club": "c0340-2016", "apps": 7, "goals": 0 },
+      { "season": "1991", "club": "c1476-1906" },
+      { "season": "1992", "club": "c1476-1906" },
+      { "season": "1993", "club": "c1476-1906" },
+      { "season": "1994", "club": "c1476-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "squad": "Olympic", "from": 1979, "to": 1979 },
+      { "team": "GRE", "from": 1982, "to": 1982, "caps": 1, "goals": 1 },
+      { "team": "GRE", "from": 1983, "to": 1983, "caps": 0, "goals": 0 },
+      { "team": "GRE", "from": 1984, "to": 1984, "caps": 1, "goals": 1 },
+      { "team": "GRE", "from": 1985, "to": 1985, "caps": 1, "goals": 1 },
+      { "team": "GRE", "from": 1986, "to": 1986, "caps": 5, "goals": 1 },
+      { "team": "GRE", "from": 1987, "to": 1987, "caps": 3, "goals": 1 },
+      { "team": "GRE", "from": 1988, "to": 1988, "caps": 7, "goals": 3 },
+      { "team": "GRE", "from": 1989, "to": 1989, "caps": 3, "goals": 0 },
+      { "team": "GRE", "from": 1990, "to": 1990, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GUW" }
+  }
+}

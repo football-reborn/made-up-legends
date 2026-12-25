@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Bobby McOmish", "given": "Bobby", "family": "McOmish" },
+  "born": "1969",
+  "nationality": "SCO",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1995,
+    "mainClub": "c0873-1900",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 250,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 232,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1988", "club": "c1432-1893", "apps": 21, "goals": 2 },
+      { "season": "1989", "club": "c1432-1893", "apps": 2, "goals": 0 },
+      { "season": "1989", "club": "c0071-1916", "apps": 31, "goals": 2 },
+      { "season": "1990", "club": "c0071-1916", "apps": 0, "goals": 0 },
+      { "season": "1990", "club": "c0686-1898", "apps": 19, "goals": 3 },
+      { "season": "1990/91", "club": "c0766-1920", "apps": 7, "goals": 0 },
+      { "season": "1991/92", "club": "c0371-1915", "apps": 33, "goals": 3 },
+      { "season": "1992/93", "club": "c0371-1915", "apps": 15, "goals": 3 },
+      { "season": "1993/94", "club": "c0805-1985", "apps": 33, "goals": 7 },
+      { "season": "1994/95", "club": "c0979-1927", "apps": 29, "goals": 2 },
+      { "season": "1995/96", "club": "c0873-1900", "apps": 29, "goals": 3 },
+      { "season": "1996/97", "club": "c0873-1900", "apps": 29, "goals": 1 },
+      { "season": "1997/98", "club": "c1827-1901", "apps": 36, "goals": 12 },
+      { "season": "1998/99", "club": "c1827-1901", "apps": 26, "goals": 1 },
+      { "season": "1999/00", "club": "c1827-1901", "apps": 30, "goals": 1 },
+      { "season": "2000/01", "club": "c1827-1901", "apps": 20, "goals": 1 },
+      { "season": "2001/02", "club": "c1827-1901", "apps": 2, "goals": 0 },
+      { "season": "2001/02", "club": "c1799-1910", "apps": 26, "goals": 1 },
+      { "season": "2002/03", "club": "c1799-1910", "apps": 5, "goals": 0 },
+      { "season": "2003", "club": "c1101-1911", "apps": 10, "goals": 0 },
+      { "season": "2004", "club": "c1101-1911", "apps": 29, "goals": 2 },
+      { "season": "2005", "club": "c1101-1911", "apps": 24, "goals": 3 },
+      { "season": "2006", "club": "c1101-1911", "apps": 15, "goals": 0 },
+      { "season": "2007", "club": "c1101-1911", "apps": 24, "goals": 1 },
+      { "season": "2008", "club": "c0062-1903", "apps": 24, "goals": 0 },
+      { "season": "2009", "club": "c0062-1903", "apps": 19, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1995, "to": 1995, "caps": 14, "goals": 2 },
+      { "team": "SCO", "from": 1996, "to": 1996, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YMU" }
+  }
+}

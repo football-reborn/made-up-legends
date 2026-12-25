@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Mattia Fossati", "given": "Mattia", "family": "Fossati" },
+  "born": "1985",
+  "nationality": "ITA",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "RDF", "level": 1 },
+      { "position": "LDF", "level": 1 },
+      { "position": "RDM", "level": 1 },
+      { "position": "LDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2011,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 61,
+      "physical": 80,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 232,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 42,
+        "agility": 42,
+        "balance": 42,
+        "strength": 42,
+        "stamina": 80,
+        "elevation": 61,
+        "reactions": 194,
+        "flexibility": 80,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 42,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 42,
+        "offTheBall": 80,
+        "anticipation": 213,
+        "vision": 80,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 213,
+        "handling": 250,
+        "parrying": 250,
+        "aerialCommand": 250,
+        "oneOnOnes": 232,
+        "gkPositioning": 232,
+        "distribution": 232,
+        "sweeping": 250,
+        "penaltySaving": 232
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 42,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 232,
+        "roleLearning": 232,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2001/02", "club": "c0865-1887" },
+      { "season": "2002/03", "club": "c0865-1887" },
+      { "season": "2003/04", "club": "c0865-1887" },
+      { "season": "2004/05", "club": "c0865-1887" },
+      { "season": "2005/06", "club": "c0865-1887" },
+      { "season": "2006/07", "club": "c0865-1887" },
+      { "season": "2007/08", "club": "c0865-1887" },
+      { "season": "2008/09", "club": "c0865-1887" },
+      { "season": "2009/10", "club": "c0865-1887" },
+      { "season": "2010/11", "club": "c0865-1887" },
+      { "season": "2011/12", "club": "c0865-1887" },
+      { "season": "2012/13", "club": "c0865-1887" },
+      { "season": "2013/14", "club": "c0865-1887" },
+      { "season": "2014/15", "club": "c0865-1887" },
+      { "season": "2015/16", "club": "c0865-1887" },
+      { "season": "2016/17", "club": "c0317-1880", "apps": 35, "goals": 0 },
+      { "season": "2017/18", "club": "c0317-1880", "apps": 37, "goals": 0 },
+      { "season": "2018/19", "club": "c0317-1880", "apps": 7, "goals": 0 },
+      { "season": "2019/20", "club": "c0317-1880", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "ITA", "from": 2008, "to": 2008, "caps": 0, "goals": 0, "conceded": 0 },
+      { "team": "ITA", "from": 2009, "to": 2009 },
+      { "team": "ITA", "from": 2010, "to": 2010 },
+      { "team": "ITA", "from": 2011, "to": 2011 },
+      { "team": "ITA", "from": 2012, "to": 2012 },
+      { "team": "ITA", "from": 2013, "to": 2013 },
+      { "team": "ITA", "from": 2014, "to": 2014, "caps": 2, "goals": 0, "conceded": 4 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "REM" }
+  }
+}

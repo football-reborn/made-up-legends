@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Théo Fargeot", "given": "Théo", "family": "Fargeot" },
+  "born": "1939",
+  "nationality": "FRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1965,
+    "mainClub": "c0917-1900",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 250,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 175,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 232,
+        "gameReading": 194,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1959/60", "club": "c0917-1900" },
+      { "season": "1960/61", "club": "c0917-1900" },
+      { "season": "1961/62", "club": "c0917-1900" },
+      { "season": "1962/63", "club": "c0917-1900" },
+      { "season": "1963/64", "club": "c0917-1900" },
+      { "season": "1964/65", "club": "c0917-1900" },
+      { "season": "1965/66", "club": "c0917-1900" },
+      { "season": "1966/67", "club": "c0917-1900" },
+      { "season": "1967/68", "club": "c0917-1900" },
+      { "season": "1968/69", "club": "c0917-1900" },
+      { "season": "1969/70", "club": "c0917-1900" },
+      { "season": "1970", "club": "c0917-1900" },
+      { "season": "1971", "club": "c0917-1900" },
+      { "season": "1972", "club": "c0917-1900" },
+      { "season": "1973", "club": "c0917-1900" },
+      { "season": "1974", "club": "c0917-1900" },
+      { "season": "1975", "club": "c0917-1900" },
+      { "season": "1976", "club": "c0917-1900" },
+      { "season": "1977", "club": "c0917-1900" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "B", "from": 1962, "to": 1962 },
+      { "team": "FRA", "squad": "B", "from": 1963, "to": 1963 },
+      { "team": "FRA", "squad": "B", "from": 1964, "to": 1964 },
+      { "team": "FRA", "squad": "B", "from": 1965, "to": 1965 },
+      { "team": "FRA", "from": 1966, "to": 1966 },
+      { "team": "FRA", "from": 1967, "to": 1967 },
+      { "team": "FRA", "from": 1968, "to": 1968 },
+      { "team": "FRA", "from": 1969, "to": 1969 },
+      { "team": "FRA", "from": 1970, "to": 1970 },
+      { "team": "FRA", "from": 1971, "to": 1971 },
+      { "team": "FRA", "from": 1972, "to": 1972 },
+      { "team": "FRA", "from": 1973, "to": 1973 },
+      { "team": "FRA", "from": 1974, "to": 1974 },
+      { "team": "FRA", "from": 1975, "to": 1975 },
+      { "team": "FRA", "from": 1976, "to": 1976 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IUI" }
+  }
+}

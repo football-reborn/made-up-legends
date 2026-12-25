@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Marvin Yeboah", "given": "Marvin", "family": "Yeboah" },
+  "born": "1996",
+  "nationality": "GHA",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2020,
+    "mainClub": "c0202-1880",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 42,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 99,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c1815-1882" },
+      { "season": "2017/18", "club": "c0314-1874", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c0314-1874", "apps": 22, "goals": 1 },
+      { "season": "2019/20", "club": "c0314-1874", "apps": 38, "goals": 1 },
+      { "season": "2020/21", "club": "c0314-1874", "apps": 3, "goals": 0 },
+      { "season": "2020/21", "club": "c0430-1860", "apps": 39, "goals": 2 },
+      { "season": "2021/22", "club": "c0202-1880", "apps": 4, "goals": 0 },
+      { "season": "2021/22", "club": "c0794-1905", "apps": 8, "goals": 0 },
+      { "season": "2022/23", "club": "c1354-1914", "apps": 7, "goals": 0 },
+      { "season": "2022/23", "club": "c1444-1898", "apps": 16, "goals": 0 },
+      { "season": "2023/24", "club": "c0202-1880", "apps": 25, "goals": 1 },
+      { "season": "2024/25", "club": "c0202-1880", "apps": 30, "goals": 0 },
+      { "season": "2025/26", "club": "c1799-1910", "apps": 2, "goals": 0 },
+      { "season": "2026/27", "club": "c1799-1910", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GHA", "from": 2024, "to": 2024, "caps": 3, "goals": 1 },
+      { "team": "GHA", "from": 2025, "to": 2025, "caps": 12, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TWC" }
+  }
+}

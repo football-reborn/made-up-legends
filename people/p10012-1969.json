@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Donyell Verheijen", "given": "Donyell", "family": "Verheijen" },
+  "born": "1969",
+  "nationality": "NED",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1995,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 250,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1986", "club": "c0273-1906", "apps": 0, "goals": 0 },
+      { "season": "1987", "club": "c0273-1906", "apps": 2, "goals": 1 },
+      { "season": "1988", "club": "c0273-1906", "apps": 19, "goals": 4 },
+      { "season": "1989", "club": "c0273-1906", "apps": 25, "goals": 6 },
+      { "season": "1989/90", "club": "c0177-1917", "apps": 24, "goals": 3 },
+      { "season": "1990/91", "club": "c0177-1917", "apps": 30, "goals": 8 },
+      { "season": "1991/92", "club": "c0177-1917", "apps": 26, "goals": 4 },
+      { "season": "1992/93", "club": "c0177-1917", "apps": 25, "goals": 5 },
+      { "season": "1993/94", "club": "c0248-1927", "apps": 34, "goals": 9 },
+      { "season": "1994/95", "club": "c0248-1927", "apps": 17, "goals": 3 },
+      { "season": "1995/96", "club": "c0248-1927", "apps": 29, "goals": 9 },
+      { "season": "1996/97", "club": "c0248-1927", "apps": 34, "goals": 17 },
+      { "season": "1997/98", "club": "c0248-1927", "apps": 29, "goals": 8 },
+      { "season": "1998/99", "club": "c0376-1907", "apps": 26, "goals": 17 },
+      { "season": "1999/00", "club": "c0376-1907", "apps": 32, "goals": 16 },
+      { "season": "2000/01", "club": "c0376-1907", "apps": 17, "goals": 4 },
+      { "season": "2001/02", "club": "c0376-1907", "apps": 10, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1989, "to": 1989, "caps": 1, "goals": 1 },
+      { "team": "NED", "from": 1990, "to": 1990 },
+      { "team": "NED", "from": 1991, "to": 1991 },
+      { "team": "NED", "from": 1992, "to": 1992 },
+      { "team": "NED", "from": 1993, "to": 1993 },
+      { "team": "NED", "from": 1994, "to": 1994 },
+      { "team": "NED", "from": 1995, "to": 1995 },
+      { "team": "NED", "from": 1996, "to": 1996, "caps": 4, "goals": 1 },
+      { "team": "NED", "from": 1997, "to": 1997 },
+      { "team": "NED", "from": 1998, "to": 1998 },
+      { "team": "NED", "from": 1999, "to": 1999, "caps": 6, "goals": 2 },
+      { "team": "NED", "from": 2000, "to": 2000, "caps": 9, "goals": 5 },
+      { "team": "NED", "from": 2001, "to": 2001, "caps": 1, "goals": 0 },
+      { "team": "NED", "from": 2002, "to": 2002 },
+      { "team": "NED", "from": 2003, "to": 2003 },
+      { "team": "NED", "from": 2004, "to": 2004, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CAA" }
+  }
+}

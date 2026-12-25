@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Johnny Ferguson", "given": "Johnny", "family": "Ferguson" },
+  "born": "1957",
+  "nationality": "SCO",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1983,
+    "mainClub": "c1385-1945",
+    "categories": {
+      "technical": 42,
+      "physical": 99,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 99,
+        "balance": 61,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 80,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 156,
+        "vision": 42,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 156,
+        "gkPositioning": 194,
+        "distribution": 61,
+        "sweeping": 61,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 156,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1977/78", "club": "c1385-1945", "apps": 0, "goals": 11 },
+      { "season": "1978/79", "club": "c1385-1945", "apps": 0, "goals": 0 },
+      { "season": "1979/80", "club": "c1385-1945", "apps": 19, "goals": 4 },
+      { "season": "1980/81", "club": "c1385-1945", "apps": 22, "goals": 3 },
+      { "season": "1981/82", "club": "c1385-1945", "apps": 21, "goals": 1 },
+      { "season": "1982/83", "club": "c1385-1945", "apps": 25, "goals": 2 },
+      { "season": "1982/83", "club": "c1551-1865" },
+      { "season": "1983/84", "club": "c1385-1945", "apps": 24, "goals": 1 },
+      { "season": "1983/84", "club": "c1551-1865" },
+      { "season": "1984/85", "club": "c1385-1945", "apps": 18, "goals": 4 },
+      { "season": "1984/85", "club": "c1551-1865" },
+      { "season": "1985/86", "club": "c1385-1945", "apps": 0, "goals": 0 },
+      { "season": "1985/86", "club": "c1551-1865" },
+      { "season": "1986/87", "club": "c1551-1865" },
+      { "season": "1987/88", "club": "c1551-1865" },
+      { "season": "1988/89", "club": "c1551-1865" }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1981, "to": 1981, "caps": 9, "goals": 2 },
+      { "team": "SCO", "from": 1982, "to": 1982, "caps": 8, "goals": 1 },
+      { "team": "SCO", "from": 1983, "to": 1983, "caps": 2, "goals": 0 },
+      { "team": "SCO", "from": 1984, "to": 1984, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZTA" }
+  }
+}

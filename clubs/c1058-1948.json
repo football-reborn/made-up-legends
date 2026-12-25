@@ -1,0 +1,17 @@
+{
+  "name": "Olimpia Caraiu",
+  "shortName": "CRI",
+  "country": "ROU",
+  "founded": "1948",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" },
+      "away": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Sabacum Taurorum", "cloneShortName": "JDL" }
+  }
+}

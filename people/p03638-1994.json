@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Sulley Odoi", "given": "Sulley", "family": "Odoi" },
+  "born": "1994",
+  "nationality": "GHA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2020,
+    "mainClub": "c1509-1887",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 194,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 194,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2013/14", "clubName": "Csorhalom Vasutas", "apps": 0, "goals": 0 },
+      { "season": "2014/15", "clubName": "Csorhalom Vasutas", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "clubName": "Viktoria Steinbrück", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "club": "c0002-1898", "apps": 1, "goals": 0 },
+      { "season": "2015/16", "clubName": "Viktoria Steinbrück", "apps": 15, "goals": 1 },
+      { "season": "2015/16", "club": "c1557-1997", "apps": 6, "goals": 1 },
+      { "season": "2015/16", "club": "c0002-1898" },
+      { "season": "2016/17", "club": "c1557-1997", "apps": 7, "goals": 1 },
+      { "season": "2016/17", "club": "c1509-1887", "apps": 2, "goals": 0 },
+      { "season": "2017/18", "club": "c1557-1997", "apps": 21, "goals": 1 },
+      { "season": "2017/18", "club": "c1509-1887" },
+      { "season": "2019/20", "clubName": "Bjørberg Boldklub" },
+      { "season": "2020/21", "clubName": "AJ Jebel Baida" },
+      { "season": "2021/22", "clubName": "FK Holdal" },
+      { "season": "2023/24", "clubName": "Lundborg IF" },
+      { "season": "2024/25", "clubName": "Lundborg IF" }
+    ],
+    "nationalTeam": [
+      { "team": "GHA", "squad": "U15", "from": 2010, "to": 2010 },
+      { "team": "GHA", "squad": "U16", "from": 2011, "to": 2011 },
+      { "team": "GHA", "squad": "U16", "from": 2012, "to": 2012 },
+      { "team": "GHA", "squad": "U17", "from": 2012, "to": 2012 },
+      { "team": "GHA", "squad": "U17", "from": 2013, "to": 2013 },
+      { "team": "GHA", "squad": "U18", "from": 2013, "to": 2013 },
+      { "team": "GHA", "squad": "U18", "from": 2014, "to": 2014 },
+      { "team": "GHA", "squad": "U19", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DVK" }
+  }
+}

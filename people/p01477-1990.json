@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Peter Okolie", "given": "Peter", "family": "Okolie" },
+  "born": "1990",
+  "nationality": "NGA",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2016,
+    "mainClub": "c0156-1883",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 232,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 232,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 232,
+        "strength": 232,
+        "stamina": 250,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2003/04", "clubName": "VfL Tannberg" },
+      { "season": "2004/05", "clubName": "VfL Tannberg" },
+      { "season": "2005/06", "club": "c0411-1912" },
+      { "season": "2010/11", "club": "c0156-1883" },
+      { "season": "2011/12", "club": "c0156-1883" },
+      { "season": "2012", "club": "c0156-1883" },
+      { "season": "2013", "club": "c0156-1883" },
+      { "season": "2014", "club": "c0156-1883" },
+      { "season": "2015", "club": "c0156-1883" },
+      { "season": "2016", "club": "c0156-1883" },
+      { "season": "2017", "club": "c0156-1883" },
+      { "season": "2018", "club": "c0156-1883" },
+      { "season": "2019/20", "club": "c0156-1883" },
+      { "season": "2020/21", "club": "c0156-1883" },
+      { "season": "2021/22", "club": "c0156-1883" }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "from": 2011, "to": 2011 },
+      { "team": "NGA", "from": 2012, "to": 2012 },
+      { "team": "NGA", "from": 2013, "to": 2013 },
+      { "team": "NGA", "from": 2014, "to": 2014 },
+      { "team": "NGA", "from": 2015, "to": 2015 },
+      { "team": "NGA", "from": 2016, "to": 2016 },
+      { "team": "NGA", "from": 2017, "to": 2017 },
+      { "team": "NGA", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RDZ" }
+  }
+}

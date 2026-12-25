@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Juan Lastra", "given": "Juan", "family": "Lastra" },
+  "born": "1985",
+  "nationality": "ARG",
+  "appearance": { "height": 195 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 3 },
+      { "position": "CDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2011,
+    "mainClub": "c0306-1916",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 250,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c0609-1896" },
+      { "season": "2007/08", "club": "c0609-1896" },
+      { "season": "2008/09", "club": "c0609-1896" },
+      { "season": "2009/10", "club": "c0609-1896" },
+      { "season": "2010/11", "club": "c1268-1885" },
+      { "season": "2011/12", "club": "c0006-1898", "apps": 7, "goals": 0 },
+      { "season": "2011/12", "club": "c0306-1916" },
+      { "season": "2012/13", "clubName": "Qingling United", "apps": 21, "goals": 0 },
+      { "season": "2013", "clubName": "Ypiranga de Ipaópolis" },
+      { "season": "2014", "clubName": "Ypiranga de Ipaópolis" },
+      { "season": "2015", "clubName": "Ypiranga de Ipaópolis" },
+      { "season": "2016", "club": "c0622-1990" },
+      { "season": "2017", "club": "c0622-1990" },
+      { "season": "2019/20", "club": "c1008-1932", "apps": 1, "goals": 0 },
+      { "season": "2020/21", "club": "c1008-1932", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2004, "to": 2004 },
+      { "team": "ARG", "from": 2005, "to": 2005 },
+      { "team": "ARG", "from": 2006, "to": 2006 },
+      { "team": "ARG", "from": 2007, "to": 2007 },
+      { "team": "ARG", "from": 2008, "to": 2008 },
+      { "team": "ARG", "from": 2009, "to": 2009 },
+      { "team": "ARG", "from": 2010, "to": 2010 },
+      { "team": "ARG", "from": 2011, "to": 2011 },
+      { "team": "ARG", "from": 2012, "to": 2012 },
+      { "team": "ARG", "from": 2013, "to": 2013 },
+      { "team": "ARG", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TRJ" }
+  }
+}

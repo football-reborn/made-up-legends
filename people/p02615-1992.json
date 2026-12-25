@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Christopher Diallo", "given": "Christopher", "family": "Diallo" },
+  "born": "1992",
+  "nationality": "CIV",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2015,
+    "mainClub": "c0601-1897",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 61,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 156,
+        "strength": 232,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 194,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c1394-1912" },
+      { "season": "2015/16", "club": "c1394-1912" },
+      { "season": "2016/17", "club": "c0601-1897" },
+      { "season": "2017/18", "club": "c0601-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "from": 2014, "to": 2014 },
+      { "team": "CIV", "from": 2015, "to": 2015 },
+      { "team": "CIV", "from": 2016, "to": 2016 },
+      { "team": "CIV", "from": 2017, "to": 2017 },
+      { "team": "CIV", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CNE" }
+  }
+}

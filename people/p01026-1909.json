@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Néstor Cattebeke", "given": "Néstor", "family": "Cattebeke" },
+  "born": "1909",
+  "nationality": "PAR",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "c1688-1900",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 175,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1929/30", "club": "c1688-1900" },
+      { "season": "1930/31", "club": "c1688-1900" },
+      { "season": "1931/32", "club": "c1688-1900" },
+      { "season": "1932/33", "club": "c1688-1900" },
+      { "season": "1933/34", "club": "c1688-1900" },
+      { "season": "1934/35", "club": "c1688-1900" },
+      { "season": "1935/36", "club": "c1506-1881" },
+      { "season": "1936/37", "club": "c1506-1881" },
+      { "season": "1937/38", "club": "c1506-1881" },
+      { "season": "1938/39", "club": "c1506-1881" },
+      { "season": "1939/40", "club": "c1506-1881" },
+      { "season": "1940/41", "club": "c1506-1881" },
+      { "season": "1941/42", "club": "c1506-1881" },
+      { "season": "1942/43", "club": "c1647-1906" },
+      { "season": "1943/44", "club": "c1647-1906" },
+      { "season": "1944/45", "club": "c1647-1906" },
+      { "season": "1945/46", "clubName": "FK Volany" },
+      { "season": "1946/47", "clubName": "FK Volany" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1938, "to": 1938 },
+      { "team": "PAR", "from": 1939, "to": 1939 },
+      { "team": "PAR", "from": 1940, "to": 1940 },
+      { "team": "PAR", "from": 1941, "to": 1941 },
+      { "team": "PAR", "from": 1942, "to": 1942 },
+      { "team": "PAR", "from": 1943, "to": 1943 },
+      { "team": "PAR", "from": 1944, "to": 1944 },
+      { "team": "PAR", "from": 1945, "to": 1945 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BGW" }
+  }
+}

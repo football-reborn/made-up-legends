@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Brian Lowrie", "given": "Brian", "family": "Lowrie" },
+  "born": "1919",
+  "nationality": "ENG",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1942,
+    "mainClub": "c0630-1886",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1937/38", "clubName": "SC Mamara" },
+      { "season": "1938/39", "clubName": "Grupo Desportivo Torelo" },
+      { "season": "1938/39", "clubName": "FK Bjørholm" },
+      { "season": "1939/40", "clubName": "Grupo Desportivo Torelo" },
+      { "season": "1939/40", "clubName": "FK Bjørholm" },
+      { "season": "1940/41", "club": "c1294-1891", "apps": 22, "goals": 7 },
+      { "season": "1941/42", "club": "c1294-1891", "apps": 29, "goals": 8 },
+      { "season": "1942/43", "club": "c1294-1891", "apps": 31, "goals": 14 },
+      { "season": "1943/44", "club": "c1294-1891", "apps": 30, "goals": 15 },
+      { "season": "1944/45", "club": "c0630-1886" },
+      { "season": "1945/46", "club": "c0630-1886" },
+      { "season": "1946/47", "club": "c0630-1886" },
+      { "season": "1947/48", "club": "c0630-1886" },
+      { "season": "1948/49", "club": "c0630-1886" },
+      { "season": "1949/50", "club": "c0630-1886" },
+      { "season": "1950/51", "club": "c0630-1886" },
+      { "season": "1951", "clubName": "Valeiu" },
+      { "season": "1951", "clubName": "Dynamo Bemar" },
+      { "season": "1952", "clubName": "Dynamo Bemar" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YMR" }
+  }
+}

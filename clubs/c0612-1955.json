@@ -1,0 +1,17 @@
+{
+  "name": "Fortuna Schönheim",
+  "shortName": "SCE",
+  "country": "GER",
+  "founded": "1955",
+  "colours": { "primary": "#7fbcdc", "secondary": "#8054c0" },
+  "crest": { "partition": "plain", "charge": "spica" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#8054c0", "socks": "#7fbcdc" },
+      "away": { "shirt": "#8054c0", "shorts": "#7fbcdc", "socks": "#8054c0" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Verbina Stellarum", "cloneShortName": "WSY" }
+  }
+}

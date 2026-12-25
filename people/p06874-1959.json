@@ -1,0 +1,129 @@
+{
+  "name": { "known": "John Martin Knudsen", "given": "John", "family": "Martin Knudsen" },
+  "born": "1959",
+  "nationality": "DEN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1985,
+    "mainClub": "c0665-1916",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1975/76", "club": "c1421-1916" },
+      { "season": "1976/77", "club": "c1421-1916" },
+      { "season": "1977/78", "club": "c1421-1916" },
+      { "season": "1978/79", "club": "c0665-1916" },
+      { "season": "1979/80", "club": "c0665-1916" },
+      { "season": "1980/81", "club": "c0665-1916" },
+      { "season": "1981/82", "club": "c0665-1916" },
+      { "season": "1982/83", "club": "c0665-1916" },
+      { "season": "1983/84", "club": "c0665-1916" },
+      { "season": "1984/85", "club": "c0665-1916" },
+      { "season": "1985/86", "clubName": "Halton" },
+      { "season": "1986/87", "clubName": "Halton" },
+      { "season": "1987/88", "club": "c1421-1916" },
+      { "season": "1987/88", "clubName": "RKSV Hoogmeer", "apps": 16, "goals": 6 },
+      { "season": "1988/89", "club": "c1873-1920" },
+      { "season": "1991/92", "club": "c1420-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 1980, "to": 1980 },
+      { "team": "DEN", "from": 1981, "to": 1981 },
+      { "team": "DEN", "from": 1982, "to": 1982 },
+      { "team": "DEN", "from": 1983, "to": 1983 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LOD" }
+  }
+}

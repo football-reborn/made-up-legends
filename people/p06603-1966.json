@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Daniel Cambindo", "given": "Daniel", "family": "Cambindo" },
+  "born": "1966",
+  "nationality": "COL",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1991,
+    "mainClub": "c0453-1961",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1984/85", "club": "c1748-1911", "apps": 4, "goals": 0 },
+      { "season": "1985/86", "club": "c1748-1911", "apps": 6, "goals": 0 },
+      { "season": "1986/87", "club": "c1748-1911", "apps": 30, "goals": 5 },
+      { "season": "1987/88", "club": "c0453-1961", "apps": 22, "goals": 0 },
+      { "season": "1988/89", "club": "c0453-1961", "apps": 32, "goals": 0 },
+      { "season": "1989/90", "club": "c0453-1961", "apps": 25, "goals": 4 },
+      { "season": "1990/91", "club": "c0453-1961", "apps": 29, "goals": 1 },
+      { "season": "1991/92", "club": "c0855-1966", "apps": 30, "goals": 0 },
+      { "season": "1992/93", "club": "c0855-1966", "apps": 29, "goals": 1 },
+      { "season": "1993/94", "club": "c0855-1966", "apps": 3, "goals": 0 },
+      { "season": "1993/94", "club": "c1827-1901", "apps": 12, "goals": 1 },
+      { "season": "1994/95", "club": "c1827-1901", "apps": 29, "goals": 1 },
+      { "season": "1995/96", "club": "c1827-1901", "apps": 32, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "squad": "U18", "from": 1984, "to": 1984 },
+      { "team": "COL", "squad": "U21", "from": 1987, "to": 1987 },
+      { "team": "COL", "squad": "Olympic", "from": 1987, "to": 1987 },
+      { "team": "COL", "squad": "Olympic", "from": 1988, "to": 1988 },
+      { "team": "COL", "squad": "Olympic", "from": 1989, "to": 1989 },
+      { "team": "COL", "from": 1993, "to": 1993, "caps": 6, "goals": 1 },
+      { "team": "COL", "from": 1994, "to": 1994, "caps": 2, "goals": 0 },
+      { "team": "COL", "from": 1995, "to": 1995, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CUC" }
+  }
+}

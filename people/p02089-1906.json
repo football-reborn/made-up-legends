@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Miodrag Lovrenski", "given": "Miodrag", "family": "Lovrenski" },
+  "born": "1906",
+  "nationality": "YUG",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1932,
+    "mainClub": "c0999-1908",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 23,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 99,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 80,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1926/27", "club": "c0999-1908" },
+      { "season": "1927/28", "club": "c0999-1908" },
+      { "season": "1928/29", "club": "c0999-1908" },
+      { "season": "1929/30", "club": "c0999-1908" },
+      { "season": "1930/31", "club": "c0999-1908" },
+      { "season": "1931/32", "club": "c0999-1908" },
+      { "season": "1932/33", "club": "c0999-1908" },
+      { "season": "1933/34", "club": "c0999-1908" },
+      { "season": "1934/35", "club": "c0999-1908" },
+      { "season": "1935/36", "club": "c0999-1908" },
+      { "season": "1936/37", "club": "c0999-1908" },
+      { "season": "1937/38", "club": "c0999-1908" },
+      { "season": "1938/39", "club": "c0999-1908" },
+      { "season": "1939/40", "club": "c0999-1908" },
+      { "season": "1940/41", "club": "c0999-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "from": 1927, "to": 1927 },
+      { "team": "YUG", "from": 1928, "to": 1928 },
+      { "team": "YUG", "from": 1929, "to": 1929 },
+      { "team": "YUG", "from": 1930, "to": 1930 },
+      { "team": "YUG", "from": 1931, "to": 1931 },
+      { "team": "YUG", "from": 1932, "to": 1932 },
+      { "team": "YUG", "from": 1933, "to": 1933 },
+      { "team": "YUG", "from": 1934, "to": 1934 },
+      { "team": "YUG", "from": 1935, "to": 1935 },
+      { "team": "YUG", "from": 1936, "to": 1936 },
+      { "team": "YUG", "from": 1937, "to": 1937 },
+      { "team": "YUG", "from": 1938, "to": 1938 },
+      { "team": "YUG", "from": 1939, "to": 1939 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KJU" }
+  }
+}

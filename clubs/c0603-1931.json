@@ -1,0 +1,17 @@
+{
+  "name": "FK Zlatsk",
+  "shortName": "ZLS",
+  "country": "RUS",
+  "founded": "1931",
+  "colours": { "primary": "#88282e", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-saltire", "charge": "flamma" },
+  "kits": [
+    {
+      "home": { "shirt": "#88282e", "shorts": "#ecc42a", "socks": "#88282e" },
+      "away": { "shirt": "#ecc42a", "shorts": "#88282e", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Silina Fontium", "cloneShortName": "SNA" }
+  }
+}

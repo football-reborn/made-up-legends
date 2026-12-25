@@ -1,0 +1,17 @@
+{
+  "name": "VfL Birkenau",
+  "shortName": "BKN",
+  "country": "GER",
+  "founded": "2004",
+  "colours": { "primary": "#efe6d4", "secondary": "#50b04a" },
+  "crest": { "partition": "per-pale", "charge": "clavis" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#50b04a", "socks": "#efe6d4" },
+      "away": { "shirt": "#50b04a", "shorts": "#efe6d4", "socks": "#50b04a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Lupia Portuum", "cloneShortName": "XCE" }
+  }
+}

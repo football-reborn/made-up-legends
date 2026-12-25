@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Wojciech Wach", "given": "Wojciech", "family": "Wach" },
+  "born": "1931",
+  "nationality": "POL",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1957,
+    "mainClub": "c1796-1899",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1948/49", "clubName": "Neoissa FC", "apps": 8, "goals": 0 },
+      { "season": "1949/50", "clubName": "Neoissa FC", "apps": 7, "goals": 1 },
+      { "season": "1950/51", "clubName": "Neoissa FC", "apps": 18, "goals": 0 },
+      { "season": "1951/52", "clubName": "Neoissa FC", "apps": 31, "goals": 1 },
+      { "season": "1952/53", "club": "c1796-1899", "apps": 8, "goals": 0 },
+      { "season": "1953/54", "club": "c1796-1899", "apps": 23, "goals": 0 },
+      { "season": "1954/55", "club": "c1796-1899", "apps": 30, "goals": 1 },
+      { "season": "1955/56", "club": "c1796-1899", "apps": 30, "goals": 0 },
+      { "season": "1956/57", "club": "c1796-1899", "apps": 29, "goals": 1 },
+      { "season": "1957/58", "club": "c1796-1899", "apps": 31, "goals": 0 },
+      { "season": "1958/59", "club": "c0019-1899", "apps": 28, "goals": 0 },
+      { "season": "1959/60", "club": "c0019-1899", "apps": 25, "goals": 0 },
+      { "season": "1960/61", "club": "c0019-1899", "apps": 22, "goals": 1 },
+      { "season": "1961/62", "club": "c0019-1899", "apps": 32, "goals": 0 },
+      { "season": "1962/63", "club": "c0873-1900", "apps": 15, "goals": 0 },
+      { "season": "1963/64", "club": "c0873-1900", "apps": 20, "goals": 0 },
+      { "season": "1964/65", "club": "c1797-1917", "apps": 6, "goals": 0 },
+      { "season": "1965/66", "club": "c1797-1917", "apps": 2, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "squad": "U23", "from": 1954, "to": 1954 },
+      { "team": "POL", "squad": "U21", "from": 1954, "to": 1954 },
+      { "team": "POL", "from": 1956, "to": 1956, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PLE" }
+  }
+}

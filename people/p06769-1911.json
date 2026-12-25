@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Brandon Hennebert", "given": "Brandon", "family": "Hennebert" },
+  "born": "1911",
+  "nationality": "BEL",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1937,
+    "mainClub": "c1057-1949",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 232,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1929/30", "club": "c1739-1965" },
+      { "season": "1930/31", "club": "c1739-1965" },
+      { "season": "1931/32", "club": "c1739-1965" },
+      { "season": "1932/33", "club": "c1057-1949", "apps": 27, "goals": 2 },
+      { "season": "1933/34", "club": "c1057-1949", "apps": 31, "goals": 4 },
+      { "season": "1934/35", "club": "c1057-1949", "apps": 24, "goals": 2 },
+      { "season": "1935/36", "club": "c1057-1949", "apps": 32, "goals": 10 },
+      { "season": "1936/37", "club": "c1057-1949", "apps": 33, "goals": 7 },
+      { "season": "1937/38", "club": "c1057-1949", "apps": 27, "goals": 3 },
+      { "season": "1938/39", "club": "c1057-1949", "apps": 24, "goals": 4 },
+      { "season": "1939/40", "clubName": "CD Torrealta", "apps": 23, "goals": 6 },
+      { "season": "1940/41", "clubName": "CD Torrealta", "apps": 29, "goals": 8 },
+      { "season": "1941/42", "club": "c0034-1904" },
+      { "season": "1941/42", "clubName": "Dunahalom SE" },
+      { "season": "1942/43", "clubName": "CD Torrealta", "apps": 21, "goals": 8 },
+      { "season": "1943/44", "clubName": "CD Torrealta", "apps": 21, "goals": 5 },
+      { "season": "1944/45", "club": "c1062-1926", "apps": 22, "goals": 0 },
+      { "season": "1945/46", "club": "c1720-1924", "apps": 10, "goals": 1 },
+      { "season": "1946/47", "clubName": "Desportivo Gouoso", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1938, "to": 1938 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FTR" }
+  }
+}

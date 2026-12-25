@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Massimo Sorbo", "given": "Massimo", "family": "Sorbo" },
+  "born": "1947",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1974,
+    "mainClub": "c0880-1880",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 99,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1963", "club": "c0740-2001" },
+      { "season": "1964", "club": "c0740-2001" },
+      { "season": "1965", "club": "c0740-2001" },
+      { "season": "1965", "clubName": "Yaka United" },
+      { "season": "1966", "club": "c0740-2001" },
+      { "season": "1966", "clubName": "Yaka United" },
+      { "season": "1967", "club": "c0740-2001" },
+      { "season": "1967", "clubName": "Yaka United" },
+      { "season": "1968", "club": "c0740-2001" },
+      { "season": "1968", "clubName": "Yaka United" },
+      { "season": "1969", "club": "c0740-2001" },
+      { "season": "1969", "clubName": "Yaka United" },
+      { "season": "1970", "club": "c0740-2001" },
+      { "season": "1970", "club": "c0760-1962", "apps": 7, "goals": 2 },
+      { "season": "1970/71", "club": "c1269-1909", "apps": 34, "goals": 4 },
+      { "season": "1971/72", "club": "c1269-1909", "apps": 31, "goals": 5 },
+      { "season": "1972", "club": "c0428-1884", "apps": 16, "goals": 14 },
+      { "season": "1973", "club": "c0428-1884", "apps": 12, "goals": 3 },
+      { "season": "1973/74", "club": "c0880-1880", "apps": 23, "goals": 4 },
+      { "season": "1974/75", "club": "c0880-1880", "apps": 37, "goals": 15 },
+      { "season": "1975/76", "club": "c0428-1884", "apps": 18, "goals": 12 },
+      { "season": "1976/77", "club": "c0428-1884", "apps": 26, "goals": 12 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1972, "to": 1972, "caps": 6, "goals": 4 },
+      { "team": "ITA", "from": 1973, "to": 1973, "caps": 8, "goals": 5 },
+      { "team": "ITA", "from": 1974, "to": 1974, "caps": 2, "goals": 0 },
+      { "team": "ITA", "from": 1975, "to": 1975, "caps": 3, "goals": 0 },
+      { "team": "ITA", "from": 1976, "to": 1976, "caps": 7, "goals": 4 },
+      { "team": "ITA", "from": 1977, "to": 1977, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DXW" }
+  }
+}

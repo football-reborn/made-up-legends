@@ -1,0 +1,17 @@
+{
+  "name": "Torvik AIF",
+  "shortName": "TRK",
+  "country": "SWE",
+  "founded": "1908",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "ancora" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" },
+      "away": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Quercia Ursorum", "cloneShortName": "XIJ" }
+  }
+}

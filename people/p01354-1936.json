@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Andoni López Marín", "given": "Andoni", "family": "López Marín" },
+  "born": "1936",
+  "nationality": "ESP",
+  "appearance": { "height": 167 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1964,
+    "mainClub": "c0852-1928",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1956/57", "clubName": "Clube Atlético Bagecema", "apps": 25, "goals": 0 },
+      { "season": "1956/57", "club": "c1658-1947", "apps": 2, "goals": 0 },
+      { "season": "1956/57", "club": "c0021-1936", "apps": 9, "goals": 0 },
+      { "season": "1957/58", "club": "c1658-1947", "apps": 19, "goals": 0 },
+      { "season": "1958/59", "club": "c0378-1895", "apps": 22, "goals": 1 },
+      { "season": "1959/60", "club": "c0378-1895", "apps": 24, "goals": 1 },
+      { "season": "1960/61", "club": "c0378-1895", "apps": 4, "goals": 0 },
+      { "season": "1960/61", "club": "c1444-1898", "apps": 9, "goals": 1 },
+      { "season": "1961/62", "club": "c0852-1928", "apps": 24, "goals": 1 },
+      { "season": "1962/63", "club": "c0852-1928", "apps": 12, "goals": 1 },
+      { "season": "1962/63", "club": "c1453-1925", "apps": 3, "goals": 0 },
+      { "season": "1963/64", "club": "c1453-1925", "apps": 3, "goals": 0 },
+      { "season": "1964/65", "club": "c0386-1938", "apps": 18, "goals": 0 },
+      { "season": "1966", "clubName": "Sporting Jinseong", "apps": 19, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U20", "from": 1956, "to": 1956 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GME" }
+  }
+}

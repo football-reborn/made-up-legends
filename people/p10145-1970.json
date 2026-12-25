@@ -1,0 +1,126 @@
+{
+  "name": { "known": "John Llewhellin", "given": "John", "family": "Llewhellin" },
+  "born": "1970",
+  "nationality": "WAL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1996,
+    "mainClub": "c1028-1947",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1989/90", "club": "c1028-1947", "apps": 15, "goals": 1 },
+      { "season": "1990/91", "club": "c1028-1947", "apps": 31, "goals": 0 },
+      { "season": "1991/92", "club": "c0132-1895", "apps": 30, "goals": 0 },
+      { "season": "1992/93", "club": "c0132-1895", "apps": 17, "goals": 0 },
+      { "season": "1993/94", "club": "c0132-1895", "apps": 0, "goals": 0 },
+      { "season": "1993/94", "club": "c1252-1910", "apps": 6, "goals": 0 },
+      { "season": "1994/95", "club": "c1028-1947", "apps": 18, "goals": 1 },
+      { "season": "1995/96", "club": "c1028-1947", "apps": 23, "goals": 0 },
+      { "season": "1996/97", "club": "c1028-1947", "apps": 24, "goals": 1 },
+      { "season": "1997/98", "club": "c1831-1924", "apps": 1, "goals": 0 },
+      { "season": "1998/99", "club": "c1831-1924" },
+      { "season": "1999/00", "club": "c1010-1937", "apps": 31, "goals": 0 },
+      { "season": "2000/01", "clubName": "Nufira SC", "apps": 15, "goals": 0 },
+      { "season": "2001/02", "clubName": "Górnik Bregany", "apps": 29, "goals": 1 },
+      { "season": "2002/03", "club": "c1028-1947", "apps": 13, "goals": 0 },
+      { "season": "2003/04", "club": "c1028-1947", "apps": 7, "goals": 0 },
+      { "season": "2004/05", "club": "c1028-1947", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "WAL", "squad": "U21", "from": 1990, "to": 1990 },
+      { "team": "WAL", "squad": "U21", "from": 1991, "to": 1991 },
+      { "team": "WAL", "squad": "U21", "from": 1992, "to": 1992 },
+      { "team": "WAL", "squad": "U21", "from": 1993, "to": 1993 },
+      { "team": "WAL", "from": 1991, "to": 1991 },
+      { "team": "WAL", "from": 1992, "to": 1992 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NGA" }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Dean Dickinson", "given": "Dean", "family": "Dickinson" },
+  "born": "1970",
+  "nationality": "ENG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 1996,
+    "mainClub": "c0717-1877",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 232,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 250,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 250,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 250,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1987", "clubName": "Bab Zahra Club" },
+      { "season": "1988", "clubName": "Bab Zahra Club" },
+      { "season": "1989", "clubName": "Bab Zahra Club" },
+      { "season": "1990", "clubName": "Bab Zahra Club" },
+      { "season": "1991", "clubName": "Bab Zahra Club" },
+      { "season": "1992", "club": "c0879-1915", "apps": 26, "goals": 20 },
+      { "season": "1993", "club": "c0879-1915", "apps": 16, "goals": 11 },
+      { "season": "1993/94", "club": "c0717-1877", "apps": 33, "goals": 18 },
+      { "season": "1994/95", "club": "c0717-1877", "apps": 22, "goals": 6 },
+      { "season": "1995/96", "club": "c0717-1877", "apps": 19, "goals": 12 },
+      { "season": "1996/97", "club": "c0717-1877", "apps": 28, "goals": 12 },
+      { "season": "1997/98", "club": "c0717-1877", "apps": 31, "goals": 10 },
+      { "season": "1998/99", "club": "c0717-1877", "apps": 30, "goals": 17 },
+      { "season": "1999/00", "club": "c0717-1877", "apps": 37, "goals": 9 },
+      { "season": "2000/01", "club": "c0717-1877", "apps": 13, "goals": 0 },
+      { "season": "2001/02", "club": "c0717-1877", "apps": 0, "goals": 0 },
+      { "season": "2002/03", "club": "c0717-1877", "apps": 3, "goals": 0 },
+      { "season": "2003/04", "club": "c0717-1877", "apps": 19, "goals": 7 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U21", "from": 1991, "to": 1991 },
+      { "team": "ENG", "squad": "U21", "from": 1992, "to": 1992 },
+      { "team": "ENG", "from": 1992, "to": 1992, "caps": 2, "goals": 0 },
+      { "team": "ENG", "from": 1993, "to": 1993, "caps": 6, "goals": 2 },
+      { "team": "ENG", "from": 1994, "to": 1994, "caps": 3, "goals": 1 },
+      { "team": "ENG", "from": 1995, "to": 1995, "caps": 10, "goals": 4 },
+      { "team": "ENG", "from": 1996, "to": 1996, "caps": 7, "goals": 5 },
+      { "team": "ENG", "from": 1997, "to": 1997, "caps": 11, "goals": 0 },
+      { "team": "ENG", "from": 1998, "to": 1998, "caps": 7, "goals": 2 },
+      { "team": "ENG", "from": 1999, "to": 1999, "caps": 10, "goals": 3 },
+      { "team": "ENG", "from": 2000, "to": 2000, "caps": 6, "goals": 1 },
+      { "team": "ENG", "from": 2001, "to": 2001, "caps": 3, "goals": 1 },
+      { "team": "ENG", "from": 2002, "to": 2002 },
+      { "team": "ENG", "from": 2003, "to": 2003, "caps": 5, "goals": 1 },
+      { "team": "ENG", "from": 2004, "to": 2004, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LWR" }
+  }
+}

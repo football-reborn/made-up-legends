@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Abdoulaye Sarsenov", "given": "Abdoulaye", "family": "Sarsenov" },
+  "born": "1965",
+  "nationality": "KAZ",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1990,
+    "mainClub": "c1326-1901",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1985/86", "club": "c1326-1901", "apps": 6, "goals": 0 },
+      { "season": "1986/87", "club": "c1326-1901", "apps": 8, "goals": 0 },
+      { "season": "1987/88", "club": "c1326-1901", "apps": 31, "goals": 1 },
+      { "season": "1988/89", "club": "c1326-1901", "apps": 25, "goals": 2 },
+      { "season": "1989/90", "club": "c1326-1901", "apps": 22, "goals": 1 },
+      { "season": "1990/91", "club": "c1326-1901", "apps": 19, "goals": 3 },
+      { "season": "1991/92", "club": "c1326-1901", "apps": 23, "goals": 3 },
+      { "season": "1992/93", "club": "c1326-1901", "apps": 24, "goals": 2 },
+      { "season": "1993/94", "club": "c1326-1901", "apps": 15, "goals": 3 },
+      { "season": "1994/95", "club": "c1326-1901", "apps": 16, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "KAZ", "from": 1987, "to": 1987 },
+      { "team": "KAZ", "from": 1988, "to": 1988 },
+      { "team": "KAZ", "from": 1989, "to": 1989 },
+      { "team": "KAZ", "from": 1990, "to": 1990 },
+      { "team": "KAZ", "from": 1991, "to": 1991 },
+      { "team": "KAZ", "from": 1992, "to": 1992 },
+      { "team": "KAZ", "from": 1993, "to": 1993 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RNM" }
+  }
+}

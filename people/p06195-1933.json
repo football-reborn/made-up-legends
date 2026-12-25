@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Javier Masferrer", "given": "Javier", "family": "Masferrer" },
+  "born": "1933",
+  "nationality": "ESP",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "CFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1960,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 232,
+        "heading": 156,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 250,
+        "balance": 232,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 250,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 232,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 232,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1953", "club": "c0335-1936", "apps": 18, "goals": 10 },
+      { "season": "1954", "club": "c0335-1936", "apps": 26, "goals": 12 },
+      { "season": "1955", "club": "c0335-1936", "apps": 30, "goals": 11 },
+      { "season": "1956", "club": "c0335-1936", "apps": 29, "goals": 14 },
+      { "season": "1957/58", "club": "c0280-1902", "apps": 34, "goals": 11 },
+      { "season": "1958/59", "club": "c0280-1902", "apps": 0, "goals": 0 },
+      { "season": "1959/60", "club": "c0280-1902", "apps": 19, "goals": 3 },
+      { "season": "1960/61", "club": "c0280-1902", "apps": 5, "goals": 1 },
+      { "season": "1961", "club": "c1479-1920", "apps": 30, "goals": 17 },
+      { "season": "1962", "club": "c1479-1920", "apps": 15, "goals": 8 },
+      { "season": "1963", "club": "c1706-1910", "apps": 22, "goals": 6 },
+      { "season": "1964", "club": "c1706-1910", "apps": 10, "goals": 2 },
+      { "season": "1965", "club": "c0335-1936", "apps": 10, "goals": 4 },
+      { "season": "1966", "club": "c0335-1936", "apps": 10, "goals": 3 },
+      { "season": "1968", "clubName": "Rossund SK", "apps": 8, "goals": 2 },
+      { "season": "1969", "clubName": "Rossund SK", "apps": 10, "goals": 4 },
+      { "season": "1970", "clubName": "Langbury Athletic", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1954, "to": 1954 },
+      { "team": "ESP", "from": 1955, "to": 1955 },
+      { "team": "ESP", "from": 1956, "to": 1956 },
+      { "team": "ESP", "from": 1957, "to": 1957 },
+      { "team": "ESP", "from": 1958, "to": 1958 },
+      { "team": "ESP", "from": 1959, "to": 1959 },
+      { "team": "ESP", "from": 1960, "to": 1960 },
+      { "team": "ESP", "from": 1961, "to": 1961 },
+      { "team": "ESP", "from": 1962, "to": 1962 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ROC" }
+  }
+}

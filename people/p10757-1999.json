@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Wilson Palomino", "given": "Wilson", "family": "Palomino" },
+  "born": "1999",
+  "nationality": "COL",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2024,
+    "mainClub": "c1790-1900",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 250,
+        "longPassing": 250,
+        "crossing": 213,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 232,
+        "strength": 156,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 156,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c0544-1952", "apps": 27, "goals": 6 },
+      { "season": "2019/20", "club": "c0544-1952", "apps": 28, "goals": 6 },
+      { "season": "2020/21", "club": "c0192-1906", "apps": 28, "goals": 0 },
+      { "season": "2021/22", "club": "c0192-1906", "apps": 32, "goals": 3 },
+      { "season": "2022/23", "club": "c0192-1906", "apps": 30, "goals": 7 },
+      { "season": "2023/24", "club": "c1790-1900", "apps": 23, "goals": 0 },
+      { "season": "2024/25", "club": "c1790-1900", "apps": 32, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 2021, "to": 2021, "caps": 2, "goals": 0 },
+      { "team": "COL", "from": 2022, "to": 2022, "caps": 3, "goals": 1 },
+      { "team": "COL", "from": 2023, "to": 2023, "caps": 9, "goals": 0 },
+      { "team": "COL", "from": 2024, "to": 2024, "caps": 3, "goals": 0 },
+      { "team": "COL", "from": 2025, "to": 2025, "caps": 9, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SYR" }
+  }
+}

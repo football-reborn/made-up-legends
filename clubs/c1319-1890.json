@@ -1,0 +1,17 @@
+{
+  "name": "SC Birkenbrück",
+  "shortName": "BIC",
+  "country": "GER",
+  "founded": "1890",
+  "colours": { "primary": "#ec7820", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend-sinister", "charge": "noctua" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#dc3a2c", "socks": "#ec7820" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#ec7820", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Auretum Montium", "cloneShortName": "AEU" }
+  }
+}

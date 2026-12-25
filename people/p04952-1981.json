@@ -1,0 +1,136 @@
+{
+  "name": { "known": "John Postema", "given": "John", "family": "Postema" },
+  "born": "1981",
+  "nationality": "NED",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2010,
+    "mainClub": "c1799-1910",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1999/00", "club": "c0979-1927", "apps": 0, "goals": 0 },
+      { "season": "2000/01", "club": "c0979-1927", "apps": 0, "goals": 0 },
+      { "season": "2000/01", "clubName": "Unirea Valeiu", "apps": 7, "goals": 0 },
+      { "season": "2001/02", "clubName": "Pyeongryeong United", "apps": 29, "goals": 0 },
+      { "season": "2002/03", "clubName": "Pyeongryeong United", "apps": 18, "goals": 2 },
+      { "season": "2002/03", "club": "c0122-2004", "apps": 19, "goals": 1 },
+      { "season": "2003/04", "club": "c0122-2004", "apps": 30, "goals": 2 },
+      { "season": "2004/05", "club": "c0122-2004", "apps": 26, "goals": 3 },
+      { "season": "2005/06", "club": "c0122-2004", "apps": 28, "goals": 2 },
+      { "season": "2006/07", "club": "c0122-2004", "apps": 14, "goals": 2 },
+      { "season": "2006/07", "club": "c1799-1910", "apps": 11, "goals": 0 },
+      { "season": "2007/08", "club": "c1799-1910", "apps": 23, "goals": 0 },
+      { "season": "2008/09", "club": "c1799-1910", "apps": 20, "goals": 2 },
+      { "season": "2009/10", "club": "c1799-1910", "apps": 32, "goals": 3 },
+      { "season": "2010/11", "club": "c1799-1910", "apps": 34, "goals": 2 },
+      { "season": "2011/12", "club": "c1799-1910", "apps": 30, "goals": 2 },
+      { "season": "2012/13", "club": "c1799-1910", "apps": 22, "goals": 4 },
+      { "season": "2013/14", "club": "c1799-1910", "apps": 19, "goals": 3 },
+      { "season": "2014/15", "club": "c1799-1910", "apps": 20, "goals": 1 },
+      { "season": "2015/16", "club": "c1799-1910", "apps": 15, "goals": 0 },
+      { "season": "2016/17", "club": "c1155-1909", "apps": 24, "goals": 0 },
+      { "season": "2017/18", "club": "c1155-1909", "apps": 13, "goals": 0 },
+      { "season": "2018/19", "club": "c1155-1909", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U16", "from": 1997, "to": 1997 },
+      { "team": "NED", "squad": "U17", "from": 1997, "to": 1997 },
+      { "team": "NED", "squad": "U21", "from": 2003, "to": 2003 },
+      { "team": "NED", "from": 2010, "to": 2010, "caps": 1, "goals": 1 },
+      { "team": "NED", "from": 2011, "to": 2011, "caps": 0, "goals": 0 },
+      { "team": "NED", "from": 2012, "to": 2012, "caps": 0, "goals": 0 },
+      { "team": "NED", "from": 2013, "to": 2013, "caps": 4, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZVW" }
+  }
+}

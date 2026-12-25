@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Bernd Pohle", "given": "Bernd", "family": "Pohle" },
+  "born": "1925",
+  "nationality": "GER",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1950,
+    "mainClub": "c0400-1918",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 80,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1942/43", "club": "c0400-1918", "apps": 19, "goals": 0 },
+      { "season": "1943/44", "club": "c0400-1918", "apps": 25, "goals": 0 },
+      { "season": "1944/45", "club": "c0400-1918", "apps": 20, "goals": 0 },
+      { "season": "1945/46", "club": "c0400-1918", "apps": 0, "goals": 0 },
+      { "season": "1946/47", "club": "c0400-1918", "apps": 25, "goals": 2 },
+      { "season": "1947/48", "club": "c0400-1918", "apps": 31, "goals": 2 },
+      { "season": "1948/49", "club": "c0400-1918", "apps": 34, "goals": 12 },
+      { "season": "1949/50", "club": "c0400-1918", "apps": 25, "goals": 4 },
+      { "season": "1950/51", "club": "c0400-1918", "apps": 32, "goals": 1 },
+      { "season": "1951/52", "club": "c0400-1918", "apps": 29, "goals": 11 },
+      { "season": "1952/53", "club": "c0494-1906", "apps": 33, "goals": 10 },
+      { "season": "1953/54", "club": "c0494-1906", "apps": 35, "goals": 7 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1949, "to": 1949 },
+      { "team": "GER", "from": 1950, "to": 1950 },
+      { "team": "GER", "from": 1951, "to": 1951 },
+      { "team": "GER", "from": 1952, "to": 1952 },
+      { "team": "GER", "from": 1953, "to": 1953 },
+      { "team": "GER", "from": 1954, "to": 1954 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MQB" }
+  }
+}

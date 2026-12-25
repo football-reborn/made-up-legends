@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Federico Borsani", "given": "Federico", "family": "Borsani" },
+  "born": "1915",
+  "nationality": "ITA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1940,
+    "mainClub": "c0260-1896",
+    "categories": {
+      "technical": 137,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1934", "club": "c0260-1896" },
+      { "season": "1935", "club": "c0260-1896" },
+      { "season": "1936", "club": "c0260-1896" },
+      { "season": "1937", "club": "c0260-1896" },
+      { "season": "1938", "club": "c0260-1896" },
+      { "season": "1939", "club": "c0260-1896" },
+      { "season": "1940", "club": "c0260-1896" },
+      { "season": "1941", "club": "c1683-1924" },
+      { "season": "1942", "club": "c1683-1924" },
+      { "season": "1943", "club": "c1683-1924" },
+      { "season": "1944", "club": "c1683-1924" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1936, "to": 1936 },
+      { "team": "ITA", "from": 1937, "to": 1937 },
+      { "team": "ITA", "from": 1938, "to": 1938 },
+      { "team": "ITA", "from": 1939, "to": 1939 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WQS" }
+  }
+}

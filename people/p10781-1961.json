@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Sebastián Rodríguez Bravo", "given": "Sebastián", "family": "Rodríguez Bravo" },
+  "born": "1961",
+  "nationality": "URU",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1988,
+    "mainClub": "c0248-1927",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 42,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1981/82", "club": "c0772-1931" },
+      { "season": "1982/83", "clubName": "Yanghwa FC", "apps": 29, "goals": 2 },
+      { "season": "1982/83", "club": "c0376-1907" },
+      { "season": "1983/84", "club": "c0376-1907" },
+      { "season": "1984/85", "club": "c0376-1907" },
+      { "season": "1986/87", "club": "c0248-1927" },
+      { "season": "1987/88", "club": "c0248-1927" },
+      { "season": "1988/89", "club": "c0248-1927" },
+      { "season": "1989/90", "club": "c0248-1927" },
+      { "season": "1990/91", "club": "c0766-1920" },
+      { "season": "1991/92", "club": "c0766-1920" },
+      { "season": "1992/93", "club": "c0766-1920" },
+      { "season": "1993/94", "club": "c0764-1922" },
+      { "season": "1994/95", "club": "c0764-1922" },
+      { "season": "1995/96", "club": "c0764-1922" },
+      { "season": "1996/97", "club": "c0764-1922" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "squad": "U18", "from": 1978, "to": 1978 },
+      { "team": "URU", "squad": "U18", "from": 1979, "to": 1979 },
+      { "team": "URU", "squad": "U20", "from": 1980, "to": 1980 },
+      { "team": "URU", "squad": "U21", "from": 1982, "to": 1982 },
+      { "team": "URU", "from": 1983, "to": 1983 },
+      { "team": "URU", "squad": "U23", "from": 1983, "to": 1983 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JCS" }
+  }
+}

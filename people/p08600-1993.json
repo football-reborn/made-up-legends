@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Johann Schori", "given": "Johann", "family": "Schori" },
+  "born": "1993",
+  "nationality": "SUI",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2019,
+    "mainClub": "c0979-1927",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 250,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 250,
+        "reactions": 250,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c0979-1927", "apps": 27, "goals": 3 },
+      { "season": "2016/17", "club": "c0979-1927", "apps": 36, "goals": 6 },
+      { "season": "2017/18", "club": "c0979-1927", "apps": 37, "goals": 6 },
+      { "season": "2018/19", "club": "c0979-1927", "apps": 34, "goals": 10 },
+      { "season": "2019/20", "club": "c0979-1927", "apps": 3, "goals": 1 },
+      { "season": "2019/20", "club": "c0873-1900", "apps": 30, "goals": 8 },
+      { "season": "2020/21", "club": "c0873-1900", "apps": 14, "goals": 2 },
+      { "season": "2021/22", "club": "c0873-1900", "apps": 21, "goals": 2 },
+      { "season": "2022/23", "club": "c0873-1900", "apps": 33, "goals": 9 },
+      { "season": "2023/24", "club": "c0865-1887", "apps": 6, "goals": 0 },
+      { "season": "2024/25", "club": "c0865-1887", "apps": 26, "goals": 2 },
+      { "season": "2025/26", "club": "c0865-1887", "apps": 1, "goals": 0 },
+      { "season": "2026/27", "club": "c0865-1887", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 2017, "to": 2017, "caps": 11, "goals": 0 },
+      { "team": "SUI", "from": 2018, "to": 2018, "caps": 6, "goals": 1 },
+      { "team": "SUI", "from": 2019, "to": 2019, "caps": 3, "goals": 1 },
+      { "team": "SUI", "from": 2020, "to": 2020, "caps": 17, "goals": 4 },
+      { "team": "SUI", "from": 2021, "to": 2021, "caps": 1, "goals": 0 },
+      { "team": "SUI", "from": 2022, "to": 2022, "caps": 5, "goals": 4 },
+      { "team": "SUI", "from": 2023, "to": 2023, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HEM" }
+  }
+}

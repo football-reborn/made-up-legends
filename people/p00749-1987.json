@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Steen Lindhardt", "given": "Steen", "family": "Lindhardt" },
+  "born": "1987",
+  "nationality": "DEN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2013,
+    "mainClub": "c1823-2012",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2005/06", "clubName": "SV Dorveld", "apps": 6, "goals": 2 },
+      { "season": "2006/07", "club": "c0396-1944", "apps": 27, "goals": 1 },
+      { "season": "2007/08", "club": "c0396-1944", "apps": 27, "goals": 12 },
+      { "season": "2008/09", "club": "c1522-1927", "apps": 4, "goals": 0 },
+      { "season": "2009/10", "club": "c1373-1943", "apps": 10, "goals": 1 },
+      { "season": "2010/11", "club": "c1373-1943", "apps": 0, "goals": 0 },
+      { "season": "2010", "club": "c1315-1953", "apps": 9, "goals": 8 },
+      { "season": "2010", "club": "c0131-1983", "apps": 18, "goals": 5 },
+      { "season": "2011", "club": "c1823-2012", "apps": 31, "goals": 8 },
+      { "season": "2012", "club": "c1823-2012", "apps": 7, "goals": 1 },
+      { "season": "2012", "club": "c0924-1970", "apps": 16, "goals": 3 },
+      { "season": "2013", "club": "c1823-2012", "apps": 15, "goals": 5 },
+      { "season": "2013/14", "clubName": "Lokomotiv Radoovo", "apps": 23, "goals": 4 },
+      { "season": "2014/15", "clubName": "Lokomotiv Radoovo", "apps": 20, "goals": 8 },
+      { "season": "2015/16", "club": "c1076-1956", "apps": 26, "goals": 14 },
+      { "season": "2016/17", "clubName": "Strandvang SK", "apps": 10, "goals": 1 },
+      { "season": "2016/17", "club": "c1076-1956", "apps": 9, "goals": 1 },
+      { "season": "2019", "clubName": "CF Albador", "apps": 13, "goals": 5 },
+      { "season": "2020", "clubName": "CF Albador", "apps": 4, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "squad": "U19", "from": 2005, "to": 2005 },
+      { "team": "DEN", "squad": "U19", "from": 2006, "to": 2006 },
+      { "team": "DEN", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "DEN", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "DEN", "squad": "U21", "from": 2008, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YSC" }
+  }
+}

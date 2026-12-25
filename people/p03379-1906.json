@@ -1,0 +1,130 @@
+{
+  "name": { "known": "François Samaké", "given": "François", "family": "Samaké" },
+  "born": "1906",
+  "nationality": "BEL",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1926,
+    "mainClub": "c1033-1876",
+    "categories": {
+      "technical": 42,
+      "physical": 137,
+      "mental": 175,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 80,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 137,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 175,
+        "vision": 80,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 213,
+        "oneOnOnes": 175,
+        "gkPositioning": 213,
+        "distribution": 99,
+        "sweeping": 99,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1925/26", "club": "c0156-1883", "apps": 0, "goals": 0 },
+      { "season": "1925/26", "club": "c1306-1909", "apps": 16, "goals": 0 },
+      { "season": "1926/27", "clubName": "RKSV Berkveld", "apps": 27, "goals": 0 },
+      { "season": "1927/28", "club": "c0202-1880", "apps": 0, "goals": 0 },
+      { "season": "1927/28", "club": "c1243-1865", "apps": 7, "goals": 0 },
+      { "season": "1928/29", "club": "c0202-1880", "apps": 0, "goals": 0 },
+      { "season": "1928/29", "club": "c1240-1880", "apps": 31, "goals": 0 },
+      { "season": "1929/30", "club": "c0202-1880", "apps": 0, "goals": 0 },
+      { "season": "1929/30", "club": "c1033-1876", "apps": 5, "goals": 0 },
+      { "season": "1930/31", "club": "c1033-1876", "apps": 1, "goals": 0 },
+      { "season": "1930/31", "club": "c0621-1886", "apps": 24, "goals": 0 },
+      { "season": "1930/31", "club": "c0837-1860", "apps": 0, "goals": 0 },
+      { "season": "1931/32", "club": "c1033-1876", "apps": 26, "goals": 0 },
+      { "season": "1932/33", "club": "c1033-1876", "apps": 13, "goals": 0 },
+      { "season": "1932/33", "club": "c0436-1891", "apps": 3, "goals": 0 },
+      { "season": "1933/34", "club": "c1809-1876", "apps": 35, "goals": 0 },
+      { "season": "1934/35", "club": "c0199-1874", "apps": 1, "goals": 0 },
+      { "season": "1935/36", "club": "c0143-1932", "apps": 28, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "squad": "U21", "from": 1927, "to": 1927 },
+      { "team": "BEL", "squad": "U21", "from": 1928, "to": 1928 },
+      { "team": "BEL", "from": 1928, "to": 1928, "caps": 2, "goals": 0, "conceded": 0 },
+      { "team": "BEL", "from": 1929, "to": 1929, "caps": 1, "goals": 0, "conceded": 1 },
+      { "team": "BEL", "from": 1930, "to": 1930, "caps": 8, "goals": 0, "conceded": 9 },
+      { "team": "BEL", "from": 1931, "to": 1931, "caps": 5, "goals": 0, "conceded": 5 },
+      { "team": "BEL", "from": 1932, "to": 1932, "caps": 4, "goals": 0, "conceded": 2 },
+      { "team": "BEL", "from": 1933, "to": 1933, "caps": 3, "goals": 0, "conceded": 7 },
+      { "team": "BEL", "from": 1934, "to": 1934, "caps": 1, "goals": 0, "conceded": 4 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OPE" }
+  }
+}

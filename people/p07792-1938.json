@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Sergio Toledo", "given": "Sergio", "family": "Toledo" },
+  "born": "1938",
+  "nationality": "PAR",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1967,
+    "mainClub": "c0852-1928",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 250,
+        "flair": 156,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 250,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 250,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1957/58", "club": "c0068-1919", "apps": 18, "goals": 0 },
+      { "season": "1958/59", "club": "c0068-1919", "apps": 26, "goals": 3 },
+      { "season": "1959/60", "club": "c0068-1919", "apps": 25, "goals": 7 },
+      { "season": "1960/61", "club": "c0068-1919", "apps": 23, "goals": 2 },
+      { "season": "1961/62", "club": "c0068-1919", "apps": 27, "goals": 1 },
+      { "season": "1962/63", "club": "c0852-1928", "apps": 22, "goals": 0 },
+      { "season": "1963/64", "club": "c0852-1928", "apps": 25, "goals": 2 },
+      { "season": "1964/65", "club": "c0852-1928", "apps": 26, "goals": 0 },
+      { "season": "1965/66", "club": "c0852-1928", "apps": 22, "goals": 0 },
+      { "season": "1966/67", "club": "c0852-1928", "apps": 5, "goals": 3 },
+      { "season": "1967/68", "club": "c0852-1928", "apps": 20, "goals": 0 },
+      { "season": "1968/69", "club": "c0852-1928", "apps": 1, "goals": 0 },
+      { "season": "1968/69", "club": "c1825-1972", "apps": 5, "goals": 0 },
+      { "season": "1969", "clubName": "US Boisignac", "apps": 23, "goals": 1 },
+      { "season": "1970", "club": "c1488-1974", "apps": 13, "goals": 1 },
+      { "season": "1970/71", "club": "c0097-1960", "apps": 7, "goals": 0 },
+      { "season": "1971", "club": "c1488-1974", "apps": 0, "goals": 0 },
+      { "season": "1971/72", "club": "c0097-1960", "apps": 15, "goals": 4 },
+      { "season": "1972/73", "club": "c0852-1928", "apps": 2, "goals": 0 },
+      { "season": "1972/73", "club": "c0097-1960", "apps": 9, "goals": 0 },
+      { "season": "1973/74", "club": "c0852-1928", "apps": 12, "goals": 0 },
+      { "season": "1974/75", "club": "c0852-1928", "apps": 5, "goals": 0 },
+      { "season": "1975/76", "club": "c0852-1928", "apps": 5, "goals": 0 },
+      { "season": "1976/77", "club": "c0852-1928", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "squad": "U21", "from": 1956, "to": 1956 },
+      { "team": "PAR", "squad": "U21", "from": 1957, "to": 1957 },
+      { "team": "PAR", "squad": "U21", "from": 1958, "to": 1958 },
+      { "team": "PAR", "squad": "U21", "from": 1959, "to": 1959 },
+      { "team": "PAR", "squad": "U21", "from": 1960, "to": 1960 },
+      { "team": "PAR", "squad": "U21", "from": 1961, "to": 1961 },
+      { "team": "PAR", "squad": "U21", "from": 1962, "to": 1962 },
+      { "team": "PAR", "from": 1962, "to": 1962, "caps": 3, "goals": 0 },
+      { "team": "PAR", "from": 1963, "to": 1963, "caps": 8, "goals": 1 },
+      { "team": "PAR", "from": 1964, "to": 1964, "caps": 13, "goals": 0 },
+      { "team": "PAR", "from": 1965, "to": 1965, "caps": 8, "goals": 1 },
+      { "team": "PAR", "from": 1966, "to": 1966, "caps": 4, "goals": 0 },
+      { "team": "PAR", "from": 1967, "to": 1967, "caps": 2, "goals": 0 },
+      { "team": "PAR", "from": 1968, "to": 1968, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AAK" }
+  }
+}

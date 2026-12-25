@@ -1,0 +1,161 @@
+{
+  "name": { "known": "Jack Riley", "given": "Jack", "family": "Riley" },
+  "born": "1967",
+  "nationality": "ENG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 4 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1993,
+    "mainClub": "c0667-1930",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 232,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 232,
+        "flair": 213,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 175,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 232,
+        "decisions": 250,
+        "communication": 232,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 250,
+        "injuryResistance": 232,
+        "sportsmanship": 232,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1985/86", "club": "c0114-1913", "apps": 15, "goals": 3 },
+      { "season": "1986/87", "club": "c0114-1913", "apps": 13, "goals": 4 },
+      { "season": "1987/88", "club": "c0676-1901", "apps": 23, "goals": 0 },
+      { "season": "1988/89", "club": "c0676-1901", "apps": 29, "goals": 1 },
+      { "season": "1989/90", "club": "c0676-1901", "apps": 21, "goals": 0 },
+      { "season": "1990/91", "club": "c0676-1901", "apps": 25, "goals": 3 },
+      { "season": "1991/92", "club": "c0676-1901", "apps": 0, "goals": 0 },
+      { "season": "1991/92", "club": "c1444-1898", "apps": 20, "goals": 0 },
+      { "season": "1992/93", "club": "c1444-1898", "apps": 29, "goals": 2 },
+      { "season": "1993/94", "club": "c0667-1930", "apps": 24, "goals": 2 },
+      { "season": "1994/95", "club": "c0667-1930", "apps": 20, "goals": 1 },
+      { "season": "1995/96", "club": "c0667-1930", "apps": 14, "goals": 1 },
+      { "season": "1996/97", "club": "c0667-1930", "apps": 20, "goals": 2 },
+      { "season": "1997/98", "club": "c1444-1898", "apps": 23, "goals": 0 },
+      { "season": "1998/99", "club": "c1444-1898", "apps": 22, "goals": 1 },
+      { "season": "1999/00", "club": "c1444-1898", "apps": 21, "goals": 0 },
+      { "season": "2000/01", "club": "c0870-1906", "apps": 34, "goals": 3 },
+      { "season": "2001/02", "club": "c0870-1906", "apps": 21, "goals": 2 },
+      { "season": "2002/03", "club": "c0870-1906", "apps": 22, "goals": 0 },
+      { "season": "2003/04", "club": "c0870-1906", "apps": 22, "goals": 0 },
+      { "season": "2004/05", "club": "c1724-1913", "apps": 27, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U16", "from": 1982, "to": 1982 },
+      { "team": "ENG", "squad": "U16", "from": 1983, "to": 1983 },
+      { "team": "ENG", "squad": "U17", "from": 1983, "to": 1983 },
+      { "team": "ENG", "squad": "U17", "from": 1984, "to": 1984 },
+      { "team": "ENG", "squad": "U18", "from": 1985, "to": 1985 },
+      { "team": "ENG", "squad": "U19", "from": 1985, "to": 1985 },
+      { "team": "ENG", "squad": "U19", "from": 1986, "to": 1986 },
+      { "team": "ENG", "squad": "U20", "from": 1987, "to": 1987 },
+      { "team": "ENG", "squad": "U21", "from": 1987, "to": 1987 },
+      { "team": "ENG", "squad": "U21", "from": 1988, "to": 1988 },
+      { "team": "ENG", "squad": "U21", "from": 1989, "to": 1989 },
+      { "team": "ENG", "from": 1988, "to": 1988, "caps": 5, "goals": 1 },
+      { "team": "ENG", "from": 1989, "to": 1989, "caps": 3, "goals": 0 },
+      { "team": "ENG", "from": 1990, "to": 1990, "caps": 4, "goals": 2 },
+      { "team": "ENG", "from": 1991, "to": 1991, "caps": 6, "goals": 1 },
+      { "team": "ENG", "from": 1992, "to": 1992, "caps": 7, "goals": 2 },
+      { "team": "ENG", "from": 1993, "to": 1993, "caps": 13, "goals": 1 },
+      { "team": "ENG", "from": 1994, "to": 1994, "caps": 11, "goals": 1 },
+      { "team": "ENG", "from": 1995, "to": 1995, "caps": 8, "goals": 1 },
+      { "team": "ENG", "from": 1996, "to": 1996, "caps": 2, "goals": 1 }
+    ]
+  },
+  "coach": {
+    "stature": 118,
+    "formation": "5-3-2",
+    "characteristics": { "mentality": 2, "developing": 0, "motivating": 0 },
+    "spells": [
+      { "teamName": "Nagyszeg Vasutas", "from": 2003, "to": 2004 },
+      { "team": "c1108-1881", "from": 2004, "to": 2017 },
+      { "team": "c0967-1890", "from": 2019, "to": 2023 },
+      { "team": "c1108-1881", "from": 2025, "to": 2026 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TNS" }
+  }
+}

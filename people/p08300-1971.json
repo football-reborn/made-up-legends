@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Lasse Lynge", "given": "Lasse", "family": "Lynge" },
+  "born": "1971",
+  "nationality": "DEN",
+  "appearance": { "height": 167 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1999,
+    "mainClub": "c0382-1901",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 250,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1993", "club": "c0340-2016" },
+      { "season": "1993", "club": "c0812-1900", "apps": 9, "goals": 7 },
+      { "season": "1994", "club": "c0812-1900", "apps": 34, "goals": 19 },
+      { "season": "1995", "club": "c0812-1900", "apps": 34, "goals": 20 },
+      { "season": "1996", "club": "c0812-1900", "apps": 33, "goals": 24 },
+      { "season": "1997", "club": "c0812-1900", "apps": 27, "goals": 16 },
+      { "season": "1998", "club": "c0812-1900", "apps": 2, "goals": 0 },
+      { "season": "1999", "club": "c0812-1900", "apps": 23, "goals": 20 },
+      { "season": "2000", "club": "c0812-1900" },
+      { "season": "2000", "club": "c0382-1901", "apps": 30, "goals": 23 },
+      { "season": "2001", "club": "c0382-1901", "apps": 33, "goals": 34 },
+      { "season": "2002", "club": "c0382-1901", "apps": 21, "goals": 9 },
+      { "season": "2002", "club": "c1253-1903" },
+      { "season": "2003", "club": "c1253-1903" },
+      { "season": "2004", "club": "c1253-1903" },
+      { "season": "2005", "club": "c1253-1903" },
+      { "season": "2006", "club": "c0340-2016" },
+      { "season": "2011", "clubName": "IFK Linstad" },
+      { "season": "2012", "clubName": "IFK Linstad" },
+      { "season": "2013", "club": "c0650-1929" },
+      { "season": "2013", "clubName": "Malili Borough" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 1990, "to": 1990 },
+      { "team": "DEN", "from": 1991, "to": 1991 },
+      { "team": "DEN", "from": 1992, "to": 1992 },
+      { "team": "DEN", "from": 1993, "to": 1993 },
+      { "team": "DEN", "from": 1994, "to": 1994 },
+      { "team": "DEN", "from": 1995, "to": 1995 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SND" }
+  }
+}

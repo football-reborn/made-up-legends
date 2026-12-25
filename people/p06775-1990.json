@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Kevin Pfeilschifter", "given": "Kevin", "family": "Pfeilschifter" },
+  "born": "1990",
+  "nationality": "GER",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "RFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2016,
+    "mainClub": "c1586-1899",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 137,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 232,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 118,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 80,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2007/08", "club": "c1829-1972" },
+      { "season": "2008/09", "club": "c1829-1972" },
+      { "season": "2009/10", "club": "c1583-1968" },
+      { "season": "2010/11", "club": "c1583-1968", "apps": 29, "goals": 4 },
+      { "season": "2011/12", "club": "c1583-1968", "apps": 29, "goals": 6 },
+      { "season": "2012/13", "club": "c1583-1968", "apps": 28, "goals": 2 },
+      { "season": "2013/14", "club": "c1583-1968", "apps": 65, "goals": 31 },
+      { "season": "2014/15", "club": "c1583-1968" },
+      { "season": "2015/16", "club": "c1586-1899", "apps": 30, "goals": 22 },
+      { "season": "2016/17", "club": "c1586-1899", "apps": 30, "goals": 18 },
+      { "season": "2017/18", "club": "c1586-1899", "apps": 27, "goals": 19 },
+      { "season": "2018/19", "club": "c1586-1899", "apps": 30, "goals": 5 },
+      { "season": "2019/20", "club": "c1586-1899", "apps": 25, "goals": 4 },
+      { "season": "2020/21", "club": "c1586-1899", "apps": 25, "goals": 14 },
+      { "season": "2021/22", "club": "c1583-1968", "apps": 25, "goals": 8 },
+      { "season": "2022/23", "club": "c1583-1968", "apps": 31, "goals": 10 },
+      { "season": "2023/24", "club": "c1583-1968", "apps": 20, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 2014, "to": 2014, "caps": 2, "goals": 1 },
+      { "team": "GER", "from": 2015, "to": 2015, "caps": 4, "goals": 0 },
+      { "team": "GER", "from": 2016, "to": 2016, "caps": 10, "goals": 2 },
+      { "team": "GER", "from": 2017, "to": 2017, "caps": 5, "goals": 4 },
+      { "team": "GER", "from": 2018, "to": 2018, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZIF" }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Mario Martínez", "given": "Mario", "family": "Martínez" },
+  "born": "1910",
+  "nationality": "ARG",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1936,
+    "mainClub": "c1038-1892",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1934/35", "clubName": "Itamirim FC" },
+      { "season": "1934/35", "club": "c1038-1892", "apps": 17, "goals": 14 },
+      { "season": "1935/36", "club": "c1038-1892", "apps": 32, "goals": 19 },
+      { "season": "1936/37", "club": "c1038-1892", "apps": 31, "goals": 12 },
+      { "season": "1937/38", "club": "c1038-1892", "apps": 27, "goals": 10 },
+      { "season": "1938/39", "club": "c1038-1892", "apps": 34, "goals": 28 },
+      { "season": "1939/40", "club": "c1038-1892", "apps": 23, "goals": 11 },
+      { "season": "1940/41", "club": "c1038-1892", "apps": 22, "goals": 14 },
+      { "season": "1941/42", "club": "c1038-1892", "apps": 29, "goals": 23 },
+      { "season": "1942/43", "club": "c1038-1892", "apps": 17, "goals": 9 },
+      { "season": "1943/44", "club": "c1038-1892", "apps": 21, "goals": 11 },
+      { "season": "1944/45", "club": "c1038-1892" },
+      { "season": "1945/46", "club": "c1038-1892", "apps": 2, "goals": 0 },
+      { "season": "1946/47", "club": "c0861-1876" },
+      { "season": "1947/48", "club": "c0861-1876" },
+      { "season": "1948/49", "club": "c1110-1872" },
+      { "season": "1949/50", "club": "c1110-1872" },
+      { "season": "1950/51", "club": "c1110-1872" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1939, "to": 1939, "caps": 2, "goals": 3 },
+      { "team": "ARG", "from": 1940, "to": 1940 },
+      { "team": "ARG", "from": 1941, "to": 1941, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IHZ" }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "André-Frank Wandji", "given": "André-Frank", "family": "Wandji" },
+  "born": "1981",
+  "nationality": "CMR",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2007,
+    "mainClub": "c0667-1930",
+    "categories": {
+      "technical": 175,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 250,
+        "strength": 250,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 250,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 250,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2000", "clubName": "Eintracht Erlenhof", "apps": 32, "goals": 5 },
+      { "season": "2001", "clubName": "Eintracht Erlenhof", "apps": 36, "goals": 11 },
+      { "season": "2002", "club": "c1225-1931", "apps": 27, "goals": 6 },
+      { "season": "2003", "club": "c1225-1931", "apps": 29, "goals": 2 },
+      { "season": "2004", "club": "c1225-1931", "apps": 27, "goals": 7 },
+      { "season": "2005", "club": "c1225-1931", "apps": 33, "goals": 11 },
+      { "season": "2006", "club": "c0667-1930", "apps": 31, "goals": 10 },
+      { "season": "2007", "club": "c0667-1930", "apps": 22, "goals": 10 },
+      { "season": "2008", "club": "c0667-1930", "apps": 23, "goals": 8 },
+      { "season": "2009", "club": "c0667-1930", "apps": 27, "goals": 9 },
+      { "season": "2010", "club": "c0667-1930", "apps": 18, "goals": 3 },
+      { "season": "2010/11", "club": "c1505-1895", "apps": 14, "goals": 4 },
+      { "season": "2011/12", "club": "c1505-1895", "apps": 10, "goals": 0 },
+      { "season": "2011/12", "club": "c1785-1892", "apps": 9, "goals": 3 },
+      { "season": "2012/13", "club": "c1785-1892", "apps": 29, "goals": 10 },
+      { "season": "2013/14", "club": "c1785-1892", "apps": 0, "goals": 0 },
+      { "season": "2014/15", "club": "c1785-1892", "apps": 26, "goals": 8 },
+      { "season": "2015/16", "club": "c1785-1892" },
+      { "season": "2016/17", "club": "c1225-1931", "apps": 3, "goals": 1 },
+      { "season": "2016/17", "clubName": "FC Birkendorf", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "clubName": "FC Birkendorf", "apps": 3, "goals": 3 },
+      { "season": "2018/19", "clubName": "FC Birkendorf", "apps": 1, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 2006, "to": 2006, "caps": 4, "goals": 1 },
+      { "team": "CMR", "from": 2007, "to": 2007, "caps": 9, "goals": 6 },
+      { "team": "CMR", "from": 2008, "to": 2008, "caps": 8, "goals": 3 },
+      { "team": "CMR", "from": 2009, "to": 2009, "caps": 14, "goals": 0 },
+      { "team": "CMR", "from": 2010, "to": 2010, "caps": 2, "goals": 0 },
+      { "team": "CMR", "from": 2011, "to": 2011, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XDT" }
+  }
+}

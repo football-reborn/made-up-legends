@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Georgi Zemlyanov", "given": "Georgi", "family": "Zemlyanov" },
+  "born": "1966",
+  "nationality": "RUS",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1992,
+    "mainClub": "c1506-1881",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1986/87", "clubName": "Rot-Weiss Weideningen" },
+      { "season": "1987/88", "club": "c1647-1906" },
+      { "season": "1988/89", "club": "c1647-1906" },
+      { "season": "1989/90", "club": "c1506-1881" },
+      { "season": "1990/91", "club": "c1506-1881" },
+      { "season": "1991/92", "club": "c1506-1881" },
+      { "season": "1992/93", "club": "c1506-1881" },
+      { "season": "1993/94", "club": "c1512-1898", "apps": 24, "goals": 0 },
+      { "season": "1994/95", "club": "c1512-1898", "apps": 28, "goals": 0 },
+      { "season": "1995/96", "club": "c1512-1898", "apps": 30, "goals": 0 },
+      { "season": "1996/97", "club": "c1512-1898", "apps": 18, "goals": 0 },
+      { "season": "1997/98", "club": "c1512-1898", "apps": 27, "goals": 0 },
+      { "season": "1998/99", "club": "c0536-1897" },
+      { "season": "1999/00", "club": "c0536-1897" },
+      { "season": "2000/01", "club": "c0536-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "from": 1991, "to": 1991, "caps": 3, "goals": 0 },
+      { "team": "RUS", "from": 1992, "to": 1992, "caps": 8, "goals": 0 },
+      { "team": "RUS", "from": 1993, "to": 1993, "caps": 6, "goals": 0 },
+      { "team": "RUS", "from": 1994, "to": 1994, "caps": 7, "goals": 1 },
+      { "team": "RUS", "from": 1995, "to": 1995, "caps": 9, "goals": 0 },
+      { "team": "RUS", "from": 1996, "to": 1996, "caps": 7, "goals": 0 },
+      { "team": "RUS", "from": 1997, "to": 1997, "caps": 2, "goals": 1 },
+      { "team": "RUS", "from": 1998, "to": 1998, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MUN" }
+  }
+}

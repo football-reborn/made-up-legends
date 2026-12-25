@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Paweł Bąk", "given": "Paweł", "family": "Bąk" },
+  "born": "1997",
+  "nationality": "POL",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "c0285-1903",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2017/18", "clubName": "Shelwell Albion" },
+      { "season": "2018/19", "club": "c1088-2012", "apps": 13, "goals": 7 },
+      { "season": "2019/20", "clubName": "Pyeongseong United", "apps": 5, "goals": 4 },
+      { "season": "2020/21", "clubName": "Pyeongseong United", "apps": 24, "goals": 13 },
+      { "season": "2021/22", "clubName": "Ethnikos Limpolis", "apps": 25, "goals": 13 },
+      { "season": "2021/22", "clubName": "Espérance Rosières" },
+      { "season": "2022/23", "clubName": "Ethnikos Limpolis", "apps": 4, "goals": 2 },
+      { "season": "2022/23", "clubName": "Espérance Rosières" },
+      { "season": "2023/24", "club": "c0360-1921" },
+      { "season": "2023/24", "clubName": "Viktoria Marienhof" },
+      { "season": "2024/25", "clubName": "Dorwijk" },
+      { "season": "2024/25", "clubName": "Brackbury" },
+      { "season": "2025/26", "clubName": "Sporting Longquan" }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 2021, "to": 2021, "caps": 5, "goals": 1 },
+      { "team": "POL", "from": 2022, "to": 2022, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MBU" }
+  }
+}

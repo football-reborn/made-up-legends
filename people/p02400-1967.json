@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Stelios Drakos", "given": "Stelios", "family": "Drakos" },
+  "born": "1967",
+  "nationality": "GRE",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "RFW", "level": 4 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1993,
+    "mainClub": "c0285-1903",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 194,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 250,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 250,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 232,
+        "injuryResistance": 156,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1985/86", "clubName": "Clube Louedo" },
+      { "season": "1986/87", "club": "c0177-1917" },
+      { "season": "1987/88", "club": "c0177-1917" },
+      { "season": "1988/89", "club": "c1492-1918" },
+      { "season": "1989/90", "club": "c0132-1895" },
+      { "season": "1990/91", "club": "c0132-1895" },
+      { "season": "1991/92", "club": "c0280-1902", "apps": 10, "goals": 6 },
+      { "season": "1992/93", "club": "c0280-1902", "apps": 12, "goals": 2 },
+      { "season": "1993/94", "club": "c0285-1903" },
+      { "season": "1994/95", "club": "c0285-1903" },
+      { "season": "1995/96", "club": "c0285-1903" },
+      { "season": "1996/97", "club": "c0285-1903" },
+      { "season": "1997/98", "club": "c0285-1903" },
+      { "season": "1998/99", "club": "c0285-1903" },
+      { "season": "1998/99", "club": "c0766-1920" }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "squad": "U21", "from": 1989, "to": 1989 },
+      { "team": "GRE", "squad": "U23", "from": 1990, "to": 1990 },
+      { "team": "GRE", "from": 1993, "to": 1993, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TEX" }
+  }
+}

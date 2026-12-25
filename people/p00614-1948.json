@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Norberto Romero", "given": "Norberto", "family": "Romero" },
+  "born": "1948",
+  "nationality": "ARG",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1975,
+    "mainClub": "c0026-1915",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 99,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1966/67", "club": "c0937-1927" },
+      { "season": "1966/67", "club": "c0964-1884" },
+      { "season": "1967/68", "club": "c0937-1927" },
+      { "season": "1969/70", "club": "c0010-1909" },
+      { "season": "1970/71", "club": "c0010-1909" },
+      { "season": "1971/72", "club": "c0425-1969" },
+      { "season": "1971/72", "club": "c1069-1906", "apps": 29, "goals": 10 },
+      { "season": "1972/73", "club": "c0026-1915" },
+      { "season": "1973/74", "club": "c0026-1915" },
+      { "season": "1974/75", "clubName": "Lowaka Borough" },
+      { "season": "1974/75", "club": "c1857-1933", "apps": 9, "goals": 1 },
+      { "season": "1975/76", "club": "c1534-1940" },
+      { "season": "1976/77", "club": "c1534-1940" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U17", "from": 1964, "to": 1964 },
+      { "team": "ARG", "squad": "U17", "from": 1965, "to": 1965 },
+      { "team": "ARG", "squad": "U19", "from": 1965, "to": 1965 },
+      { "team": "ARG", "squad": "U19", "from": 1966, "to": 1966 },
+      { "team": "ARG", "squad": "U19", "from": 1967, "to": 1967 },
+      { "team": "ARG", "squad": "U21", "from": 1967, "to": 1967 },
+      { "team": "ARG", "squad": "U21", "from": 1968, "to": 1968 },
+      { "team": "ARG", "squad": "U21", "from": 1969, "to": 1969 },
+      { "team": "ARG", "squad": "U21", "from": 1970, "to": 1970 },
+      { "team": "ARG", "from": 1971, "to": 1971, "caps": 0, "goals": 0 },
+      { "team": "ARG", "from": 1972, "to": 1972, "caps": 4, "goals": 0 },
+      { "team": "ARG", "from": 1973, "to": 1973, "caps": 1, "goals": 0 },
+      { "team": "ARG", "from": 1974, "to": 1974 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YSN" }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Jan Larsson", "given": "Jan", "family": "Larsson" },
+  "born": "1946",
+  "nationality": "SWE",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1973,
+    "mainClub": "c1018-1917",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 156,
+      "goalkeeping": 175,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 23,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 213,
+        "vision": 80,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 232,
+        "distribution": 61,
+        "sweeping": 61,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 99,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1963/64", "club": "c1018-1917" },
+      { "season": "1964/65", "club": "c1018-1917" },
+      { "season": "1965/66", "club": "c1018-1917" },
+      { "season": "1966/67", "club": "c1018-1917" },
+      { "season": "1967/68", "club": "c1018-1917" },
+      { "season": "1968/69", "club": "c1018-1917" },
+      { "season": "1969/70", "club": "c1018-1917" },
+      { "season": "1970/71", "club": "c1018-1917" },
+      { "season": "1971/72", "club": "c1018-1917" },
+      { "season": "1972/73", "club": "c0306-1916" },
+      { "season": "1973/74", "club": "c0306-1916" },
+      { "season": "1975/76", "club": "c0039-1888" },
+      { "season": "1976/77", "club": "c0039-1888" },
+      { "season": "1977/78", "club": "c0665-1916" },
+      { "season": "1978/79", "club": "c1469-1869", "apps": 16, "goals": 0 },
+      { "season": "1979/80", "club": "c1469-1869", "apps": 8, "goals": 0 },
+      { "season": "1980/81", "club": "c0897-1916", "apps": 13, "goals": 0 },
+      { "season": "1980/81", "club": "c1688-1900", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1966, "to": 1966 },
+      { "team": "SWE", "from": 1967, "to": 1967 },
+      { "team": "SWE", "from": 1968, "to": 1968 },
+      { "team": "SWE", "from": 1969, "to": 1969 },
+      { "team": "SWE", "from": 1970, "to": 1970 },
+      { "team": "SWE", "from": 1971, "to": 1971 },
+      { "team": "SWE", "from": 1972, "to": 1972 },
+      { "team": "SWE", "from": 1973, "to": 1973 },
+      { "team": "SWE", "from": 1974, "to": 1974 },
+      { "team": "SWE", "from": 1975, "to": 1975 },
+      { "team": "SWE", "from": 1976, "to": 1976 },
+      { "team": "SWE", "from": 1977, "to": 1977 },
+      { "team": "SWE", "from": 1978, "to": 1978 },
+      { "team": "SWE", "from": 1979, "to": 1979 },
+      { "team": "SWE", "from": 1980, "to": 1980 },
+      { "team": "SWE", "from": 1981, "to": 1981 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JXJ" }
+  }
+}

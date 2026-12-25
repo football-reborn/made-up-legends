@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Yohan Dziedzic", "given": "Yohan", "family": "Dziedzic" },
+  "born": "1995",
+  "nationality": "FRA",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CDM", "level": 1 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2021,
+    "mainClub": "c1862-1937",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 250,
+        "agility": 156,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 250,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 232,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 137,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 137,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2011/12", "club": "c0901-1915", "apps": 0, "goals": 0 },
+      { "season": "2012/13", "club": "c0901-1915", "apps": 1, "goals": 0 },
+      { "season": "2013/14", "club": "c0901-1915", "apps": 12, "goals": 0 },
+      { "season": "2014/15", "club": "c0901-1915", "apps": 20, "goals": 2 },
+      { "season": "2015/16", "club": "c0901-1915", "apps": 25, "goals": 1 },
+      { "season": "2016/17", "club": "c0901-1915", "apps": 13, "goals": 0 },
+      { "season": "2016/17", "club": "c1064-1927", "apps": 4, "goals": 0 },
+      { "season": "2017/18", "clubName": "Rossstead Athletic", "apps": 18, "goals": 0 },
+      { "season": "2017", "clubName": "Radnik Dobrograd", "apps": 4, "goals": 0 },
+      { "season": "2018/19", "club": "c1064-1927", "apps": 1, "goals": 0 },
+      { "season": "2019/20", "clubName": "Radnik Dobrograd", "apps": 4, "goals": 0 },
+      { "season": "2019/20", "club": "c1862-1937", "apps": 16, "goals": 1 },
+      { "season": "2020/21", "club": "c1862-1937", "apps": 15, "goals": 1 },
+      { "season": "2021/22", "club": "c1862-1937", "apps": 2, "goals": 0 },
+      { "season": "2021/22", "club": "c1373-1943", "apps": 29, "goals": 3 },
+      { "season": "2022/23", "club": "c1373-1943", "apps": 18, "goals": 1 },
+      { "season": "2023/24", "club": "c1373-1943", "apps": 18, "goals": 0 },
+      { "season": "2024/25", "club": "c1373-1943", "apps": 28, "goals": 1 },
+      { "season": "2025/26", "club": "c1373-1943", "apps": 33, "goals": 3 },
+      { "season": "2026/27", "club": "c1373-1943", "apps": 26, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "U21", "from": 2015, "to": 2015 },
+      { "team": "FRA", "squad": "U21", "from": 2016, "to": 2016 },
+      { "team": "FRA", "from": 2022, "to": 2022, "caps": 4, "goals": 0 },
+      { "team": "FRA", "from": 2023, "to": 2023, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MMI" }
+  }
+}

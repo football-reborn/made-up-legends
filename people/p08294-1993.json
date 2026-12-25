@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Serey Gnamien", "given": "Serey", "family": "Gnamien" },
+  "born": "1993",
+  "nationality": "CIV",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2019,
+    "mainClub": "c1038-1892",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2010/11", "club": "c0591-2000", "apps": 1, "goals": 0 },
+      { "season": "2011/12", "club": "c0591-2000", "apps": 5, "goals": 1 },
+      { "season": "2012/13", "club": "c0591-2000", "apps": 13, "goals": 0 },
+      { "season": "2013/14", "club": "c0591-2000", "apps": 15, "goals": 1 },
+      { "season": "2014/15", "club": "c0591-2000", "apps": 28, "goals": 2 },
+      { "season": "2015/16", "club": "c0591-2000", "apps": 17, "goals": 3 },
+      { "season": "2016/17", "club": "c0591-2000", "apps": 19, "goals": 1 },
+      { "season": "2017/18", "club": "c0591-2000", "apps": 13, "goals": 2 },
+      { "season": "2017/18", "club": "c1038-1892", "apps": 14, "goals": 0 },
+      { "season": "2018/19", "club": "c1038-1892", "apps": 28, "goals": 1 },
+      { "season": "2019/20", "club": "c0591-2000", "apps": 16, "goals": 1 },
+      { "season": "2019/20", "club": "c1038-1892", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c0591-2000", "apps": 27, "goals": 1 },
+      { "season": "2021/22", "club": "c0591-2000", "apps": 32, "goals": 6 },
+      { "season": "2022/23", "club": "c0591-2000", "apps": 28, "goals": 3 },
+      { "season": "2023/24", "club": "c0591-2000", "apps": 25, "goals": 4 },
+      { "season": "2024/25", "club": "c0591-2000", "apps": 16, "goals": 0 },
+      { "season": "2025", "club": "c1051-2009", "apps": 22, "goals": 0 },
+      { "season": "2026", "club": "c1051-2009", "apps": 33, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "squad": "U18", "from": 2011, "to": 2011 },
+      { "team": "CIV", "squad": "U19", "from": 2011, "to": 2011 },
+      { "team": "CIV", "squad": "U19", "from": 2012, "to": 2012 },
+      { "team": "CIV", "squad": "U20", "from": 2012, "to": 2012 },
+      { "team": "CIV", "squad": "U21", "from": 2012, "to": 2012 },
+      { "team": "CIV", "squad": "U21", "from": 2013, "to": 2013 },
+      { "team": "CIV", "squad": "U21", "from": 2014, "to": 2014 },
+      { "team": "CIV", "from": 2017, "to": 2017, "caps": 3, "goals": 2 },
+      { "team": "CIV", "from": 2018, "to": 2018, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VZO" }
+  }
+}

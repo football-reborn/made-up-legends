@@ -1,0 +1,17 @@
+{
+  "name": "Entente Rosmont",
+  "shortName": "RSM",
+  "country": "BEL",
+  "founded": "1909",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "piscis" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#3a72c8", "socks": "#dc3a2c" },
+      "away": { "shirt": "#3a72c8", "shorts": "#dc3a2c", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Fontacum Taurorum", "cloneShortName": "UNN" }
+  }
+}

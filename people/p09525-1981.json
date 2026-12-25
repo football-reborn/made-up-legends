@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Dmitri Safonov", "given": "Dmitri", "family": "Safonov" },
+  "born": "1981",
+  "nationality": "RUS",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2011,
+    "mainClub": "c0156-1883",
+    "categories": {
+      "technical": 213,
+      "physical": 194,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 250,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 250,
+        "versatility": 194,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 232,
+        "roleLearning": 250,
+        "consistency": 213,
+        "ambition": 250,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2004", "club": "c0156-1883" },
+      { "season": "2005", "club": "c0156-1883" },
+      { "season": "2006/07", "club": "c0156-1883" },
+      { "season": "2007/08", "club": "c0156-1883" },
+      { "season": "2008/09", "club": "c0156-1883" },
+      { "season": "2009/10", "club": "c0156-1883" },
+      { "season": "2010/11", "club": "c0156-1883" },
+      { "season": "2011/12", "club": "c0156-1883" },
+      { "season": "2012", "club": "c0156-1883" },
+      { "season": "2013", "club": "c1561-1906", "apps": 25, "goals": 0 },
+      { "season": "2014", "club": "c1561-1906", "apps": 24, "goals": 0 },
+      { "season": "2015", "club": "c1561-1906", "apps": 24, "goals": 4 },
+      { "season": "2016", "club": "c1561-1906", "apps": 23, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "from": 2006, "to": 2006 },
+      { "team": "RUS", "from": 2007, "to": 2007 },
+      { "team": "RUS", "from": 2008, "to": 2008 },
+      { "team": "RUS", "from": 2009, "to": 2009 },
+      { "team": "RUS", "from": 2010, "to": 2010 },
+      { "team": "RUS", "from": 2011, "to": 2011 },
+      { "team": "RUS", "from": 2012, "to": 2012 },
+      { "team": "RUS", "from": 2013, "to": 2013 },
+      { "team": "RUS", "from": 2014, "to": 2014 },
+      { "team": "RUS", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GKE" }
+  }
+}

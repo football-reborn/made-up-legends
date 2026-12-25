@@ -1,0 +1,26 @@
+{
+  "name": { "known": "Chris Smith", "given": "Chris", "family": "Smith" },
+  "born": "1953",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 213,
+    "formation": "4-4-2",
+    "otherFormations": ["4-3-2-1", "3-4-1-2", "4-3-3", "3-5-2", "3-4-2-1", "4-2-3-1"],
+    "characteristics": { "mentality": 3, "discipline": 2, "reading": 0, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "c0173-1905", "from": 1993, "to": 2000 },
+      { "team": "c0280-1902", "from": 2000, "to": 2001 },
+      { "team": "NED", "from": 2001, "to": 2003 },
+      { "teamName": "Sporting Sorifi", "from": 2003, "to": 2004 },
+      { "team": "c0280-1902", "from": 2005, "to": 2005 },
+      { "team": "c0722-1966", "from": 2008, "to": 2012 },
+      { "team": "c0002-1898", "from": 2012, "to": 2014 },
+      { "team": "NED", "from": 2014, "to": 2015 },
+      { "team": "c0717-1877", "from": 2015, "to": 2018 },
+      { "team": "NED", "from": 2022, "to": 2024 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SMI" }
+  }
+}

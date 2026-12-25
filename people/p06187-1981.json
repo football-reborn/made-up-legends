@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Carlos Pradella", "given": "Carlos", "family": "Pradella" },
+  "born": "1981",
+  "nationality": "ARG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2007,
+    "mainClub": "c0476-1948",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 99,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2000/01", "club": "c1214-1943" },
+      { "season": "2001/02", "club": "c1214-1943" },
+      { "season": "2002/03", "club": "c1214-1943" },
+      { "season": "2003/04", "club": "c0642-1921" },
+      { "season": "2004/05", "club": "c0642-1921" },
+      { "season": "2005/06", "club": "c0642-1921" },
+      { "season": "2006/07", "club": "c0642-1921" },
+      { "season": "2007/08", "club": "c0476-1948" },
+      { "season": "2008/09", "club": "c0476-1948" },
+      { "season": "2009/10", "club": "c0476-1948" },
+      { "season": "2010/11", "club": "c0476-1948" },
+      { "season": "2011/12", "club": "c0049-1919" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2004, "to": 2004 },
+      { "team": "ARG", "from": 2005, "to": 2005 },
+      { "team": "ARG", "from": 2006, "to": 2006 },
+      { "team": "ARG", "from": 2007, "to": 2007 },
+      { "team": "ARG", "from": 2008, "to": 2008 },
+      { "team": "ARG", "from": 2009, "to": 2009 },
+      { "team": "ARG", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OCO" }
+  }
+}

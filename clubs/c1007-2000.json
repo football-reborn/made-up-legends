@@ -1,0 +1,17 @@
+{
+  "name": "Navacillo FC",
+  "shortName": "NAC",
+  "country": "MEX",
+  "founded": "2000",
+  "colours": { "primary": "#efe6d4", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-bend-sinister", "charge": "taurus" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#7fbcdc", "socks": "#efe6d4" },
+      "away": { "shirt": "#7fbcdc", "shorts": "#efe6d4", "socks": "#7fbcdc" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Clarum Silvarum", "cloneShortName": "AIV" }
+  }
+}

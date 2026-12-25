@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Pedro Sardà", "given": "Pedro", "family": "Sardà" },
+  "born": "1985",
+  "nationality": "ESP",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2011,
+    "mainClub": "c1131-1917",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c0016-1916", "apps": 33, "goals": 1 },
+      { "season": "2005/06", "club": "c1134-1909", "apps": 30, "goals": 1 },
+      { "season": "2006/07", "club": "c1134-1909", "apps": 30, "goals": 0 },
+      { "season": "2007/08", "club": "c1134-1909", "apps": 34, "goals": 3 },
+      { "season": "2008/09", "club": "c1131-1917", "apps": 31, "goals": 0 },
+      { "season": "2009/10", "club": "c1131-1917", "apps": 30, "goals": 2 },
+      { "season": "2010/11", "club": "c1131-1917", "apps": 31, "goals": 2 },
+      { "season": "2011/12", "club": "c1799-1910", "apps": 7, "goals": 0 },
+      { "season": "2012/13", "club": "c1265-1905", "apps": 10, "goals": 0 },
+      { "season": "2013/14", "club": "c1265-1905", "apps": 0, "goals": 0 },
+      { "season": "2013/14", "club": "c1131-1917", "apps": 11, "goals": 0 },
+      { "season": "2015", "clubName": "Nidor Town", "apps": 11, "goals": 0 },
+      { "season": "2015/16", "club": "c0020-1923", "apps": 17, "goals": 0 },
+      { "season": "2016/17", "club": "c0872-1907", "apps": 13, "goals": 0 },
+      { "season": "2017", "clubName": "Fjellborg BK", "apps": 12, "goals": 0 },
+      { "season": "2018/19", "clubName": "Académico de Penaouro", "apps": 20, "goals": 0 },
+      { "season": "2019", "clubName": "Dynamo Sonumar", "apps": 13, "goals": 1 },
+      { "season": "2019", "clubName": "Kiskút VSC", "apps": 9, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YID" }
+  }
+}

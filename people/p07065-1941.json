@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Jim Fairlie", "given": "Jim", "family": "Fairlie" },
+  "born": "1941",
+  "nationality": "SCO",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1966,
+    "mainClub": "c0291-1909",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1958/59", "club": "c0346-1960", "apps": 1, "goals": 0 },
+      { "season": "1959", "club": "c0346-1960", "apps": 4, "goals": 0 },
+      { "season": "1960", "club": "c0346-1960", "apps": 24, "goals": 0 },
+      { "season": "1961", "club": "c0346-1960", "apps": 22, "goals": 0 },
+      { "season": "1962", "club": "c0346-1960", "apps": 28, "goals": 0 },
+      { "season": "1963", "club": "c0346-1960", "apps": 7, "goals": 0 },
+      { "season": "1963/64", "club": "c0291-1909", "apps": 23, "goals": 0 },
+      { "season": "1964/65", "club": "c0291-1909", "apps": 4, "goals": 0 },
+      { "season": "1964/65", "club": "c0248-1927", "apps": 12, "goals": 0 },
+      { "season": "1965/66", "clubName": "AE Palichori", "apps": 14, "goals": 0 },
+      { "season": "1965/66", "club": "c0291-1909" }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1961, "to": 1961, "caps": 2, "goals": 0 },
+      { "team": "SCO", "from": 1963, "to": 1963, "caps": 8, "goals": 1 },
+      { "team": "SCO", "from": 1964, "to": 1964, "caps": 2, "goals": 0 }
+    ]
+  },
+  "coach": {
+    "stature": 194,
+    "formation": "4-1-4-1",
+    "characteristics": { "mentality": 2, "discipline": 2, "reading": 0, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "c0760-1962", "from": 1980, "to": 1983 },
+      { "team": "c0367-1979", "from": 1985, "to": 1985 },
+      { "team": "c0393-1920", "from": 1985, "to": 1986 },
+      { "team": "c0766-1920", "from": 1986, "to": 1987 },
+      { "team": "c0413-1907", "from": 1989, "to": 1991 },
+      { "team": "c1804-2007", "from": 1991, "to": 1991 },
+      { "teamName": "Jinryeong City", "from": 1993, "to": 1994 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LYW" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "União Amaide",
+  "shortName": "AAI",
+  "country": "POR",
+  "founded": "1922",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "luna" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#efe6d4", "socks": "#3a72c8" },
+      "away": { "shirt": "#efe6d4", "shorts": "#3a72c8", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Auracum Cervorum", "cloneShortName": "NNM" }
+  }
+}

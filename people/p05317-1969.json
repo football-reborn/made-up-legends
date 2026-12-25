@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Julien Lemahieu", "given": "Julien", "family": "Lemahieu" },
+  "born": "1969",
+  "nationality": "FRA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1997,
+    "mainClub": "c1666-1899",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1986/87", "clubName": "Ritun SC" },
+      { "season": "1987/88", "clubName": "Ritun SC", "apps": 28, "goals": 6 },
+      { "season": "1987/88", "club": "c0371-1915", "apps": 1, "goals": 0 },
+      { "season": "1988/89", "club": "c0218-1937", "apps": 5, "goals": 0 },
+      { "season": "1988/89", "club": "c0371-1915", "apps": 1, "goals": 0 },
+      { "season": "1989/90", "club": "c0371-1915", "apps": 18, "goals": 0 },
+      { "season": "1990/91", "club": "c0371-1915", "apps": 19, "goals": 3 },
+      { "season": "1991/92", "club": "c1666-1899", "apps": 18, "goals": 0 },
+      { "season": "1992/93", "club": "c1251-1930", "apps": 37, "goals": 5 },
+      { "season": "1993/94", "club": "c0766-1920", "apps": 32, "goals": 3 },
+      { "season": "1994/95", "club": "c1666-1899", "apps": 30, "goals": 3 },
+      { "season": "1995/96", "club": "c1666-1899", "apps": 14, "goals": 1 },
+      { "season": "1996/97", "club": "c0371-1915", "apps": 37, "goals": 4 },
+      { "season": "1997/98", "club": "c0371-1915", "apps": 38, "goals": 2 },
+      { "season": "1998/99", "club": "c0371-1915", "apps": 34, "goals": 2 },
+      { "season": "1999/00", "club": "c0371-1915", "apps": 30, "goals": 3 },
+      { "season": "2000/01", "club": "c0371-1915", "apps": 31, "goals": 2 },
+      { "season": "2001/02", "club": "c0371-1915", "apps": 18, "goals": 1 },
+      { "season": "2002/03", "clubName": "Sporting Shancheng", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "U17", "from": 1985, "to": 1985 },
+      { "team": "FRA", "squad": "U16", "from": 1985, "to": 1985 },
+      { "team": "FRA", "squad": "U18", "from": 1986, "to": 1986 },
+      { "team": "FRA", "squad": "U18", "from": 1987, "to": 1987 },
+      { "team": "FRA", "squad": "U18", "from": 1988, "to": 1988 },
+      { "team": "FRA", "squad": "U20", "from": 1988, "to": 1988 },
+      { "team": "FRA", "squad": "U20", "from": 1989, "to": 1989 },
+      { "team": "FRA", "squad": "U21", "from": 1989, "to": 1989 },
+      { "team": "FRA", "squad": "U21", "from": 1990, "to": 1990 },
+      { "team": "FRA", "squad": "U21", "from": 1991, "to": 1991 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VOJ" }
+  }
+}

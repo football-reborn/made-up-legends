@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Vanderlei Ramos", "given": "Vanderlei", "family": "Ramos" },
+  "born": "1977",
+  "nationality": "POR",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2001,
+    "mainClub": "c1265-1905",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 194,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 99,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 137,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 7,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 175,
+        "gkPositioning": 175,
+        "distribution": 118,
+        "sweeping": 99,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1992/93", "club": "c1265-1905" },
+      { "season": "1993/94", "club": "c1265-1905" },
+      { "season": "1994/95", "club": "c1265-1905" },
+      { "season": "1995/96", "clubName": "SV Aalhout", "apps": 20, "goals": 0 },
+      { "season": "1996/97", "club": "c1265-1905" },
+      { "season": "1997/98", "club": "c1265-1905" },
+      { "season": "1998/99", "club": "c1265-1905" },
+      { "season": "1999/00", "club": "c1265-1905" },
+      { "season": "2000/01", "club": "c1265-1905" },
+      { "season": "2001/02", "club": "c1265-1905" },
+      { "season": "2002/03", "club": "c1265-1905" },
+      { "season": "2002/03", "club": "c0020-1923", "apps": 17, "goals": 0 },
+      { "season": "2003/04", "club": "c1265-1905" },
+      { "season": "2004/05", "club": "c1265-1905" },
+      { "season": "2005/06", "club": "c1265-1905" },
+      { "season": "2006/07", "club": "c1716-1934" },
+      { "season": "2007/08", "club": "c1716-1934" },
+      { "season": "2008/09", "club": "c1716-1934" },
+      { "season": "2009/10", "club": "c1717-1930", "apps": 10, "conceded": 14 },
+      { "season": "2010/11", "club": "c1717-1930", "apps": 14, "conceded": 10 },
+      { "season": "2011/12", "club": "c1717-1930", "apps": 6, "conceded": 7 },
+      { "season": "2011/12", "club": "c1483-1902", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "squad": "U21", "from": 1999, "to": 1999 },
+      { "team": "POR", "squad": "U21", "from": 2000, "to": 2000 },
+      { "team": "POR", "squad": "U21", "from": 2001, "to": 2001 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SPY" }
+  }
+}

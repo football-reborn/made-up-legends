@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Nílton Vieira de Sousa", "given": "Nílton", "family": "Vieira de Sousa" },
+  "born": "1914",
+  "nationality": "BRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1940,
+    "mainClub": "c0999-1908",
+    "categories": {
+      "technical": 61,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 194,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 42,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 80,
+        "elevation": 118,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 23,
+        "offTheBall": 42,
+        "anticipation": 194,
+        "vision": 61,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 80,
+        "sweeping": 99,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1933/34", "club": "c0999-1908" },
+      { "season": "1934/35", "club": "c0999-1908" },
+      { "season": "1935/36", "club": "c0999-1908" },
+      { "season": "1936/37", "club": "c0999-1908" },
+      { "season": "1937/38", "club": "c0999-1908" },
+      { "season": "1938/39", "club": "c0999-1908" },
+      { "season": "1939/40", "club": "c0999-1908" },
+      { "season": "1940/41", "club": "c0999-1908" },
+      { "season": "1941/42", "club": "c0999-1908" },
+      { "season": "1942/43", "club": "c0999-1908" },
+      { "season": "1943/44", "club": "c0999-1908" },
+      { "season": "1944/45", "club": "c0999-1908" },
+      { "season": "1945/46", "club": "c0999-1908" },
+      { "season": "1946/47", "club": "c0999-1908" },
+      { "season": "1947/48", "club": "c0999-1908" },
+      { "season": "1948/49", "club": "c0999-1908" },
+      { "season": "1949/50", "club": "c0999-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1939, "to": 1939 },
+      { "team": "BRA", "from": 1940, "to": 1940 },
+      { "team": "BRA", "from": 1941, "to": 1941 },
+      { "team": "BRA", "from": 1942, "to": 1942 },
+      { "team": "BRA", "from": 1943, "to": 1943 },
+      { "team": "BRA", "from": 1944, "to": 1944 },
+      { "team": "BRA", "from": 1945, "to": 1945 },
+      { "team": "BRA", "from": 1946, "to": 1946 },
+      { "team": "BRA", "from": 1947, "to": 1947 },
+      { "team": "BRA", "from": 1948, "to": 1948 },
+      { "team": "BRA", "from": 1949, "to": 1949 },
+      { "team": "BRA", "from": 1950, "to": 1950 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GAC" }
+  }
+}

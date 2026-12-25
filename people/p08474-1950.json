@@ -1,0 +1,28 @@
+{
+  "name": { "known": "Plácido Linares", "given": "Plácido", "family": "Linares" },
+  "born": "1950",
+  "nationality": "PER",
+  "coach": {
+    "stature": 137,
+    "formation": "3-5-2",
+    "otherFormations": ["4-1-4-1", "4-4-1-1", "4-4-2", "3-4-2-1", "4-1-2-1-2", "4-3-3", "4-6-0"],
+    "characteristics": { "mentality": 3, "developing": -1, "motivating": -1 },
+    "spells": [
+      { "teamName": "Jinquan FC", "from": 1988, "to": 1989 },
+      { "team": "c0474-1917", "from": 1989, "to": 1992 },
+      { "team": "c1706-1910", "from": 1995, "to": 1995 },
+      { "teamName": "União Barroais", "from": 1995, "to": 1998 },
+      { "team": "COL", "from": 1998, "to": 1999 },
+      { "teamName": "Denizköy İdman Yurdu", "from": 1999, "to": 2003 },
+      { "team": "ECU", "from": 2003, "to": 2006 },
+      { "team": "c0333-1949", "from": 2009, "to": 2009 },
+      { "team": "c1432-1893", "from": 2009, "to": 2012 },
+      { "team": "CHI", "from": 2012, "to": 2013 },
+      { "team": "COL", "from": 2013, "to": 2015 },
+      { "teamName": "Denizköy İdman Yurdu", "from": 2015, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DRP" }
+  }
+}

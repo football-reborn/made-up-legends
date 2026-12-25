@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Robert Babić", "given": "Robert", "family": "Babić" },
+  "born": "1992",
+  "nationality": "CRO",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c1240-1880", "apps": 17, "goals": 1 },
+      { "season": "2015/16", "club": "c0865-1887", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c1814-1892", "apps": 44, "goals": 3 },
+      { "season": "2017/18", "club": "c0423-1903", "apps": 6, "goals": 0 },
+      { "season": "2017/18", "club": "c0214-1895", "apps": 10, "goals": 0 },
+      { "season": "2018/19", "club": "c0567-1871", "apps": 27, "goals": 6 },
+      { "season": "2019/20", "clubName": "Xiling SC", "apps": 21, "goals": 7 },
+      { "season": "2020/21", "clubName": "Xiling SC", "apps": 37, "goals": 10 },
+      { "season": "2021/22", "clubName": "Xiling SC", "apps": 26, "goals": 2 },
+      { "season": "2022/23", "clubName": "Xiling SC", "apps": 29, "goals": 3 },
+      { "season": "2023/24", "club": "c0161-1906", "apps": 8, "goals": 0 },
+      { "season": "2024/25", "club": "c0161-1906", "apps": 0, "goals": 0 },
+      { "season": "2024", "club": "c1590-2012", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "squad": "U18", "from": 2013, "to": 2013 },
+      { "team": "CRO", "squad": "U20", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KMX" }
+  }
+}

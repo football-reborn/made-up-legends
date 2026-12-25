@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Bobby Pettman", "given": "Bobby", "family": "Pettman" },
+  "born": "1963",
+  "nationality": "ENG",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1991,
+    "mainClub": "c0536-1897",
+    "categories": {
+      "technical": 23,
+      "physical": 99,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 194,
+      "intangibles": 99
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 7,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 61,
+        "agility": 80,
+        "balance": 80,
+        "strength": 80,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 80,
+        "flair": 7,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 250,
+        "handling": 232,
+        "parrying": 213,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 118,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 42,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 80,
+        "roleLearning": 80,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1979/80", "club": "c0536-1897" },
+      { "season": "1980/81", "club": "c0536-1897" },
+      { "season": "1981/82", "club": "c0536-1897" },
+      { "season": "1982/83", "club": "c0536-1897" },
+      { "season": "1983/84", "club": "c1781-1903" },
+      { "season": "1983/84", "club": "c0536-1897" },
+      { "season": "1984/85", "club": "c0536-1897" },
+      { "season": "1985/86", "club": "c0536-1897" },
+      { "season": "1986/87", "club": "c0536-1897" },
+      { "season": "1987/88", "club": "c0536-1897" },
+      { "season": "1988/89", "club": "c0536-1897" },
+      { "season": "1989/90", "club": "c0536-1897" },
+      { "season": "1990/91", "club": "c0536-1897" },
+      { "season": "1991/92", "club": "c0536-1897" },
+      { "season": "1992/93", "club": "c0536-1897" },
+      { "season": "1993/94", "club": "c0536-1897" },
+      { "season": "1994/95", "club": "c0536-1897" },
+      { "season": "1995/96", "club": "c0536-1897" },
+      { "season": "1996/97", "club": "c0536-1897" },
+      { "season": "1997/98", "club": "c0536-1897" },
+      { "season": "1998/99", "club": "c0536-1897" },
+      { "season": "1999/00", "club": "c0536-1897" },
+      { "season": "2000/01", "club": "c0536-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U21", "from": 1982, "to": 1982 },
+      { "team": "ENG", "squad": "U21", "from": 1983, "to": 1983 },
+      { "team": "ENG", "squad": "U21", "from": 1984, "to": 1984 },
+      { "team": "ENG", "squad": "U21", "from": 1985, "to": 1985 },
+      { "team": "ENG", "from": 1989, "to": 1989, "caps": 0, "goals": 0, "conceded": 0 },
+      { "team": "ENG", "from": 1990, "to": 1990, "caps": 1, "goals": 0, "conceded": 0 },
+      { "team": "ENG", "from": 1991, "to": 1991, "caps": 7, "goals": 0, "conceded": 7 },
+      { "team": "ENG", "from": 1992, "to": 1992, "caps": 1, "goals": 0, "conceded": 0 },
+      { "team": "ENG", "from": 1993, "to": 1993, "caps": 1, "goals": 0, "conceded": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CHR" }
+  }
+}

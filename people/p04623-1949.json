@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Frank Keane", "given": "Frank", "family": "Keane" },
+  "born": "1949",
+  "nationality": "IRL",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1976,
+    "mainClub": "c0609-1896",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1970", "club": "c0700-1889" },
+      { "season": "1971", "club": "c0700-1889" },
+      { "season": "1972", "club": "c0700-1889" },
+      { "season": "1973", "club": "c0700-1889" },
+      { "season": "1974", "club": "c0700-1889" },
+      { "season": "1974/75", "club": "c0609-1896" },
+      { "season": "1975/76", "club": "c0609-1896" },
+      { "season": "1976", "club": "c0700-1889" },
+      { "season": "1977", "club": "c0700-1889" },
+      { "season": "1978", "club": "c0700-1889" },
+      { "season": "1979", "club": "c0700-1889" },
+      { "season": "1980", "club": "c0189-1883" },
+      { "season": "1981", "club": "c0189-1883" },
+      { "season": "1982", "club": "c0189-1883" },
+      { "season": "1983", "club": "c0189-1883" }
+    ],
+    "nationalTeam": [
+      { "team": "IRL", "squad": "U21", "from": 1971, "to": 1971 },
+      { "team": "IRL", "squad": "U21", "from": 1972, "to": 1972 },
+      { "team": "IRL", "from": 1972, "to": 1972 },
+      { "team": "IRL", "from": 1973, "to": 1973 },
+      { "team": "IRL", "from": 1974, "to": 1974 },
+      { "team": "IRL", "from": 1975, "to": 1975 },
+      { "team": "IRL", "from": 1976, "to": 1976 },
+      { "team": "IRL", "from": 1977, "to": 1977 },
+      { "team": "IRL", "from": 1978, "to": 1978 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MPH" }
+  }
+}

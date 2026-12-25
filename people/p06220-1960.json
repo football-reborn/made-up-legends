@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Jhon Pupo", "given": "Jhon", "family": "Pupo" },
+  "born": "1960",
+  "nationality": "COL",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1988,
+    "mainClub": "c0204-1878",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 80,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 99,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1977/78", "club": "c0740-2001", "apps": 0, "goals": 0 },
+      { "season": "1978/79", "club": "c0740-2001", "apps": 14, "goals": 2 },
+      { "season": "1979/80", "club": "c0740-2001", "apps": 28, "goals": 5 },
+      { "season": "1980/81", "club": "c0740-2001", "apps": 27, "goals": 4 },
+      { "season": "1981/82", "club": "c0740-2001", "apps": 17, "goals": 4 },
+      { "season": "1982/83", "club": "c0740-2001", "apps": 4, "goals": 1 },
+      { "season": "1982/83", "club": "c0204-1878", "apps": 6, "goals": 0 },
+      { "season": "1983/84", "club": "c0204-1878", "apps": 0, "goals": 0 },
+      { "season": "1983/84", "club": "c0174-1913", "apps": 23, "goals": 7 },
+      { "season": "1984/85", "club": "c0204-1878", "apps": 0, "goals": 0 },
+      { "season": "1984/85", "club": "c0950-1901", "apps": 11, "goals": 1 },
+      { "season": "1985/86", "club": "c0863-1882", "apps": 4, "goals": 0 },
+      { "season": "1985/86", "club": "c1274-1990", "apps": 6, "goals": 0 },
+      { "season": "1986/87", "club": "c1274-1990", "apps": 25, "goals": 3 },
+      { "season": "1987/88", "club": "c1274-1990", "apps": 2, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "squad": "U19", "from": 1977, "to": 1977 },
+      { "team": "COL", "squad": "U19", "from": 1978, "to": 1978 },
+      { "team": "COL", "squad": "U19", "from": 1979, "to": 1979 },
+      { "team": "COL", "squad": "U19", "from": 1980, "to": 1980 },
+      { "team": "COL", "squad": "U18", "from": 1977, "to": 1977 },
+      { "team": "COL", "squad": "U18", "from": 1978, "to": 1978 },
+      { "team": "COL", "squad": "U20", "from": 1979, "to": 1979 },
+      { "team": "COL", "squad": "U20", "from": 1980, "to": 1980 },
+      { "team": "COL", "squad": "U21", "from": 1980, "to": 1980 },
+      { "team": "COL", "squad": "U21", "from": 1981, "to": 1981 },
+      { "team": "COL", "squad": "U21", "from": 1982, "to": 1982 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TYX" }
+  }
+}

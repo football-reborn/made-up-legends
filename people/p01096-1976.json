@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Atilio Ahumada", "given": "Atilio", "family": "Ahumada" },
+  "born": "1976",
+  "nationality": "CHI",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2001,
+    "mainClub": "c1235-1999",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1997", "club": "c0471-1989", "apps": 21, "goals": 3 },
+      { "season": "2002", "clubName": "Viktoria Rautenau" },
+      { "season": "2003", "clubName": "Viktoria Rautenau" },
+      { "season": "2004", "club": "c1276-1998", "apps": 25, "goals": 0 },
+      { "season": "2005", "club": "c1276-1998", "apps": 18, "goals": 0 },
+      { "season": "2006", "club": "c1276-1998", "apps": 17, "goals": 1 },
+      { "season": "2007", "club": "c1276-1998", "apps": 23, "goals": 2 },
+      { "season": "2008", "clubName": "Union Sportive Mareux", "apps": 20, "goals": 0 },
+      { "season": "2009", "club": "c1235-1999", "apps": 14, "goals": 0 },
+      { "season": "2010", "club": "c1235-1999", "apps": 24, "goals": 0 },
+      { "season": "2011", "club": "c1235-1999", "apps": 0, "goals": 0 },
+      { "season": "2012", "club": "c1235-1999", "apps": 0, "goals": 0 },
+      { "season": "2013", "clubName": "Juventud Vegarejo", "apps": 13, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 2005, "to": 2005 },
+      { "team": "CHI", "from": 2006, "to": 2006 },
+      { "team": "CHI", "from": 2007, "to": 2007 },
+      { "team": "CHI", "from": 2008, "to": 2008 },
+      { "team": "CHI", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EMT" }
+  }
+}

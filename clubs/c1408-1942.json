@@ -1,0 +1,17 @@
+{
+  "name": "Spartak Borava",
+  "shortName": "BVA",
+  "country": "POL",
+  "founded": "1942",
+  "colours": { "primary": "#ec729c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "gladius" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec729c", "shorts": "#1b1712", "socks": "#ec729c" },
+      "away": { "shirt": "#1b1712", "shorts": "#ec729c", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Palona Turrium", "cloneShortName": "PLO" }
+  }
+}

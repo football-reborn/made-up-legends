@@ -1,0 +1,109 @@
+{
+  "name": { "known": "Paul Hölscher", "given": "Paul", "family": "Hölscher" },
+  "born": "1914",
+  "nationality": "GER",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1939,
+    "mainClub": "c1512-1898",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 156,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1935/36", "club": "c1512-1898" },
+      { "season": "1936/37", "club": "c1512-1898" },
+      { "season": "1937/38", "club": "c1512-1898" },
+      { "season": "1938/39", "club": "c1512-1898" },
+      { "season": "1939/40", "club": "c1512-1898" },
+      { "season": "1940/41", "club": "c1512-1898" },
+      { "season": "1941/42", "club": "c1512-1898" },
+      { "season": "1942/43", "club": "c1512-1898" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LGF" }
+  }
+}

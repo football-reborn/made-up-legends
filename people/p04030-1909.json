@@ -1,0 +1,114 @@
+{
+  "name": { "known": "David Mora Nieto", "given": "David", "family": "Mora Nieto" },
+  "born": "1909",
+  "nationality": "ESP",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1935,
+    "mainClub": "c1485-1917",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1929/30", "club": "c1485-1917" },
+      { "season": "1930/31", "club": "c1485-1917" },
+      { "season": "1931/32", "club": "c1485-1917" },
+      { "season": "1932/33", "club": "c1485-1917" },
+      { "season": "1933/34", "club": "c1485-1917" },
+      { "season": "1934/35", "club": "c1485-1917" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1932, "to": 1932 },
+      { "team": "ESP", "from": 1933, "to": 1933 },
+      { "team": "ESP", "from": 1934, "to": 1934 },
+      { "team": "ESP", "from": 1935, "to": 1935 },
+      { "team": "ESP", "from": 1936, "to": 1936 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HBO" }
+  }
+}

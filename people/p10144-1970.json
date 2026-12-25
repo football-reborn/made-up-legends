@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Cezary Grzywacz", "given": "Cezary", "family": "Grzywacz" },
+  "born": "1970",
+  "nationality": "POL",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "CDM", "level": 2 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1996,
+    "mainClub": "c1214-1943",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 250,
+        "flair": 137,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 194,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 250,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 250,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1989/90", "clubName": "Penby City" },
+      { "season": "1991/92", "club": "c1214-1943" },
+      { "season": "1992/93", "club": "c1214-1943" },
+      { "season": "1993/94", "club": "c1214-1943" },
+      { "season": "1994/95", "club": "c1214-1943" },
+      { "season": "1995/96", "club": "c1214-1943" },
+      { "season": "1996/97", "club": "c1214-1943" },
+      { "season": "1997/98", "club": "c1214-1943" },
+      { "season": "1998/99", "club": "c0239-1953" },
+      { "season": "2000/01", "club": "c0911-1905" },
+      { "season": "2001/02", "club": "c0911-1905" },
+      { "season": "2002/03", "club": "c0911-1905" },
+      { "season": "2003/04", "club": "c0911-1905" }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "squad": "U23", "from": 1992, "to": 1992 },
+      { "team": "POL", "squad": "U23", "from": 1993, "to": 1993 },
+      { "team": "POL", "from": 1992, "to": 1992, "caps": 2, "goals": 1 },
+      { "team": "POL", "from": 1994, "to": 1994, "caps": 5, "goals": 0 },
+      { "team": "POL", "from": 1995, "to": 1995, "caps": 0, "goals": 0 },
+      { "team": "POL", "from": 1996, "to": 1996, "caps": 1, "goals": 1 },
+      { "team": "POL", "from": 1999, "to": 1999, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CNO" }
+  }
+}

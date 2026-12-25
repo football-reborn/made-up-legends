@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Alessandro Bertoldi", "given": "Alessandro", "family": "Bertoldi" },
+  "born": "1976",
+  "nationality": "ITA",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2002,
+    "mainClub": "c0054-1920",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 232,
+        "crossing": 194,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 213,
+        "balance": 232,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 250,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1997", "club": "c0054-1920" },
+      { "season": "1998", "club": "c0054-1920" },
+      { "season": "1999", "club": "c0054-1920" },
+      { "season": "2000", "club": "c0054-1920" },
+      { "season": "2001", "club": "c0054-1920" },
+      { "season": "2002", "club": "c0054-1920" },
+      { "season": "2003", "club": "c0054-1920" },
+      { "season": "2004", "club": "c0054-1920" },
+      { "season": "2005", "club": "c0054-1920" },
+      { "season": "2006", "club": "c0054-1920" },
+      { "season": "2006/07", "clubName": "Lundfors IK" },
+      { "season": "2006/07", "club": "c0451-1903" },
+      { "season": "2007/08", "clubName": "Lundfors IK" },
+      { "season": "2007/08", "club": "c0451-1903" },
+      { "season": "2008/09", "club": "c1190-1901", "apps": 35, "goals": 4 },
+      { "season": "2009/10", "club": "c1291-1901", "apps": 23, "goals": 0 },
+      { "season": "2010/11", "club": "c1291-1901", "apps": 26, "goals": 0 },
+      { "season": "2011", "club": "c0054-1920" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U21", "from": 1999, "to": 1999 },
+      { "team": "ITA", "from": 2000, "to": 2000 },
+      { "team": "ITA", "from": 2001, "to": 2001 },
+      { "team": "ITA", "from": 2002, "to": 2002 },
+      { "team": "ITA", "from": 2003, "to": 2003 },
+      { "team": "ITA", "from": 2004, "to": 2004 },
+      { "team": "ITA", "from": 2005, "to": 2005 },
+      { "team": "ITA", "from": 2006, "to": 2006 },
+      { "team": "ITA", "from": 2007, "to": 2007 },
+      { "team": "ITA", "from": 2008, "to": 2008 },
+      { "team": "ITA", "from": 2009, "to": 2009 },
+      { "team": "ITA", "from": 2010, "to": 2010 },
+      { "team": "ITA", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JVL" }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Vítor Sousa", "given": "Vítor", "family": "Sousa" },
+  "born": "1989",
+  "nationality": "POR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "CFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2015,
+    "mainClub": "c0652-1928",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 232,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 213,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006", "club": "c0696-1930" },
+      { "season": "2007", "clubName": "FC Kafi", "apps": 14, "goals": 5 },
+      { "season": "2008", "club": "c0696-1930" },
+      { "season": "2009", "club": "c0696-1930" },
+      { "season": "2009", "club": "c0652-1928" },
+      { "season": "2009", "club": "c1211-1906" },
+      { "season": "2010", "club": "c1211-1906" },
+      { "season": "2010/11", "club": "c1085-1930" },
+      { "season": "2011/12", "club": "c1085-1930" },
+      { "season": "2012/13", "club": "c1085-1930" },
+      { "season": "2013/14", "club": "c0642-1921" },
+      { "season": "2014/15", "club": "c0642-1921" },
+      { "season": "2015/16", "club": "c0642-1921" },
+      { "season": "2017/18", "club": "c0642-1921" },
+      { "season": "2017/18", "club": "c0812-1900" },
+      { "season": "2018", "club": "c0652-1928" },
+      { "season": "2018/19", "club": "c0812-1900", "apps": 8, "goals": 4 },
+      { "season": "2019", "club": "c0652-1928" },
+      { "season": "2020", "club": "c0652-1928" },
+      { "season": "2021", "club": "c0652-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 2009, "to": 2009 },
+      { "team": "POR", "from": 2010, "to": 2010 },
+      { "team": "POR", "from": 2011, "to": 2011 },
+      { "team": "POR", "from": 2012, "to": 2012 },
+      { "team": "POR", "from": 2013, "to": 2013 },
+      { "team": "POR", "from": 2014, "to": 2014 },
+      { "team": "POR", "from": 2015, "to": 2015 },
+      { "team": "POR", "from": 2016, "to": 2016 },
+      { "team": "POR", "from": 2017, "to": 2017 },
+      { "team": "POR", "from": 2018, "to": 2018 },
+      { "team": "POR", "from": 2019, "to": 2019 },
+      { "team": "POR", "from": 2020, "to": 2020 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WOM" }
+  }
+}

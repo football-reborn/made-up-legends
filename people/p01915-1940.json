@@ -1,0 +1,147 @@
+{
+  "name": { "known": "Marco Walter", "given": "Marco", "family": "Walter" },
+  "born": "1940",
+  "nationality": "GER",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1966,
+    "mainClub": "c1076-1956",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 232,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 250,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 232,
+        "injuryResistance": 175,
+        "sportsmanship": 232,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1955", "clubName": "FC Steinstedt", "apps": 3, "goals": 0 },
+      { "season": "1956", "clubName": "FC Steinstedt", "apps": 3, "goals": 0 },
+      { "season": "1956", "club": "c0759-1963", "apps": 6, "goals": 1 },
+      { "season": "1957", "club": "c0759-1963", "apps": 13, "goals": 2 },
+      { "season": "1957/58", "club": "c1796-1899", "apps": 0, "goals": 0 },
+      { "season": "1958/59", "club": "c1796-1899", "apps": 6, "goals": 0 },
+      { "season": "1958/59", "club": "c0215-1900", "apps": 11, "goals": 0 },
+      { "season": "1959/60", "club": "c1796-1899", "apps": 7, "goals": 0 },
+      { "season": "1960/61", "club": "c0667-1930", "apps": 19, "goals": 1 },
+      { "season": "1961/62", "club": "c0667-1930", "apps": 26, "goals": 1 },
+      { "season": "1962/63", "club": "c0667-1930", "apps": 26, "goals": 3 },
+      { "season": "1963/64", "club": "c0667-1930", "apps": 6, "goals": 0 },
+      { "season": "1963/64", "club": "c1076-1956", "apps": 21, "goals": 2 },
+      { "season": "1964/65", "club": "c1076-1956", "apps": 25, "goals": 6 },
+      { "season": "1965/66", "club": "c1076-1956", "apps": 27, "goals": 3 },
+      { "season": "1966/67", "club": "c1149-1908", "apps": 25, "goals": 13 },
+      { "season": "1967/68", "club": "c1149-1908", "apps": 25, "goals": 3 },
+      { "season": "1968/69", "club": "c1149-1908", "apps": 9, "goals": 3 },
+      { "season": "1970/71", "club": "c0393-1920", "apps": 4, "goals": 0 },
+      { "season": "1970/71", "club": "c1857-1933", "apps": 9, "goals": 3 },
+      { "season": "1971/72", "club": "c1857-1933", "apps": 19, "goals": 5 },
+      { "season": "1972/73", "club": "c1857-1933", "apps": 16, "goals": 1 },
+      { "season": "1974", "clubName": "Zalahalom Vasutas", "apps": 11, "goals": 2 },
+      { "season": "1975", "clubName": "Vikvik Boldklub", "apps": 21, "goals": 3 },
+      { "season": "1976", "clubName": "Étoile Rocheières", "apps": 19, "goals": 2 },
+      { "season": "1977", "clubName": "Étoile Rocheières", "apps": 20, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "U21", "from": 1958, "to": 1958 },
+      { "team": "GER", "squad": "U21", "from": 1959, "to": 1959 },
+      { "team": "GER", "squad": "U21", "from": 1960, "to": 1960 },
+      { "team": "GER", "from": 1959, "to": 1959, "caps": 5, "goals": 1 },
+      { "team": "GER", "from": 1960, "to": 1960, "caps": 9, "goals": 0 },
+      { "team": "GER", "from": 1961, "to": 1961, "caps": 9, "goals": 0 },
+      { "team": "GER", "from": 1962, "to": 1962, "caps": 9, "goals": 2 },
+      { "team": "GER", "from": 1963, "to": 1963, "caps": 10, "goals": 1 },
+      { "team": "GER", "from": 1964, "to": 1964, "caps": 5, "goals": 0 },
+      { "team": "GER", "from": 1965, "to": 1965, "caps": 15, "goals": 0 },
+      { "team": "GER", "from": 1966, "to": 1966, "caps": 7, "goals": 2 },
+      { "team": "GER", "from": 1967, "to": 1967, "caps": 2, "goals": 0 },
+      { "team": "GER", "from": 1968, "to": 1968, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VUZ" }
+  }
+}

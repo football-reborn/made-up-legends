@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Roland Bognár", "given": "Roland", "family": "Bognár" },
+  "born": "1943",
+  "nationality": "HUN",
+  "appearance": { "height": 161 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1969,
+    "mainClub": "c0167-1924",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1962", "club": "c0167-1924", "apps": 21, "goals": 3 },
+      { "season": "1963", "club": "c0167-1924", "apps": 18, "goals": 2 },
+      { "season": "1964", "club": "c0167-1924", "apps": 18, "goals": 5 },
+      { "season": "1965", "club": "c0167-1924", "apps": 33, "goals": 7 },
+      { "season": "1966", "club": "c0167-1924", "apps": 31, "goals": 2 },
+      { "season": "1967", "club": "c0167-1924", "apps": 33, "goals": 2 },
+      { "season": "1968", "club": "c0167-1924", "apps": 25, "goals": 5 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1964, "to": 1964 },
+      { "team": "HUN", "from": 1965, "to": 1965 },
+      { "team": "HUN", "from": 1966, "to": 1966 },
+      { "team": "HUN", "from": 1967, "to": 1967 },
+      { "team": "HUN", "from": 1968, "to": 1968 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AGO" }
+  }
+}

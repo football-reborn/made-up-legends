@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Obed Arteaga", "given": "Obed", "family": "Arteaga" },
+  "born": "1982",
+  "nationality": "MEX",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2008,
+    "mainClub": "c1326-1901",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "c1326-1901" },
+      { "season": "1999/00", "club": "c1326-1901" },
+      { "season": "2000/01", "club": "c1326-1901" },
+      { "season": "2001/02", "club": "c1326-1901" },
+      { "season": "2002/03", "club": "c1326-1901" },
+      { "season": "2003/04", "club": "c1326-1901" },
+      { "season": "2004/05", "club": "c1326-1901" },
+      { "season": "2005/06", "club": "c1326-1901" },
+      { "season": "2006/07", "club": "c1326-1901" },
+      { "season": "2007/08", "club": "c1326-1901" },
+      { "season": "2008/09", "club": "c1326-1901" },
+      { "season": "2009/10", "club": "c1326-1901" },
+      { "season": "2010/11", "club": "c1326-1901" },
+      { "season": "2011/12", "club": "c1326-1901" },
+      { "season": "2012/13", "club": "c1326-1901" },
+      { "season": "2013/14", "club": "c1326-1901" },
+      { "season": "2014/15", "club": "c1326-1901" },
+      { "season": "2015/16", "club": "c0548-1907" },
+      { "season": "2015/16", "club": "c1709-1908" },
+      { "season": "2016/17", "club": "c1709-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 2002, "to": 2002 },
+      { "team": "MEX", "from": 2003, "to": 2003 },
+      { "team": "MEX", "from": 2004, "to": 2004 },
+      { "team": "MEX", "from": 2005, "to": 2005 },
+      { "team": "MEX", "from": 2006, "to": 2006 },
+      { "team": "MEX", "from": 2007, "to": 2007 },
+      { "team": "MEX", "from": 2008, "to": 2008 },
+      { "team": "MEX", "from": 2009, "to": 2009 },
+      { "team": "MEX", "from": 2010, "to": 2010 },
+      { "team": "MEX", "from": 2011, "to": 2011 },
+      { "team": "MEX", "from": 2012, "to": 2012 },
+      { "team": "MEX", "from": 2013, "to": 2013 },
+      { "team": "MEX", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BBF" }
+  }
+}

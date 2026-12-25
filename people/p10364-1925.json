@@ -1,0 +1,22 @@
+{
+  "name": { "known": "Victor Mikkelsen", "given": "Victor", "family": "Mikkelsen" },
+  "born": "1925",
+  "nationality": "DEN",
+  "coach": {
+    "stature": 137,
+    "formation": "4-2-4",
+    "characteristics": { "mentality": 5, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "team": "c1085-1930", "from": 1955, "to": 1970 },
+      { "team": "FRA", "from": 1962, "to": 1967 },
+      { "teamName": "Magosa Wanderers", "from": 1969, "to": 1972 },
+      { "team": "c0978-1924", "from": 1972, "to": 1977 },
+      { "team": "c0508-1927", "from": 1981, "to": 1982 },
+      { "team": "c0494-1906", "from": 1984, "to": 1986 },
+      { "team": "c0791-1896", "from": 1986, "to": 1988 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MIK" }
+  }
+}

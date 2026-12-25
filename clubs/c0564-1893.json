@@ -1,0 +1,17 @@
+{
+  "name": "Fenmouth Harriers",
+  "shortName": "FEM",
+  "country": "ENG",
+  "founded": "1893",
+  "colours": { "primary": "#2e3d7a", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-chevron", "charge": "taurus" },
+  "kits": [
+    {
+      "home": { "shirt": "#2e3d7a", "shorts": "#7fbcdc", "socks": "#2e3d7a" },
+      "away": { "shirt": "#7fbcdc", "shorts": "#2e3d7a", "socks": "#7fbcdc" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Quercum Fontium", "cloneShortName": "QRM" }
+  }
+}

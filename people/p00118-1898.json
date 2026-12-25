@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Joseph Ollé", "given": "Joseph", "family": "Ollé" },
+  "born": "1898",
+  "nationality": "FRA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1926,
+    "mainClub": "c1241-1862",
+    "categories": {
+      "technical": 23,
+      "physical": 99,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 7,
+        "longPassing": 23,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 80,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 61,
+        "anticipation": 194,
+        "vision": 80,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 118,
+        "sweeping": 42,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1917/18", "club": "c0434-1878" },
+      { "season": "1918/19", "club": "c0434-1878" },
+      { "season": "1919/20", "club": "c0434-1878" },
+      { "season": "1920/21", "club": "c0434-1878" },
+      { "season": "1921/22", "club": "c1241-1862", "apps": 32, "goals": 0 },
+      { "season": "1922/23", "club": "c1241-1862", "apps": 40, "goals": 0 },
+      { "season": "1923/24", "club": "c1241-1862", "apps": 38, "goals": 0 },
+      { "season": "1924/25", "club": "c1241-1862", "apps": 39, "goals": 0 },
+      { "season": "1925/26", "club": "c1241-1862", "apps": 41, "goals": 0 },
+      { "season": "1926/27", "club": "c1241-1862", "apps": 29, "goals": 0 },
+      { "season": "1927/28", "club": "c1241-1862", "apps": 41, "goals": 0 },
+      { "season": "1928/29", "club": "c1241-1862", "apps": 36, "goals": 0 },
+      { "season": "1929/30", "club": "c1241-1862", "apps": 40, "goals": 0 },
+      { "season": "1930/31", "club": "c0434-1878", "apps": 36, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1922, "to": 1922, "caps": 1, "goals": 0, "conceded": 0 },
+      { "team": "FRA", "from": 1923, "to": 1923, "caps": 8, "goals": 0, "conceded": 14 },
+      { "team": "FRA", "from": 1924, "to": 1924, "caps": 9, "goals": 0, "conceded": 12 },
+      { "team": "FRA", "from": 1925, "to": 1925, "caps": 10, "goals": 0, "conceded": 11 },
+      { "team": "FRA", "from": 1926, "to": 1926, "caps": 2, "goals": 0, "conceded": 7 },
+      { "team": "FRA", "from": 1927, "to": 1927 },
+      { "team": "FRA", "from": 1928, "to": 1928, "caps": 1, "goals": 0, "conceded": 3 },
+      { "team": "FRA", "from": 1929, "to": 1929, "caps": 1, "goals": 0, "conceded": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VTH" }
+  }
+}

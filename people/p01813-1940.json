@@ -1,0 +1,150 @@
+{
+  "name": { "known": "Jean Le Bihan", "given": "Jean", "family": "Le Bihan" },
+  "born": "1940",
+  "nationality": "FRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1966,
+    "mainClub": "c0106-1891",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 232,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 250,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 250,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 232,
+        "versatility": 137,
+        "adaptability": 213,
+        "injuryResistance": 156,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1959/60", "club": "c0106-1891" },
+      { "season": "1959/60", "clubName": "FC Xicheng", "apps": 22, "goals": 1 },
+      { "season": "1960/61", "club": "c0106-1891", "apps": 1, "goals": 0 },
+      { "season": "1961/62", "club": "c1471-1912", "apps": 25, "goals": 2 },
+      { "season": "1962/63", "club": "c1466-1937", "apps": 29, "goals": 1 },
+      { "season": "1963/64", "club": "c0106-1891", "apps": 25, "goals": 0 },
+      { "season": "1964/65", "club": "c0106-1891", "apps": 18, "goals": 1 },
+      { "season": "1965/66", "club": "c0106-1891", "apps": 29, "goals": 2 },
+      { "season": "1966/67", "club": "c0886-1910", "apps": 25, "goals": 1 },
+      { "season": "1967/68", "club": "c0886-1910", "apps": 24, "goals": 1 },
+      { "season": "1968/69", "club": "c0886-1910", "apps": 31, "goals": 3 },
+      { "season": "1969/70", "club": "c0886-1910", "apps": 21, "goals": 1 },
+      { "season": "1970/71", "club": "c0886-1910", "apps": 12, "goals": 1 },
+      { "season": "1971/72", "club": "c0886-1910", "apps": 22, "goals": 0 },
+      { "season": "1972/73", "club": "c0376-1907", "apps": 33, "goals": 3 },
+      { "season": "1973/74", "club": "c0376-1907", "apps": 8, "goals": 0 },
+      { "season": "1974/75", "club": "c0376-1907", "apps": 9, "goals": 0 },
+      { "season": "1975/76", "club": "c0509-1919", "apps": 37, "goals": 0 },
+      { "season": "1976/77", "club": "c0509-1919", "apps": 25, "goals": 0 },
+      { "season": "1977/78", "club": "c0509-1919", "apps": 33, "goals": 2 },
+      { "season": "1979", "club": "c0506-2007", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "U19", "from": 1957, "to": 1957 },
+      { "team": "FRA", "squad": "U17", "from": 1958, "to": 1958 },
+      { "team": "FRA", "squad": "U18", "from": 1958, "to": 1958 },
+      { "team": "FRA", "squad": "U20", "from": 1958, "to": 1958 },
+      { "team": "FRA", "squad": "U20", "from": 1959, "to": 1959 },
+      { "team": "FRA", "squad": "U21", "from": 1960, "to": 1960 },
+      { "team": "FRA", "squad": "U21", "from": 1961, "to": 1961 },
+      { "team": "FRA", "from": 1965, "to": 1965, "caps": 2, "goals": 1 },
+      { "team": "FRA", "from": 1966, "to": 1966, "caps": 13, "goals": 1 },
+      { "team": "FRA", "from": 1967, "to": 1967, "caps": 8, "goals": 0 },
+      { "team": "FRA", "from": 1968, "to": 1968, "caps": 14, "goals": 2 },
+      { "team": "FRA", "from": 1969, "to": 1969, "caps": 4, "goals": 0 },
+      { "team": "FRA", "from": 1970, "to": 1970, "caps": 9, "goals": 1 },
+      { "team": "FRA", "from": 1971, "to": 1971, "caps": 12, "goals": 0 },
+      { "team": "FRA", "from": 1972, "to": 1972, "caps": 12, "goals": 0 },
+      { "team": "FRA", "from": 1973, "to": 1973, "caps": 2, "goals": 0 },
+      { "team": "FRA", "from": 1974, "to": 1974, "caps": 1, "goals": 0 },
+      { "team": "FRA", "from": 1975, "to": 1975, "caps": 0, "goals": 0 },
+      { "team": "FRA", "from": 1976, "to": 1976, "caps": 4, "goals": 1 },
+      { "team": "FRA", "from": 1977, "to": 1977, "caps": 6, "goals": 0 },
+      { "team": "FRA", "from": 1978, "to": 1978, "caps": 7, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NGB" }
+  }
+}

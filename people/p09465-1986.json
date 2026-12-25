@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Sayed Khedr", "given": "Sayed", "family": "Khedr" },
+  "born": "1986",
+  "nationality": "EGY",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2012,
+    "mainClub": "c1796-1899",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2003/04", "club": "c1688-1900", "apps": 12, "goals": 0 },
+      { "season": "2004/05", "club": "c1688-1900", "apps": 9, "goals": 0 },
+      { "season": "2005/06", "club": "c1688-1900", "apps": 10, "goals": 0 },
+      { "season": "2006/07", "club": "c1688-1900", "apps": 30, "goals": 5 },
+      { "season": "2007/08", "club": "c1688-1900", "apps": 31, "goals": 7 },
+      { "season": "2008/09", "club": "c1688-1900", "apps": 32, "goals": 19 },
+      { "season": "2009/10", "club": "c1688-1900", "apps": 8, "goals": 0 },
+      { "season": "2009/10", "club": "c1725-1989", "apps": 13, "goals": 0 },
+      { "season": "2010/11", "club": "c1796-1899", "apps": 19, "goals": 0 },
+      { "season": "2011/12", "club": "c1796-1899", "apps": 23, "goals": 0 },
+      { "season": "2012/13", "club": "c0316-1877", "apps": 38, "goals": 12 },
+      { "season": "2013/14", "club": "c0316-1877", "apps": 13, "goals": 2 },
+      { "season": "2014/15", "club": "c0316-1877", "apps": 32, "goals": 9 },
+      { "season": "2015/16", "club": "c0316-1877", "apps": 32, "goals": 2 },
+      { "season": "2016/17", "club": "c1241-1862", "apps": 16, "goals": 1 },
+      { "season": "2017/18", "club": "c1241-1862", "apps": 4, "goals": 0 },
+      { "season": "2018/19", "club": "c1241-1862", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "EGY", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "EGY", "from": 2008, "to": 2008, "caps": 3, "goals": 0 },
+      { "team": "EGY", "from": 2009, "to": 2009, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KMD" }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Lahcen Ouhabi", "given": "Lahcen", "family": "Ouhabi" },
+  "born": "1998",
+  "nationality": "MAR",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LFW", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2024,
+    "mainClub": "c0316-1877",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c0495-1913", "apps": 17, "goals": 1 },
+      { "season": "2017/18", "club": "c0504-1974", "apps": 5, "goals": 0 },
+      { "season": "2018/19", "club": "c0792-1908", "apps": 19, "goals": 3 },
+      { "season": "2018/19", "club": "c0316-1877", "apps": 1, "goals": 0 },
+      { "season": "2019/20", "club": "c0530-1891", "apps": 31, "goals": 10 },
+      { "season": "2020/21", "club": "c1509-1887", "apps": 30, "goals": 7 },
+      { "season": "2021/22", "club": "c1509-1887", "apps": 29, "goals": 5 },
+      { "season": "2022/23", "club": "c1509-1887", "apps": 3, "goals": 1 },
+      { "season": "2022/23", "club": "c0194-1948", "apps": 19, "goals": 1 },
+      { "season": "2023/24", "club": "c1509-1887", "apps": 32, "goals": 11 },
+      { "season": "2024/25", "club": "c0378-1895", "apps": 23, "goals": 5 },
+      { "season": "2025/26", "club": "c0378-1895", "apps": 38, "goals": 11 },
+      { "season": "2025/26", "club": "c1738-1907", "apps": 17, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "MAR", "from": 2021, "to": 2021, "caps": 1, "goals": 1 },
+      { "team": "MAR", "from": 2022, "to": 2022, "caps": 2, "goals": 0 },
+      { "team": "MAR", "from": 2023, "to": 2023, "caps": 0, "goals": 0 },
+      { "team": "MAR", "from": 2024, "to": 2024, "caps": 6, "goals": 2 },
+      { "team": "MAR", "from": 2025, "to": 2025, "caps": 12, "goals": 0 },
+      { "team": "MAR", "from": 2026, "to": 2026, "caps": 4, "goals": 1 },
+      { "team": "MAR", "from": 2017, "to": 2017, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SVB" }
+  }
+}

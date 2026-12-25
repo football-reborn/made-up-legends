@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Yacine Ferhani", "given": "Yacine", "family": "Ferhani" },
+  "born": "1980",
+  "nationality": "ALG",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2011,
+    "mainClub": "c0256-1888",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 250,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 250,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 250,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 156,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1999", "club": "c0287-1911" },
+      { "season": "2000", "club": "c0287-1911" },
+      { "season": "2001", "club": "c0287-1911" },
+      { "season": "2001/02", "club": "c0641-1920", "apps": 27, "goals": 1 },
+      { "season": "2003", "club": "c0270-1925" },
+      { "season": "2004", "club": "c0270-1925" },
+      { "season": "2004", "club": "c0256-1888" },
+      { "season": "2005", "club": "c0256-1888" },
+      { "season": "2006", "club": "c0256-1888" },
+      { "season": "2007", "club": "c0256-1888" },
+      { "season": "2008", "club": "c0256-1888" },
+      { "season": "2008/09", "club": "c1553-1901" },
+      { "season": "2009/10", "club": "c1553-1901" },
+      { "season": "2010/11", "club": "c1553-1901" },
+      { "season": "2011/12", "club": "c1553-1901" },
+      { "season": "2012/13", "club": "c1553-1901" },
+      { "season": "2013/14", "club": "c1553-1901" },
+      { "season": "2014/15", "club": "c0256-1888", "apps": 23, "goals": 1 },
+      { "season": "2015/16", "club": "c0256-1888", "apps": 19, "goals": 1 },
+      { "season": "2016/17", "club": "c0256-1888", "apps": 20, "goals": 1 },
+      { "season": "2017/18", "club": "c0256-1888", "apps": 26, "goals": 5 },
+      { "season": "2018/19", "club": "c0256-1888", "apps": 19, "goals": 1 },
+      { "season": "2019/20", "club": "c0256-1888", "apps": 12, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "ALG", "from": 2006, "to": 2006, "caps": 8, "goals": 1 },
+      { "team": "ALG", "from": 2007, "to": 2007, "caps": 8, "goals": 0 },
+      { "team": "ALG", "from": 2008, "to": 2008, "caps": 7, "goals": 2 },
+      { "team": "ALG", "from": 2009, "to": 2009, "caps": 2, "goals": 0 },
+      { "team": "ALG", "from": 2010, "to": 2010, "caps": 10, "goals": 0 },
+      { "team": "ALG", "from": 2011, "to": 2011, "caps": 8, "goals": 1 },
+      { "team": "ALG", "from": 2012, "to": 2012, "caps": 1, "goals": 0 },
+      { "team": "ALG", "from": 2013, "to": 2013, "caps": 7, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WXR" }
+  }
+}

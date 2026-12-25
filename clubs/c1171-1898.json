@@ -1,0 +1,17 @@
+{
+  "name": "Quick Gorsdam",
+  "shortName": "GOM",
+  "country": "NED",
+  "founded": "1898",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "falco" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Velacum Stellarum", "cloneShortName": "UCP" }
+  }
+}

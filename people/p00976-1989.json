@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Raymundo Muñoz", "given": "Raymundo", "family": "Muñoz" },
+  "born": "1989",
+  "nationality": "MEX",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2015,
+    "mainClub": "c0210-1888",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c0430-1860", "apps": 0, "goals": 0 },
+      { "season": "2007/08", "club": "c0430-1860", "apps": 34, "goals": 2 },
+      { "season": "2008/09", "club": "c0430-1860", "apps": 42, "goals": 1 },
+      { "season": "2009/10", "club": "c0430-1860", "apps": 43, "goals": 3 },
+      { "season": "2010/11", "club": "c0430-1860", "apps": 24, "goals": 1 },
+      { "season": "2010/11", "club": "c0210-1888", "apps": 12, "goals": 0 },
+      { "season": "2011/12", "club": "c0210-1888", "apps": 27, "goals": 1 },
+      { "season": "2012/13", "club": "c0210-1888", "apps": 23, "goals": 1 },
+      { "season": "2013/14", "club": "c0210-1888", "apps": 17, "goals": 0 },
+      { "season": "2014/15", "club": "c0430-1860", "apps": 12, "goals": 2 },
+      { "season": "2014/15", "club": "c0210-1888", "apps": 3, "goals": 1 },
+      { "season": "2015/16", "club": "c1354-1914", "apps": 45, "goals": 4 },
+      { "season": "2016/17", "club": "c1354-1914", "apps": 16, "goals": 0 },
+      { "season": "2017/18", "club": "c1354-1914", "apps": 6, "goals": 0 },
+      { "season": "2017/18", "club": "c1050-1941", "apps": 19, "goals": 3 },
+      { "season": "2018/19", "club": "c0705-1882", "apps": 41, "goals": 3 },
+      { "season": "2019/20", "club": "c1241-1862", "apps": 25, "goals": 2 },
+      { "season": "2020/21", "club": "c1241-1862", "apps": 22, "goals": 0 },
+      { "season": "2020/21", "clubName": "Gloria Huneova", "apps": 13, "goals": 0 },
+      { "season": "2021/22", "club": "c1241-1862", "apps": 9, "goals": 1 },
+      { "season": "2021/22", "club": "c1240-1880", "apps": 4, "goals": 0 },
+      { "season": "2022/23", "club": "c1240-1880", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "MEX", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "MEX", "squad": "U21", "from": 2010, "to": 2010 },
+      { "team": "MEX", "squad": "U21", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KAR" }
+  }
+}

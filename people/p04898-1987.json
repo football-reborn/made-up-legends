@@ -1,0 +1,135 @@
+{
+  "name": { "known": "El Hadji Mbow", "given": "El Hadji", "family": "Mbow" },
+  "born": "1987",
+  "nationality": "SEN",
+  "appearance": { "height": 167 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2013,
+    "mainClub": "c0231-1909",
+    "categories": {
+      "technical": 137,
+      "physical": 194,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 232,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 232,
+        "strength": 99,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2007", "club": "c0231-1909" },
+      { "season": "2008", "club": "c0231-1909" },
+      { "season": "2009", "club": "c0231-1909" },
+      { "season": "2010", "club": "c0231-1909" },
+      { "season": "2011", "club": "c0231-1909" },
+      { "season": "2011", "club": "c0467-1896", "apps": 22, "goals": 6 },
+      { "season": "2012", "club": "c0231-1909" },
+      { "season": "2012", "club": "c0467-1896", "apps": 22, "goals": 6 },
+      { "season": "2012", "club": "c0633-1897" },
+      { "season": "2013", "club": "c0633-1897" },
+      { "season": "2014", "club": "c0633-1897" },
+      { "season": "2015", "club": "c0633-1897" },
+      { "season": "2016", "club": "c0633-1897" },
+      { "season": "2017", "club": "c0633-1897" },
+      { "season": "2018", "club": "c0633-1897" },
+      { "season": "2018", "clubName": "União Espide" },
+      { "season": "2019", "clubName": "União Espide" },
+      { "season": "2020", "clubName": "União Espide" }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "from": 2010, "to": 2010 },
+      { "team": "SEN", "from": 2011, "to": 2011 },
+      { "team": "SEN", "from": 2012, "to": 2012 },
+      { "team": "SEN", "from": 2013, "to": 2013 },
+      { "team": "SEN", "from": 2014, "to": 2014 },
+      { "team": "SEN", "from": 2015, "to": 2015 },
+      { "team": "SEN", "from": 2016, "to": 2016 },
+      { "team": "SEN", "from": 2017, "to": 2017 },
+      { "team": "SEN", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MGS" }
+  }
+}

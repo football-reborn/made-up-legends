@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Jarrod Lugg", "given": "Jarrod", "family": "Lugg" },
+  "born": "1980",
+  "nationality": "ENG",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2006,
+    "mainClub": "c0273-1906",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 232,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 213,
+        "heading": 194,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 250,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1999", "club": "c0273-1906" },
+      { "season": "2000", "club": "c0273-1906" },
+      { "season": "2001", "club": "c0273-1906" },
+      { "season": "2002", "club": "c0273-1906" },
+      { "season": "2003/04", "club": "c0273-1906" },
+      { "season": "2004/05", "club": "c0273-1906" },
+      { "season": "2005/06", "club": "c0273-1906" },
+      { "season": "2006/07", "club": "c0273-1906" },
+      { "season": "2007/08", "club": "c0273-1906" },
+      { "season": "2009/10", "club": "c0273-1906" },
+      { "season": "2009/10", "club": "c0645-1926" },
+      { "season": "2010/11", "club": "c0273-1906" },
+      { "season": "2011/12", "club": "c0273-1906" },
+      { "season": "2012/13", "club": "c1668-1919", "apps": 30, "goals": 3 },
+      { "season": "2013/14", "club": "c0273-1906", "apps": 15, "goals": 0 },
+      { "season": "2014", "club": "c0346-1960", "apps": 11, "goals": 1 },
+      { "season": "2014", "clubName": "Guaraquara FC" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U20", "from": 1999, "to": 1999 },
+      { "team": "ENG", "from": 2009, "to": 2009, "caps": 1, "goals": 0 },
+      { "team": "ENG", "from": 2025, "to": 2025, "caps": 16, "goals": 1 },
+      { "team": "ENG", "from": 2026, "to": 2026, "caps": 13, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CNN" }
+  }
+}

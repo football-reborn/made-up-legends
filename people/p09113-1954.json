@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Dimitar Tumbev", "given": "Dimitar", "family": "Tumbev" },
+  "born": "1954",
+  "nationality": "BUL",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 1 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1980,
+    "mainClub": "c0973-2017",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 232,
+        "flair": 118,
+        "determination": 232,
+        "aggression": 232,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 232,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1978", "club": "c1343-1974" },
+      { "season": "1979", "club": "c1343-1974" },
+      { "season": "1980", "club": "c1343-1974" },
+      { "season": "1980", "club": "c0973-2017" },
+      { "season": "1981", "club": "c1343-1974" },
+      { "season": "1981", "club": "c0973-2017" },
+      { "season": "1982", "club": "c1343-1974" },
+      { "season": "1982", "club": "c0973-2017" },
+      { "season": "1983", "club": "c1343-1974" },
+      { "season": "1984", "club": "c0737-1969" },
+      { "season": "1985", "club": "c0737-1969" },
+      { "season": "1986", "club": "c1340-1984" },
+      { "season": "1987", "club": "c1340-1984" },
+      { "season": "1988", "club": "c1340-1984" },
+      { "season": "1989", "club": "c1340-1984" },
+      { "season": "1990", "clubName": "AE Kalaos" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "squad": "U23", "from": 1975, "to": 1975 },
+      { "team": "BUL", "squad": "U23", "from": 1976, "to": 1976 },
+      { "team": "BUL", "from": 1976, "to": 1976 },
+      { "team": "BUL", "from": 1977, "to": 1977 },
+      { "team": "BUL", "from": 1978, "to": 1978 },
+      { "team": "BUL", "from": 1979, "to": 1979 },
+      { "team": "BUL", "from": 1980, "to": 1980 },
+      { "team": "BUL", "from": 1981, "to": 1981 },
+      { "team": "BUL", "from": 1982, "to": 1982 },
+      { "team": "BUL", "from": 1983, "to": 1983 },
+      { "team": "BUL", "from": 1984, "to": 1984 },
+      { "team": "BUL", "from": 1985, "to": 1985 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RKK" }
+  }
+}

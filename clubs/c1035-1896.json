@@ -1,0 +1,17 @@
+{
+  "name": "Norley County",
+  "shortName": "NRL",
+  "country": "ENG",
+  "founded": "1896",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "lupa" },
+  "kits": [
+    {
+      "home": { "shirt": "#88282e", "shorts": "#efe6d4", "socks": "#88282e" },
+      "away": { "shirt": "#efe6d4", "shorts": "#88282e", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Castaria Portuum", "cloneShortName": "WTR" }
+  }
+}

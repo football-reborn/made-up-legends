@@ -1,0 +1,17 @@
+{
+  "name": "Fortuna Marienburg",
+  "shortName": "MAN",
+  "country": "AUT",
+  "founded": "1990",
+  "colours": { "primary": "#ec7820", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "taurus" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#efe6d4", "socks": "#ec7820" },
+      "away": { "shirt": "#efe6d4", "shorts": "#ec7820", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Faletum Rosarum", "cloneShortName": "FAT" }
+  }
+}

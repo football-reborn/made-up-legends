@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Aurelio Gómez", "given": "Aurelio", "family": "Gómez" },
+  "born": "1899",
+  "nationality": "PAR",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1926,
+    "mainClub": "c0064-1903",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 42,
+        "agility": 118,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 118,
+        "vision": 61,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 80,
+        "sweeping": 61,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1917", "club": "c0064-1903" },
+      { "season": "1918", "club": "c0064-1903" },
+      { "season": "1919", "club": "c0064-1903" },
+      { "season": "1920", "club": "c0064-1903" },
+      { "season": "1921", "clubName": "Operário de Guarababa" },
+      { "season": "1922", "clubName": "Operário de Guarababa" },
+      { "season": "1923", "clubName": "Operário de Guarababa" },
+      { "season": "1924", "club": "c1839-1925" },
+      { "season": "1925", "club": "c1839-1925" },
+      { "season": "1926", "club": "c1839-1925" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1920, "to": 1920 }
+    ]
+  },
+  "referee": {},
+  "extensions": {
+    "footballReborn": { "dnaCode": "HHA" }
+  }
+}

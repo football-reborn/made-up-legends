@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Sam Coleman", "given": "Sam", "family": "Coleman" },
+  "born": "1971",
+  "nationality": "WAL",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2000,
+    "mainClub": "c0260-1896",
+    "categories": {
+      "technical": 7,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 194,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 7,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 7,
+        "acceleration": 42,
+        "agility": 156,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 7,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 23,
+        "decisions": 118,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 232,
+        "parrying": 232,
+        "aerialCommand": 232,
+        "oneOnOnes": 213,
+        "gkPositioning": 213,
+        "distribution": 61,
+        "sweeping": 42,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1991", "club": "c1207-1964" },
+      { "season": "1992", "club": "c0767-1918" },
+      { "season": "1993", "club": "c1207-1964" },
+      { "season": "1995", "club": "c0260-1896" },
+      { "season": "1996", "club": "c0260-1896" },
+      { "season": "1997", "club": "c0260-1896" },
+      { "season": "1998", "club": "c0260-1896" },
+      { "season": "1999", "club": "c0260-1896" },
+      { "season": "2000", "club": "c0260-1896" },
+      { "season": "2001", "club": "c0652-1928" },
+      { "season": "2002", "club": "c0652-1928" },
+      { "season": "2003", "club": "c0652-1928" },
+      { "season": "2004", "club": "c0652-1928" },
+      { "season": "2005", "club": "c0652-1928" },
+      { "season": "2006", "club": "c0652-1928" },
+      { "season": "2007", "club": "c0768-1980" },
+      { "season": "2008", "club": "c0768-1980" },
+      { "season": "2009", "club": "c0768-1980" },
+      { "season": "2010", "club": "c0768-1980" },
+      { "season": "2011", "club": "c0768-1980" },
+      { "season": "2012", "club": "c0768-1980" },
+      { "season": "2013", "club": "c0768-1980" }
+    ],
+    "nationalTeam": [
+      { "team": "WAL", "from": 2000, "to": 2000 },
+      { "team": "WAL", "from": 2001, "to": 2001 },
+      { "team": "WAL", "from": 2002, "to": 2002 },
+      { "team": "WAL", "from": 2003, "to": 2003 },
+      { "team": "WAL", "from": 2004, "to": 2004 },
+      { "team": "WAL", "from": 2005, "to": 2005 },
+      { "team": "WAL", "from": 2006, "to": 2006 },
+      { "team": "WAL", "from": 2007, "to": 2007 },
+      { "team": "WAL", "from": 2008, "to": 2008 },
+      { "team": "WAL", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YFB" }
+  }
+}

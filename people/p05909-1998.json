@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Unai Luis Ferrando", "given": "Unai", "family": "Luis Ferrando" },
+  "born": "1998",
+  "nationality": "ESP",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 2 },
+      { "position": "CAM", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2025,
+    "mainClub": "c0591-2000",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 232,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 118,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 99,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c0591-2000", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c0591-2000", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "club": "c0591-2000", "apps": 11, "goals": 0 },
+      { "season": "2018/19", "club": "c0591-2000", "apps": 10, "goals": 1 },
+      { "season": "2018/19", "club": "c0580-1895", "apps": 13, "goals": 5 },
+      { "season": "2019/20", "club": "c0591-2000", "apps": 25, "goals": 6 },
+      { "season": "2020/21", "club": "c0591-2000", "apps": 35, "goals": 17 },
+      { "season": "2021/22", "club": "c0591-2000", "apps": 22, "goals": 10 },
+      { "season": "2022/23", "club": "c0591-2000", "apps": 30, "goals": 17 },
+      { "season": "2023/24", "club": "c1689-1927", "apps": 22, "goals": 9 },
+      { "season": "2024/25", "club": "c1689-1927", "apps": 38, "goals": 33 },
+      { "season": "2025/26", "club": "c1689-1927", "apps": 35, "goals": 21 },
+      { "season": "2025/26", "club": "c0210-1888", "apps": 11, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2023, "to": 2023, "caps": 8, "goals": 0 },
+      { "team": "ESP", "from": 2024, "to": 2024, "caps": 3, "goals": 0 },
+      { "team": "ESP", "from": 2025, "to": 2025, "caps": 8, "goals": 2 },
+      { "team": "ESP", "from": 2026, "to": 2026, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "THR" }
+  }
+}

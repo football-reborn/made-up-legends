@@ -1,0 +1,130 @@
+{
+  "name": { "known": "César Muñoz", "given": "César", "family": "Muñoz" },
+  "born": "1979",
+  "nationality": "MEX",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2005,
+    "mainClub": "c0329-1877",
+    "categories": {
+      "technical": 42,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 42,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 99,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 23,
+        "offTheBall": 42,
+        "anticipation": 213,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 194,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 232,
+        "oneOnOnes": 213,
+        "gkPositioning": 194,
+        "distribution": 137,
+        "sweeping": 118,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1998", "club": "c0329-1877" },
+      { "season": "1999", "club": "c0329-1877" },
+      { "season": "2000", "club": "c0329-1877" },
+      { "season": "2001", "club": "c0329-1877" },
+      { "season": "2002", "club": "c0329-1877" },
+      { "season": "2003", "club": "c0329-1877" },
+      { "season": "2004", "club": "c0329-1877" },
+      { "season": "2005", "club": "c0329-1877" },
+      { "season": "2006", "club": "c0329-1877" },
+      { "season": "2007", "club": "c0329-1877" },
+      { "season": "2008", "club": "c0329-1877" },
+      { "season": "2009", "club": "c0329-1877" },
+      { "season": "2010", "club": "c0329-1877" },
+      { "season": "2011", "club": "c0329-1877" },
+      { "season": "2012", "club": "c0329-1877" },
+      { "season": "2013", "club": "c0329-1877" },
+      { "season": "2014", "club": "c0329-1877" },
+      { "season": "2015", "club": "c0329-1877" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "squad": "U21", "from": 2003, "to": 2003 },
+      { "team": "MEX", "from": 2008, "to": 2008 },
+      { "team": "MEX", "from": 2009, "to": 2009 },
+      { "team": "MEX", "from": 2010, "to": 2010 },
+      { "team": "MEX", "from": 2011, "to": 2011 },
+      { "team": "MEX", "from": 2012, "to": 2012 },
+      { "team": "MEX", "from": 2013, "to": 2013 },
+      { "team": "MEX", "from": 2014, "to": 2014 },
+      { "team": "MEX", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NXU" }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "name": { "known": "György Hartl", "given": "György", "family": "Hartl" },
+  "born": "1949",
+  "nationality": "HUN",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1976,
+    "mainClub": "c1085-1930",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1972/73", "club": "c1085-1930" },
+      { "season": "1973/74", "club": "c1085-1930" },
+      { "season": "1974/75", "club": "c1085-1930" },
+      { "season": "1975/76", "club": "c1085-1930" },
+      { "season": "1976/77", "club": "c1085-1930" },
+      { "season": "1977/78", "club": "c0078-1908", "apps": 22, "goals": 6 },
+      { "season": "1978/79", "club": "c1727-1915" },
+      { "season": "1978/79", "clubName": "Banra Athletic" },
+      { "season": "1979/80", "club": "c1727-1915" },
+      { "season": "1979/80", "clubName": "Banra Athletic" },
+      { "season": "1980/81", "club": "c1727-1915" },
+      { "season": "1980/81", "clubName": "Banra Athletic" },
+      { "season": "1981/82", "clubName": "Banra Athletic" }
+    ]
+  },
+  "coach": {
+    "stature": 137,
+    "formation": "4-2-3-1",
+    "characteristics": { "mentality": 3, "developing": -1, "motivating": 0 },
+    "spells": [
+      { "teamName": "Atlético Navamonte", "from": 1984, "to": 1986 },
+      { "team": "c0593-1942", "from": 1991, "to": 1995 },
+      { "teamName": "Atlético Navamonte", "from": 1997, "to": 2000 },
+      { "team": "c0403-1907", "from": 2002, "to": 2004 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GAO" }
+  }
+}

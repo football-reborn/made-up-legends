@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Diego Vidart", "given": "Diego", "family": "Vidart" },
+  "born": "1907",
+  "nationality": "URU",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1931,
+    "mainClub": "c1174-1956",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 80,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 99,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 99,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1927", "club": "c1174-1956" },
+      { "season": "1928", "club": "c1174-1956" },
+      { "season": "1929", "club": "c1174-1956" },
+      { "season": "1930", "club": "c1174-1956" },
+      { "season": "1931", "club": "c1174-1956" },
+      { "season": "1932", "club": "c1174-1956" },
+      { "season": "1933", "club": "c1202-1922" },
+      { "season": "1934", "club": "c1202-1922" },
+      { "season": "1935", "club": "c1202-1922" },
+      { "season": "1936", "club": "c1202-1922" },
+      { "season": "1937", "club": "c1202-1922" },
+      { "season": "1938", "club": "c1202-1922" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1928, "to": 1928 },
+      { "team": "URU", "from": 1929, "to": 1929 },
+      { "team": "URU", "from": 1930, "to": 1930 },
+      { "team": "URU", "from": 1931, "to": 1931 },
+      { "team": "URU", "from": 1932, "to": 1932 },
+      { "team": "URU", "from": 1933, "to": 1933 },
+      { "team": "URU", "from": 1934, "to": 1934 },
+      { "team": "URU", "from": 1935, "to": 1935 },
+      { "team": "URU", "from": 1936, "to": 1936 },
+      { "team": "URU", "from": 1937, "to": 1937 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SSU" }
+  }
+}

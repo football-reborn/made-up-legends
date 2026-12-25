@@ -1,0 +1,17 @@
+{
+  "name": "Gimnasia Palallana",
+  "shortName": "PAN",
+  "country": "ESP",
+  "founded": "1905",
+  "colours": { "primary": "#2e3d7a", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "porta" },
+  "kits": [
+    {
+      "home": { "shirt": "#2e3d7a", "shorts": "#ecc42a", "socks": "#2e3d7a" },
+      "away": { "shirt": "#ecc42a", "shorts": "#2e3d7a", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Dorona Pontium", "cloneShortName": "DRO" }
+  }
+}

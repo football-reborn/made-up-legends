@@ -1,0 +1,17 @@
+{
+  "name": "Germania Weidental",
+  "shortName": "WEL",
+  "country": "SUI",
+  "founded": "2008",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "ursus" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" },
+      "away": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Velaria Fulminum", "cloneShortName": "XDF" }
+  }
+}

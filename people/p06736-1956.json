@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Robert Pawelec", "given": "Robert", "family": "Pawelec" },
+  "born": "1956",
+  "nationality": "POL",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1978,
+    "mainClub": "c1553-1901",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 175,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 137,
+        "consistency": 99,
+        "ambition": 137,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1974/75", "clubName": "Clube Miraoso" },
+      { "season": "1975/76", "clubName": "Clube Miraoso" },
+      { "season": "1976/77", "club": "c1553-1901" },
+      { "season": "1977/78", "club": "c1553-1901" },
+      { "season": "1978/79", "club": "c1553-1901" },
+      { "season": "1979/80", "club": "c1553-1901" },
+      { "season": "1980/81", "club": "c1505-1895" },
+      { "season": "1981/82", "club": "c1505-1895" },
+      { "season": "1982/83", "club": "c1505-1895" },
+      { "season": "1983/84", "club": "c1505-1895" },
+      { "season": "1984/85", "club": "c1505-1895" },
+      { "season": "1985/86", "club": "c1505-1895" },
+      { "season": "1986/87", "club": "c1505-1895" },
+      { "season": "1987/88", "clubName": "Lovenu FC" },
+      { "season": "1988/89", "clubName": "Lovenu FC" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LGL" }
+  }
+}

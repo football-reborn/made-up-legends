@@ -1,0 +1,17 @@
+{
+  "name": "Jeunesse Valoux",
+  "shortName": "VAO",
+  "country": "BEL",
+  "founded": "1908",
+  "colours": { "primary": "#1b1712", "secondary": "#50b04a" },
+  "crest": { "partition": "per-fess", "charge": "corvus" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#50b04a", "socks": "#1b1712" },
+      "away": { "shirt": "#50b04a", "shorts": "#1b1712", "socks": "#50b04a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Castia Ventorum", "cloneShortName": "CTI" }
+  }
+}

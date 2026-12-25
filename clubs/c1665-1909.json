@@ -1,0 +1,17 @@
+{
+  "name": "União Torinha",
+  "shortName": "TOI",
+  "country": "POR",
+  "founded": "1909",
+  "colours": { "primary": "#50b04a", "secondary": "#ecc42a" },
+  "crest": { "partition": "quarterly", "charge": "falco" },
+  "kits": [
+    {
+      "home": { "shirt": "#50b04a", "shorts": "#ecc42a", "socks": "#50b04a" },
+      "away": { "shirt": "#ecc42a", "shorts": "#50b04a", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Valvona Cervorum", "cloneShortName": "VLO" }
+  }
+}

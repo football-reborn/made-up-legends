@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Zé Prates Sobrinho", "given": "Zé", "family": "Prates Sobrinho" },
+  "born": "1927",
+  "nationality": "BRA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1953,
+    "mainClub": "c1118-1924",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 250,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 250,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1947/48", "club": "c1367-1930" },
+      { "season": "1947/48", "clubName": "Kawazawa United" },
+      { "season": "1948/49", "club": "c1118-1924" },
+      { "season": "1949/50", "club": "c1118-1924" },
+      { "season": "1950/51", "club": "c1118-1924" },
+      { "season": "1951/52", "club": "c1118-1924" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1947, "to": 1947 },
+      { "team": "BRA", "from": 1948, "to": 1948 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EPV" }
+  }
+}

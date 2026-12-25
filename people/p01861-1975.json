@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Rodrigo Ricotti", "given": "Rodrigo", "family": "Ricotti" },
+  "born": "1975",
+  "nationality": "ARG",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2001,
+    "mainClub": "c0306-1916",
+    "categories": {
+      "technical": 42,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 194,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 213,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 232,
+        "aggression": 137,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 80,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 194,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 175,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 213,
+        "gkPositioning": 213,
+        "distribution": 175,
+        "sweeping": 137,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 99,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1999/00", "club": "c0306-1916" },
+      { "season": "2000/01", "club": "c0306-1916" },
+      { "season": "2001/02", "club": "c0306-1916" },
+      { "season": "2002/03", "club": "c0306-1916" },
+      { "season": "2003/04", "club": "c0306-1916" },
+      { "season": "2004/05", "club": "c0306-1916" },
+      { "season": "2005/06", "club": "c0306-1916" },
+      { "season": "2006/07", "club": "c0306-1916" },
+      { "season": "2007/08", "club": "c0306-1916" },
+      { "season": "2008/09", "club": "c0306-1916" },
+      { "season": "2009/10", "club": "c0306-1916" },
+      { "season": "2010/11", "club": "c0306-1916" },
+      { "season": "2011/12", "club": "c1487-1920" },
+      { "season": "2012/13", "club": "c1487-1920" },
+      { "season": "2013/14", "club": "c1487-1920" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2009, "to": 2009 },
+      { "team": "ARG", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IBO" }
+  }
+}

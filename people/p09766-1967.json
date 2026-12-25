@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Josip Juras-Kos", "given": "Josip", "family": "Juras-Kos" },
+  "born": "1967",
+  "nationality": "CRO",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "LDM", "level": 1 },
+      { "position": "RDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1993,
+    "mainClub": "c1678-1943",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1986/87", "club": "c0672-1916" },
+      { "season": "1987/88", "clubName": "SS Dornanese" },
+      { "season": "1988/89", "club": "c0672-1916" },
+      { "season": "1989/90", "club": "c0672-1916" },
+      { "season": "1990/91", "club": "c0672-1916" },
+      { "season": "1991/92", "club": "c0672-1916" },
+      { "season": "1992/93", "club": "c1678-1943", "apps": 23, "goals": 1 },
+      { "season": "1993/94", "club": "c1678-1943", "apps": 22, "goals": 3 },
+      { "season": "1994/95", "club": "c0010-1909", "apps": 8, "goals": 0 },
+      { "season": "1995/96", "club": "c0010-1909", "apps": 7, "goals": 0 },
+      { "season": "1996/97", "club": "c1678-1943", "apps": 21, "goals": 0 },
+      { "season": "1997/98", "club": "c1638-1906", "apps": 26, "goals": 1 },
+      { "season": "1998/99", "club": "c1638-1906", "apps": 22, "goals": 0 },
+      { "season": "1999/00", "clubName": "Atletico Corvatino", "apps": 21, "goals": 0 },
+      { "season": "2000/01", "clubName": "FK Novoov", "apps": 30, "goals": 1 },
+      { "season": "2001/02", "club": "c0672-1916", "apps": 30, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "from": 1992, "to": 1992, "caps": 3, "goals": 0 },
+      { "team": "CRO", "from": 1993, "to": 1993, "caps": 1, "goals": 1 },
+      { "team": "CRO", "from": 1994, "to": 1994, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IWO" }
+  }
+}

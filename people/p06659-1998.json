@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Lukáš Bubeník", "given": "Lukáš", "family": "Bubeník" },
+  "born": "1998",
+  "nationality": "CZE",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "c0805-1985",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2021/22", "club": "c1085-1930", "apps": 2, "goals": 0 },
+      { "season": "2022/23", "club": "c1085-1930", "apps": 29, "goals": 0 },
+      { "season": "2023/24", "club": "c0805-1985", "apps": 30, "goals": 0 },
+      { "season": "2024/25", "club": "c0805-1985", "apps": 36, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2019, "to": 2019, "caps": 0, "goals": 0 },
+      { "team": "CZE", "from": 2020, "to": 2020, "caps": 0, "goals": 0 },
+      { "team": "CZE", "from": 2021, "to": 2021, "caps": 1, "goals": 1 },
+      { "team": "CZE", "from": 2022, "to": 2022, "caps": 1, "goals": 0 },
+      { "team": "CZE", "from": 2023, "to": 2023, "caps": 3, "goals": 0 },
+      { "team": "CZE", "from": 2024, "to": 2024, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SLS" }
+  }
+}

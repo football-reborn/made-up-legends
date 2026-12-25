@@ -1,0 +1,17 @@
+{
+  "name": "US Albirate",
+  "shortName": "ABT",
+  "country": "ITA",
+  "founded": "1913",
+  "colours": { "primary": "#8e5a2e", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "lilium" },
+  "kits": [
+    {
+      "home": { "shirt": "#8e5a2e", "shorts": "#ecc42a", "socks": "#8e5a2e" },
+      "away": { "shirt": "#ecc42a", "shorts": "#8e5a2e", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Silona Luporum", "cloneShortName": "KJS" }
+  }
+}

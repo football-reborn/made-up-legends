@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Johan Vroom", "given": "Johan", "family": "Vroom" },
+  "born": "1965",
+  "nationality": "NED",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1992,
+    "mainClub": "c0256-1888",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1982", "club": "c0465-1927", "apps": 0, "goals": 0 },
+      { "season": "1983", "club": "c0465-1927", "apps": 1, "goals": 0 },
+      { "season": "1984", "club": "c0465-1927", "apps": 22, "goals": 2 },
+      { "season": "1985", "club": "c0465-1927", "apps": 21, "goals": 0 },
+      { "season": "1986", "club": "c0465-1927", "apps": 12, "goals": 5 },
+      { "season": "1987", "club": "c0465-1927", "apps": 19, "goals": 3 },
+      { "season": "1988", "club": "c0465-1927", "apps": 7, "goals": 1 },
+      { "season": "1988/89", "club": "c0019-1899" },
+      { "season": "1989/90", "club": "c1793-1898", "apps": 13, "goals": 0 },
+      { "season": "1989/90", "club": "c0812-1900", "apps": 16, "goals": 0 },
+      { "season": "1990", "club": "c0633-1897" },
+      { "season": "1991", "club": "c0633-1897" },
+      { "season": "1991", "club": "c0256-1888" },
+      { "season": "1992", "club": "c0256-1888" },
+      { "season": "1993", "club": "c0256-1888" },
+      { "season": "1994", "club": "c0256-1888" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1985, "to": 1985, "caps": 7, "goals": 1 },
+      { "team": "NED", "from": 1986, "to": 1986, "caps": 8, "goals": 0 },
+      { "team": "NED", "from": 1987, "to": 1987, "caps": 7, "goals": 0 },
+      { "team": "NED", "from": 1988, "to": 1988, "caps": 4, "goals": 1 },
+      { "team": "NED", "from": 1989, "to": 1989 },
+      { "team": "NED", "from": 1990, "to": 1990 },
+      { "team": "NED", "from": 1991, "to": 1991 },
+      { "team": "NED", "from": 1992, "to": 1992 },
+      { "team": "NED", "from": 1993, "to": 1993, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FLL" }
+  }
+}

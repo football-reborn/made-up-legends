@@ -1,0 +1,17 @@
+{
+  "name": "Rosås FF",
+  "shortName": "RSS",
+  "country": "FIN",
+  "founded": "1919",
+  "colours": { "primary": "#ecc42a", "secondary": "#8e5a2e" },
+  "crest": { "partition": "per-chevron", "charge": "sol" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#8e5a2e", "socks": "#ecc42a" },
+      "away": { "shirt": "#8e5a2e", "shorts": "#ecc42a", "socks": "#8e5a2e" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Lupanum Silvarum", "cloneShortName": "UBL" }
+  }
+}

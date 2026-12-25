@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Salif Ba", "given": "Salif", "family": "Ba" },
+  "born": "1990",
+  "nationality": "SEN",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2016,
+    "mainClub": "c0632-2008",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c1784-1906" },
+      { "season": "2009/10", "club": "c1784-1906" },
+      { "season": "2010/11", "club": "c1688-1900" },
+      { "season": "2011/12", "club": "c1688-1900" },
+      { "season": "2012/13", "club": "c1688-1900" },
+      { "season": "2013/14", "club": "c1291-1901" },
+      { "season": "2014/15", "club": "c0632-2008" },
+      { "season": "2015/16", "club": "c0632-2008" },
+      { "season": "2016/17", "club": "c0632-2008" },
+      { "season": "2017/18", "club": "c1688-1900", "apps": 33, "goals": 3 },
+      { "season": "2018/19", "club": "c1688-1900", "apps": 23 },
+      { "season": "2019/20", "club": "c1688-1900", "apps": 31, "goals": 3 },
+      { "season": "2020/21", "club": "c1688-1900", "apps": 28, "goals": 2 },
+      { "season": "2021/22", "club": "c0536-1897" },
+      { "season": "2022/23", "club": "c0536-1897" },
+      { "season": "2023/24", "club": "c1784-1906" },
+      { "season": "2024/25", "club": "c1784-1906" },
+      { "season": "2025/26", "club": "c1784-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "from": 2016, "to": 2016, "caps": 3, "goals": 1 },
+      { "team": "SEN", "from": 2017, "to": 2017 },
+      { "team": "SEN", "from": 2018, "to": 2018, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EME" }
+  }
+}

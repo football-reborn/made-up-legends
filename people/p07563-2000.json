@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Luis Torrico", "given": "Luis", "family": "Torrico" },
+  "born": "2000",
+  "nationality": "PER",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2026,
+    "mainClub": "c0509-1919",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 232,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2019/20", "clubName": "Norsund FF", "apps": 26, "goals": 0 },
+      { "season": "2019/20", "club": "c1251-1930", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c1251-1930", "apps": 31, "goals": 1 },
+      { "season": "2021/22", "club": "c0210-1888", "apps": 12, "goals": 0 },
+      { "season": "2022/23", "club": "c0210-1888", "apps": 34, "goals": 0 },
+      { "season": "2023/24", "club": "c0210-1888", "apps": 22, "goals": 0 },
+      { "season": "2024/25", "club": "c0509-1919", "apps": 12, "goals": 0 },
+      { "season": "2025/26", "club": "c0509-1919", "apps": 15, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 2023, "to": 2023, "caps": 7, "goals": 1 },
+      { "team": "PER", "from": 2025, "to": 2025, "caps": 11, "goals": 0 },
+      { "team": "PER", "from": 2026, "to": 2026, "caps": 4, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WYX" }
+  }
+}

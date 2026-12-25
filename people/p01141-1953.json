@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Darren Dalziel", "given": "Darren", "family": "Dalziel" },
+  "born": "1953",
+  "nationality": "SCO",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1978,
+    "mainClub": "c0790-1904",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1970/71", "club": "c0400-1918" },
+      { "season": "1971/72", "club": "c0400-1918" },
+      { "season": "1972/73", "club": "c0400-1918", "apps": 21, "goals": 10 },
+      { "season": "1973/74", "club": "c0400-1918", "apps": 0, "goals": 0 },
+      { "season": "1974/75", "club": "c0400-1918", "apps": 26, "goals": 8 },
+      { "season": "1975/76", "club": "c0400-1918", "apps": 26, "goals": 8 },
+      { "season": "1976/77", "club": "c0400-1918", "apps": 27, "goals": 9 },
+      { "season": "1977/78", "club": "c0400-1918", "apps": 1, "goals": 1 },
+      { "season": "1978/79", "club": "c0400-1918", "apps": 26, "goals": 8 },
+      { "season": "1979/80", "club": "c0400-1918", "apps": 23, "goals": 9 },
+      { "season": "1980/81", "club": "c0174-1913" },
+      { "season": "1981/82", "club": "c0400-1918" },
+      { "season": "1982/83", "club": "c0790-1904", "apps": 29, "goals": 4 },
+      { "season": "1983/84", "club": "c0790-1904", "apps": 29, "goals": 12 },
+      { "season": "1984/85", "club": "c0087-1920", "apps": 37, "goals": 7 },
+      { "season": "1985/86", "club": "c0087-1920", "apps": 34, "goals": 4 },
+      { "season": "1986/87", "club": "c0087-1920", "apps": 34, "goals": 5 },
+      { "season": "1987/88", "club": "c1192-1916", "apps": 30, "goals": 1 },
+      { "season": "1988/89", "club": "c0790-1904", "apps": 29, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1976, "to": 1976 },
+      { "team": "SCO", "from": 1977, "to": 1977 },
+      { "team": "SCO", "from": 1978, "to": 1978 },
+      { "team": "SCO", "from": 1979, "to": 1979 },
+      { "team": "SCO", "from": 1980, "to": 1980 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MPC" }
+  }
+}

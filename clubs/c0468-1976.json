@@ -1,0 +1,17 @@
+{
+  "name": "Estudiantes de Lorazal",
+  "shortName": "LRZ",
+  "country": "COL",
+  "founded": "1976",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "corvus" },
+  "kits": [
+    {
+      "home": { "shirt": "#2e3d7a", "shorts": "#efe6d4", "socks": "#2e3d7a" },
+      "away": { "shirt": "#efe6d4", "shorts": "#2e3d7a", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Orvaria Montium", "cloneShortName": "OAA" }
+  }
+}

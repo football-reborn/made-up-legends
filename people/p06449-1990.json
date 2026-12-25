@@ -1,0 +1,124 @@
+{
+  "name": { "known": "César Tantaleán", "given": "César", "family": "Tantaleán" },
+  "born": "1990",
+  "nationality": "PER",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2016,
+    "mainClub": "c0333-1949",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 137,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2010", "club": "c0333-1949", "apps": 21, "goals": 0 },
+      { "season": "2011", "club": "c0333-1949", "apps": 42, "goals": 0 },
+      { "season": "2012", "club": "c0333-1949", "apps": 12, "goals": 0 },
+      { "season": "2012/13", "club": "c0536-1897", "apps": 8, "goals": 0 },
+      { "season": "2013", "club": "c0333-1949", "apps": 26, "goals": 0 },
+      { "season": "2014", "club": "c0333-1949", "apps": 37, "goals": 0 },
+      { "season": "2015", "club": "c0333-1949", "apps": 49, "goals": 0 },
+      { "season": "2016", "club": "c0333-1949", "apps": 21, "goals": 0 },
+      { "season": "2017", "club": "c0333-1949", "apps": 8, "goals": 0 },
+      { "season": "2018", "club": "c0333-1949", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 2011, "to": 2011, "caps": 5, "goals": 0 },
+      { "team": "PER", "from": 2012, "to": 2012, "caps": 17, "goals": 0 },
+      { "team": "PER", "from": 2013, "to": 2013, "caps": 4, "goals": 0 },
+      { "team": "PER", "from": 2014, "to": 2014, "caps": 9, "goals": 0 },
+      { "team": "PER", "from": 2015, "to": 2015, "caps": 2, "goals": 0 },
+      { "team": "PER", "from": 2016, "to": 2016, "caps": 0, "goals": 0 },
+      { "team": "PER", "from": 2017, "to": 2017, "caps": 14, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NYQ" }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Aleksei Kurganov", "given": "Aleksei", "family": "Kurganov" },
+  "born": "2003",
+  "nationality": "RUS",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2026,
+    "mainClub": "c1509-1887",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 232,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "c1557-1997", "apps": 3, "goals": 0 },
+      { "season": "2021/22", "club": "c1557-1997", "apps": 3, "goals": 0 },
+      { "season": "2021/22", "club": "c1509-1887", "apps": 12, "goals": 0 },
+      { "season": "2022/23", "club": "c1557-1997", "apps": 1, "goals": 0 },
+      { "season": "2022/23", "club": "c1509-1887", "apps": 12, "goals": 0 },
+      { "season": "2023/24", "club": "c1509-1887", "apps": 17, "goals": 1 },
+      { "season": "2024/25", "club": "c1509-1887", "apps": 29, "goals": 0 },
+      { "season": "2025/26", "club": "c1509-1887", "apps": 30, "goals": 0 },
+      { "season": "2026/27", "club": "c1509-1887", "apps": 29, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "from": 2025, "to": 2025, "caps": 10, "goals": 0 },
+      { "team": "RUS", "from": 2026, "to": 2026, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KSH" }
+  }
+}

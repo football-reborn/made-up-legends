@@ -1,0 +1,17 @@
+{
+  "name": "Stourwick Rangers",
+  "shortName": "STO",
+  "country": "ENG",
+  "founded": "1867",
+  "colours": { "primary": "#ec7820", "secondary": "#50b04a" },
+  "crest": { "partition": "per-bend", "charge": "apis" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#50b04a", "socks": "#ec7820" },
+      "away": { "shirt": "#50b04a", "shorts": "#ec7820", "socks": "#50b04a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Auracum Draconum", "cloneShortName": "AUA" }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "name": { "known": "Petter Hasanović", "given": "Petter", "family": "Hasanović" },
+  "born": "1905",
+  "nationality": "SWE",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1933,
+    "mainClub": "c0151-1915",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 213,
+        "strength": 250,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 250,
+        "flair": 156,
+        "determination": 250,
+        "aggression": 250,
+        "bravery": 250,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 175,
+        "anticipation": 250,
+        "vision": 175,
+        "decisions": 232,
+        "communication": 232,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1922/23", "club": "c1444-1898", "apps": 0, "goals": 0 },
+      { "season": "1923/24", "club": "c0873-1900", "apps": 0, "goals": 0 },
+      { "season": "1924/25", "club": "c0873-1900", "apps": 0, "goals": 0 },
+      { "season": "1925/26", "club": "c1444-1898", "apps": 36, "goals": 4 },
+      { "season": "1926/27", "club": "c0873-1900", "apps": 8, "goals": 0 },
+      { "season": "1926/27", "club": "c1444-1898", "apps": 16, "goals": 0 },
+      { "season": "1927/28", "club": "c1444-1898", "apps": 35, "goals": 3 },
+      { "season": "1928/29", "club": "c1444-1898", "apps": 29, "goals": 2 },
+      { "season": "1929/30", "club": "c1444-1898", "apps": 36, "goals": 0 },
+      { "season": "1930/31", "club": "c1064-1927", "apps": 25, "goals": 1 },
+      { "season": "1931/32", "club": "c1064-1927", "apps": 12, "goals": 2 },
+      { "season": "1932/33", "club": "c1064-1927", "apps": 18, "goals": 1 },
+      { "season": "1933/34", "club": "c1064-1927", "apps": 25, "goals": 2 },
+      { "season": "1934/35", "club": "c1064-1927", "apps": 23, "goals": 1 },
+      { "season": "1935/36", "club": "c1064-1927", "apps": 25, "goals": 4 },
+      { "season": "1936/37", "club": "c1064-1927", "apps": 28, "goals": 4 },
+      { "season": "1937/38", "club": "c1444-1898", "apps": 35, "goals": 2 },
+      { "season": "1938/39", "club": "c1444-1898", "apps": 26, "goals": 8 },
+      { "season": "1939/40", "club": "c1444-1898", "apps": 23, "goals": 1 },
+      { "season": "1940/41", "club": "c1444-1898", "apps": 20, "goals": 6 },
+      { "season": "1941", "club": "c1278-2008", "apps": 15, "goals": 1 },
+      { "season": "1941/42", "club": "c1444-1898", "apps": 8, "goals": 1 },
+      { "season": "1942/43", "club": "c1444-1898", "apps": 8, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "U17", "from": 1922, "to": 1922 },
+      { "team": "SWE", "squad": "U18", "from": 1922, "to": 1922 },
+      { "team": "SWE", "squad": "U18", "from": 1923, "to": 1923 },
+      { "team": "SWE", "squad": "U19", "from": 1923, "to": 1923 },
+      { "team": "SWE", "squad": "U19", "from": 1924, "to": 1924 },
+      { "team": "SWE", "squad": "U20", "from": 1924, "to": 1924 },
+      { "team": "SWE", "squad": "U20", "from": 1925, "to": 1925 },
+      { "team": "SWE", "squad": "U21", "from": 1925, "to": 1925 },
+      { "team": "SWE", "squad": "U21", "from": 1926, "to": 1926 },
+      { "team": "SWE", "squad": "U21", "from": 1927, "to": 1927 },
+      { "team": "SWE", "squad": "U21", "from": 1928, "to": 1928 },
+      { "team": "SWE", "squad": "U23", "from": 1927, "to": 1927 },
+      { "team": "SWE", "from": 1928, "to": 1928, "caps": 4, "goals": 1 },
+      { "team": "SWE", "from": 1929, "to": 1929, "caps": 8, "goals": 0 },
+      { "team": "SWE", "from": 1930, "to": 1930, "caps": 6, "goals": 0 },
+      { "team": "SWE", "from": 1931, "to": 1931, "caps": 1, "goals": 0 },
+      { "team": "SWE", "from": 1932, "to": 1932, "caps": 2, "goals": 1 },
+      { "team": "SWE", "from": 1933, "to": 1933, "caps": 1, "goals": 0 },
+      { "team": "SWE", "from": 1937, "to": 1937, "caps": 4, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OKL" }
+  }
+}

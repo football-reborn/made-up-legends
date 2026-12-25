@@ -1,0 +1,151 @@
+{
+  "name": { "known": "Igor Buva", "given": "Igor", "family": "Buva" },
+  "born": "1984",
+  "nationality": "CRO",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "RDF", "level": 1 },
+      { "position": "LDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2010,
+    "mainClub": "c1802-1917",
+    "categories": {
+      "technical": 23,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 213,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 99,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 42,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 232,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 232,
+        "oneOnOnes": 194,
+        "gkPositioning": 250,
+        "distribution": 194,
+        "sweeping": 118,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 42,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2003", "clubName": "Nahda Umm Fajr", "apps": 11, "goals": 0, "conceded": 8 },
+      { "season": "2003/04", "club": "c0873-1900", "apps": 0, "conceded": 0 },
+      { "season": "2004", "club": "c0684-1895", "apps": 22, "goals": 0, "conceded": 15 },
+      { "season": "2005", "club": "c0684-1895", "apps": 20, "goals": 0, "conceded": 27 },
+      { "season": "2006", "club": "c0684-1895", "apps": 26, "goals": 0, "conceded": 24 },
+      { "season": "2007", "club": "c0684-1895", "apps": 7, "goals": 0, "conceded": 8 },
+      { "season": "2007/08", "club": "c0794-1905", "apps": 38, "goals": 0, "conceded": 42 },
+      { "season": "2008/09", "club": "c0794-1905", "apps": 24, "goals": 0, "conceded": 34 },
+      { "season": "2009/10", "club": "c0436-1891", "apps": 14, "goals": 0, "conceded": 16 },
+      { "season": "2010/11", "club": "c0436-1891", "apps": 5, "goals": 0, "conceded": 14 },
+      { "season": "2011/12", "club": "c1802-1917", "apps": 33, "goals": 0, "conceded": 32 },
+      { "season": "2012/13", "club": "c1802-1917", "apps": 34, "goals": 0, "conceded": 29 },
+      { "season": "2013/14", "club": "c1802-1917", "apps": 34, "goals": 0, "conceded": 31 },
+      { "season": "2014/15", "club": "c1802-1917", "apps": 22, "goals": 0, "conceded": 29 },
+      { "season": "2015/16", "club": "c1584-1924", "apps": 34, "goals": 0, "conceded": 37 },
+      { "season": "2016/17", "club": "c1584-1924", "apps": 32, "goals": 0, "conceded": 36 },
+      { "season": "2017/18", "club": "c1584-1924", "apps": 25, "goals": 0, "conceded": 56 },
+      { "season": "2018/19", "club": "c1584-1924", "apps": 13, "goals": 0, "conceded": 14 },
+      { "season": "2019", "club": "c0684-1895", "apps": 7, "goals": 0, "conceded": 11 },
+      { "season": "2020", "club": "c0684-1895", "apps": 29, "goals": 0, "conceded": 27 },
+      { "season": "2021", "club": "c0684-1895", "apps": 24, "goals": 0, "conceded": 28 }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "squad": "U16", "from": 2000, "to": 2000 },
+      { "team": "CRO", "squad": "U16", "from": 2001, "to": 2001 },
+      { "team": "CRO", "squad": "U18", "from": 2002, "to": 2002 },
+      { "team": "CRO", "squad": "U21", "from": 2002, "to": 2002 },
+      { "team": "CRO", "squad": "U21", "from": 2003, "to": 2003 },
+      { "team": "CRO", "squad": "U21", "from": 2004, "to": 2004 },
+      { "team": "CRO", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "CRO", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "CRO", "from": 2005, "to": 2005, "caps": 3, "goals": 0, "conceded": 6 },
+      { "team": "CRO", "from": 2006, "to": 2006, "caps": 11, "goals": 0, "conceded": 6 },
+      { "team": "CRO", "from": 2007, "to": 2007, "caps": 14, "goals": 0, "conceded": 12 },
+      { "team": "CRO", "from": 2008, "to": 2008, "caps": 8, "goals": 0, "conceded": 4 },
+      { "team": "CRO", "from": 2009, "to": 2009, "caps": 6, "goals": 0, "conceded": 8 },
+      { "team": "CRO", "from": 2010, "to": 2010, "caps": 9, "goals": 0, "conceded": 12 },
+      { "team": "CRO", "from": 2011, "to": 2011, "caps": 11, "goals": 0, "conceded": 11 },
+      { "team": "CRO", "from": 2012, "to": 2012, "caps": 9, "goals": 0, "conceded": 6 },
+      { "team": "CRO", "from": 2013, "to": 2013, "caps": 5, "goals": 0, "conceded": 7 },
+      { "team": "CRO", "from": 2014, "to": 2014, "caps": 11, "goals": 0, "conceded": 8 },
+      { "team": "CRO", "from": 2015, "to": 2015, "caps": 12, "goals": 0, "conceded": 17 },
+      { "team": "CRO", "from": 2016, "to": 2016, "caps": 11, "goals": 0, "conceded": 14 },
+      { "team": "CRO", "from": 2017, "to": 2017, "caps": 6, "goals": 0, "conceded": 4 },
+      { "team": "CRO", "from": 2018, "to": 2018, "caps": 10, "goals": 0, "conceded": 8 },
+      { "team": "CRO", "from": 2019, "to": 2019, "caps": 7, "goals": 0, "conceded": 5 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LAP" }
+  }
+}

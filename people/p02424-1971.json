@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Fraser Garside", "given": "Fraser", "family": "Garside" },
+  "born": "1971",
+  "nationality": "ENG",
+  "appearance": { "height": 195 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1999,
+    "mainClub": "c0829-1987",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1995", "club": "c0715-1999", "apps": 25, "goals": 2 },
+      { "season": "1995", "club": "c0829-1987", "apps": 3, "goals": 0 },
+      { "season": "1996", "club": "c0829-1987", "apps": 34, "goals": 3 },
+      { "season": "1997", "club": "c0829-1987", "apps": 32, "goals": 6 },
+      { "season": "1998", "club": "c0829-1987", "apps": 27, "goals": 3 },
+      { "season": "1999", "club": "c0829-1987", "apps": 30, "goals": 5 },
+      { "season": "2000", "club": "c0829-1987", "apps": 14, "goals": 0 },
+      { "season": "2000/01", "club": "c0778-1971", "apps": 18, "goals": 3 },
+      { "season": "2001/02", "club": "c0778-1971", "apps": 26, "goals": 4 },
+      { "season": "2002/03", "club": "c0778-1971", "apps": 19, "goals": 2 },
+      { "season": "2003/04", "club": "c0778-1971", "apps": 25, "goals": 2 },
+      { "season": "2004", "club": "c0829-1987", "apps": 5, "goals": 1 },
+      { "season": "2005", "club": "c0829-1987", "apps": 26, "goals": 0 },
+      { "season": "2006", "club": "c0829-1987", "apps": 27, "goals": 2 },
+      { "season": "2007", "club": "c0829-1987", "apps": 37, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1997, "to": 1997, "caps": 2, "goals": 0 },
+      { "team": "ENG", "from": 1998, "to": 1998, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 1999, "to": 1999, "caps": 1, "goals": 0 },
+      { "team": "ENG", "from": 2000, "to": 2000, "caps": 1, "goals": 1 },
+      { "team": "ENG", "from": 2001, "to": 2001, "caps": 1, "goals": 1 },
+      { "team": "ENG", "from": 2002, "to": 2002, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IWK" }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Mikkel Holm Nørby", "given": "Mikkel", "family": "Holm Nørby" },
+  "born": "2000",
+  "nationality": "DEN",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2026,
+    "mainClub": "c0002-1898",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c0964-1884", "apps": 1, "goals": 0 },
+      { "season": "2018/19", "club": "c0964-1884", "apps": 9, "goals": 1 },
+      { "season": "2019/20", "club": "c0964-1884", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c0199-1874", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "club": "c1510-1894", "apps": 27, "goals": 11 },
+      { "season": "2022/23", "club": "c1790-1900", "apps": 22, "goals": 10 },
+      { "season": "2022/23", "clubName": "Sporting Tunsa", "apps": 1, "goals": 0 },
+      { "season": "2023/24", "club": "c0002-1898", "apps": 30, "goals": 10 },
+      { "season": "2024/25", "club": "c0002-1898", "apps": 31, "goals": 12 },
+      { "season": "2025/26", "club": "c0002-1898", "apps": 27, "goals": 10 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "squad": "U16", "from": 2015, "to": 2015 },
+      { "team": "DEN", "squad": "U16", "from": 2016, "to": 2016 },
+      { "team": "DEN", "squad": "U17", "from": 2016, "to": 2016 },
+      { "team": "DEN", "squad": "U17", "from": 2017, "to": 2017 },
+      { "team": "DEN", "squad": "U18", "from": 2017, "to": 2017 },
+      { "team": "DEN", "squad": "U19", "from": 2018, "to": 2018 },
+      { "team": "DEN", "squad": "U19", "from": 2019, "to": 2019 },
+      { "team": "DEN", "squad": "U19", "from": 2020, "to": 2020 },
+      { "team": "DEN", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "DEN", "squad": "U21", "from": 2021, "to": 2021 },
+      { "team": "DEN", "squad": "U21", "from": 2022, "to": 2022 },
+      { "team": "DEN", "from": 2021, "to": 2021, "caps": 1, "goals": 4 },
+      { "team": "DEN", "from": 2022, "to": 2022, "caps": 0, "goals": 0 },
+      { "team": "DEN", "from": 2023, "to": 2023, "caps": 3, "goals": 1 },
+      { "team": "DEN", "from": 2024, "to": 2024, "caps": 9, "goals": 10 },
+      { "team": "DEN", "from": 2025, "to": 2025, "caps": 3, "goals": 0 },
+      { "team": "DEN", "from": 2026, "to": 2026, "caps": 13, "goals": 7 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WXY" }
+  }
+}

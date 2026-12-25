@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Dejan de Montigny", "given": "Dejan", "family": "de Montigny" },
+  "born": "1985",
+  "nationality": "CAN",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2013,
+    "mainClub": "c0591-2000",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 250,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 232,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2003/04", "club": "c1375-1922", "apps": 3, "goals": 0 },
+      { "season": "2004/05", "club": "c1375-1922", "apps": 26, "goals": 1 },
+      { "season": "2005/06", "club": "c1375-1922", "apps": 29, "goals": 8 },
+      { "season": "2006/07", "club": "c1231-1943", "apps": 18, "goals": 0 },
+      { "season": "2007/08", "club": "c1231-1943", "apps": 29, "goals": 3 },
+      { "season": "2008/09", "club": "c1231-1943", "apps": 27, "goals": 0 },
+      { "season": "2009/10", "club": "c1231-1943", "apps": 29, "goals": 11 },
+      { "season": "2010/11", "club": "c1231-1943", "apps": 3, "goals": 0 },
+      { "season": "2010/11", "club": "c0591-2000", "apps": 23, "goals": 2 },
+      { "season": "2011/12", "club": "c0591-2000", "apps": 34, "goals": 5 },
+      { "season": "2012/13", "club": "c0591-2000", "apps": 16, "goals": 3 },
+      { "season": "2012/13", "club": "c1825-1972", "apps": 15, "goals": 3 },
+      { "season": "2013/14", "club": "c1825-1972", "apps": 29, "goals": 5 },
+      { "season": "2014/15", "club": "c1825-1972", "apps": 30, "goals": 7 },
+      { "season": "2015/16", "club": "c0161-1906", "apps": 18, "goals": 1 },
+      { "season": "2016/17", "club": "c0161-1906", "apps": 20, "goals": 3 },
+      { "season": "2017/18", "club": "c0161-1906", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c1002-1976", "apps": 10, "goals": 0 },
+      { "season": "2018/19", "club": "c1864-1922" },
+      { "season": "2018/19", "club": "c1231-1943" }
+    ],
+    "nationalTeam": [
+      { "team": "CAN", "squad": "U19", "from": 2004, "to": 2004 },
+      { "team": "CAN", "squad": "U19", "from": 2006, "to": 2006 },
+      { "team": "CAN", "squad": "U20", "from": 2006, "to": 2006 },
+      { "team": "CAN", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "CAN", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "CAN", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GTI" }
+  }
+}

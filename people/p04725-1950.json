@@ -1,0 +1,25 @@
+{
+  "name": { "known": "Jaroslav Kozák", "given": "Jaroslav", "family": "Kozák" },
+  "born": "1950",
+  "nationality": "TCH",
+  "coach": {
+    "stature": 137,
+    "formation": "4-2-2-2",
+    "otherFormations": ["1-2-5-2"],
+    "characteristics": { "mentality": 3, "developing": 0, "motivating": -1 },
+    "spells": [
+      { "team": "c1437-1948", "from": 1986, "to": 1995 },
+      { "team": "c1437-1948", "from": 1997, "to": 1999 },
+      { "team": "c1011-1967", "from": 2000, "to": 2001 },
+      { "teamName": "Kelstead", "from": 2001, "to": 2004 },
+      { "teamName": "Borussia Grünwald", "from": 2005, "to": 2007 },
+      { "teamName": "Dar Nur Club", "from": 2005, "to": 2005 },
+      { "teamName": "Sporting Changhai", "from": 2005, "to": 2008 },
+      { "team": "THA", "from": 2005, "to": 2007 },
+      { "teamName": "Slovan Bregnik", "from": 2007, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ANX" }
+  }
+}

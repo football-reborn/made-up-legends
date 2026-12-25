@@ -1,0 +1,124 @@
+{
+  "name": { "known": "David Hinestroza", "given": "David", "family": "Hinestroza" },
+  "born": "1994",
+  "nationality": "COL",
+  "appearance": { "height": 165 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2020,
+    "mainClub": "c0542-1965",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2010/11", "club": "c0542-1965" },
+      { "season": "2011/12", "club": "c0542-1965", "apps": 7, "goals": 0 },
+      { "season": "2012/13", "club": "c0542-1965", "apps": 4, "goals": 0 },
+      { "season": "2012/13", "clubName": "Entente Walodor", "apps": 11, "goals": 5 },
+      { "season": "2013/14", "club": "c0496-1898", "apps": 30, "goals": 4 },
+      { "season": "2014/15", "club": "c0542-1965", "apps": 31, "goals": 8 },
+      { "season": "2015/16", "club": "c0542-1965", "apps": 13, "goals": 3 },
+      { "season": "2015/16", "club": "c0190-1919", "apps": 10, "goals": 1 },
+      { "season": "2016/17", "club": "c0451-1903", "apps": 21, "goals": 4 },
+      { "season": "2017/18", "club": "c0451-1903", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "club": "c0530-1891", "apps": 28, "goals": 10 },
+      { "season": "2018/19", "club": "c0530-1891", "apps": 30, "goals": 10 },
+      { "season": "2019/20", "club": "c1553-1901", "apps": 25, "goals": 4 },
+      { "season": "2020/21", "club": "c1553-1901", "apps": 25, "goals": 2 },
+      { "season": "2021/22", "club": "c0495-1913", "apps": 35, "goals": 9 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "squad": "U17", "from": 2009, "to": 2009 },
+      { "team": "COL", "squad": "U17", "from": 2010, "to": 2010 },
+      { "team": "COL", "squad": "U19", "from": 2011, "to": 2011 },
+      { "team": "COL", "squad": "U21", "from": 2014, "to": 2014 },
+      { "team": "COL", "squad": "U21", "from": 2015, "to": 2015 },
+      { "team": "COL", "from": 2019, "to": 2019, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MNM" }
+  }
+}

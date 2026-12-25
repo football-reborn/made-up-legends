@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Jordy Gerritsma", "given": "Jordy", "family": "Gerritsma" },
+  "born": "1999",
+  "nationality": "NED",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CDF", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2025,
+    "mainClub": "c0031-1920",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 137,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c1399-1981", "apps": 19, "goals": 2 },
+      { "season": "2018/19", "club": "c1399-1981", "apps": 19, "goals": 0 },
+      { "season": "2019/20", "club": "c1399-1981", "apps": 10, "goals": 0 },
+      { "season": "2020/21", "club": "c1872-1923", "apps": 15, "goals": 1 },
+      { "season": "2021/22", "club": "c1872-1923", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "club": "c0953-1943", "apps": 29, "goals": 4 },
+      { "season": "2022/23", "club": "c0953-1943", "apps": 20, "goals": 2 },
+      { "season": "2022/23", "club": "c1413-1947", "apps": 9, "goals": 0 },
+      { "season": "2023/24", "club": "c1413-1947", "apps": 4, "goals": 0 },
+      { "season": "2023/24", "club": "c0031-1920", "apps": 16, "goals": 1 },
+      { "season": "2024/25", "club": "c0031-1920", "apps": 21, "goals": 3 },
+      { "season": "2025/26", "club": "c0031-1920", "apps": 32, "goals": 2 },
+      { "season": "2026/27", "club": "c0031-1920", "apps": 30, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2022, "to": 2022, "caps": 3, "goals": 0 },
+      { "team": "NED", "from": 2025, "to": 2025, "caps": 3, "goals": 1 },
+      { "team": "NED", "from": 2026, "to": 2026, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ENH" }
+  }
+}

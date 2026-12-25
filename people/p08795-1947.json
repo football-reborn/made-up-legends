@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Everton da Costa", "given": "Everton", "family": "da Costa" },
+  "born": "1947",
+  "nationality": "BRA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "RDF", "level": 3 },
+      { "position": "CDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1973,
+    "mainClub": "c1483-1902",
+    "categories": {
+      "technical": 194,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 213,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1965/66", "club": "c0084-1900" },
+      { "season": "1966/67", "club": "c0084-1900" },
+      { "season": "1967/68", "club": "c0084-1900" },
+      { "season": "1968/69", "club": "c0084-1900" },
+      { "season": "1969/70", "club": "c0495-1913", "apps": 31, "goals": 4 },
+      { "season": "1970/71", "club": "c0495-1913", "apps": 23, "goals": 4 },
+      { "season": "1971/72", "club": "c0495-1913", "apps": 33, "goals": 2 },
+      { "season": "1972/73", "club": "c1692-1879", "apps": 29, "goals": 7 },
+      { "season": "1973/74", "club": "c1483-1902", "apps": 17, "goals": 0 },
+      { "season": "1974/75", "club": "c0451-1903" },
+      { "season": "1975/76", "club": "c0451-1903" },
+      { "season": "1976/77", "club": "c0169-1939" },
+      { "season": "1977/78", "club": "c0169-1939" },
+      { "season": "1978/79", "club": "c0303-1927", "apps": 8, "goals": 0 },
+      { "season": "1979/80", "club": "c1526-1940", "apps": 3, "goals": 0 },
+      { "season": "1980/81", "clubName": "Alsfors IF" },
+      { "season": "1981/82", "clubName": "Alsfors IF" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1968, "to": 1968, "caps": 9, "goals": 1 },
+      { "team": "BRA", "from": 1969, "to": 1969, "caps": 7, "goals": 0 },
+      { "team": "BRA", "from": 1970, "to": 1970, "caps": 4, "goals": 1 },
+      { "team": "BRA", "from": 1971, "to": 1971, "caps": 5, "goals": 0 },
+      { "team": "BRA", "from": 1972, "to": 1972, "caps": 7, "goals": 2 },
+      { "team": "BRA", "from": 1973, "to": 1973, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GBV" }
+  }
+}

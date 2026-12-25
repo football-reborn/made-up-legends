@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Kenneth Ansah", "given": "Kenneth", "family": "Ansah" },
+  "born": "1905",
+  "nationality": "NED",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1930,
+    "mainClub": "c1006",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 118,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 80,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "nationalTeam": [
+      { "team": "NED", "from": 1932, "to": 1932, "caps": 1, "goals": 0 },
+      { "team": "NED", "from": 1936, "to": 1936, "caps": 3, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MVK" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Taşdere SK",
+  "shortName": "TSD",
+  "country": "TUR",
+  "founded": "1968",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "gallus" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" },
+      "away": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Falanum Coronarum", "cloneShortName": "UCN" }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Juande Escribano", "given": "Juande", "family": "Escribano" },
+  "born": "1977",
+  "nationality": "ESP",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2003,
+    "mainClub": "c1718-1924",
+    "categories": {
+      "technical": 80,
+      "physical": 137,
+      "mental": 175,
+      "tactical": 137,
+      "goalkeeping": 194,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 156,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 42,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 213,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 156,
+        "sweeping": 175,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1999/00", "club": "c1718-1924" },
+      { "season": "2000/01", "club": "c1718-1924" },
+      { "season": "2004/05", "club": "c1718-1924" },
+      { "season": "2005/06", "club": "c1718-1924" },
+      { "season": "2006/07", "club": "c1718-1924" },
+      { "season": "2007/08", "club": "c1718-1924" },
+      { "season": "2008/09", "club": "c1718-1924" },
+      { "season": "2009/10", "club": "c1718-1924" },
+      { "season": "2010/11", "club": "c1718-1924" },
+      { "season": "2011/12", "club": "c1718-1924" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2006, "to": 2006 },
+      { "team": "ESP", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HRZ" }
+  }
+}

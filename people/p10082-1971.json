@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Diego Leopoldo", "given": "Diego", "family": "Leopoldo" },
+  "born": "1971",
+  "nationality": "BRA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1999,
+    "mainClub": "c1477-1921",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1989/90", "club": "c1130-1915", "apps": 31, "goals": 2 },
+      { "season": "1990/91", "club": "c1729-1910" },
+      { "season": "1991/92", "club": "c1729-1910" },
+      { "season": "1992/93", "club": "c1729-1910" },
+      { "season": "1993/94", "club": "c1477-1921" },
+      { "season": "1994/95", "club": "c1477-1921" },
+      { "season": "1995/96", "club": "c1477-1921" },
+      { "season": "1996/97", "club": "c1477-1921" },
+      { "season": "1997/98", "club": "c1477-1921" },
+      { "season": "1998/99", "club": "c1477-1921" },
+      { "season": "1999/00", "club": "c0868-1897", "apps": 4, "goals": 0 },
+      { "season": "2000/01", "club": "c0868-1897", "apps": 5, "goals": 0 },
+      { "season": "2001/02", "club": "c0151-1915", "apps": 31, "goals": 0 },
+      { "season": "2002/03", "club": "c0151-1915", "apps": 5, "goals": 0 },
+      { "season": "2002/03", "club": "c1131-1917" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U21", "from": 1991, "to": 1991 },
+      { "team": "BRA", "squad": "U21", "from": 1992, "to": 1992 },
+      { "team": "BRA", "squad": "U21", "from": 1993, "to": 1993 },
+      { "team": "BRA", "from": 1993, "to": 1993, "caps": 6, "goals": 1 },
+      { "team": "BRA", "from": 1994, "to": 1994, "caps": 10, "goals": 2 },
+      { "team": "BRA", "from": 1995, "to": 1995, "caps": 10, "goals": 0 },
+      { "team": "BRA", "from": 1996, "to": 1996, "caps": 10, "goals": 0 },
+      { "team": "BRA", "from": 1997, "to": 1997, "caps": 10, "goals": 0 },
+      { "team": "BRA", "from": 1998, "to": 1998, "caps": 4, "goals": 1 },
+      { "team": "BRA", "from": 1999, "to": 1999, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TYK" }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Robert Primorac", "given": "Robert", "family": "Primorac" },
+  "born": "1992",
+  "nationality": "CRO",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2018,
+    "mainClub": "c1776-1910",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "c1319-1890" },
+      { "season": "2015/16", "club": "c1764-1896", "apps": 34, "goals": 0 },
+      { "season": "2016/17", "club": "c1764-1896", "apps": 31, "goals": 4 },
+      { "season": "2017/18", "club": "c1776-1910", "apps": 6, "goals": 0 },
+      { "season": "2018/19", "club": "c1776-1910", "apps": 4, "goals": 0 },
+      { "season": "2019/20", "club": "c1776-1910", "apps": 20, "goals": 1 },
+      { "season": "2020/21", "club": "c1802-1917", "apps": 19, "goals": 3 },
+      { "season": "2021/22", "club": "c1802-1917", "apps": 25, "goals": 0 },
+      { "season": "2022/23", "club": "c1776-1910", "apps": 23, "goals": 1 },
+      { "season": "2023/24", "club": "c1776-1910", "apps": 32, "goals": 1 },
+      { "season": "2024/25", "club": "c1776-1910", "apps": 29, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "squad": "U19", "from": 2012, "to": 2012 },
+      { "team": "CRO", "squad": "U21", "from": 2014, "to": 2014 },
+      { "team": "CRO", "from": 2020, "to": 2020, "caps": 0, "goals": 0 },
+      { "team": "CRO", "from": 2021, "to": 2021, "caps": 3, "goals": 0 },
+      { "team": "CRO", "from": 2022, "to": 2022, "caps": 6, "goals": 0 },
+      { "team": "CRO", "from": 2023, "to": 2023, "caps": 12, "goals": 0 },
+      { "team": "CRO", "from": 2024, "to": 2024, "caps": 6, "goals": 0 },
+      { "team": "CRO", "from": 2025, "to": 2025, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TDS" }
+  }
+}

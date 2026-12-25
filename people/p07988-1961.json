@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Chris Anoma", "given": "Chris", "family": "Anoma" },
+  "born": "1961",
+  "nationality": "CIV",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 1987,
+    "mainClub": "c1207-1964",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1986", "club": "c1207-1964" },
+      { "season": "1987", "club": "c1207-1964" },
+      { "season": "1988", "club": "c1207-1964" },
+      { "season": "1989", "club": "c1207-1964" },
+      { "season": "1990", "club": "c1207-1964" },
+      { "season": "1991", "club": "c1207-1964" },
+      { "season": "1992", "club": "c1207-1964" },
+      { "season": "1993", "club": "c0652-1928", "apps": 29, "goals": 0 },
+      { "season": "1994", "club": "c0652-1928", "apps": 22, "goals": 0 },
+      { "season": "1995", "club": "c1207-1964", "apps": 17, "goals": 0 },
+      { "season": "1996", "club": "c1207-1964", "apps": 30, "goals": 2 },
+      { "season": "1997", "club": "c1207-1964", "apps": 23, "goals": 1 },
+      { "season": "1998", "club": "c1207-1964", "apps": 28, "goals": 1 },
+      { "season": "1999", "club": "c1207-1964", "apps": 11, "goals": 1 },
+      { "season": "2000", "club": "c1207-1964", "apps": 15, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "from": 1990, "to": 1990 },
+      { "team": "CIV", "from": 1991, "to": 1991 },
+      { "team": "CIV", "from": 1992, "to": 1992 },
+      { "team": "CIV", "from": 1993, "to": 1993 },
+      { "team": "CIV", "from": 1994, "to": 1994 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GON" }
+  }
+}

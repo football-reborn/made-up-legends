@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Carlos Rodrigues Neto", "given": "Carlos", "family": "Rodrigues Neto" },
+  "born": "1981",
+  "nationality": "BRA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2007,
+    "mainClub": "c1551-1865",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 42,
+        "heading": 250,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 175,
+        "strength": 250,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 232,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2005/06", "club": "c1385-1945", "apps": 32, "goals": 1 },
+      { "season": "2006/07", "club": "c1385-1945", "apps": 14, "goals": 0 },
+      { "season": "2006/07", "club": "c1551-1865", "apps": 9, "goals": 0 },
+      { "season": "2007/08", "club": "c1551-1865", "apps": 18, "goals": 0 },
+      { "season": "2008/09", "club": "c1385-1945", "apps": 5, "goals": 0 },
+      { "season": "2008/09", "club": "c0870-1906", "apps": 5, "goals": 0 },
+      { "season": "2009/10", "club": "c1075-1908", "apps": 19, "goals": 2 },
+      { "season": "2010/11", "club": "c1075-1908", "apps": 11, "goals": 0 },
+      { "season": "2010/11", "club": "c0279-1987", "apps": 17, "goals": 0 },
+      { "season": "2011/12", "club": "c0279-1987", "apps": 6, "goals": 0 },
+      { "season": "2012/13", "club": "c1485-1917", "apps": 16, "goals": 1 },
+      { "season": "2012/13", "club": "c0420-1939", "apps": 33, "goals": 1 },
+      { "season": "2013/14", "club": "c1385-1945", "apps": 19, "goals": 1 },
+      { "season": "2014/15", "club": "c1378-1918", "apps": 28, "goals": 1 },
+      { "season": "2015/16", "club": "c1378-1918" },
+      { "season": "2016/17", "club": "c0946-1928" },
+      { "season": "2017/18", "clubName": "Ashmouth County" },
+      { "season": "2018/19", "clubName": "Kumsu FK" },
+      { "season": "2019/20", "clubName": "Kumsu FK" },
+      { "season": "2020/21", "clubName": "Kumsu FK" },
+      { "season": "2021/22", "clubName": "Kumsu FK" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2006, "to": 2006, "caps": 3, "goals": 1 },
+      { "team": "BRA", "from": 2007, "to": 2007, "caps": 1, "goals": 0 },
+      { "team": "BRA", "from": 2008, "to": 2008, "caps": 3, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LAK" }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Jonathan Fischer", "given": "Jonathan", "family": "Fischer" },
+  "born": "1991",
+  "nationality": "CAN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2017,
+    "mainClub": "c1560-1883",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c0845-1922" },
+      { "season": "2009/10", "club": "c0845-1922" },
+      { "season": "2009/10", "club": "c1560-1883" },
+      { "season": "2010/11", "club": "c1560-1883" },
+      { "season": "2011/12", "club": "c1560-1883" },
+      { "season": "2012/13", "club": "c1560-1883" },
+      { "season": "2013/14", "club": "c1560-1883" },
+      { "season": "2014/15", "club": "c1560-1883" },
+      { "season": "2015/16", "club": "c1560-1883" },
+      { "season": "2016/17", "club": "c1560-1883" },
+      { "season": "2017/18", "club": "c1560-1883" },
+      { "season": "2018/19", "club": "c1560-1883" },
+      { "season": "2018/19", "club": "c0956-1908", "apps": 31, "goals": 0 },
+      { "season": "2019/20", "clubName": "Karatepespor", "apps": 17, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "CAN", "from": 2011, "to": 2011 },
+      { "team": "CAN", "from": 2012, "to": 2012 },
+      { "team": "CAN", "from": 2013, "to": 2013 },
+      { "team": "CAN", "from": 2014, "to": 2014 },
+      { "team": "CAN", "from": 2015, "to": 2015 },
+      { "team": "CAN", "from": 2016, "to": 2016 },
+      { "team": "CAN", "from": 2017, "to": 2017 },
+      { "team": "CAN", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WRG" }
+  }
+}

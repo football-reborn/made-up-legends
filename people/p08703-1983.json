@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Mateo Bellodi", "given": "Mateo", "family": "Bellodi" },
+  "born": "1983",
+  "nationality": "ITA",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "c0202-1880",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 175,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2001/02", "club": "c0210-1888", "apps": 28, "goals": 21 },
+      { "season": "2002/03", "club": "c0210-1888", "apps": 39, "goals": 18 },
+      { "season": "2003/04", "club": "c0210-1888", "apps": 39, "goals": 30 },
+      { "season": "2004/05", "club": "c0210-1888", "apps": 42, "goals": 14 },
+      { "season": "2005/06", "club": "c0210-1888", "apps": 24, "goals": 13 },
+      { "season": "2006/07", "club": "c0202-1880" },
+      { "season": "2007/08", "club": "c0202-1880" },
+      { "season": "2008/09", "club": "c0202-1880" },
+      { "season": "2009/10", "club": "c0202-1880" },
+      { "season": "2010/11", "club": "c0202-1880" },
+      { "season": "2011/12", "club": "c0202-1880" },
+      { "season": "2012/13", "club": "c0202-1880" },
+      { "season": "2013/14", "club": "c0202-1880" },
+      { "season": "2014/15", "club": "c1762-1888" },
+      { "season": "2015/16", "club": "c1762-1888" },
+      { "season": "2016/17", "club": "c1811-1904", "apps": 11, "goals": 4 },
+      { "season": "2017/18", "club": "c0557-1898", "apps": 5, "goals": 1 },
+      { "season": "2018/19", "clubName": "Sarıderegücü", "apps": 5, "goals": 3 },
+      { "season": "2018", "clubName": "Rayaka United", "apps": 2, "goals": 0 },
+      { "season": "2019", "club": "c0726-1914" },
+      { "season": "2020", "club": "c0726-1914" },
+      { "season": "2020/21", "club": "c0718-1885", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "club": "c0718-1885", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2009, "to": 2009, "caps": 9, "goals": 8 },
+      { "team": "ITA", "from": 2010, "to": 2010, "caps": 6, "goals": 1 },
+      { "team": "ITA", "from": 2011, "to": 2011, "caps": 12, "goals": 6 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HFO" }
+  }
+}

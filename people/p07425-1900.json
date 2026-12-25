@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Eros Nota", "given": "Eros", "family": "Nota" },
+  "born": "1900",
+  "nationality": "ITA",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1932,
+    "mainClub": "c1057-1949",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 232,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 213,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 250,
+        "flexibility": 213,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 42,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 232,
+        "parrying": 232,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 213,
+        "sweeping": 213,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 42,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1919/20", "club": "c0505-1946" },
+      { "season": "1920/21", "club": "c0505-1946" },
+      { "season": "1921/22", "club": "c0505-1946" },
+      { "season": "1922/23", "club": "c0505-1946" },
+      { "season": "1923/24", "club": "c1057-1949" },
+      { "season": "1924/25", "club": "c1057-1949" },
+      { "season": "1925/26", "club": "c1057-1949" },
+      { "season": "1926/27", "club": "c1057-1949" },
+      { "season": "1930/31", "club": "c1061-1915" },
+      { "season": "1931/32", "club": "c1061-1915" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U21", "from": 1922, "to": 1922 },
+      { "team": "ITA", "from": 1923, "to": 1923, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MCX" }
+  }
+}

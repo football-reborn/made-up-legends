@@ -1,0 +1,110 @@
+{
+  "name": { "known": "Gabriel Chiroque", "given": "Gabriel", "family": "Chiroque" },
+  "born": "2002",
+  "nationality": "PER",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "c0777-1967",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2020/21", "clubName": "Atlético Castinueva", "apps": 17, "goals": 0 },
+      { "season": "2021/22", "clubName": "Atlético Castinueva", "apps": 14, "goals": 0 },
+      { "season": "2023", "clubName": "Associação Amaães", "apps": 2, "goals": 0 },
+      { "season": "2024/25", "clubName": "Rinutu United", "apps": 33, "goals": 1 },
+      { "season": "2025/26", "club": "c1515-1911" },
+      { "season": "2026/27", "club": "c1515-1911" }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 2025, "to": 2025, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KLN" }
+  }
+}

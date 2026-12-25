@@ -1,0 +1,17 @@
+{
+  "name": "Loradilla FC",
+  "shortName": "LOR",
+  "country": "MEX",
+  "founded": "1905",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "apis" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#3a72c8", "socks": "#efe6d4" },
+      "away": { "shirt": "#3a72c8", "shorts": "#efe6d4", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Virona Cervorum", "cloneShortName": "VIR" }
+  }
+}

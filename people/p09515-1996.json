@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Yuri Pankin", "given": "Yuri", "family": "Pankin" },
+  "born": "1996",
+  "nationality": "RUS",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c0479-1929",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "c0109-1909", "apps": 5, "goals": 0 },
+      { "season": "2013/14", "club": "c0109-1909", "apps": 23, "goals": 1 },
+      { "season": "2014/15", "club": "c0109-1909", "apps": 26, "goals": 2 },
+      { "season": "2015/16", "club": "c1033-1876", "apps": 4, "goals": 0 },
+      { "season": "2016/17", "club": "c0109-1909", "apps": 9, "goals": 1 },
+      { "season": "2016/17", "club": "c1033-1876", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c1033-1876", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c0530-1891", "apps": 15, "goals": 1 },
+      { "season": "2018/19", "club": "c1549-1889", "apps": 22, "goals": 0 },
+      { "season": "2019/20", "club": "c1385-1945", "apps": 6, "goals": 0 },
+      { "season": "2020/21", "clubName": "Paratinga FC", "apps": 2, "goals": 0 },
+      { "season": "2020/21", "club": "c0032-1951", "apps": 17, "goals": 2 },
+      { "season": "2021/22", "club": "c0032-1951", "apps": 21, "goals": 1 },
+      { "season": "2022/23", "club": "c0032-1951", "apps": 7, "goals": 0 },
+      { "season": "2023/24", "clubName": "Sporting Vegadilla", "apps": 25, "goals": 1 },
+      { "season": "2024/25", "clubName": "Sporting Vegadilla", "apps": 22, "goals": 0 },
+      { "season": "2025/26", "club": "c0479-1929", "apps": 24, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "squad": "U17", "from": 2011, "to": 2011 },
+      { "team": "RUS", "squad": "U17", "from": 2012, "to": 2012 },
+      { "team": "RUS", "squad": "U17", "from": 2013, "to": 2013 },
+      { "team": "RUS", "squad": "U19", "from": 2013, "to": 2013 },
+      { "team": "RUS", "squad": "U19", "from": 2014, "to": 2014 },
+      { "team": "RUS", "squad": "U21", "from": 2013, "to": 2013 },
+      { "team": "RUS", "from": 2014, "to": 2014, "caps": 2, "goals": 0 },
+      { "team": "RUS", "from": 2015, "to": 2015, "caps": 0, "goals": 0 },
+      { "team": "RUS", "from": 2016, "to": 2016, "caps": 2, "goals": 0 },
+      { "team": "RUS", "from": 2021, "to": 2021, "caps": 4, "goals": 0 },
+      { "team": "RUS", "from": 2022, "to": 2022, "caps": 4, "goals": 0 },
+      { "team": "RUS", "from": 2023, "to": 2023, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DOZ" }
+  }
+}

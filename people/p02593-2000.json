@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Jonathan Lammersen", "given": "Jonathan", "family": "Lammersen" },
+  "born": "2000",
+  "nationality": "GER",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2026,
+    "mainClub": "c0964-1884",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 232,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 175,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 194,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 194,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c0964-1884", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c0964-1884", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c0316-1877", "apps": 8, "goals": 0 },
+      { "season": "2018/19", "club": "c0964-1884", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "club": "c0964-1884", "apps": 20, "goals": 2 },
+      { "season": "2020/21", "club": "c0964-1884", "apps": 36, "goals": 1 },
+      { "season": "2021/22", "club": "c0964-1884", "apps": 33, "goals": 1 },
+      { "season": "2022/23", "club": "c0964-1884", "apps": 35, "goals": 2 },
+      { "season": "2023/24", "club": "c0964-1884", "apps": 19, "goals": 0 },
+      { "season": "2024/25", "club": "c0964-1884", "apps": 15, "goals": 1 },
+      { "season": "2025/26", "club": "c0964-1884", "apps": 25, "goals": 1 },
+      { "season": "2026/27", "club": "c0806-1910", "apps": 23, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "U16", "from": 2016, "to": 2016 },
+      { "team": "GER", "squad": "U17", "from": 2017, "to": 2017 },
+      { "team": "GER", "squad": "U19", "from": 2018, "to": 2018 },
+      { "team": "GER", "squad": "U19", "from": 2019, "to": 2019 },
+      { "team": "GER", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "GER", "squad": "U21", "from": 2021, "to": 2021 },
+      { "team": "GER", "squad": "U21", "from": 2022, "to": 2022 },
+      { "team": "GER", "from": 2021, "to": 2021, "caps": 4, "goals": 1 },
+      { "team": "GER", "from": 2022, "to": 2022, "caps": 1, "goals": 1 },
+      { "team": "GER", "from": 2023, "to": 2023, "caps": 1, "goals": 0 },
+      { "team": "GER", "from": 2024, "to": 2024, "caps": 0, "goals": 0 },
+      { "team": "GER", "from": 2025, "to": 2025, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FWA" }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Tiago Ismael", "given": "Tiago", "family": "Ismael" },
+  "born": "1992",
+  "nationality": "POR",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "CFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2018,
+    "mainClub": "c1310-1944",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 250,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2010/11", "clubName": "VV Sluisdam" },
+      { "season": "2011/12", "clubName": "VV Sluisdam" },
+      { "season": "2011/12", "club": "c0854-1967" },
+      { "season": "2012/13", "clubName": "Holborg SK", "apps": 4, "goals": 0 },
+      { "season": "2013/14", "clubName": "Shabab Tell Tawil", "apps": 33, "goals": 3 },
+      { "season": "2014/15", "clubName": "Shabab Tell Tawil", "apps": 34, "goals": 4 },
+      { "season": "2015/16", "clubName": "Shabab Tell Tawil", "apps": 32, "goals": 0 },
+      { "season": "2016/17", "clubName": "Shabab Tell Tawil", "apps": 32, "goals": 2 },
+      { "season": "2017/18", "clubName": "Dorwijk", "apps": 34, "goals": 3 },
+      { "season": "2018/19", "club": "c1310-1944", "apps": 33, "goals": 3 },
+      { "season": "2019/20", "club": "c1310-1944", "apps": 16, "goals": 1 },
+      { "season": "2019/20", "club": "c0044-1939", "apps": 6, "goals": 0 },
+      { "season": "2020/21", "club": "c0044-1939", "apps": 33, "goals": 2 },
+      { "season": "2021/22", "club": "c0044-1939", "apps": 16, "goals": 2 },
+      { "season": "2021/22", "club": "c0161-1906", "apps": 17, "goals": 0 },
+      { "season": "2022/23", "club": "c0161-1906", "apps": 10, "goals": 0 },
+      { "season": "2022/23", "club": "c0109-1909", "apps": 18, "goals": 0 },
+      { "season": "2023/24", "club": "c0161-1906", "apps": 5, "goals": 1 },
+      { "season": "2024/25", "club": "c1833-1948" },
+      { "season": "2024/25", "club": "c1825-1972" }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 2021, "to": 2021, "caps": 1, "goals": 1 },
+      { "team": "POR", "from": 2022, "to": 2022, "caps": 4, "goals": 0 },
+      { "team": "POR", "from": 2023, "to": 2023, "caps": 7, "goals": 1 },
+      { "team": "POR", "from": 2024, "to": 2024, "caps": 4, "goals": 1 },
+      { "team": "POR", "from": 2025, "to": 2025, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LSM" }
+  }
+}

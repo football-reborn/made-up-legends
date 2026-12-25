@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Giorgos Lappas", "given": "Giorgos", "family": "Lappas" },
+  "born": "1992",
+  "nationality": "GRE",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "LDM", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2018,
+    "mainClub": "c0868-1897",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "c0255-1916", "apps": 15, "goals": 1 },
+      { "season": "2012/13", "club": "c1265-1905", "apps": 15, "goals": 2 },
+      { "season": "2013/14", "club": "c1598-1915", "apps": 4, "goals": 0 },
+      { "season": "2013/14", "club": "c1444-1898", "apps": 8, "goals": 0 },
+      { "season": "2014/15", "club": "c1444-1898", "apps": 35, "goals": 3 },
+      { "season": "2015/16", "club": "c1444-1898", "apps": 36, "goals": 1 },
+      { "season": "2016/17", "club": "c1444-1898", "apps": 32, "goals": 3 },
+      { "season": "2017/18", "club": "c0868-1897", "apps": 20, "goals": 0 },
+      { "season": "2018/19", "club": "c0868-1897", "apps": 4, "goals": 0 },
+      { "season": "2018/19", "club": "c0122-2004", "apps": 16, "goals": 0 },
+      { "season": "2019/20", "club": "c1038-1892", "apps": 17, "goals": 1 },
+      { "season": "2020/21", "club": "c1145-1928", "apps": 14, "goals": 0 },
+      { "season": "2021/22", "club": "c1145-1928", "apps": 9, "goals": 0 },
+      { "season": "2022/23", "club": "c1145-1928", "apps": 24, "goals": 0 },
+      { "season": "2023/24", "club": "c1145-1928", "apps": 15, "goals": 0 },
+      { "season": "2025", "club": "c0256-1888", "apps": 13, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "squad": "U20", "from": 2012, "to": 2012 },
+      { "team": "GRE", "from": 2015, "to": 2015, "caps": 2, "goals": 0 },
+      { "team": "GRE", "from": 2016, "to": 2016, "caps": 2, "goals": 0 },
+      { "team": "GRE", "from": 2017, "to": 2017, "caps": 11, "goals": 1 },
+      { "team": "GRE", "from": 2018, "to": 2018, "caps": 10, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MXH" }
+  }
+}

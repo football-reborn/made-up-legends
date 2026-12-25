@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Steven O'Neill", "given": "Steven", "family": "O'Neill" },
+  "born": "1995",
+  "nationality": "NIR",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "c1636-1961",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 194,
+        "crossing": 232,
+        "heading": 118,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c1331-1947" },
+      { "season": "2017/18", "club": "c1331-1947" },
+      { "season": "2018/19", "club": "c1331-1947" },
+      { "season": "2019/20", "club": "c1331-1947" },
+      { "season": "2020/21", "club": "c1331-1947" },
+      { "season": "2021/22", "club": "c1636-1961" },
+      { "season": "2022/23", "club": "c1636-1961" },
+      { "season": "2023/24", "club": "c1636-1961" },
+      { "season": "2024/25", "club": "c1636-1961" },
+      { "season": "2024", "clubName": "Kitahara SC" }
+    ],
+    "nationalTeam": [
+      { "team": "NIR", "squad": "Olympic", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UFT" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Lozo FC",
+  "shortName": "LOZ",
+  "country": "ISR",
+  "founded": "1911",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "falco" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#efe6d4", "socks": "#7fbcdc" },
+      "away": { "shirt": "#efe6d4", "shorts": "#7fbcdc", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Lunum Stellarum", "cloneShortName": "LUU" }
+  }
+}

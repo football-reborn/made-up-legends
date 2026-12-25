@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Marco Brambati", "given": "Marco", "family": "Brambati" },
+  "born": "1967",
+  "nationality": "ITA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 1996,
+    "mainClub": "c0138-1918",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 250,
+        "stamina": 250,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 232,
+        "flair": 118,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 250,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1986/87", "clubName": "Torpedo Novoets", "apps": 28, "goals": 0 },
+      { "season": "1987/88", "clubName": "Torpedo Novoets", "apps": 31, "goals": 1 },
+      { "season": "1988/89", "clubName": "Torpedo Novoets", "apps": 42, "goals": 5 },
+      { "season": "1989/90", "club": "c0138-1918", "apps": 12, "goals": 2 },
+      { "season": "1990/91", "club": "c0138-1918", "apps": 22, "goals": 2 },
+      { "season": "1991/92", "club": "c0138-1918", "apps": 34, "goals": 3 },
+      { "season": "1992/93", "club": "c0138-1918", "apps": 31, "goals": 2 },
+      { "season": "1993/94", "club": "c0138-1918", "apps": 28, "goals": 1 },
+      { "season": "1994/95", "club": "c0018-1943", "apps": 22, "goals": 0 },
+      { "season": "1995/96", "club": "c0018-1943", "apps": 16, "goals": 1 },
+      { "season": "1996/97", "club": "c1477-1921", "apps": 28, "goals": 1 },
+      { "season": "1997/98", "club": "c1477-1921", "apps": 31, "goals": 0 },
+      { "season": "1998/99", "club": "c1477-1921", "apps": 31, "goals": 2 },
+      { "season": "1999/00", "club": "c1477-1921", "apps": 28, "goals": 1 },
+      { "season": "2000/01", "club": "c1799-1910", "apps": 21, "goals": 0 },
+      { "season": "2001/02", "club": "c1799-1910", "apps": 10, "goals": 0 },
+      { "season": "2002/03", "club": "c1716-1934", "apps": 17, "goals": 0 },
+      { "season": "2003/04", "club": "c1716-1934", "apps": 19, "goals": 2 },
+      { "season": "2004/05", "club": "c1716-1934", "apps": 7, "goals": 0 },
+      { "season": "2005/06", "club": "c1716-1934", "apps": 7, "goals": 0 },
+      { "season": "2006/07", "club": "c1716-1934", "apps": 8, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1999, "to": 1999, "caps": 7, "goals": 1 },
+      { "team": "ITA", "from": 2000, "to": 2000, "caps": 5, "goals": 1 },
+      { "team": "ITA", "from": 2001, "to": 2001, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XNL" }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Włodzimierz Krawiec", "given": "Włodzimierz", "family": "Krawiec" },
+  "born": "1966",
+  "nationality": "POL",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1992,
+    "mainClub": "c0693-1878",
+    "categories": {
+      "technical": 137,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1985/86", "clubName": "US Fontadora", "apps": 27, "goals": 2 },
+      { "season": "1986/87", "clubName": "US Fontadora", "apps": 25, "goals": 4 },
+      { "season": "1987/88", "clubName": "US Fontadora", "apps": 29, "goals": 2 },
+      { "season": "1988/89", "club": "c0103-1939", "apps": 0, "goals": 0 },
+      { "season": "1988/89", "club": "c1475-2006", "apps": 0, "goals": 0 },
+      { "season": "1989/90", "club": "c1475-2006", "apps": 0, "goals": 0 },
+      { "season": "1989/90", "club": "c0022-1967", "apps": 17, "goals": 3 },
+      { "season": "1990/91", "club": "c0693-1878", "apps": 20, "goals": 1 },
+      { "season": "1991/92", "club": "c0693-1878", "apps": 7, "goals": 0 },
+      { "season": "1992/93", "club": "c1263-1947", "apps": 34, "goals": 4 },
+      { "season": "1993/94", "club": "c1263-1947", "apps": 34, "goals": 4 },
+      { "season": "1994/95", "club": "c1263-1947", "apps": 30, "goals": 1 },
+      { "season": "1995/96", "club": "c1263-1947", "apps": 29, "goals": 3 },
+      { "season": "1996/97", "club": "c1263-1947", "apps": 24, "goals": 1 },
+      { "season": "1997/98", "clubName": "Entente Khor Hadid", "apps": 7, "goals": 0 },
+      { "season": "1999/00", "club": "c1263-1947", "apps": 9, "goals": 0 },
+      { "season": "2000/01", "clubName": "Sporting Calamar", "apps": 22, "goals": 1 },
+      { "season": "2001/02", "clubName": "Sporting Calamar", "apps": 12, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 1991, "to": 1991, "caps": 11, "goals": 1 },
+      { "team": "POL", "from": 1992, "to": 1992, "caps": 0, "goals": 0 },
+      { "team": "POL", "from": 1993, "to": 1993, "caps": 1, "goals": 0 },
+      { "team": "POL", "from": 1994, "to": 1994, "caps": 1, "goals": 1 },
+      { "team": "POL", "from": 1995, "to": 1995, "caps": 3, "goals": 1 },
+      { "team": "POL", "from": 1996, "to": 1996, "caps": 7, "goals": 1 },
+      { "team": "POL", "from": 1997, "to": 1997, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ROV" }
+  }
+}

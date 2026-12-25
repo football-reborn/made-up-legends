@@ -1,0 +1,127 @@
+{
+  "name": { "known": "René Lo Presti", "given": "René", "family": "Lo Presti" },
+  "born": "1964",
+  "nationality": "FRA",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1989,
+    "mainClub": "c1799-1910",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1981/82", "clubName": "Körpatak SE", "apps": 1, "goals": 0 },
+      { "season": "1982/83", "clubName": "Körpatak SE", "apps": 2, "goals": 0 },
+      { "season": "1983/84", "club": "c1598-1915", "apps": 31, "goals": 7 },
+      { "season": "1984/85", "club": "c0979-1927", "apps": 20, "goals": 3 },
+      { "season": "1985/86", "club": "c0979-1927", "apps": 20, "goals": 1 },
+      { "season": "1986/87", "club": "c0979-1927", "apps": 34, "goals": 6 },
+      { "season": "1987/88", "club": "c0979-1927", "apps": 23, "goals": 3 },
+      { "season": "1988/89", "club": "c1799-1910", "apps": 28, "goals": 11 },
+      { "season": "1989/90", "club": "c1799-1910", "apps": 30, "goals": 9 },
+      { "season": "1990/91", "club": "c1799-1910", "apps": 26, "goals": 1 },
+      { "season": "1991/92", "club": "c1799-1910", "apps": 24, "goals": 4 },
+      { "season": "1992/93", "club": "c1799-1910", "apps": 24, "goals": 0 },
+      { "season": "1993/94", "club": "c1799-1910", "apps": 16, "goals": 0 },
+      { "season": "1994/95", "club": "c1799-1910", "apps": 19, "goals": 2 },
+      { "season": "1995/96", "club": "c1799-1910", "apps": 30, "goals": 3 },
+      { "season": "1996/97", "club": "c1799-1910", "apps": 14, "goals": 1 },
+      { "season": "1996/97", "club": "c1130-1915", "apps": 22, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1986, "to": 1986, "caps": 1, "goals": 1 },
+      { "team": "FRA", "from": 1987, "to": 1987, "caps": 1, "goals": 0 },
+      { "team": "FRA", "from": 1988, "to": 1988, "caps": 1, "goals": 0 },
+      { "team": "FRA", "from": 1989, "to": 1989, "caps": 5, "goals": 0 },
+      { "team": "FRA", "from": 1990, "to": 1990, "caps": 9, "goals": 0 },
+      { "team": "FRA", "from": 1991, "to": 1991, "caps": 7, "goals": 0 },
+      { "team": "FRA", "from": 1992, "to": 1992, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DIJ" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Defensor Benamar",
+  "shortName": "BNR",
+  "country": "ARG",
+  "founded": "1907",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "ancora" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#3a72c8", "socks": "#dc3a2c" },
+      "away": { "shirt": "#3a72c8", "shorts": "#dc3a2c", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Tarvanum Pontium", "cloneShortName": "ANY" }
+  }
+}

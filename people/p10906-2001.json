@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Miquel Barbero", "given": "Miquel", "family": "Barbero" },
+  "born": "2001",
+  "nationality": "ESP",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2023,
+    "mainClub": "c0964-1884",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 250,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 213,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0546-1909", "apps": 4, "goals": 0 },
+      { "season": "2019/20", "club": "c1802-1917", "apps": 24, "goals": 7 },
+      { "season": "2020/21", "club": "c0546-1909", "apps": 28, "goals": 9 },
+      { "season": "2020/21", "club": "c1802-1917", "apps": 18, "goals": 3 },
+      { "season": "2021/22", "club": "c1802-1917", "apps": 5, "goals": 1 },
+      { "season": "2021/22", "club": "c0886-1910", "apps": 12, "goals": 1 },
+      { "season": "2022/23", "club": "c0886-1910", "apps": 23, "goals": 5 },
+      { "season": "2023/24", "club": "c0886-1910", "apps": 32, "goals": 7 },
+      { "season": "2024/25", "club": "c0964-1884", "apps": 26, "goals": 3 },
+      { "season": "2025/26", "club": "c0964-1884", "apps": 6, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U16", "from": 2016, "to": 2016 },
+      { "team": "ESP", "squad": "U16", "from": 2017, "to": 2017 },
+      { "team": "ESP", "squad": "U17", "from": 2017, "to": 2017 },
+      { "team": "ESP", "squad": "U17", "from": 2018, "to": 2018 },
+      { "team": "ESP", "squad": "U18", "from": 2018, "to": 2018 },
+      { "team": "ESP", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "ESP", "squad": "U21", "from": 2021, "to": 2021 },
+      { "team": "ESP", "squad": "U21", "from": 2022, "to": 2022 },
+      { "team": "ESP", "squad": "U21", "from": 2023, "to": 2023 },
+      { "team": "ESP", "from": 2023, "to": 2023, "caps": 5, "goals": 0 },
+      { "team": "ESP", "from": 2024, "to": 2024, "caps": 3, "goals": 2 },
+      { "team": "ESP", "from": 2025, "to": 2025, "caps": 7, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IPG" }
+  }
+}

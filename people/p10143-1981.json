@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Pablo Lavandera", "given": "Pablo", "family": "Lavandera" },
+  "born": "1981",
+  "nationality": "ESP",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2009,
+    "mainClub": "c1005-1985",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2004", "club": "c1005-1985", "apps": 6, "goals": 0 },
+      { "season": "2005", "club": "c1005-1985", "apps": 13, "goals": 0 },
+      { "season": "2006", "club": "c1005-1985", "apps": 17, "goals": 0 },
+      { "season": "2007", "club": "c1005-1985", "apps": 22, "goals": 0 },
+      { "season": "2008", "club": "c1005-1985", "apps": 37, "goals": 1 },
+      { "season": "2009", "club": "c1005-1985", "apps": 31, "goals": 0 },
+      { "season": "2010", "club": "c0973-2017", "apps": 33, "goals": 0 },
+      { "season": "2011", "club": "c1005-1985", "apps": 1, "goals": 0 },
+      { "season": "2011", "club": "c0973-2017", "apps": 23, "goals": 2 },
+      { "season": "2012", "club": "c0538-1995", "apps": 8, "goals": 0 },
+      { "season": "2013", "club": "c0538-1995", "apps": 32, "goals": 0 },
+      { "season": "2014", "club": "c0538-1995", "apps": 20, "goals": 0 },
+      { "season": "2015", "club": "c0538-1995", "apps": 20, "goals": 0 },
+      { "season": "2016", "club": "c0538-1995", "apps": 25, "goals": 0 },
+      { "season": "2017", "club": "c0538-1995", "apps": 8, "goals": 0 },
+      { "season": "2017", "club": "c1456-2005", "apps": 13, "goals": 0 },
+      { "season": "2018", "club": "c1456-2005", "apps": 25, "goals": 1 },
+      { "season": "2019", "club": "c1456-2005", "apps": 30, "goals": 1 },
+      { "season": "2020", "club": "c1456-2005", "apps": 19, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2008, "to": 2008, "caps": 6, "goals": 1 },
+      { "team": "ESP", "from": 2009, "to": 2009, "caps": 11, "goals": 1 },
+      { "team": "ESP", "from": 2010, "to": 2010 },
+      { "team": "ESP", "from": 2011, "to": 2011, "caps": 2, "goals": 0 },
+      { "team": "ESP", "from": 2012, "to": 2012, "caps": 1, "goals": 0 },
+      { "team": "ESP", "from": 2013, "to": 2013, "caps": 17, "goals": 0 },
+      { "team": "ESP", "from": 2014, "to": 2014, "caps": 8, "goals": 0 },
+      { "team": "ESP", "from": 2015, "to": 2015 },
+      { "team": "ESP", "from": 2016, "to": 2016, "caps": 7, "goals": 1 },
+      { "team": "ESP", "from": 2017, "to": 2017, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SMZ" }
+  }
+}

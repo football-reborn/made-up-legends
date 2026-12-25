@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Néstor Aguilar", "given": "Néstor", "family": "Aguilar" },
+  "born": "1920",
+  "nationality": "PAR",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1942,
+    "mainClub": "c1332-1894",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 99,
+        "finishing": 23,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 175,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "nationalTeam": [
+      { "team": "PAR", "from": 1945, "to": 1945 },
+      { "team": "PAR", "from": 1958, "to": 1958 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XMU" }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Fabio Haldimann", "given": "Fabio", "family": "Haldimann" },
+  "born": "1970",
+  "nationality": "SUI",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1996,
+    "mainClub": "c1326-1901",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 232,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1988/89", "clubName": "AE Koros" },
+      { "season": "1989/90", "clubName": "AE Koros" },
+      { "season": "1990/91", "clubName": "AE Koros" },
+      { "season": "1991/92", "clubName": "AE Koros" },
+      { "season": "1992/93", "clubName": "AE Koros" },
+      { "season": "1993/94", "clubName": "AE Koros" },
+      { "season": "1994/95", "club": "c1326-1901" },
+      { "season": "1995/96", "club": "c1326-1901" },
+      { "season": "1996/97", "club": "c1326-1901" },
+      { "season": "1997/98", "club": "c1641-1903" },
+      { "season": "1997/98", "club": "c1709-1908" },
+      { "season": "1998/99", "club": "c1641-1903" },
+      { "season": "1998/99", "club": "c1709-1908" },
+      { "season": "1999/00", "club": "c1641-1903" },
+      { "season": "1999/00", "club": "c1709-1908" },
+      { "season": "2002/03", "clubName": "AE Koros" },
+      { "season": "2003/04", "clubName": "AE Koros" },
+      { "season": "2004/05", "clubName": "AE Koros" },
+      { "season": "2005/06", "clubName": "AE Koros" },
+      { "season": "2006/07", "clubName": "AE Koros" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1991, "to": 1991 },
+      { "team": "SUI", "from": 1992, "to": 1992 },
+      { "team": "SUI", "from": 1993, "to": 1993 },
+      { "team": "SUI", "from": 1994, "to": 1994 },
+      { "team": "SUI", "from": 1995, "to": 1995 },
+      { "team": "SUI", "from": 1996, "to": 1996 },
+      { "team": "SUI", "from": 1997, "to": 1997 },
+      { "team": "SUI", "from": 1998, "to": 1998 },
+      { "team": "SUI", "from": 1999, "to": 1999 },
+      { "team": "SUI", "from": 2000, "to": 2000 },
+      { "team": "SUI", "from": 2001, "to": 2001 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SJD" }
+  }
+}

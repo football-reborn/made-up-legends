@@ -1,0 +1,30 @@
+{
+  "name": { "known": "Alain Lasserre", "given": "Alain", "family": "Lasserre" },
+  "born": "1966",
+  "nationality": "FRA",
+  "coach": {
+    "stature": 194,
+    "otherFormations": ["4-2-3-1", "4-4-2"],
+    "characteristics": { "mentality": 3, "discipline": 0, "reading": 1, "developing": -1, "motivating": 1 },
+    "spells": [
+      { "team": "c0280-1902", "from": 2002, "to": 2006 },
+      { "teamName": "Associação Maranema", "from": 2006, "to": 2006 },
+      { "team": "c0557-1898", "from": 2006, "to": 2007 },
+      { "team": "c0316-1877", "from": 2007, "to": 2007 },
+      { "teamName": "Associação Maranema", "from": 2007, "to": 2007 },
+      { "team": "c1767-1931", "from": 2007, "to": 2010 },
+      { "team": "c0978-1924", "from": 2010, "to": 2010 },
+      { "team": "c0852-1928", "from": 2012, "to": 2012 },
+      { "team": "c1198-1924", "from": 2013, "to": 2014 },
+      { "team": "c1085-1930", "from": 2015, "to": 2016 },
+      { "team": "c1702-1952", "from": 2016, "to": 2017 },
+      { "team": "c0911-1905", "from": 2017, "to": 2019 },
+      { "team": "c1171-1898", "from": 2019, "to": 2019 },
+      { "team": "c0173-1905", "from": 2019, "to": 2019, "caretaker": true },
+      { "team": "c1379-1950", "from": 2019, "to": 2019 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CPD" }
+  }
+}

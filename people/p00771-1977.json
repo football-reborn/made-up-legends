@@ -1,0 +1,118 @@
+{
+  "name": { "known": "José Ferrada", "given": "José", "family": "Ferrada" },
+  "born": "1977",
+  "nationality": "CHI",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2003,
+    "mainClub": "c1476-1906",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2001", "club": "c1476-1906" },
+      { "season": "2002", "club": "c1476-1906" },
+      { "season": "2002/03", "club": "c0019-1899", "apps": 15, "goals": 1 },
+      { "season": "2003/04", "club": "c1526-1940" },
+      { "season": "2004/05", "club": "c1526-1940" },
+      { "season": "2005/06", "club": "c1526-1940" },
+      { "season": "2006/07", "club": "c1526-1940" },
+      { "season": "2007/08", "club": "c1526-1940" },
+      { "season": "2008/09", "club": "c1692-1879", "apps": 30, "goals": 13 },
+      { "season": "2009/10", "clubName": "Sárpatak FC", "apps": 8, "goals": 2 },
+      { "season": "2010/11", "club": "c1190-1901", "apps": 23, "goals": 8 },
+      { "season": "2010/11", "clubName": "AS Roserre" },
+      { "season": "2011/12", "clubName": "AS Roserre" },
+      { "season": "2011/12", "club": "c0764-1922", "apps": 13, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 2002, "to": 2002 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UOL" }
+  }
+}

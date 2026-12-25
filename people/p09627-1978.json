@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Lambertus Fraenk", "given": "Lambertus", "family": "Fraenk" },
+  "born": "1978",
+  "nationality": "NED",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2004,
+    "mainClub": "c1217-1921",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 175,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 118,
+        "sweeping": 99,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1995", "club": "c0167-1924" },
+      { "season": "1996", "club": "c0167-1924" },
+      { "season": "1997", "club": "c0167-1924" },
+      { "season": "1998", "club": "c1064-1927" },
+      { "season": "1998", "club": "c1217-1921" },
+      { "season": "1999", "club": "c1217-1921" },
+      { "season": "2000", "club": "c1217-1921" },
+      { "season": "2001", "club": "c1217-1921" },
+      { "season": "2002", "club": "c1217-1921" },
+      { "season": "2003", "club": "c1217-1921" },
+      { "season": "2004", "club": "c1217-1921" },
+      { "season": "2005", "club": "c1217-1921" },
+      { "season": "2006", "club": "c1217-1921" },
+      { "season": "2007", "club": "c0393-1920" },
+      { "season": "2008", "club": "c0393-1920" },
+      { "season": "2009", "club": "c0393-1920" },
+      { "season": "2010", "club": "c0142-1944" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2003, "to": 2003 },
+      { "team": "NED", "from": 2004, "to": 2004 },
+      { "team": "NED", "from": 2005, "to": 2005 },
+      { "team": "NED", "from": 2006, "to": 2006 },
+      { "team": "NED", "from": 2007, "to": 2007 },
+      { "team": "NED", "from": 2008, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MAL" }
+  }
+}

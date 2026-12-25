@@ -1,0 +1,28 @@
+{
+  "name": { "known": "Jean Mansouri", "given": "Jean", "family": "Mansouri" },
+  "born": "1910",
+  "nationality": "FRA",
+  "coach": {
+    "stature": 232,
+    "formation": "2-3-5",
+    "otherFormations": ["3-2-2-3"],
+    "characteristics": { "mentality": 5, "discipline": -1, "reading": -1, "developing": 2, "motivating": 1 },
+    "spells": [
+      { "team": "c0883-1916", "from": 1941, "to": 1941 },
+      { "teamName": "Rot-Weiss Lindeningen", "from": 1943, "to": 1943 },
+      { "team": "NOR", "from": 1944, "to": 1946 },
+      { "team": "c0883-1916", "from": 1944, "to": 1944 },
+      { "team": "c0883-1916", "from": 1948, "to": 1951 },
+      { "teamName": "Elmworth City", "from": 1953, "to": 1955 },
+      { "teamName": "Dulomo Wanderers", "from": 1954, "to": 1957 },
+      { "teamName": "Dorta Rovers", "from": 1954, "to": 1955 },
+      { "team": "c0883-1916", "from": 1956, "to": 1966 },
+      { "team": "c0883-1916", "from": 1969, "to": 1972 },
+      { "team": "c0883-1916", "from": 1978, "to": 1979 },
+      { "teamName": "Momotu United", "from": 1980, "to": 1986 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KHQ" }
+  }
+}

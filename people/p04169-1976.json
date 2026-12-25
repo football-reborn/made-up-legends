@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Carlos Miranda", "given": "Carlos", "family": "Miranda" },
+  "born": "1976",
+  "nationality": "BRA",
+  "appearance": { "height": 195 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2007,
+    "mainClub": "c1560-1883",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 194,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 156,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 250,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 250,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1994/95", "club": "c1560-1883", "apps": 26, "goals": 23 },
+      { "season": "1995", "club": "c1560-1883", "apps": 13, "goals": 6 },
+      { "season": "1996", "club": "c1560-1883", "apps": 26, "goals": 20 },
+      { "season": "1997", "club": "c1560-1883", "apps": 25, "goals": 20 },
+      { "season": "1998", "club": "c1560-1883", "apps": 26, "goals": 24 },
+      { "season": "1999", "club": "c1560-1883", "apps": 30, "goals": 22 },
+      { "season": "2000", "club": "c1560-1883", "apps": 26, "goals": 22 },
+      { "season": "2001", "club": "c1560-1883", "apps": 29, "goals": 27 },
+      { "season": "2002", "club": "c1560-1883", "apps": 14, "goals": 10 },
+      { "season": "2003/04", "club": "c1560-1883", "apps": 30, "goals": 29 },
+      { "season": "2004/05", "club": "c1560-1883", "apps": 30, "goals": 23 },
+      { "season": "2005/06", "club": "c1560-1883", "apps": 29, "goals": 14 },
+      { "season": "2006/07", "club": "c1560-1883", "apps": 28, "goals": 20 },
+      { "season": "2007/08", "club": "c1560-1883", "apps": 18, "goals": 7 },
+      { "season": "2008/09", "club": "c1560-1883", "apps": 12, "goals": 4 },
+      { "season": "2009/10", "club": "c1560-1883", "apps": 3, "goals": 2 },
+      { "season": "2017/18", "clubName": "Jeunesse Saloju" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1994, "to": 1994, "caps": 1, "goals": 0 },
+      { "team": "BRA", "from": 1995, "to": 1995, "caps": 4, "goals": 2 },
+      { "team": "BRA", "from": 1996, "to": 1996, "caps": 2, "goals": 4 },
+      { "team": "BRA", "from": 1997, "to": 1997, "caps": 5, "goals": 1 },
+      { "team": "BRA", "from": 1998, "to": 1998, "caps": 9, "goals": 7 },
+      { "team": "BRA", "from": 1999, "to": 1999, "caps": 5, "goals": 4 },
+      { "team": "BRA", "from": 2000, "to": 2000 },
+      { "team": "BRA", "from": 2001, "to": 2001, "caps": 8, "goals": 6 },
+      { "team": "BRA", "from": 2002, "to": 2002, "caps": 8, "goals": 2 },
+      { "team": "BRA", "from": 2003, "to": 2003, "caps": 9, "goals": 8 },
+      { "team": "BRA", "from": 2004, "to": 2004, "caps": 9, "goals": 1 },
+      { "team": "BRA", "from": 2005, "to": 2005, "caps": 5, "goals": 2 },
+      { "team": "BRA", "from": 2006, "to": 2006, "caps": 5, "goals": 0 },
+      { "team": "BRA", "from": 2007, "to": 2007, "caps": 2, "goals": 1 },
+      { "team": "BRA", "from": 2008, "to": 2008 },
+      { "team": "BRA", "from": 2009, "to": 2009 },
+      { "team": "BRA", "from": 2010, "to": 2010 },
+      { "team": "BRA", "from": 2011, "to": 2011, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OZW" }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Cheikh Ndecky", "given": "Cheikh", "family": "Ndecky" },
+  "born": "2002",
+  "nationality": "SEN",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2025,
+    "mainClub": "c1712-1908",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c1712-1908", "apps": 4, "goals": 0 },
+      { "season": "2020/21", "club": "c1712-1908", "apps": 14, "goals": 1 },
+      { "season": "2021/22", "club": "c1712-1908", "apps": 32, "goals": 2 },
+      { "season": "2022/23", "club": "c1712-1908", "apps": 33, "goals": 1 },
+      { "season": "2023/24", "club": "c1712-1908", "apps": 6, "goals": 0 },
+      { "season": "2024/25", "club": "c1712-1908", "apps": 24, "goals": 3 },
+      { "season": "2025/26", "club": "c1712-1908", "apps": 8, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "from": 2021, "to": 2021, "caps": 4, "goals": 0 },
+      { "team": "SEN", "from": 2022, "to": 2022, "caps": 5, "goals": 0 },
+      { "team": "SEN", "from": 2023, "to": 2023, "caps": 1, "goals": 1 },
+      { "team": "SEN", "from": 2024, "to": 2024, "caps": 0, "goals": 0 },
+      { "team": "SEN", "from": 2025, "to": 2025, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PHA" }
+  }
+}

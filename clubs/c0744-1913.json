@@ -1,0 +1,17 @@
+{
+  "name": "IFK Halborg",
+  "shortName": "HAO",
+  "country": "NOR",
+  "founded": "1913",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "aper" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#efe6d4", "socks": "#1b1712" },
+      "away": { "shirt": "#efe6d4", "shorts": "#1b1712", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Belia Portuum", "cloneShortName": "BLA" }
+  }
+}

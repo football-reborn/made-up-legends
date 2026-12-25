@@ -1,0 +1,29 @@
+{
+  "name": { "known": "José Arce", "given": "José", "family": "Arce" },
+  "born": "1919",
+  "nationality": "PAR",
+  "coach": {
+    "stature": 175,
+    "formation": "3-3-1-3",
+    "otherFormations": ["4-3-1-2"],
+    "characteristics": { "mentality": 4, "discipline": 2, "reading": 0, "developing": 0, "motivating": 2 },
+    "spells": [
+      { "teamName": "Lokomotiv Dobrec", "from": 1952, "to": 1952 },
+      { "team": "c0666-1919", "from": 1952, "to": 1958 },
+      { "teamName": "Yadu Wanderers", "from": 1958, "to": 1959 },
+      { "team": "SVN", "from": 1960, "to": 1962 },
+      { "team": "c1373-1943", "from": 1962, "to": 1964 },
+      { "team": "c0444-1910", "from": 1964, "to": 1966 },
+      { "teamName": "AC Vescagnano", "from": 1966, "to": 1967 },
+      { "teamName": "Metalist Brodava", "from": 1967, "to": 1968 },
+      { "team": "c1018-1917", "from": 1969, "to": 1969 },
+      { "team": "LVA", "from": 1969, "to": 1970 },
+      { "team": "c1018-1917", "from": 1970, "to": 1970 },
+      { "teamName": "Dortumo Athletic", "from": 1975, "to": 1975 },
+      { "team": "c0400-1918", "from": 1975, "to": 1977 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ARC" }
+  }
+}

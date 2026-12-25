@@ -1,0 +1,29 @@
+{
+  "name": { "known": "Thomas Sciortino", "given": "Thomas", "family": "Sciortino" },
+  "born": "1948",
+  "nationality": "BEL",
+  "coach": {
+    "stature": 99,
+    "formation": "3-4-2-1",
+    "otherFormations": ["5-4-1"],
+    "characteristics": { "mentality": 2, "developing": -1, "motivating": 1 },
+    "spells": [
+      { "team": "c1485-1917", "from": 1981, "to": 1983 },
+      { "team": "c1214-1943", "from": 1983, "to": 1986 },
+      { "team": "c0271-1945", "from": 1988, "to": 1989 },
+      { "teamName": "US Tell Nur", "from": 1989, "to": 1989 },
+      { "team": "c1485-1917", "from": 1989, "to": 1992 },
+      { "team": "c0637-1911", "from": 1992, "to": 1994 },
+      { "team": "MEX", "from": 1994, "to": 1996 },
+      { "teamName": "Halberg FF", "from": 1996, "to": 1998 },
+      { "team": "c0637-1911", "from": 1998, "to": 2001 },
+      { "team": "c0135-1965", "from": 2001, "to": 2001 },
+      { "teamName": "Halberg FF", "from": 2002, "to": 2004 },
+      { "team": "CRC", "from": 2004, "to": 2006 },
+      { "team": "c1485-1917", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PCO" }
+  }
+}

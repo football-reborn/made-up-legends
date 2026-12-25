@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Georgi Sevlievski", "given": "Georgi", "family": "Sevlievski" },
+  "born": "1983",
+  "nationality": "BUL",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 2 },
+      { "position": "RDF", "level": 2 },
+      { "position": "CDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2009,
+    "mainClub": "c0192-1906",
+    "categories": {
+      "technical": 80,
+      "physical": 137,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 232,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 80,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 175,
+        "oneOnOnes": 213,
+        "gkPositioning": 213,
+        "distribution": 175,
+        "sweeping": 156,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2001/02", "club": "c0192-1906" },
+      { "season": "2002/03", "club": "c0192-1906" },
+      { "season": "2003/04", "club": "c0192-1906" },
+      { "season": "2004/05", "club": "c0192-1906" },
+      { "season": "2005/06", "club": "c0192-1906" },
+      { "season": "2006/07", "club": "c0192-1906" },
+      { "season": "2007/08", "club": "c0192-1906" },
+      { "season": "2008/09", "club": "c0192-1906" },
+      { "season": "2009/10", "club": "c0192-1906" },
+      { "season": "2010/11", "club": "c0192-1906" },
+      { "season": "2010/11", "club": "c1767-1931" },
+      { "season": "2011/12", "club": "c1767-1931", "apps": 36, "goals": 0 },
+      { "season": "2011/12", "club": "c1644-2006" },
+      { "season": "2012/13", "club": "c1767-1931", "apps": 36, "goals": 0 },
+      { "season": "2012/13", "club": "c1644-2006" },
+      { "season": "2013/14", "club": "c1767-1931", "apps": 34, "goals": 1 },
+      { "season": "2013/14", "club": "c1644-2006" },
+      { "season": "2014/15", "club": "c1767-1931", "apps": 29, "goals": 0 },
+      { "season": "2014/15", "club": "c1644-2006" },
+      { "season": "2015/16", "club": "c1767-1931", "apps": 18, "goals": 0 },
+      { "season": "2016/17", "club": "c0248-1927" },
+      { "season": "2018/19", "club": "c1682-1899", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "clubName": "Associação Alvaedo" },
+      { "season": "2019/20", "club": "c1682-1899" },
+      { "season": "2019/20", "clubName": "Associação Alvaedo" },
+      { "season": "2020/21", "clubName": "Associação Alvaedo" },
+      { "season": "2020/21", "clubName": "Huayang SC" },
+      { "season": "2021/22", "clubName": "Huayang SC" },
+      { "season": "2022/23", "clubName": "Huayang SC" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 2008, "to": 2008 },
+      { "team": "BUL", "from": 2009, "to": 2009 },
+      { "team": "BUL", "from": 2010, "to": 2010 },
+      { "team": "BUL", "from": 2011, "to": 2011 },
+      { "team": "BUL", "from": 2012, "to": 2012 },
+      { "team": "BUL", "from": 2013, "to": 2013 },
+      { "team": "BUL", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DTC" }
+  }
+}

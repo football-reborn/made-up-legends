@@ -1,0 +1,145 @@
+{
+  "name": { "known": "Miguel Herrada", "given": "Miguel", "family": "Herrada" },
+  "born": "1983",
+  "nationality": "CHI",
+  "appearance": { "height": 196 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDM", "level": 1 },
+      { "position": "CDM", "level": 1 },
+      { "position": "RDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2009,
+    "mainClub": "c1154-1917",
+    "categories": {
+      "technical": 61,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 23,
+        "heading": 99,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 23,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 175,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 232,
+        "oneOnOnes": 175,
+        "gkPositioning": 213,
+        "distribution": 175,
+        "sweeping": 137,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 42,
+        "adaptability": 194,
+        "injuryResistance": 118,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1999/00", "club": "c1712-1908", "apps": 0, "goals": 0 },
+      { "season": "2000/01", "club": "c1712-1908", "apps": 0, "goals": 0 },
+      { "season": "2001/02", "club": "c1712-1908", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2002/03", "clubName": "Kenuju Athletic", "apps": 32, "goals": 0, "conceded": 41 },
+      { "season": "2003/04", "club": "c1130-1915", "apps": 35, "goals": 0, "conceded": 36 },
+      { "season": "2004/05", "club": "c1712-1908", "apps": 17, "goals": 0, "conceded": 21 },
+      { "season": "2005/06", "club": "c1712-1908", "apps": 31, "goals": 0, "conceded": 41 },
+      { "season": "2006/07", "club": "c1712-1908", "apps": 40, "goals": 0, "conceded": 32 },
+      { "season": "2007/08", "club": "c1712-1908", "apps": 35, "goals": 0, "conceded": 36 },
+      { "season": "2008/09", "club": "c1712-1908", "apps": 35, "goals": 0, "conceded": 49 },
+      { "season": "2009/10", "club": "c1712-1908", "apps": 35, "goals": 0, "conceded": 48 },
+      { "season": "2010/11", "club": "c1712-1908", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2010/11", "club": "c1154-1917", "apps": 35, "goals": 0, "conceded": 53 },
+      { "season": "2011/12", "club": "c1154-1917", "apps": 37, "goals": 0, "conceded": 38 },
+      { "season": "2012/13", "club": "c1154-1917", "apps": 37, "goals": 0, "conceded": 58 },
+      { "season": "2013/14", "club": "c1154-1917", "apps": 37, "goals": 0, "conceded": 58 },
+      { "season": "2014/15", "club": "c1154-1917", "apps": 36, "goals": 0, "conceded": 56 },
+      { "season": "2015/16", "club": "c1154-1917", "apps": 31, "goals": 0, "conceded": 55 },
+      { "season": "2016/17", "club": "c1154-1917", "apps": 37, "goals": 0, "conceded": 56 },
+      { "season": "2017/18", "club": "c1154-1917", "apps": 37, "goals": 0, "conceded": 63 },
+      { "season": "2018/19", "club": "c1154-1917", "apps": 35, "goals": 0, "conceded": 55 },
+      { "season": "2019/20", "club": "c1154-1917", "apps": 35, "goals": 0, "conceded": 68 },
+      { "season": "2020/21", "club": "c1154-1917", "apps": 0, "conceded": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "squad": "U16", "from": 1999, "to": 1999 },
+      { "team": "CHI", "squad": "U17", "from": 1999, "to": 1999 },
+      { "team": "CHI", "squad": "U17", "from": 2000, "to": 2000 },
+      { "team": "CHI", "squad": "U18", "from": 2000, "to": 2000 },
+      { "team": "CHI", "squad": "U18", "from": 2001, "to": 2001 },
+      { "team": "CHI", "squad": "U19", "from": 2001, "to": 2001 },
+      { "team": "CHI", "squad": "U19", "from": 2002, "to": 2002 },
+      { "team": "CHI", "squad": "U20", "from": 2001, "to": 2001 },
+      { "team": "CHI", "squad": "U20", "from": 2002, "to": 2002 },
+      { "team": "CHI", "squad": "U20", "from": 2003, "to": 2003 },
+      { "team": "CHI", "squad": "U21", "from": 2002, "to": 2002 },
+      { "team": "CHI", "squad": "U21", "from": 2003, "to": 2003 },
+      { "team": "CHI", "squad": "U21", "from": 2004, "to": 2004 },
+      { "team": "CHI", "squad": "U21", "from": 2005, "to": 2005 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ICM" }
+  }
+}

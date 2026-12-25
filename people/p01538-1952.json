@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Andreas Dittmer", "given": "Andreas", "family": "Dittmer" },
+  "born": "1952",
+  "nationality": "GER",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1976,
+    "mainClub": "c0441-1914",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1975/76", "club": "c1093-1953" },
+      { "season": "1976/77", "club": "c1093-1953" },
+      { "season": "1977/78", "club": "c1093-1953" },
+      { "season": "1978/79", "club": "c0441-1914", "apps": 6, "goals": 0 },
+      { "season": "1979/80", "club": "c0441-1914", "apps": 22, "goals": 1 },
+      { "season": "1980/81", "club": "c0441-1914", "apps": 21, "goals": 0 },
+      { "season": "1981/82", "club": "c0441-1914", "apps": 35, "goals": 0 },
+      { "season": "1982/83", "club": "c0441-1914", "apps": 33, "goals": 0 },
+      { "season": "1983/84", "club": "c0541-1984", "apps": 26, "goals": 0 },
+      { "season": "1984/85", "club": "c0541-1984", "apps": 19, "goals": 0 },
+      { "season": "1984/85", "club": "c1358-1966" },
+      { "season": "1985/86", "club": "c0781-1915", "apps": 17, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1975, "to": 1975 },
+      { "team": "GER", "from": 1976, "to": 1976 },
+      { "team": "GER", "from": 1977, "to": 1977 },
+      { "team": "GER", "from": 1978, "to": 1978 },
+      { "team": "GER", "from": 1979, "to": 1979 },
+      { "team": "GER", "from": 1980, "to": 1980 },
+      { "team": "GER", "from": 1981, "to": 1981 },
+      { "team": "GER", "from": 1982, "to": 1982 },
+      { "team": "GER", "from": 1983, "to": 1983 },
+      { "team": "GER", "from": 1984, "to": 1984 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZEH" }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Mahmoud Ragab", "given": "Mahmoud", "family": "Ragab" },
+  "born": "1899",
+  "nationality": "EGY",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1926,
+    "mainClub": "c1580-1977",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 156,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 7,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 80,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 194,
+        "handling": 156,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 80,
+        "sweeping": 99,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1917", "club": "c1580-1977" },
+      { "season": "1918", "club": "c1580-1977" },
+      { "season": "1919", "club": "c1580-1977" },
+      { "season": "1920", "club": "c1580-1977" },
+      { "season": "1921", "club": "c1580-1977" },
+      { "season": "1922/23", "club": "c0151-1915", "apps": 0, "goals": 0 },
+      { "season": "1922", "club": "c1580-1977" },
+      { "season": "1923/24", "club": "c0151-1915", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "from": 1922, "to": 1922 },
+      { "team": "EGY", "from": 1923, "to": 1923 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WZZ" }
+  }
+}

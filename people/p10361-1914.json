@@ -1,0 +1,108 @@
+{
+  "name": { "known": "Jean Céleste-Ramier", "given": "Jean", "family": "Céleste-Ramier" },
+  "born": "1914",
+  "nationality": "FRA",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1940,
+    "mainClub": "c0531",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 137,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 232,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "nationalTeam": [
+      { "team": "FRA", "from": 1936, "to": 1936, "caps": 2, "goals": 0, "conceded": 0 },
+      { "team": "FRA", "from": 1937, "to": 1937, "caps": 1, "goals": 1 },
+      { "team": "FRA", "from": 1938, "to": 1938, "caps": 3, "goals": 1, "conceded": 8 },
+      { "team": "FRA", "from": 1939, "to": 1939, "caps": 11, "goals": 1, "conceded": 13 },
+      { "team": "FRA", "from": 1940, "to": 1940, "caps": 1, "goals": 0 },
+      { "team": "FRA", "from": 1941, "to": 1941, "caps": 2, "goals": 0, "conceded": 3 },
+      { "team": "FRA", "from": 1942, "to": 1942, "caps": 1, "goals": 0, "conceded": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LWQ" }
+  }
+}

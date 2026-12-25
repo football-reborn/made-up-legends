@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Jesús Vílchez", "given": "Jesús", "family": "Vílchez" },
+  "born": "1909",
+  "nationality": "PER",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1932,
+    "mainClub": "c0218-1937",
+    "categories": {
+      "technical": 42,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 175,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 118,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 23,
+        "offTheBall": 7,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 194,
+        "communication": 232,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 194,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 61,
+        "sweeping": 23,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 156,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1927/28", "club": "c1201-1947" },
+      { "season": "1928/29", "club": "c0772-1931" },
+      { "season": "1929/30", "club": "c0772-1931" },
+      { "season": "1930/31", "club": "c0772-1931" },
+      { "season": "1931/32", "club": "c1248-1950" },
+      { "season": "1931/32", "club": "c0376-1907" },
+      { "season": "1932/33", "club": "c0376-1907" },
+      { "season": "1933/34", "club": "c0376-1907" },
+      { "season": "1934/35", "club": "c0218-1937" },
+      { "season": "1935/36", "club": "c0218-1937" },
+      { "season": "1936/37", "club": "c0218-1937" },
+      { "season": "1937/38", "club": "c0280-1902" },
+      { "season": "1938/39", "club": "c0280-1902" },
+      { "season": "1939/40", "club": "c0280-1902" },
+      { "season": "1940/41", "club": "c0764-1922" },
+      { "season": "1941/42", "club": "c0764-1922" },
+      { "season": "1942/43", "club": "c0764-1922" },
+      { "season": "1943/44", "club": "c0764-1922" },
+      { "season": "1944/45", "club": "c0764-1922" },
+      { "season": "1945/46", "club": "c0764-1922" }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "squad": "U21", "from": 1928, "to": 1928 },
+      { "team": "PER", "from": 1937, "to": 1937, "caps": 1, "goals": 0 },
+      { "team": "PER", "from": 1959, "to": 1959, "caps": 7, "goals": 0 },
+      { "team": "PER", "from": 1960, "to": 1960, "caps": 10, "goals": 0 },
+      { "team": "PER", "from": 1961, "to": 1961, "caps": 5, "goals": 0 },
+      { "team": "PER", "from": 1968, "to": 1968, "caps": 10, "goals": 0 },
+      { "team": "PER", "from": 1969, "to": 1969, "caps": 9, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XYJ" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mamoban Swifts",
+  "shortName": "MMO",
+  "country": "GHA",
+  "founded": "1969",
+  "colours": { "primary": "#88282e", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-pale", "charge": "corona" },
+  "kits": [
+    {
+      "home": { "shirt": "#88282e", "shorts": "#ecc42a", "socks": "#88282e" },
+      "away": { "shirt": "#ecc42a", "shorts": "#88282e", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Cervina Rosarum", "cloneShortName": "BYX" }
+  }
+}

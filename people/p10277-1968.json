@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Óscar del Moral", "given": "Óscar", "family": "del Moral" },
+  "born": "1968",
+  "nationality": "ESP",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1993,
+    "mainClub": "c1097-1908",
+    "categories": {
+      "technical": 23,
+      "physical": 99,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 156,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 23,
+        "acceleration": 42,
+        "agility": 42,
+        "balance": 80,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 42,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 194,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 137,
+        "oneOnOnes": 137,
+        "gkPositioning": 194,
+        "distribution": 99,
+        "sweeping": 80,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1990", "clubName": "FC Bedorfi" },
+      { "season": "1990", "clubName": "SC Hoogbroek" },
+      { "season": "1990", "clubName": "Sporting Baihai" },
+      { "season": "1991", "clubName": "Olimpia Caraina" },
+      { "season": "1991", "clubName": "AJ Tadu" },
+      { "season": "1992", "clubName": "Borussia Kirchingen", "apps": 0, "goals": 0 },
+      { "season": "1992", "club": "c0690-1915" },
+      { "season": "1993", "club": "c0690-1915" },
+      { "season": "1994", "club": "c0690-1915" },
+      { "season": "1995", "club": "c1097-1908", "apps": 0, "goals": 0 },
+      { "season": "1996/97", "club": "c1717-1930", "apps": 0, "conceded": 0 },
+      { "season": "1997/98", "club": "c1717-1930", "apps": 0, "conceded": 0 },
+      { "season": "1998/99", "club": "c1717-1930", "apps": 0, "conceded": 0 },
+      { "season": "1999/00", "club": "c1717-1930", "apps": 30, "conceded": 29 },
+      { "season": "2000/01", "club": "c1717-1930", "apps": 19, "conceded": 31 },
+      { "season": "2001/02", "club": "c1134-1909", "apps": 10, "conceded": 12 },
+      { "season": "2002/03", "club": "c1717-1930", "apps": 0, "conceded": 0 },
+      { "season": "2003/04", "club": "c1717-1930", "apps": 0, "conceded": 0 },
+      { "season": "2004", "clubName": "Borussia Kirchingen", "apps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LAN" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Eintracht Oberdorf",
+  "shortName": "OBR",
+  "country": "GER",
+  "founded": "1970",
+  "colours": { "primary": "#a59c8c", "secondary": "#ecc42a" },
+  "crest": { "partition": "bordure", "charge": "gallus" },
+  "kits": [
+    {
+      "home": { "shirt": "#a59c8c", "shorts": "#ecc42a", "socks": "#a59c8c" },
+      "away": { "shirt": "#ecc42a", "shorts": "#a59c8c", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Velaria Corvorum", "cloneShortName": "VLA" }
+  }
+}

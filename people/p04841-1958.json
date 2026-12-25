@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Rubens Nunes do Nascimento", "given": "Rubens", "family": "Nunes do Nascimento" },
+  "born": "1958",
+  "nationality": "BRA",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1983,
+    "mainClub": "c0464-1924",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1974/75", "club": "c0812-1900", "apps": 0, "goals": 0 },
+      { "season": "1975/76", "club": "c0812-1900", "apps": 1, "goals": 0 },
+      { "season": "1976/77", "club": "c0812-1900", "apps": 4, "goals": 0 },
+      { "season": "1977/78", "club": "c0812-1900", "apps": 18, "goals": 0 },
+      { "season": "1978/79", "club": "c0812-1900", "apps": 19, "goals": 0 },
+      { "season": "1979/80", "club": "c0812-1900", "apps": 18, "goals": 3 },
+      { "season": "1980/81", "club": "c0812-1900", "apps": 24, "goals": 3 },
+      { "season": "1981/82", "club": "c0812-1900", "apps": 18, "goals": 3 },
+      { "season": "1981/82", "club": "c0464-1924", "apps": 15, "goals": 0 },
+      { "season": "1983/84", "club": "c0812-1900", "apps": 18, "goals": 0 },
+      { "season": "1984/85", "club": "c0812-1900", "apps": 15, "goals": 2 },
+      { "season": "1985/86", "club": "c0812-1900", "apps": 30, "goals": 1 },
+      { "season": "1986/87", "club": "c0812-1900", "apps": 30, "goals": 3 },
+      { "season": "1987/88", "club": "c0812-1900", "apps": 10, "goals": 2 },
+      { "season": "1988/89", "club": "c0812-1900", "apps": 19, "goals": 1 },
+      { "season": "1989/90", "club": "c0812-1900", "apps": 1, "goals": 0 },
+      { "season": "1990/91", "club": "c0812-1900" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1981, "to": 1981, "caps": 4, "goals": 0 },
+      { "team": "BRA", "from": 1982, "to": 1982, "caps": 1, "goals": 1 },
+      { "team": "BRA", "from": 1983, "to": 1983, "caps": 3, "goals": 1 },
+      { "team": "BRA", "from": 1984, "to": 1984, "caps": 1, "goals": 1 },
+      { "team": "BRA", "from": 1985, "to": 1985, "caps": 1, "goals": 1 },
+      { "team": "BRA", "from": 1986, "to": 1986, "caps": 2, "goals": 1 },
+      { "team": "BRA", "from": 1987, "to": 1987, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FET" }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": { "known": "Marjan Rončević", "given": "Marjan", "family": "Rončević" },
+  "born": "1944",
+  "nationality": "CRO",
+  "coach": {
+    "stature": 213,
+    "formation": "4-4-2",
+    "otherFormations": ["4-3-3"],
+    "characteristics": {
+      "tempo": 5,
+      "pressing": 5,
+      "passingStyle": 5,
+      "mentality": 3,
+      "discipline": 2,
+      "reading": 1,
+      "developing": 0,
+      "motivating": 1
+    },
+    "spells": [
+      { "teamName": "Sporting Castrosano", "from": 1986, "to": 1986, "caretaker": true },
+      { "teamName": "Caldenone FC", "from": 1986, "to": 1989 },
+      { "teamName": "Sporting Castrosano", "from": 1989, "to": 1989 },
+      { "team": "c1654-1906", "from": 1991, "to": 1994 },
+      { "team": "c1032-1993", "from": 1994, "to": 1994 },
+      { "team": "c0888-1912", "from": 1994, "to": 1994 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MLC" }
+  }
+}

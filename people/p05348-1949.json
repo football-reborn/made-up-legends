@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Jan Lieuw", "given": "Jan", "family": "Lieuw" },
+  "born": "1949",
+  "nationality": "NED",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1970,
+    "mainClub": "c0808-1906",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1965", "clubName": "Alsu Belediyespor" },
+      { "season": "1966", "clubName": "Alsu Belediyespor" },
+      { "season": "1967", "clubName": "Alsu Belediyespor" },
+      { "season": "1968", "clubName": "Alsu Belediyespor" },
+      { "season": "1969/70", "clubName": "Atlético Guaraópolis" },
+      { "season": "1969/70", "club": "c1684-1940" },
+      { "season": "1970/71", "club": "c1684-1940" },
+      { "season": "1971/72", "club": "c1684-1940" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1968, "to": 1968, "caps": 2, "goals": 0 },
+      { "team": "NED", "from": 1969, "to": 1969, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OKG" }
+  }
+}

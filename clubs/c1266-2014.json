@@ -1,0 +1,17 @@
+{
+  "name": "Riridor County",
+  "shortName": "RIR",
+  "country": "NGA",
+  "founded": "2014",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#ecc42a", "socks": "#dc3a2c" },
+      "away": { "shirt": "#ecc42a", "shorts": "#dc3a2c", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Falaria Ventorum", "cloneShortName": "FAL" }
+  }
+}

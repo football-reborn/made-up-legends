@@ -1,0 +1,148 @@
+{
+  "name": { "known": "Robson Alves", "given": "Robson", "family": "Alves" },
+  "born": "1950",
+  "nationality": "BRA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1976,
+    "mainClub": "c0828-1945",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 250,
+        "tackling": 232,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 232,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 250,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 232,
+        "flair": 118,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 232,
+        "stability": 250,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 250,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 250,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 232,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1974", "club": "c0828-1945", "apps": 14, "goals": 0 },
+      { "season": "1975", "club": "c0828-1945", "apps": 17, "goals": 0 },
+      { "season": "1976", "club": "c0828-1945", "apps": 18, "goals": 0 },
+      { "season": "1977", "club": "c0828-1945", "apps": 15, "goals": 1 },
+      { "season": "1978", "club": "c0828-1945", "apps": 17, "goals": 0 },
+      { "season": "1979/80", "club": "c0828-1945", "apps": 22, "goals": 4 },
+      { "season": "1980/81", "club": "c0828-1945", "apps": 21, "goals": 1 },
+      { "season": "1981/82", "club": "c0828-1945", "apps": 22, "goals": 1 },
+      { "season": "1982/83", "club": "c0828-1945", "apps": 21, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1974, "to": 1974, "caps": 3, "goals": 0 },
+      { "team": "BRA", "from": 1975, "to": 1975, "caps": 4, "goals": 1 },
+      { "team": "BRA", "from": 1976, "to": 1976, "caps": 1, "goals": 0 },
+      { "team": "BRA", "from": 1977, "to": 1977, "caps": 8, "goals": 1 },
+      { "team": "BRA", "from": 1978, "to": 1978, "caps": 4, "goals": 0 },
+      { "team": "BRA", "from": 1979, "to": 1979, "caps": 3, "goals": 1 }
+    ]
+  },
+  "coach": {
+    "stature": 175,
+    "formation": "4-4-2",
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 3,
+      "discipline": -1,
+      "reading": 1,
+      "developing": 1,
+      "motivating": 2
+    },
+    "spells": [
+      { "teamName": "Esporte Clube Tautinga", "from": 1996, "to": 1998 },
+      { "team": "c1269-1909", "from": 1998, "to": 2001 },
+      { "team": "c1286-1914", "from": 2001, "to": 2003 },
+      { "team": "c1269-1909", "from": 2005, "to": 2007 },
+      { "team": "NED", "from": 2007, "to": 2009 },
+      { "team": "c0630-1886", "from": 2011, "to": 2013 },
+      { "team": "KSA", "from": 2014, "to": 2014 },
+      { "team": "AUS", "from": 2016, "to": 2016 },
+      { "team": "UAE", "from": 2018, "to": 2018 },
+      { "team": "UAE", "from": 2018, "to": 2020 },
+      { "teamName": "Eryurt SK" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CLX" }
+  }
+}

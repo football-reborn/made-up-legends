@@ -1,0 +1,114 @@
+{
+  "name": { "known": "Torbjörn Bratt", "given": "Torbjörn", "family": "Bratt" },
+  "born": "1979",
+  "nationality": "SWE",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2005,
+    "mainClub": "c0975-1978",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 194,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 232,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 99,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 42,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2002", "club": "c0975-1978" },
+      { "season": "2003", "club": "c0975-1978" },
+      { "season": "2004", "club": "c0975-1978" },
+      { "season": "2005", "club": "c0975-1978" },
+      { "season": "2006", "club": "c0975-1978" },
+      { "season": "2007", "club": "c1005-1985" },
+      { "season": "2008", "club": "c1005-1985" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "U20", "from": 1998, "to": 1998 },
+      { "team": "SWE", "from": 2003, "to": 2003 },
+      { "team": "SWE", "from": 2004, "to": 2004, "caps": 8, "goals": 0, "conceded": 3 },
+      { "team": "SWE", "from": 2005, "to": 2005, "caps": 4, "goals": 0, "conceded": 6 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SQJ" }
+  }
+}

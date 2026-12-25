@@ -1,0 +1,112 @@
+{
+  "name": { "known": "Peter de Pater", "given": "Peter", "family": "de Pater" },
+  "born": "1992",
+  "nationality": "NED",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2017,
+    "mainClub": "c0632-2008",
+    "categories": {
+      "technical": 99,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 23,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 80,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c0632-2008" },
+      { "season": "2015/16", "club": "c1554-1899" },
+      { "season": "2016/17", "club": "c1554-1899" },
+      { "season": "2017/18", "clubName": "América de Pirapava" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2014, "to": 2014, "caps": 1, "goals": 2 },
+      { "team": "NED", "from": 2015, "to": 2015, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EGL" }
+  }
+}

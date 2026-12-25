@@ -1,0 +1,30 @@
+{
+  "name": { "known": "Trevor Marshall", "given": "Trevor", "family": "Marshall" },
+  "born": "1958",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "formation": "3-4-2-1",
+    "otherFormations": ["4-2-2-2"],
+    "characteristics": { "width": 5, "mentality": 3, "reading": 1, "developing": -1, "motivating": -1 },
+    "spells": [
+      { "teamName": "Xiyang United", "from": 1996, "to": 2002 },
+      { "team": "c0149-1935", "from": 2002, "to": 2002 },
+      { "teamName": "FC Ras Tawil", "from": 2002, "to": 2003 },
+      { "team": "c0065-1916", "from": 2003, "to": 2005 },
+      { "team": "CYP", "from": 2005, "to": 2007 },
+      { "teamName": "FC Ras Tawil", "from": 2007, "to": 2008 },
+      { "teamName": "Polonia Zlatec", "from": 2008, "to": 2009 },
+      { "team": "c0149-1935", "from": 2009, "to": 2011 },
+      { "teamName": "Târina", "from": 2011, "to": 2011 },
+      { "teamName": "Eintracht Tannberg", "from": 2013, "to": 2013 },
+      { "teamName": "Namryeong United", "from": 2014, "to": 2014 },
+      { "teamName": "Nagyfalva VSC", "from": 2014, "to": 2015 },
+      { "team": "c0149-1935", "from": 2015, "to": 2015 },
+      { "teamName": "Csortelek VSC", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MSL" }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "name": { "known": "Amad Kouassi", "given": "Amad", "family": "Kouassi" },
+  "born": "1972",
+  "nationality": "CIV",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2000,
+    "mainClub": "c0979-1927",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 118,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1991/92", "clubName": "Operário de Camatinga" },
+      { "season": "1993/94", "club": "c0979-1927" },
+      { "season": "1994/95", "club": "c0979-1927" },
+      { "season": "1995/96", "club": "c0979-1927" },
+      { "season": "1996/97", "club": "c0979-1927" },
+      { "season": "1997/98", "club": "c0019-1899" },
+      { "season": "1998/99", "club": "c0019-1899" },
+      { "season": "1999/00", "club": "c0019-1899" },
+      { "season": "2000/01", "club": "c0019-1899" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PUE" }
+  }
+}

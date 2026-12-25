@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Mário Moreira", "given": "Mário", "family": "Moreira" },
+  "born": "1957",
+  "nationality": "BRA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1983,
+    "mainClub": "c0167-1924",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 118,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1974", "club": "c0167-1924", "apps": 25, "goals": 0 },
+      { "season": "1975", "club": "c0167-1924", "apps": 29, "goals": 3 },
+      { "season": "1976", "club": "c0167-1924", "apps": 9, "goals": 0 },
+      { "season": "1977", "club": "c0167-1924", "apps": 33, "goals": 2 },
+      { "season": "1978", "club": "c0167-1924", "apps": 21, "goals": 1 },
+      { "season": "1979", "club": "c0167-1924", "apps": 11, "goals": 0 },
+      { "season": "1980", "club": "c0167-1924", "apps": 13, "goals": 1 },
+      { "season": "1981", "club": "c0167-1924", "apps": 19, "goals": 1 },
+      { "season": "1982", "club": "c0167-1924", "apps": 1, "goals": 0 },
+      { "season": "1984", "clubName": "Sandstead Wanderers" },
+      { "season": "1984", "clubName": "Espérance Bir Hadid" },
+      { "season": "1985", "clubName": "Sandstead Wanderers" },
+      { "season": "1985", "clubName": "Espérance Bir Hadid" },
+      { "season": "1986", "clubName": "Espérance Bir Hadid" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1977, "to": 1977 },
+      { "team": "BRA", "from": 1978, "to": 1978 },
+      { "team": "BRA", "from": 1979, "to": 1979 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PJJ" }
+  }
+}

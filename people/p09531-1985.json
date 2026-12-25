@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Antonio Larrabure", "given": "Antonio", "family": "Larrabure" },
+  "born": "1985",
+  "nationality": "ARG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2011,
+    "mainClub": "c1720-1924",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c1720-1924" },
+      { "season": "2004/05", "clubName": "FC Qingning" },
+      { "season": "2005/06", "club": "c1720-1924" },
+      { "season": "2006/07", "club": "c1720-1924" },
+      { "season": "2007/08", "club": "c1720-1924" },
+      { "season": "2008/09", "club": "c1720-1924" },
+      { "season": "2009/10", "club": "c1720-1924" },
+      { "season": "2010/11", "club": "c1720-1924" },
+      { "season": "2011/12", "club": "c1720-1924" },
+      { "season": "2012/13", "club": "c1720-1924" },
+      { "season": "2013/14", "club": "c1720-1924" },
+      { "season": "2014/15", "club": "c0522-1945" },
+      { "season": "2015/16", "club": "c0522-1945" },
+      { "season": "2016/17", "club": "c1770-1906" },
+      { "season": "2017/18", "club": "c1770-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2007, "to": 2007, "caps": 3, "goals": 0 },
+      { "team": "ARG", "from": 2008, "to": 2008, "caps": 12, "goals": 5 },
+      { "team": "ARG", "from": 2009, "to": 2009, "caps": 14, "goals": 1 },
+      { "team": "ARG", "from": 2010, "to": 2010, "caps": 9, "goals": 0 },
+      { "team": "ARG", "from": 2011, "to": 2011, "caps": 7, "goals": 1 },
+      { "team": "ARG", "from": 2012, "to": 2012, "caps": 8, "goals": 0 },
+      { "team": "ARG", "from": 2013, "to": 2013, "caps": 7, "goals": 0 },
+      { "team": "ARG", "from": 2014, "to": 2014, "caps": 8, "goals": 1 },
+      { "team": "ARG", "from": 2015, "to": 2015, "caps": 6, "goals": 1 },
+      { "team": "ARG", "from": 2016, "to": 2016, "caps": 10, "goals": 0 },
+      { "team": "ARG", "from": 2017, "to": 2017, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DUD" }
+  }
+}

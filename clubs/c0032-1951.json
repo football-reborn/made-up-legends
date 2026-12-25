@@ -1,0 +1,17 @@
+{
+  "name": "AE Kalovrysi",
+  "shortName": "KNA",
+  "country": "CYP",
+  "founded": "1951",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "luna" },
+  "kits": [
+    {
+      "home": { "shirt": "#2e3d7a", "shorts": "#efe6d4", "socks": "#2e3d7a" },
+      "away": { "shirt": "#efe6d4", "shorts": "#2e3d7a", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Falia Delphinorum", "cloneShortName": "PVX" }
+  }
+}

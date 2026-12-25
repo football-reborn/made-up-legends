@@ -1,0 +1,17 @@
+{
+  "name": "Zarallana FC",
+  "shortName": "ZRN",
+  "country": "ECU",
+  "founded": "1928",
+  "colours": { "primary": "#88282e", "secondary": "#a59c8c" },
+  "crest": { "partition": "bordure", "charge": "lupa" },
+  "kits": [
+    {
+      "home": { "shirt": "#88282e", "shorts": "#a59c8c", "socks": "#88282e" },
+      "away": { "shirt": "#a59c8c", "shorts": "#88282e", "socks": "#a59c8c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Clarona Navium", "cloneShortName": "CNA" }
+  }
+}

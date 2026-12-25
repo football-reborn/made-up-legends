@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Sergio Brancatti", "given": "Sergio", "family": "Brancatti" },
+  "born": "1904",
+  "nationality": "URU",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1926,
+    "mainClub": "c0886-1910",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1920", "clubName": "Kitata FC", "apps": 8, "goals": 0 },
+      { "season": "1921", "clubName": "Kitata FC", "apps": 7, "goals": 1 },
+      { "season": "1922", "clubName": "Kitata FC", "apps": 24, "goals": 6 },
+      { "season": "1923", "clubName": "Kitata FC", "apps": 18, "goals": 2 },
+      { "season": "1924", "clubName": "Yangdong United", "apps": 33, "goals": 4 },
+      { "season": "1925", "club": "c1202-1922", "apps": 10, "goals": 0 },
+      { "season": "1926", "club": "c1202-1922", "apps": 7, "goals": 1 },
+      { "season": "1926/27", "club": "c0704-1907", "apps": 0, "goals": 0 },
+      { "season": "1927/28", "club": "c0704-1907", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1924, "to": 1924, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YOX" }
+  }
+}

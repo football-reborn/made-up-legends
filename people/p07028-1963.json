@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Alexis Vertommen", "given": "Alexis", "family": "Vertommen" },
+  "born": "1963",
+  "nationality": "BEL",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1989,
+    "mainClub": "c0132-1895",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 250,
+        "longPassing": 250,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 250,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 232,
+        "determination": 250,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 175,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 250,
+        "injuryResistance": 194,
+        "sportsmanship": 232,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1980", "club": "c1149-1908", "apps": 9, "goals": 1 },
+      { "season": "1981", "club": "c1149-1908" },
+      { "season": "1982", "club": "c1149-1908", "apps": 22, "goals": 2 },
+      { "season": "1983", "club": "c1149-1908", "apps": 19, "goals": 3 },
+      { "season": "1984", "club": "c1149-1908", "apps": 37, "goals": 13 },
+      { "season": "1985", "club": "c1149-1908", "apps": 38, "goals": 14 },
+      { "season": "1986", "club": "c1149-1908", "apps": 21, "goals": 8 },
+      { "season": "1987", "club": "c1149-1908", "apps": 29, "goals": 10 },
+      { "season": "1987/88", "club": "c0132-1895", "apps": 14, "goals": 6 },
+      { "season": "1988/89", "club": "c0132-1895", "apps": 32, "goals": 7 },
+      { "season": "1989/90", "club": "c0132-1895", "apps": 27, "goals": 8 },
+      { "season": "1990/91", "club": "c0280-1902", "apps": 14, "goals": 4 },
+      { "season": "1991/92", "club": "c0026-1915", "apps": 11, "goals": 2 },
+      { "season": "1992/93", "club": "c0026-1915", "apps": 25, "goals": 5 },
+      { "season": "1993/94", "club": "c1269-1909", "apps": 20, "goals": 2 },
+      { "season": "1994/95", "club": "c1269-1909", "apps": 17, "goals": 5 },
+      { "season": "1995/96", "club": "c1269-1909", "apps": 15, "goals": 6 },
+      { "season": "1996/97", "club": "c1269-1909", "apps": 17, "goals": 6 },
+      { "season": "1997/98", "club": "c1269-1909", "apps": 10, "goals": 1 },
+      { "season": "1998/99", "club": "c1748-1911", "apps": 10, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1987, "to": 1987, "caps": 4, "goals": 2 },
+      { "team": "BEL", "from": 1988, "to": 1988, "caps": 2, "goals": 1 },
+      { "team": "BEL", "from": 1989, "to": 1989, "caps": 3, "goals": 1 },
+      { "team": "BEL", "from": 1990, "to": 1990, "caps": 5, "goals": 1 },
+      { "team": "BEL", "from": 1988, "to": 1988, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DAK" }
+  }
+}

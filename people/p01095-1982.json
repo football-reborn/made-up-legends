@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Salvador Ojeda", "given": "Salvador", "family": "Ojeda" },
+  "born": "1982",
+  "nationality": "PAR",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2008,
+    "mainClub": "c1666-1899",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1997/98", "clubName": "Racing Almealta" },
+      { "season": "1998/99", "clubName": "Racing Almealta" },
+      { "season": "1999/00", "club": "c0379-1922" },
+      { "season": "2000/01", "club": "c1666-1899" },
+      { "season": "2001/02", "club": "c1666-1899" },
+      { "season": "2001/02", "club": "c0772-1931", "apps": 26, "goals": 14 },
+      { "season": "2002/03", "club": "c1666-1899" },
+      { "season": "2002/03", "club": "c0764-1922", "apps": 37, "goals": 7 },
+      { "season": "2003/04", "club": "c1666-1899" },
+      { "season": "2003/04", "club": "c0764-1922", "apps": 33, "goals": 3 },
+      { "season": "2004/05", "club": "c1666-1899" },
+      { "season": "2005/06", "club": "c1666-1899" },
+      { "season": "2006/07", "club": "c1666-1899" },
+      { "season": "2007/08", "club": "c1666-1899" },
+      { "season": "2008/09", "club": "c1666-1899" },
+      { "season": "2009/10", "club": "c1666-1899" },
+      { "season": "2010/11", "club": "c1666-1899" },
+      { "season": "2011/12", "club": "c1666-1899" },
+      { "season": "2012/13", "club": "c1666-1899" },
+      { "season": "2013/14", "club": "c1666-1899" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "PAR", "from": 2006, "to": 2006 },
+      { "team": "PAR", "from": 2007, "to": 2007 },
+      { "team": "PAR", "from": 2008, "to": 2008 },
+      { "team": "PAR", "from": 2009, "to": 2009 },
+      { "team": "PAR", "from": 2010, "to": 2010 },
+      { "team": "PAR", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TZO" }
+  }
+}

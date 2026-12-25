@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Cristopher Paredes", "given": "Cristopher", "family": "Paredes" },
+  "born": "1950",
+  "nationality": "CHI",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1977,
+    "mainClub": "c1276-1998",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1974", "clubName": "Dynamo Wagozo" },
+      { "season": "1974", "clubName": "Be Quick Oosthorst" },
+      { "season": "1974", "clubName": "Sporting Takahara" },
+      { "season": "1974", "clubName": "Momafi County" },
+      { "season": "1975", "clubName": "Be Quick Oosthorst" },
+      { "season": "1975", "clubName": "Sporting Takahara" },
+      { "season": "1975", "clubName": "Momafi County" },
+      { "season": "1975", "club": "c1276-1998" },
+      { "season": "1976", "club": "c1276-1998" },
+      { "season": "1977", "club": "c1276-1998" },
+      { "season": "1978/79", "club": "c1509-1887" },
+      { "season": "1979/80", "club": "c1509-1887" },
+      { "season": "1980/81", "club": "c1640-1904" },
+      { "season": "1981/82", "club": "c1640-1904" },
+      { "season": "1982/83", "club": "c1640-1904" },
+      { "season": "1983", "club": "c1032-1993" },
+      { "season": "1984", "club": "c0885-1995" },
+      { "season": "1985", "club": "c0885-1995" },
+      { "season": "1986", "clubName": "Sporting Takahara" },
+      { "season": "1986", "club": "c0201-1999" },
+      { "season": "1987", "club": "c0208-1994" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1976, "to": 1976 },
+      { "team": "CHI", "from": 1977, "to": 1977 },
+      { "team": "CHI", "from": 1978, "to": 1978 },
+      { "team": "CHI", "from": 1979, "to": 1979 },
+      { "team": "CHI", "from": 1980, "to": 1980 },
+      { "team": "CHI", "from": 1981, "to": 1981 },
+      { "team": "CHI", "from": 1982, "to": 1982 },
+      { "team": "CHI", "from": 1983, "to": 1983 },
+      { "team": "CHI", "from": 1984, "to": 1984 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KNM" }
+  }
+}

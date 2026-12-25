@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Albert Baert", "given": "Albert", "family": "Baert" },
+  "born": "1959",
+  "nationality": "BEL",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1983,
+    "mainClub": "c1170-1909",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1977/78", "club": "c1170-1909" },
+      { "season": "1978/79", "club": "c1170-1909" },
+      { "season": "1979/80", "club": "c1170-1909", "apps": 18, "goals": 2 },
+      { "season": "1980/81", "club": "c1170-1909", "apps": 23, "goals": 1 },
+      { "season": "1981/82", "club": "c1170-1909", "apps": 24, "goals": 4 },
+      { "season": "1982/83", "club": "c1170-1909", "apps": 20, "goals": 3 },
+      { "season": "1983/84", "club": "c1170-1909", "apps": 27, "goals": 2 },
+      { "season": "1984/85", "club": "c1170-1909", "apps": 23, "goals": 4 },
+      { "season": "1985/86", "club": "c1269-1909", "apps": 28, "goals": 8 },
+      { "season": "1986/87", "club": "c1269-1909", "apps": 28, "goals": 1 },
+      { "season": "1987/88", "club": "c1269-1909", "apps": 28, "goals": 2 },
+      { "season": "1988/89", "club": "c1269-1909", "apps": 26, "goals": 3 },
+      { "season": "1989/90", "club": "c1269-1909", "apps": 24, "goals": 3 },
+      { "season": "1990/91", "club": "c1269-1909", "apps": 10, "goals": 1 },
+      { "season": "1991/92", "club": "c1269-1909", "apps": 11, "goals": 0 },
+      { "season": "1992/93", "club": "c1170-1909", "apps": 5, "goals": 0 },
+      { "season": "1993/94", "club": "c1170-1909", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1984, "to": 1984 },
+      { "team": "BEL", "from": 1985, "to": 1985 },
+      { "team": "BEL", "from": 1986, "to": 1986 },
+      { "team": "BEL", "from": 1987, "to": 1987 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MTT" }
+  }
+}

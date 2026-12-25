@@ -1,0 +1,17 @@
+{
+  "name": "Entente Valerre",
+  "shortName": "VLE",
+  "country": "BEL",
+  "founded": "1924",
+  "colours": { "primary": "#a59c8c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "stella" },
+  "kits": [
+    {
+      "home": { "shirt": "#a59c8c", "shorts": "#efe6d4", "socks": "#a59c8c" },
+      "away": { "shirt": "#efe6d4", "shorts": "#a59c8c", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Cervia Portuum", "cloneShortName": "WMU" }
+  }
+}

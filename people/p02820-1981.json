@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Erik Kubíny", "given": "Erik", "family": "Kubíny" },
+  "born": "1981",
+  "nationality": "SVK",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2003,
+    "mainClub": "c0791-1896",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 156,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 99,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "c1751-1901", "apps": 7, "goals": 1 },
+      { "season": "1999/00", "club": "c1751-1901", "apps": 31, "goals": 5 },
+      { "season": "2000/01", "club": "c1751-1901", "apps": 40, "goals": 9 },
+      { "season": "2001/02", "club": "c1751-1901", "apps": 24, "goals": 9 },
+      { "season": "2002/03", "club": "c1751-1901", "apps": 35, "goals": 16 },
+      { "season": "2003/04", "club": "c0446-1910", "apps": 24, "goals": 3 },
+      { "season": "2004/05", "club": "c0446-1910", "apps": 18, "goals": 6 },
+      { "season": "2005/06", "club": "c0446-1910", "apps": 32, "goals": 7 },
+      { "season": "2006/07", "club": "c0446-1910", "apps": 33, "goals": 9 },
+      { "season": "2007/08", "club": "c1195-1948", "apps": 31, "goals": 12 },
+      { "season": "2008/09", "club": "c1195-1948", "apps": 5, "goals": 1 },
+      { "season": "2008/09", "club": "c1815-1882", "apps": 26, "goals": 6 },
+      { "season": "2009/10", "club": "c1815-1882", "apps": 28, "goals": 4 },
+      { "season": "2010/11", "club": "c1815-1882", "apps": 1, "goals": 1 },
+      { "season": "2010/11", "club": "c0791-1896", "apps": 23, "goals": 9 },
+      { "season": "2011/12", "club": "c0791-1896", "apps": 31, "goals": 7 },
+      { "season": "2012/13", "club": "c0194-1948", "apps": 21, "goals": 1 },
+      { "season": "2013/14", "club": "c0780-1929", "apps": 22, "goals": 1 },
+      { "season": "2016/17", "clubName": "Union Birkenfeld", "apps": 2, "goals": 0 },
+      { "season": "2017/18", "clubName": "Union Birkenfeld", "apps": 32, "goals": 9 },
+      { "season": "2018/19", "club": "c1751-1901", "apps": 16, "goals": 2 },
+      { "season": "2019/20", "club": "c1751-1901", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SVK", "from": 2007, "to": 2007, "caps": 1, "goals": 1 },
+      { "team": "SVK", "from": 2008, "to": 2008, "caps": 5, "goals": 2 },
+      { "team": "SVK", "from": 2009, "to": 2009, "caps": 7, "goals": 3 },
+      { "team": "SVK", "from": 2010, "to": 2010, "caps": 7, "goals": 0 },
+      { "team": "SVK", "from": 2011, "to": 2011, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ABA" }
+  }
+}

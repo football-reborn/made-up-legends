@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Eduardo Rodrigues Santos", "given": "Eduardo", "family": "Rodrigues Santos" },
+  "born": "1960",
+  "nationality": "BRA",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1986,
+    "mainClub": "c0251-1913",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 118,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1977/78", "club": "c1201-1947" },
+      { "season": "1978/79", "club": "c1201-1947" },
+      { "season": "1979/80", "club": "c1201-1947" },
+      { "season": "1979/80", "club": "c0251-1913" },
+      { "season": "1980/81", "club": "c1201-1947" },
+      { "season": "1980/81", "club": "c0251-1913" },
+      { "season": "1981/82", "club": "c0251-1913" },
+      { "season": "1982/83", "club": "c0251-1913" },
+      { "season": "1983/84", "club": "c0251-1913" },
+      { "season": "1984/85", "club": "c0251-1913" },
+      { "season": "1985/86", "club": "c0251-1913" },
+      { "season": "1986/87", "club": "c0251-1913" },
+      { "season": "1987/88", "club": "c0251-1913" },
+      { "season": "1988/89", "club": "c0251-1913" },
+      { "season": "1989/90", "club": "c0251-1913" },
+      { "season": "1990/91", "club": "c0251-1913" },
+      { "season": "1991/92", "club": "c0248-1927" },
+      { "season": "1992/93", "club": "c0248-1927" },
+      { "season": "1993/94", "club": "c0248-1927" },
+      { "season": "1994/95", "clubName": "US Zerbagnano" },
+      { "season": "1996/97", "club": "c1008-1932" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U21", "from": 1981, "to": 1981 },
+      { "team": "BRA", "squad": "U21", "from": 1982, "to": 1982 },
+      { "team": "BRA", "squad": "U21", "from": 1983, "to": 1983 },
+      { "team": "BRA", "from": 1982, "to": 1982, "caps": 1, "goals": 0 },
+      { "team": "BRA", "from": 1983, "to": 1983, "caps": 3, "goals": 0 },
+      { "team": "BRA", "from": 1984, "to": 1984, "caps": 1, "goals": 1 },
+      { "team": "BRA", "from": 1985, "to": 1985, "caps": 3, "goals": 0 },
+      { "team": "BRA", "from": 1986, "to": 1986, "caps": 5, "goals": 0 },
+      { "team": "BRA", "from": 1987, "to": 1987, "caps": 7, "goals": 1 },
+      { "team": "BRA", "from": 1988, "to": 1988, "caps": 3, "goals": 1 },
+      { "team": "BRA", "from": 1989, "to": 1989, "caps": 1, "goals": 1 },
+      { "team": "BRA", "from": 1990, "to": 1990, "caps": 4, "goals": 0 },
+      { "team": "BRA", "squad": "U23", "from": 1983, "to": 1983 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UBN" }
+  }
+}

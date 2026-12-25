@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Packie Morris", "given": "Packie", "family": "Morris" },
+  "born": "1986",
+  "nationality": "IRL",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "RAM", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RFW", "level": 3 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2012,
+    "mainClub": "c0475-1926",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 232,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 250,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 250,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2007", "club": "c0229-1905" },
+      { "season": "2008", "club": "c0229-1905" },
+      { "season": "2009", "club": "c0229-1905" },
+      { "season": "2010", "club": "c0229-1905" },
+      { "season": "2010", "club": "c1253-1903" },
+      { "season": "2011", "club": "c1253-1903" },
+      { "season": "2012", "club": "c1253-1903" },
+      { "season": "2013", "club": "c1253-1903" },
+      { "season": "2014", "club": "c1253-1903" },
+      { "season": "2014/15", "club": "c0475-1926" },
+      { "season": "2015/16", "club": "c0475-1926" },
+      { "season": "2017", "club": "c0470-1952" },
+      { "season": "2017/18", "club": "c1669-2001" },
+      { "season": "2018/19", "club": "c1454-1915" },
+      { "season": "2019/20", "club": "c1454-1915" },
+      { "season": "2020", "club": "c0768-1980" },
+      { "season": "2021/22", "club": "c1668-1919" },
+      { "season": "2021/22", "club": "c1472-1908" },
+      { "season": "2022/23", "club": "c1472-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "IRL", "from": 2015, "to": 2015 },
+      { "team": "IRL", "from": 2016, "to": 2016 },
+      { "team": "IRL", "from": 2017, "to": 2017 },
+      { "team": "IRL", "from": 2018, "to": 2018 },
+      { "team": "IRL", "from": 2019, "to": 2019 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GQC" }
+  }
+}

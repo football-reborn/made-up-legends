@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Francisco Lahoz", "given": "Francisco", "family": "Lahoz" },
+  "born": "1995",
+  "nationality": "ESP",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 2 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "c1096-1904",
+    "categories": {
+      "technical": 118,
+      "physical": 99,
+      "mental": 99,
+      "tactical": 99,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 99,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 42,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 80,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 80,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 80,
+        "determination": 118,
+        "aggression": 61,
+        "bravery": 80,
+        "stability": 80,
+        "concentration": 118,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 80,
+        "offTheBall": 80,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 61,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2014", "club": "c1096-1904", "apps": 0, "goals": 0 },
+      { "season": "2015", "club": "c1096-1904", "apps": 7, "goals": 0 },
+      { "season": "2016", "club": "c1096-1904", "apps": 3, "goals": 0 },
+      { "season": "2016", "clubName": "Csorszeg TE", "apps": 6, "goals": 3 },
+      { "season": "2017", "club": "c1096-1904", "apps": 0, "goals": 0 },
+      { "season": "2017", "club": "c1098-1952", "apps": 16, "goals": 2 },
+      { "season": "2018", "club": "c1096-1904", "apps": 0, "goals": 0 },
+      { "season": "2018", "club": "c1098-1952", "apps": 32, "goals": 4 },
+      { "season": "2019", "club": "c0462-1929", "apps": 36, "goals": 3 },
+      { "season": "2020", "club": "c0462-1929", "apps": 33, "goals": 4 },
+      { "season": "2021", "club": "c1101-1911", "apps": 27, "goals": 5 },
+      { "season": "2022", "club": "c1101-1911", "apps": 26, "goals": 2 },
+      { "season": "2023", "club": "c1101-1911", "apps": 26, "goals": 1 },
+      { "season": "2024", "club": "c1101-1911", "apps": 33, "goals": 3 },
+      { "season": "2025", "club": "c1101-1911", "apps": 31, "goals": 3 },
+      { "season": "2026", "club": "c1101-1911", "apps": 18, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RUQ" }
+  }
+}

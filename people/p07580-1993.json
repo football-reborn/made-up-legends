@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Gary Gaunt", "given": "Gary", "family": "Gaunt" },
+  "born": "1993",
+  "nationality": "ENG",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2019,
+    "mainClub": "c0962-1998",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2011/12", "clubName": "Sandrup BK", "apps": 33, "goals": 3 },
+      { "season": "2013/14", "club": "c1113-2011", "apps": 4, "goals": 0 },
+      { "season": "2014/15", "club": "c0962-1998", "apps": 25, "goals": 3 },
+      { "season": "2015/16", "club": "c0962-1998", "apps": 19, "goals": 2 },
+      { "season": "2016/17", "club": "c0703-2002", "apps": 28, "goals": 6 },
+      { "season": "2017/18", "club": "c0703-2002", "apps": 26, "goals": 4 },
+      { "season": "2018/19", "club": "c1268-1885", "apps": 27, "goals": 4 },
+      { "season": "2019/20", "club": "c1268-1885", "apps": 20, "goals": 2 },
+      { "season": "2020/21", "club": "c0703-2002", "apps": 29, "goals": 10 },
+      { "season": "2021/22", "clubName": "VV Hilveld", "apps": 29, "goals": 4 },
+      { "season": "2022/23", "club": "c0703-2002", "apps": 18, "goals": 8 },
+      { "season": "2022/23", "clubName": "Sporting Crangate", "apps": 16, "goals": 2 },
+      { "season": "2023/24", "club": "c0703-2002", "apps": 27, "goals": 8 },
+      { "season": "2024/25", "club": "c0703-2002", "apps": 28, "goals": 15 },
+      { "season": "2025/26", "clubName": "Sporting Mizuhama", "apps": 22, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U23", "from": 2014, "to": 2014 },
+      { "team": "ENG", "from": 2015, "to": 2015, "caps": 2, "goals": 0 },
+      { "team": "ENG", "from": 2018, "to": 2018, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 2021, "to": 2021, "caps": 2, "goals": 1 },
+      { "team": "ENG", "from": 2024, "to": 2024, "caps": 9, "goals": 3 },
+      { "team": "ENG", "from": 2025, "to": 2025, "caps": 7, "goals": 0 },
+      { "team": "ENG", "from": 2026, "to": 2026, "caps": 9, "goals": 6 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RBD" }
+  }
+}

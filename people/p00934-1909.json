@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Andrey Aleksandrov", "given": "Andrey", "family": "Aleksandrov" },
+  "born": "1909",
+  "nationality": "BUL",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1931,
+    "mainClub": "c1178",
+    "categories": {
+      "technical": 23,
+      "physical": 99,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 61,
+        "agility": 80,
+        "balance": 99,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 42,
+        "decisions": 118,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 175,
+        "handling": 156,
+        "parrying": 175,
+        "aerialCommand": 156,
+        "oneOnOnes": 156,
+        "gkPositioning": 175,
+        "distribution": 118,
+        "sweeping": 80,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    }
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VZQ" }
+  }
+}

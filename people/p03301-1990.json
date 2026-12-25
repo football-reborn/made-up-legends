@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Simone Rinaldini", "given": "Simone", "family": "Rinaldini" },
+  "born": "1990",
+  "nationality": "ITA",
+  "appearance": { "height": 195 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2016,
+    "mainClub": "c0632-2008",
+    "categories": {
+      "technical": 99,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2010/11", "club": "c0625-1890", "apps": 5, "goals": 0 },
+      { "season": "2011/12", "club": "c0625-1890", "apps": 31, "goals": 2 },
+      { "season": "2012/13", "club": "c0625-1890", "apps": 33, "goals": 0 },
+      { "season": "2013/14", "club": "c0632-2008", "apps": 34, "goals": 3 },
+      { "season": "2014/15", "club": "c0632-2008", "apps": 33, "goals": 1 },
+      { "season": "2015/16", "club": "c0632-2008", "apps": 34, "goals": 3 },
+      { "season": "2016/17", "club": "c0632-2008", "apps": 32, "goals": 2 },
+      { "season": "2017/18", "club": "c0606-1913", "apps": 27, "goals": 0 },
+      { "season": "2018/19", "club": "c0606-1913", "apps": 31, "goals": 1 },
+      { "season": "2019/20", "club": "c0606-1913", "apps": 27, "goals": 3 },
+      { "season": "2020/21", "club": "c0606-1913", "apps": 26, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2014, "to": 2014 },
+      { "team": "ITA", "from": 2015, "to": 2015 },
+      { "team": "ITA", "from": 2016, "to": 2016 },
+      { "team": "ITA", "from": 2017, "to": 2017 },
+      { "team": "ITA", "from": 2018, "to": 2018 },
+      { "team": "ITA", "from": 2019, "to": 2019 },
+      { "team": "ITA", "from": 2020, "to": 2020 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UNF" }
+  }
+}

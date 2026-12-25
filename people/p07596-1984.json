@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Alberto López Nieto", "given": "Alberto", "family": "López Nieto" },
+  "born": "1984",
+  "nationality": "ESP",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2010,
+    "mainClub": "c1005-1985",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 99,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 213,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 213,
+        "vision": 80,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 194,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 175,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2002", "club": "c1340-1984" },
+      { "season": "2003", "club": "c1340-1984" },
+      { "season": "2004", "club": "c1340-1984" },
+      { "season": "2005", "club": "c1340-1984" },
+      { "season": "2005", "club": "c0796-1999", "apps": 2, "goals": 0 },
+      { "season": "2006", "club": "c1005-1985" },
+      { "season": "2007", "club": "c1005-1985" },
+      { "season": "2008", "club": "c1005-1985" },
+      { "season": "2009", "club": "c1005-1985" },
+      { "season": "2010", "club": "c1005-1985" },
+      { "season": "2011", "club": "c1005-1985" },
+      { "season": "2012", "club": "c1005-1985" },
+      { "season": "2013", "club": "c1005-1985" },
+      { "season": "2014", "club": "c1005-1985" },
+      { "season": "2015", "club": "c1005-1985" },
+      { "season": "2016", "club": "c1005-1985" },
+      { "season": "2017", "club": "c1005-1985" },
+      { "season": "2018", "club": "c1005-1985" },
+      { "season": "2019", "club": "c1005-1985" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U20", "from": 2003, "to": 2003 },
+      { "team": "ESP", "from": 2005, "to": 2005, "caps": 6, "goals": 0, "conceded": 2 },
+      { "team": "ESP", "from": 2006, "to": 2006, "caps": 5, "goals": 0, "conceded": 2 },
+      { "team": "ESP", "from": 2007, "to": 2007, "caps": 5, "goals": 0, "conceded": 3 },
+      { "team": "ESP", "from": 2008, "to": 2008 },
+      { "team": "ESP", "from": 2009, "to": 2009 },
+      { "team": "ESP", "from": 2010, "to": 2010 },
+      { "team": "ESP", "from": 2011, "to": 2011 },
+      { "team": "ESP", "from": 2012, "to": 2012, "caps": 13, "goals": 0, "conceded": 9 },
+      { "team": "ESP", "from": 2013, "to": 2013, "caps": 4, "goals": 0, "conceded": 2 },
+      { "team": "ESP", "from": 2014, "to": 2014, "caps": 5, "goals": 0, "conceded": 3 },
+      { "team": "ESP", "from": 2015, "to": 2015, "caps": 7, "goals": 0, "conceded": 4 },
+      { "team": "ESP", "from": 2016, "to": 2016, "caps": 9, "goals": 0, "conceded": 14 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YRH" }
+  }
+}

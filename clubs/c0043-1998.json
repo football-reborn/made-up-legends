@@ -1,0 +1,17 @@
+{
+  "name": "Akdere Gençlik",
+  "shortName": "AKD",
+  "country": "TUR",
+  "founded": "1998",
+  "colours": { "primary": "#2e3d7a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "hasta" },
+  "kits": [
+    {
+      "home": { "shirt": "#2e3d7a", "shorts": "#3a72c8", "socks": "#2e3d7a" },
+      "away": { "shirt": "#3a72c8", "shorts": "#2e3d7a", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Marventum Navium", "cloneShortName": "MAT" }
+  }
+}

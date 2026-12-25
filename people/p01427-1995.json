@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Emile Owen", "given": "Emile", "family": "Owen" },
+  "born": "1995",
+  "nationality": "ENG",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c0193-2008",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c0544-1952", "apps": 10, "goals": 1 },
+      { "season": "2015/16", "club": "c0544-1952", "apps": 25, "goals": 6 },
+      { "season": "2015/16", "club": "c1767-1931", "apps": 3, "goals": 0 },
+      { "season": "2016/17", "club": "c1767-1931", "apps": 27, "goals": 8 },
+      { "season": "2017/18", "club": "c1767-1931", "apps": 22, "goals": 8 },
+      { "season": "2018/19", "club": "c0193-2008", "apps": 5, "goals": 0 },
+      { "season": "2019/20", "club": "c1505-1895", "apps": 32, "goals": 3 },
+      { "season": "2019/20", "club": "c0193-2008" },
+      { "season": "2020/21", "club": "c1505-1895", "apps": 7, "goals": 0 },
+      { "season": "2020/21", "club": "c0413-1907", "apps": 19, "goals": 2 },
+      { "season": "2021/22", "club": "c1505-1895", "apps": 18, "goals": 1 },
+      { "season": "2022/23", "club": "c1505-1895", "apps": 0, "goals": 0 },
+      { "season": "2023", "club": "c0618-2014", "apps": 34, "goals": 5 },
+      { "season": "2024", "club": "c0618-2014" },
+      { "season": "2025", "club": "c0618-2014" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U21", "from": 2016, "to": 2016 },
+      { "team": "ENG", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UOQ" }
+  }
+}

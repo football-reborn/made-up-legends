@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Fábio Ramos", "given": "Fábio", "family": "Ramos" },
+  "born": "1966",
+  "nationality": "BRA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1996,
+    "mainClub": "c0255-1916",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 99,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1987", "club": "c0633-1897" },
+      { "season": "1988", "club": "c0633-1897" },
+      { "season": "1989", "club": "c0633-1897" },
+      { "season": "1990", "club": "c0633-1897" },
+      { "season": "1990", "club": "c0808-1906", "apps": 9, "goals": 2 },
+      { "season": "1991", "club": "c0685-1912" },
+      { "season": "1991", "club": "c0255-1916" },
+      { "season": "1992", "club": "c0255-1916" },
+      { "season": "1993", "club": "c0255-1916" },
+      { "season": "1994", "club": "c0255-1916" },
+      { "season": "1995", "club": "c0255-1916" },
+      { "season": "1996", "club": "c0255-1916" },
+      { "season": "1997", "club": "c0255-1916" },
+      { "season": "1998", "club": "c0255-1916" },
+      { "season": "1999", "club": "c0255-1916" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1987, "to": 1987 },
+      { "team": "BRA", "from": 1988, "to": 1988 },
+      { "team": "BRA", "from": 1989, "to": 1989 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HPB" }
+  }
+}

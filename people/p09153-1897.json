@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Alexi Wiest", "given": "Alexi", "family": "Wiest" },
+  "born": "1897",
+  "nationality": "BRA",
+  "appearance": { "height": 165 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1923,
+    "mainClub": "c0685-1912",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1917", "club": "c0685-1912" },
+      { "season": "1918", "club": "c0685-1912" },
+      { "season": "1919", "club": "c0685-1912" },
+      { "season": "1920", "club": "c0685-1912" },
+      { "season": "1921", "club": "c0685-1912" },
+      { "season": "1922/23", "club": "c0280-1902", "apps": 27, "goals": 0 },
+      { "season": "1923/24", "club": "c0280-1902", "apps": 21, "goals": 0 },
+      { "season": "1924/25", "club": "c0106-1891", "apps": 37, "goals": 1 },
+      { "season": "1925/26", "club": "c0106-1891", "apps": 33, "goals": 0 },
+      { "season": "1926/27", "club": "c0106-1891", "apps": 28, "goals": 3 },
+      { "season": "1927/28", "club": "c0106-1891", "apps": 32, "goals": 0 },
+      { "season": "1928/29", "club": "c0106-1891", "apps": 31, "goals": 5 },
+      { "season": "1929/30", "club": "c0106-1891", "apps": 29, "goals": 0 },
+      { "season": "1930/31", "club": "c0106-1891", "apps": 28, "goals": 0 },
+      { "season": "1931/32", "club": "c0106-1891", "apps": 28, "goals": 0 },
+      { "season": "1932/33", "club": "c0106-1891", "apps": 33, "goals": 4 },
+      { "season": "1933/34", "club": "c0106-1891", "apps": 30, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1922, "to": 1922, "caps": 7, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DUL" }
+  }
+}

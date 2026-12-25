@@ -1,0 +1,145 @@
+{
+  "name": { "known": "Seyi Ogunmola", "given": "Seyi", "family": "Ogunmola" },
+  "born": "1981",
+  "nationality": "NGA",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RAM", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2009,
+    "mainClub": "c0119-1909",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 250,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 250,
+        "balance": 232,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 232,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1998", "club": "c0465-1927", "apps": 2, "goals": 0 },
+      { "season": "1999", "club": "c0465-1927", "apps": 5, "goals": 0 },
+      { "season": "2000/01", "club": "c0465-1927", "apps": 0, "goals": 0 },
+      { "season": "2000/01", "club": "c0270-1925", "apps": 14, "goals": 12 },
+      { "season": "2001/02", "club": "c0465-1927", "apps": 14, "goals": 19 },
+      { "season": "2001/02", "club": "c0119-1909", "apps": 12, "goals": 0 },
+      { "season": "2002/03", "club": "c0119-1909", "apps": 6, "goals": 1 },
+      { "season": "2003/04", "clubName": "FC Gorskerk", "apps": 39, "goals": 22 },
+      { "season": "2004/05", "club": "c0647-1905", "apps": 30, "goals": 8 },
+      { "season": "2005/06", "club": "c0371-1915", "apps": 32, "goals": 9 },
+      { "season": "2006/07", "club": "c0132-1895", "apps": 32, "goals": 7 },
+      { "season": "2007/08", "club": "c0132-1895", "apps": 34, "goals": 6 },
+      { "season": "2008/09", "club": "c0132-1895", "apps": 37, "goals": 12 },
+      { "season": "2009/10", "club": "c0314-1874", "apps": 36, "goals": 7 },
+      { "season": "2010/11", "club": "c0314-1874", "apps": 23, "goals": 4 },
+      { "season": "2011/12", "club": "c1200-1934", "apps": 33, "goals": 21 },
+      { "season": "2012/13", "club": "c1200-1934", "apps": 32, "goals": 19 },
+      { "season": "2013/14", "club": "c1200-1934", "apps": 36, "goals": 29 },
+      { "season": "2014/15", "club": "c1200-1934", "apps": 25, "goals": 10 },
+      { "season": "2015/16", "club": "c1200-1934", "apps": 37, "goals": 22 },
+      { "season": "2016/17", "club": "c1200-1934", "apps": 32, "goals": 9 },
+      { "season": "2017/18", "club": "c1200-1934", "apps": 31, "goals": 9 },
+      { "season": "2018/19", "club": "c1200-1934", "apps": 32, "goals": 11 },
+      { "season": "2019/20", "club": "c1200-1934", "apps": 21, "goals": 5 },
+      { "season": "2020/21", "club": "c1200-1934", "apps": 3, "goals": 0 },
+      { "season": "2021/22", "club": "c1200-1934", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "squad": "U17", "from": 1997, "to": 1997 },
+      { "team": "NGA", "squad": "U20", "from": 1999, "to": 1999 },
+      { "team": "NGA", "from": 2006, "to": 2006, "caps": 2, "goals": 0 },
+      { "team": "NGA", "from": 2007, "to": 2007, "caps": 6, "goals": 3 },
+      { "team": "NGA", "from": 2008, "to": 2008, "caps": 11, "goals": 3 },
+      { "team": "NGA", "from": 2009, "to": 2009, "caps": 8, "goals": 2 },
+      { "team": "NGA", "from": 2010, "to": 2010, "caps": 6, "goals": 1 },
+      { "team": "NGA", "from": 2011, "to": 2011, "caps": 6, "goals": 0 },
+      { "team": "NGA", "from": 2012, "to": 2012, "caps": 9, "goals": 0 },
+      { "team": "NGA", "from": 2013, "to": 2013, "caps": 4, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TNF" }
+  }
+}

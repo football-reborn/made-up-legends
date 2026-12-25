@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Gianluca Pirozzi", "given": "Gianluca", "family": "Pirozzi" },
+  "born": "1970",
+  "nationality": "ITA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 1997,
+    "mainClub": "c1372-1945",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1987/88", "clubName": "VfL Steinheim" },
+      { "season": "1988/89", "clubName": "VfL Steinheim" },
+      { "season": "1989/90", "clubName": "VfL Steinheim" },
+      { "season": "1989/90", "clubName": "Dalfors Boldklub" },
+      { "season": "1990/91", "club": "c1420-1928" },
+      { "season": "1991/92", "club": "c1420-1928" },
+      { "season": "1992/93", "club": "c1420-1928" },
+      { "season": "1993/94", "club": "c1372-1945", "apps": 7, "goals": 0 },
+      { "season": "1994/95", "club": "c1372-1945", "apps": 22, "goals": 2 },
+      { "season": "1995/96", "club": "c1372-1945", "apps": 18, "goals": 0 },
+      { "season": "1996/97", "club": "c1372-1945", "apps": 27, "goals": 3 },
+      { "season": "1997/98", "club": "c1372-1945", "apps": 9, "goals": 1 },
+      { "season": "1998/99", "club": "c1420-1928" },
+      { "season": "1999", "club": "c0523-2013", "apps": 23, "goals": 1 },
+      { "season": "2000/01", "club": "c1420-1928", "apps": 22, "goals": 2 },
+      { "season": "2001/02", "club": "c0397-1950", "apps": 34, "goals": 2 },
+      { "season": "2002/03", "club": "c0397-1950", "apps": 26, "goals": 1 },
+      { "season": "2003/04", "club": "c1420-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1992, "to": 1992 },
+      { "team": "ITA", "from": 1993, "to": 1993 },
+      { "team": "ITA", "from": 1994, "to": 1994 },
+      { "team": "ITA", "from": 1995, "to": 1995 },
+      { "team": "ITA", "from": 1996, "to": 1996 },
+      { "team": "ITA", "from": 1997, "to": 1997 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PLK" }
+  }
+}

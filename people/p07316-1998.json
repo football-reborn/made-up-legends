@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Mel Tatlock", "given": "Mel", "family": "Tatlock" },
+  "born": "1998",
+  "nationality": "ENG",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 },
+      { "position": "RFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2024,
+    "mainClub": "c0311-1884",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 232,
+        "longShots": 232,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 250,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 250,
+        "reactions": 250,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 156,
+        "flair": 232,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 137,
+        "gameReading": 213,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 232,
+        "roleLearning": 232,
+        "consistency": 194,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c1268-1885" },
+      { "season": "2010/11", "club": "c1268-1885" },
+      { "season": "2011/12", "club": "c1268-1885" },
+      { "season": "2012/13", "club": "c1268-1885" },
+      { "season": "2013/14", "club": "c1268-1885" },
+      { "season": "2014/15", "club": "c1268-1885" },
+      { "season": "2015/16", "club": "c1268-1885" },
+      { "season": "2016/17", "club": "c1268-1885", "apps": 26, "goals": 21 },
+      { "season": "2017/18", "club": "c1268-1885", "apps": 10, "goals": 4 },
+      { "season": "2018/19", "club": "c1268-1885", "apps": 17, "goals": 5 },
+      { "season": "2018/19", "club": "c0311-1884", "apps": 4, "goals": 0 },
+      { "season": "2019/20", "club": "c1801-1961", "apps": 9, "goals": 0 },
+      { "season": "2019/20", "club": "c0311-1884", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "club": "c1827-1901", "apps": 12, "goals": 3 },
+      { "season": "2020/21", "club": "c0311-1884", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c1827-1901", "apps": 28, "goals": 4 },
+      { "season": "2021/22", "club": "c0311-1884", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "club": "c1108-1881", "apps": 8, "goals": 1 },
+      { "season": "2022/23", "club": "c1827-1901", "apps": 14, "goals": 0 },
+      { "season": "2022/23", "club": "c0454-1963", "apps": 11, "goals": 0 },
+      { "season": "2023/24", "club": "c0160-1993", "apps": 29, "goals": 3 },
+      { "season": "2023/24", "club": "c0454-1963", "apps": 0, "goals": 0 },
+      { "season": "2024/25", "club": "c1833-1948", "apps": 21, "goals": 1 },
+      { "season": "2024/25", "clubName": "Yeniabad Gençlik", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 2020, "to": 2020, "caps": 8, "goals": 4 },
+      { "team": "ENG", "from": 2021, "to": 2021, "caps": 5, "goals": 1 },
+      { "team": "ENG", "from": 2022, "to": 2022, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JHZ" }
+  }
+}

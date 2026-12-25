@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Waldyr Quintela", "given": "Waldyr", "family": "Quintela" },
+  "born": "1981",
+  "nationality": "BRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2008,
+    "mainClub": "c0216-1939",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1997/98", "club": "c0687-1897", "apps": 0, "goals": 0 },
+      { "season": "1998/99", "club": "c0687-1897", "apps": 1, "goals": 0 },
+      { "season": "1999/00", "club": "c0687-1897", "apps": 13, "goals": 0 },
+      { "season": "2000/01", "club": "c1546-1908", "apps": 7, "goals": 2 },
+      { "season": "2000/01", "club": "c1477-1921", "apps": 26, "goals": 0 },
+      { "season": "2001/02", "club": "c1477-1921", "apps": 27, "goals": 1 },
+      { "season": "2002/03", "club": "c0138-1918", "apps": 28, "goals": 3 },
+      { "season": "2003/04", "club": "c0126-1908", "apps": 30, "goals": 0 },
+      { "season": "2004/05", "club": "c0126-1908", "apps": 30, "goals": 3 },
+      { "season": "2005/06", "club": "c0216-1939", "apps": 24, "goals": 8 },
+      { "season": "2006/07", "club": "c0216-1939", "apps": 28, "goals": 10 },
+      { "season": "2007/08", "club": "c0216-1939", "apps": 16, "goals": 7 },
+      { "season": "2008/09", "club": "c0248-1927", "apps": 14, "goals": 1 },
+      { "season": "2009/10", "club": "c0019-1899", "apps": 14, "goals": 0 },
+      { "season": "2010/11", "club": "c0019-1899", "apps": 18, "goals": 1 },
+      { "season": "2011/12", "club": "c0019-1899", "apps": 22, "goals": 0 },
+      { "season": "2012/13", "club": "c0019-1899", "apps": 21, "goals": 1 },
+      { "season": "2013/14", "club": "c0019-1899" },
+      { "season": "2013/14", "club": "c1444-1898", "apps": 15, "goals": 1 },
+      { "season": "2015/16", "club": "c1265-1905", "apps": 34, "goals": 0 },
+      { "season": "2016/17", "club": "c0870-1906", "apps": 7, "goals": 0 },
+      { "season": "2017", "clubName": "VV Veenwijk", "apps": 3, "goals": 0 },
+      { "season": "2018/19", "clubName": "US Gomoju", "apps": 18, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U17", "from": 1998, "to": 1998 },
+      { "team": "BRA", "squad": "U20", "from": 2000, "to": 2000 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "INI" }
+  }
+}

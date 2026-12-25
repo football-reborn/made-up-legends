@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Ovidiu Ionescu", "given": "Ovidiu", "family": "Ionescu" },
+  "born": "1926",
+  "nationality": "ROU",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1955,
+    "mainClub": "c0766-1920",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 213,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 118,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 232,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 156,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 61,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 250,
+        "aerialCommand": 232,
+        "oneOnOnes": 250,
+        "gkPositioning": 250,
+        "distribution": 156,
+        "sweeping": 137,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 42,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1945/46", "club": "c0382-1901", "apps": 1, "goals": 0 },
+      { "season": "1946/47", "club": "c0382-1901", "apps": 22, "goals": 0 },
+      { "season": "1947/48", "club": "c0382-1901", "apps": 3, "goals": 0 },
+      { "season": "1948/49", "club": "c0382-1901", "apps": 31, "goals": 0 },
+      { "season": "1949/50", "club": "c0382-1901", "apps": 31, "goals": 0 },
+      { "season": "1950/51", "club": "c0382-1901", "apps": 16, "goals": 0 },
+      { "season": "1951/52", "club": "c1668-1919", "apps": 36, "goals": 0 },
+      { "season": "1952/53", "club": "c1668-1919", "apps": 36, "goals": 0 },
+      { "season": "1953/54", "club": "c1668-1919", "apps": 35, "goals": 1 },
+      { "season": "1954/55", "club": "c0766-1920", "apps": 25, "goals": 0 },
+      { "season": "1955/56", "club": "c0766-1920", "apps": 35, "goals": 0 },
+      { "season": "1956/57", "club": "c0766-1920", "apps": 0, "goals": 0 },
+      { "season": "1957/58", "club": "c0766-1920", "apps": 4, "goals": 0 },
+      { "season": "1958/59", "club": "c0766-1920", "apps": 11, "goals": 0 },
+      { "season": "1959/60", "clubName": "FC Gorskerk", "apps": 39, "goals": 0 },
+      { "season": "1960/61", "clubName": "FC Gorskerk", "apps": 14, "goals": 0 },
+      { "season": "1962/63", "clubName": "Holdale Athletic", "apps": 27, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "squad": "U23", "from": 1949, "to": 1949 },
+      { "team": "ROU", "from": 1954, "to": 1954, "caps": 9, "goals": 0 },
+      { "team": "ROU", "from": 1955, "to": 1955, "caps": 7, "goals": 0 },
+      { "team": "ROU", "from": 1956, "to": 1956, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XJF" }
+  }
+}

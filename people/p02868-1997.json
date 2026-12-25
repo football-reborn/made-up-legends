@@ -1,0 +1,113 @@
+{
+  "name": { "known": "William Agbéssi", "given": "William", "family": "Agbéssi" },
+  "born": "1997",
+  "nationality": "FRA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "c1555-1909",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2021", "club": "c1340-1984", "apps": 27, "goals": 0 },
+      { "season": "2022", "club": "c1340-1984", "apps": 30, "goals": 0 },
+      { "season": "2023", "club": "c1340-1984", "apps": 13, "goals": 0 },
+      { "season": "2023", "club": "c0737-1969", "apps": 12, "goals": 1 },
+      { "season": "2024", "club": "c0737-1969", "apps": 22, "goals": 1 },
+      { "season": "2024/25", "club": "c1555-1909", "apps": 30, "goals": 3 },
+      { "season": "2025/26", "club": "c1555-1909", "apps": 10, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 2023, "to": 2023, "caps": 2, "goals": 1 },
+      { "team": "FRA", "from": 2024, "to": 2024, "caps": 11, "goals": 0 },
+      { "team": "FRA", "from": 2025, "to": 2025, "caps": 7, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YVG" }
+  }
+}

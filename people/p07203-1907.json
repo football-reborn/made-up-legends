@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Gustavo Castillo", "given": "Gustavo", "family": "Castillo" },
+  "born": "1907",
+  "nationality": "CHI",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1933,
+    "mainClub": "c0156-1883",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 23,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 194,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 118,
+        "aggression": 156,
+        "bravery": 99,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 80,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1922/23", "club": "c0958-1917" },
+      { "season": "1923/24", "club": "c0958-1917" },
+      { "season": "1924/25", "club": "c0958-1917" },
+      { "season": "1925/26", "club": "c0958-1917" },
+      { "season": "1926/27", "club": "c0958-1917" },
+      { "season": "1927/28", "club": "c0958-1917" },
+      { "season": "1928/29", "club": "c0958-1917" },
+      { "season": "1929/30", "club": "c0156-1883" },
+      { "season": "1930/31", "club": "c0156-1883" },
+      { "season": "1931/32", "club": "c0156-1883" },
+      { "season": "1932/33", "club": "c0156-1883" },
+      { "season": "1933/34", "club": "c0156-1883" },
+      { "season": "1934/35", "club": "c0156-1883" },
+      { "season": "1935/36", "club": "c0156-1883" },
+      { "season": "1936/37", "club": "c0959-1908" },
+      { "season": "1937/38", "club": "c0959-1908" },
+      { "season": "1938/39", "club": "c0959-1908" },
+      { "season": "1939/40", "club": "c0959-1908" },
+      { "season": "1941/42", "club": "c0958-1917" },
+      { "season": "1942/43", "club": "c0958-1917" },
+      { "season": "1943/44", "clubName": "Real Orerejo" },
+      { "season": "1944/45", "clubName": "Real Orerejo" },
+      { "season": "1945/46", "clubName": "Real Orerejo" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1931, "to": 1931 },
+      { "team": "CHI", "from": 1932, "to": 1932 },
+      { "team": "CHI", "from": 1933, "to": 1933 },
+      { "team": "CHI", "from": 1934, "to": 1934 },
+      { "team": "CHI", "from": 1935, "to": 1935 },
+      { "team": "CHI", "from": 1936, "to": 1936 },
+      { "team": "CHI", "from": 1937, "to": 1937 },
+      { "team": "CHI", "from": 1938, "to": 1938 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SCV" }
+  }
+}

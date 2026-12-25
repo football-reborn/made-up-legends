@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Matías Delgado", "given": "Matías", "family": "Delgado" },
+  "born": "1922",
+  "nationality": "PAR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1948,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1940/41", "club": "c0376-1907" },
+      { "season": "1941/42", "club": "c0376-1907" },
+      { "season": "1942/43", "club": "c0376-1907" },
+      { "season": "1942/43", "club": "c0772-1931" },
+      { "season": "1943/44", "club": "c0376-1907" },
+      { "season": "1943/44", "club": "c0772-1931" },
+      { "season": "1944/45", "club": "c0376-1907" },
+      { "season": "1944/45", "club": "c0772-1931" },
+      { "season": "1945/46", "club": "c0376-1907" },
+      { "season": "1946/47", "club": "c0376-1907" },
+      { "season": "1947/48", "club": "c0376-1907" },
+      { "season": "1948/49", "club": "c0376-1907" },
+      { "season": "1949/50", "club": "c0376-1907" },
+      { "season": "1950/51", "club": "c0376-1907" },
+      { "season": "1951/52", "club": "c1104-1901" },
+      { "season": "1952/53", "club": "c1104-1901" },
+      { "season": "1953/54", "club": "c1104-1901" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1946, "to": 1946 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ROL" }
+  }
+}

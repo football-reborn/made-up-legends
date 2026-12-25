@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Sorin Chiriac", "given": "Sorin", "family": "Chiriac" },
+  "born": "2000",
+  "nationality": "ROU",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2025,
+    "mainClub": "c0194-1948",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2015/16", "clubName": "Sloboda Vesica" },
+      { "season": "2016/17", "clubName": "Sloboda Vesica" },
+      { "season": "2017/18", "clubName": "Sloboda Vesica" },
+      { "season": "2018/19", "club": "c1555-1909", "apps": 15, "goals": 2 },
+      { "season": "2019/20", "club": "c1555-1909", "apps": 31, "goals": 5 },
+      { "season": "2020/21", "clubName": "VfL Schöntal", "apps": 31, "goals": 3 },
+      { "season": "2021/22", "club": "c0194-1948", "apps": 26, "goals": 4 },
+      { "season": "2022/23", "club": "c0194-1948", "apps": 14, "goals": 2 },
+      { "season": "2023/24", "club": "c0194-1948", "apps": 29, "goals": 3 },
+      { "season": "2024/25", "club": "c0194-1948", "apps": 25, "goals": 4 },
+      { "season": "2025/26", "club": "c1790-1900", "apps": 4, "goals": 0 },
+      { "season": "2026/27", "club": "c1790-1900", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "squad": "U19", "from": 2018, "to": 2018 },
+      { "team": "ROU", "squad": "U19", "from": 2019, "to": 2019 },
+      { "team": "ROU", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "ROU", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "ROU", "squad": "U21", "from": 2021, "to": 2021 },
+      { "team": "ROU", "from": 2021, "to": 2021, "caps": 2, "goals": 0 },
+      { "team": "ROU", "from": 2022, "to": 2022, "caps": 7, "goals": 0 },
+      { "team": "ROU", "from": 2023, "to": 2023, "caps": 13, "goals": 0 },
+      { "team": "ROU", "from": 2024, "to": 2024, "caps": 6, "goals": 0 },
+      { "team": "ROU", "from": 2025, "to": 2025, "caps": 9, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PBR" }
+  }
+}

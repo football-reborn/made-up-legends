@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Ousmane Assi Brou", "given": "Ousmane", "family": "Assi Brou" },
+  "born": "1995",
+  "nationality": "CIV",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2021,
+    "mainClub": "c0717-1877",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c0568-1996", "apps": 1, "goals": 0 },
+      { "season": "2015/16", "club": "c0568-1996", "apps": 2, "goals": 0 },
+      { "season": "2016/17", "club": "c0106-1891", "apps": 6, "goals": 0 },
+      { "season": "2016/17", "club": "c0568-1996", "apps": 20, "goals": 2 },
+      { "season": "2017/18", "club": "c0717-1877", "apps": 16, "goals": 0 },
+      { "season": "2018/19", "club": "c0717-1877", "apps": 4, "goals": 0 },
+      { "season": "2019/20", "club": "c0717-1877", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "club": "c0868-1897", "apps": 21, "goals": 1 },
+      { "season": "2020/21", "club": "c0717-1877", "apps": 24, "goals": 0 },
+      { "season": "2021/22", "club": "c0717-1877", "apps": 26, "goals": 1 },
+      { "season": "2022/23", "club": "c0717-1877", "apps": 36, "goals": 2 },
+      { "season": "2023/24", "club": "c0717-1877", "apps": 33, "goals": 0 },
+      { "season": "2024/25", "club": "c0717-1877", "apps": 34, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "squad": "U21", "from": 2016, "to": 2016 },
+      { "team": "CIV", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "CIV", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "CIV", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "CIV", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "CIV", "from": 2020, "to": 2020, "caps": 3, "goals": 0 },
+      { "team": "CIV", "from": 2021, "to": 2021, "caps": 5, "goals": 2 },
+      { "team": "CIV", "from": 2022, "to": 2022, "caps": 6, "goals": 1 },
+      { "team": "CIV", "from": 2023, "to": 2023, "caps": 10, "goals": 0 },
+      { "team": "CIV", "from": 2024, "to": 2024, "caps": 4, "goals": 1 },
+      { "team": "CIV", "from": 2025, "to": 2025, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DBA" }
+  }
+}

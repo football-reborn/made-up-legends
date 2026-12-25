@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Daniel Šustek", "given": "Daniel", "family": "Šustek" },
+  "born": "1985",
+  "nationality": "CZE",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2013,
+    "mainClub": "c0633-1897",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2005", "clubName": "Sokel United" },
+      { "season": "2006", "clubName": "Sokel United" },
+      { "season": "2007", "clubName": "Sokel United" },
+      { "season": "2007", "club": "c0633-1897" },
+      { "season": "2008", "club": "c0633-1897" },
+      { "season": "2009", "club": "c0633-1897" },
+      { "season": "2010", "club": "c0633-1897" },
+      { "season": "2011", "club": "c0633-1897" },
+      { "season": "2012", "club": "c0633-1897" },
+      { "season": "2013", "club": "c0633-1897" },
+      { "season": "2014", "club": "c0808-1906", "apps": 4, "goals": 0 },
+      { "season": "2014/15", "club": "c0345-1930", "apps": 32, "goals": 2 },
+      { "season": "2015/16", "club": "c0345-1930", "apps": 32, "goals": 0 },
+      { "season": "2016", "club": "c0633-1897" },
+      { "season": "2017", "club": "c0633-1897" },
+      { "season": "2018", "club": "c0633-1897" },
+      { "season": "2019", "club": "c0633-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2008, "to": 2008 },
+      { "team": "CZE", "from": 2009, "to": 2009 },
+      { "team": "CZE", "from": 2010, "to": 2010 },
+      { "team": "CZE", "from": 2011, "to": 2011 },
+      { "team": "CZE", "from": 2012, "to": 2012 },
+      { "team": "CZE", "from": 2013, "to": 2013 },
+      { "team": "CZE", "from": 2014, "to": 2014 },
+      { "team": "CZE", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FDC" }
+  }
+}

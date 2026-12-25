@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Pierre Essengué", "given": "Pierre", "family": "Essengué" },
+  "born": "1960",
+  "nationality": "CMR",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1986,
+    "mainClub": "c0902-1920",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1977/78", "clubName": "Sporting Baiyang" },
+      { "season": "1978/79", "club": "c1612-1902", "apps": 16, "goals": 1 },
+      { "season": "1979/80", "club": "c1612-1902", "apps": 24, "goals": 4 },
+      { "season": "1980/81", "club": "c1612-1902", "apps": 30, "goals": 5 },
+      { "season": "1981/82", "club": "c1612-1902", "apps": 28, "goals": 7 },
+      { "season": "1982/83", "club": "c1612-1902", "apps": 14, "goals": 3 },
+      { "season": "1983/84", "club": "c0902-1920", "apps": 28, "goals": 10 },
+      { "season": "1984/85", "club": "c0902-1920", "apps": 24, "goals": 5 },
+      { "season": "1985/86", "club": "c0902-1920", "apps": 29, "goals": 10 },
+      { "season": "1986/87", "club": "c0902-1920", "apps": 26, "goals": 4 },
+      { "season": "1987/88", "club": "c0902-1920", "apps": 24, "goals": 8 },
+      { "season": "1988/89", "club": "c1091-1930", "apps": 27, "goals": 5 },
+      { "season": "1989/90", "club": "c1091-1930", "apps": 31, "goals": 4 },
+      { "season": "1990/91", "club": "c1091-1930", "apps": 25, "goals": 12 },
+      { "season": "1991/92", "club": "c1091-1930", "apps": 24, "goals": 5 },
+      { "season": "1992/93", "club": "c1091-1930", "apps": 30, "goals": 8 },
+      { "season": "1993/94", "club": "c1091-1930", "apps": 29, "goals": 1 },
+      { "season": "1994/95", "club": "c1091-1930", "apps": 31, "goals": 6 },
+      { "season": "1995/96", "club": "c1091-1930", "apps": 29, "goals": 5 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 1980, "to": 1980 },
+      { "team": "CMR", "from": 1981, "to": 1981 },
+      { "team": "CMR", "from": 1982, "to": 1982 },
+      { "team": "CMR", "from": 1983, "to": 1983 },
+      { "team": "CMR", "from": 1984, "to": 1984 },
+      { "team": "CMR", "from": 1985, "to": 1985 },
+      { "team": "CMR", "from": 1986, "to": 1986 },
+      { "team": "CMR", "from": 1987, "to": 1987 },
+      { "team": "CMR", "from": 1988, "to": 1988 },
+      { "team": "CMR", "from": 1989, "to": 1989 },
+      { "team": "CMR", "from": 1990, "to": 1990 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LWA" }
+  }
+}

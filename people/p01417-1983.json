@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Lajos Fenyő", "given": "Lajos", "family": "Fenyő" },
+  "born": "1983",
+  "nationality": "HUN",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2008,
+    "mainClub": "c0377-1903",
+    "categories": {
+      "technical": 61,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 99,
+        "longPassing": 118,
+        "crossing": 61,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 61,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 213,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 175,
+        "sweeping": 118,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2000", "club": "c1174-1956" },
+      { "season": "2001", "club": "c1174-1956" },
+      { "season": "2002", "club": "c1174-1956" },
+      { "season": "2003", "clubName": "Atlético Penaança" },
+      { "season": "2004", "clubName": "Atlético Penaança" },
+      { "season": "2005", "club": "c1174-1956", "apps": 21, "goals": 0 },
+      { "season": "2005", "clubName": "Atlético Penaança", "apps": 25, "goals": 0 },
+      { "season": "2006", "club": "c1174-1956", "apps": 20, "goals": 0 },
+      { "season": "2007", "clubName": "Wadi Sabah Club", "apps": 26, "goals": 0 },
+      { "season": "2008", "club": "c1174-1956", "apps": 7, "goals": 0 },
+      { "season": "2009", "club": "c0377-1903" },
+      { "season": "2010", "club": "c1479-1920" },
+      { "season": "2011", "club": "c1479-1920" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 2006, "to": 2006 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RDD" }
+  }
+}

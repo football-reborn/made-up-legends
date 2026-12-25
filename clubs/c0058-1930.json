@@ -1,0 +1,17 @@
+{
+  "name": "Altepe İdman Yurdu",
+  "shortName": "ALP",
+  "country": "TUR",
+  "founded": "1930",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "gallus" },
+  "kits": [
+    {
+      "home": { "shirt": "#50b04a", "shorts": "#efe6d4", "socks": "#50b04a" },
+      "away": { "shirt": "#efe6d4", "shorts": "#50b04a", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Silium Corvorum", "cloneShortName": "ESQ" }
+  }
+}

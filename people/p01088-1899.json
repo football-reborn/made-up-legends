@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Lajos Bartos", "given": "Lajos", "family": "Bartos" },
+  "born": "1899",
+  "nationality": "HUN",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 2 },
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1928,
+    "mainClub": "c0268-1881",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 156,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 156,
+        "sportsmanship": 232,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1919", "club": "c0221-1912", "apps": 8, "goals": 2 },
+      { "season": "1920", "club": "c0221-1912", "apps": 12, "goals": 6 },
+      { "season": "1921", "club": "c0221-1912", "apps": 23, "goals": 4 },
+      { "season": "1922", "club": "c0221-1912", "apps": 31, "goals": 9 },
+      { "season": "1923", "club": "c0221-1912", "apps": 40, "goals": 6 },
+      { "season": "1924", "club": "c0221-1912", "apps": 4, "goals": 1 },
+      { "season": "1924", "club": "c0552-1965", "apps": 16, "goals": 2 },
+      { "season": "1925", "club": "c0071-1916", "apps": 14, "goals": 3 },
+      { "season": "1925/26", "club": "c0268-1881", "apps": 19, "goals": 0 },
+      { "season": "1926", "club": "c0685-1912", "apps": 12, "goals": 1 },
+      { "season": "1927", "club": "c0685-1912", "apps": 3, "goals": 0 },
+      { "season": "1927", "club": "c0064-1903", "apps": 16, "goals": 1 },
+      { "season": "1928", "club": "c1432-1893", "apps": 1, "goals": 0 },
+      { "season": "1929", "club": "c1432-1893" },
+      { "season": "1930/31", "clubName": "Sporting Castizal" },
+      { "season": "1930", "clubName": "Borussia Falkenhof" },
+      { "season": "1933/34", "clubName": "Sporting Castizal" },
+      { "season": "1934", "clubName": "Virtus Dornatino" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1922, "to": 1922, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ARV" }
+  }
+}

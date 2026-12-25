@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Amad Meïté", "given": "Amad", "family": "Meïté" },
+  "born": "1996",
+  "nationality": "CIV",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2022,
+    "mainClub": "c0247-1939",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 232,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2018", "club": "c0247-1939", "apps": 17, "goals": 4 },
+      { "season": "2019", "club": "c0247-1939", "apps": 30, "goals": 4 },
+      { "season": "2020", "club": "c0247-1939", "apps": 31, "goals": 14 },
+      { "season": "2021", "club": "c0247-1939", "apps": 13, "goals": 2 },
+      { "season": "2021/22", "club": "c1728-1916", "apps": 12, "goals": 0 },
+      { "season": "2022/23", "club": "c0070-1921", "apps": 29, "goals": 2 },
+      { "season": "2023/24", "club": "c1728-1916", "apps": 4, "goals": 0 },
+      { "season": "2024", "club": "c0247-1939", "apps": 25, "goals": 3 },
+      { "season": "2025", "club": "c0247-1939", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "from": 2020, "to": 2020, "caps": 4, "goals": 0 },
+      { "team": "CIV", "from": 2021, "to": 2021, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JYR" }
+  }
+}

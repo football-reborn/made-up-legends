@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Matteo Lo Cascio", "given": "Matteo", "family": "Lo Cascio" },
+  "born": "1987",
+  "nationality": "ITA",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2013,
+    "mainClub": "c0221-1912",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2004", "club": "c1836-1916" },
+      { "season": "2005", "club": "c1836-1916" },
+      { "season": "2006", "club": "c1836-1916" },
+      { "season": "2007", "club": "c1836-1916" },
+      { "season": "2008", "club": "c1836-1916" },
+      { "season": "2009", "club": "c1836-1916" },
+      { "season": "2010", "club": "c1836-1916" },
+      { "season": "2011", "club": "c1836-1916" },
+      { "season": "2011", "club": "c0221-1912" },
+      { "season": "2012", "club": "c0221-1912" },
+      { "season": "2013", "club": "c0221-1912" },
+      { "season": "2014", "club": "c0221-1912" },
+      { "season": "2014", "club": "c0690-1915" },
+      { "season": "2015", "club": "c0690-1915" },
+      { "season": "2015/16", "club": "c0637-1911" },
+      { "season": "2016/17", "club": "c0637-1911" },
+      { "season": "2017/18", "club": "c0648-1970" },
+      { "season": "2017/18", "clubName": "Atlético Guaraópolis" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2008, "to": 2008 },
+      { "team": "ITA", "from": 2009, "to": 2009 },
+      { "team": "ITA", "from": 2010, "to": 2010 },
+      { "team": "ITA", "from": 2011, "to": 2011 },
+      { "team": "ITA", "from": 2012, "to": 2012 },
+      { "team": "ITA", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KBN" }
+  }
+}

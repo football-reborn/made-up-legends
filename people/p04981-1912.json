@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Gyula Ujvári", "given": "Gyula", "family": "Ujvári" },
+  "born": "1912",
+  "nationality": "HUN",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1937,
+    "mainClub": "c0238-1929",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 118,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1930", "club": "c0696-1930" },
+      { "season": "1931", "club": "c0696-1930" },
+      { "season": "1932", "club": "c0696-1930" },
+      { "season": "1933", "club": "c0696-1930" },
+      { "season": "1934", "club": "c0696-1930" },
+      { "season": "1934", "club": "c0238-1929" },
+      { "season": "1935", "club": "c0238-1929" },
+      { "season": "1936", "club": "c0238-1929" },
+      { "season": "1937", "club": "c0238-1929" },
+      { "season": "1938", "club": "c0238-1929" },
+      { "season": "1939", "club": "c0238-1929" },
+      { "season": "1940", "club": "c0260-1896" },
+      { "season": "1941", "club": "c0260-1896" },
+      { "season": "1942", "club": "c0260-1896" },
+      { "season": "1943", "club": "c0238-1929", "apps": 23, "goals": 5 },
+      { "season": "1944", "club": "c0247-1939" },
+      { "season": "1945", "club": "c0346-1960" },
+      { "season": "1946", "club": "c0768-1980" },
+      { "season": "1947", "club": "c0768-1980" },
+      { "season": "1948", "club": "c0768-1980" },
+      { "season": "1949", "club": "c0353-1915" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1933, "to": 1933 },
+      { "team": "HUN", "from": 1934, "to": 1934 },
+      { "team": "HUN", "from": 1935, "to": 1935 },
+      { "team": "HUN", "from": 1936, "to": 1936 },
+      { "team": "HUN", "from": 1937, "to": 1937 },
+      { "team": "HUN", "from": 1938, "to": 1938 },
+      { "team": "HUN", "from": 1939, "to": 1939 },
+      { "team": "HUN", "from": 1940, "to": 1940 },
+      { "team": "HUN", "from": 1941, "to": 1941 },
+      { "team": "HUN", "from": 1942, "to": 1942 },
+      { "team": "HUN", "from": 1943, "to": 1943 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VKV" }
+  }
+}

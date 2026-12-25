@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Olivier Boudjellal", "given": "Olivier", "family": "Boudjellal" },
+  "born": "1926",
+  "nationality": "FRA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1952,
+    "mainClub": "c1269-1909",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 213,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1942/43", "clubName": "FC Nijsloot" },
+      { "season": "1943/44", "clubName": "FC Nijsloot" },
+      { "season": "1944/45", "clubName": "FC Nijsloot" },
+      { "season": "1945/46", "clubName": "FC Nijsloot" },
+      { "season": "1946/47", "clubName": "FC Nijsloot" },
+      { "season": "1947/48", "clubName": "FC Nijsloot" },
+      { "season": "1948/49", "clubName": "FC Nijsloot" },
+      { "season": "1949/50", "clubName": "FC Nijsloot" },
+      { "season": "1950/51", "clubName": "FC Nijsloot" },
+      { "season": "1951/52", "clubName": "FC Nijsloot" },
+      { "season": "1952/53", "clubName": "FC Nijsloot" },
+      { "season": "1953/54", "clubName": "FC Nijsloot" },
+      { "season": "1954/55", "clubName": "FC Nijsloot" },
+      { "season": "1955/56", "clubName": "FC Nijsloot" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1948, "to": 1948 },
+      { "team": "FRA", "from": 1949, "to": 1949 },
+      { "team": "FRA", "from": 1950, "to": 1950 },
+      { "team": "FRA", "from": 1951, "to": 1951 },
+      { "team": "FRA", "from": 1952, "to": 1952 },
+      { "team": "FRA", "from": 1953, "to": 1953 },
+      { "team": "FRA", "from": 1954, "to": 1954 },
+      { "team": "FRA", "from": 1955, "to": 1955 }
+    ]
+  },
+  "coach": {
+    "stature": 61,
+    "formation": "4-2-4",
+    "characteristics": { "mentality": 5, "developing": -1, "motivating": 0 },
+    "spells": [
+      { "team": "c0812-1900", "from": 1953, "to": 1958 },
+      { "team": "c1253-1903", "from": 1958, "to": 1960 },
+      { "team": "c0064-1903", "from": 1966, "to": 1966 },
+      { "team": "c0812-1900", "from": 1968, "to": 1968 },
+      { "team": "c1253-1903", "from": 1975, "to": 1975 },
+      { "team": "c0369-1902", "from": 1976, "to": 1976 },
+      { "team": "c0812-1900", "from": 1979, "to": 1979 },
+      { "team": "c1668-1919" },
+      { "team": "c0382-1901" },
+      { "teamName": "SpVgg Birkenburg" },
+      { "teamName": "FC Umm Khadra" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LVF" }
+  }
+}

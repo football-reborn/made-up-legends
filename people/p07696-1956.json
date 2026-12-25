@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Javi Riudavets", "given": "Javi", "family": "Riudavets" },
+  "born": "1956",
+  "nationality": "ESP",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1982,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1972/73", "clubName": "Holworth Rangers" },
+      { "season": "1973/74", "clubName": "Holworth Rangers" },
+      { "season": "1973/74", "club": "c0672-1916" },
+      { "season": "1974/75", "club": "c0672-1916" },
+      { "season": "1975/76", "clubName": "Holworth Rangers", "apps": 12, "goals": 1 },
+      { "season": "1975/76", "club": "c0672-1916", "apps": 5, "goals": 0 },
+      { "season": "1976/77", "club": "c0672-1916", "apps": 19, "goals": 2 },
+      { "season": "1977/78", "club": "c0672-1916", "apps": 29, "goals": 6 },
+      { "season": "1978/79", "club": "c0672-1916", "apps": 14, "goals": 3 },
+      { "season": "1978/79", "club": "c0865-1887", "apps": 13, "goals": 0 },
+      { "season": "1979/80", "club": "c0865-1887", "apps": 5, "goals": 0 },
+      { "season": "1980/81", "club": "c0865-1887", "apps": 6, "goals": 0 },
+      { "season": "1981/82", "club": "c0865-1887", "apps": 29, "goals": 0 },
+      { "season": "1982/83", "club": "c0865-1887", "apps": 19, "goals": 2 },
+      { "season": "1983/84", "club": "c0109-1909", "apps": 20, "goals": 3 },
+      { "season": "1984/85", "club": "c0109-1909", "apps": 16, "goals": 0 },
+      { "season": "1985/86", "club": "c0672-1916", "apps": 9, "goals": 0 },
+      { "season": "1986/87", "club": "c0672-1916", "apps": 27, "goals": 1 },
+      { "season": "1987/88", "club": "c0672-1916", "apps": 8, "goals": 0 },
+      { "season": "1988/89", "club": "c0672-1916", "apps": 14, "goals": 0 },
+      { "season": "1989/90", "club": "c0672-1916", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U21", "from": 1975, "to": 1975 },
+      { "team": "ESP", "squad": "U21", "from": 1976, "to": 1976 },
+      { "team": "ESP", "squad": "U21", "from": 1977, "to": 1977 },
+      { "team": "ESP", "squad": "U21", "from": 1978, "to": 1978 },
+      { "team": "ESP", "squad": "U20", "from": 1976, "to": 1976 },
+      { "team": "ESP", "from": 1977, "to": 1977, "caps": 8, "goals": 2 },
+      { "team": "ESP", "from": 1978, "to": 1978, "caps": 3, "goals": 0 },
+      { "team": "ESP", "from": 1979, "to": 1979, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CZR" }
+  }
+}

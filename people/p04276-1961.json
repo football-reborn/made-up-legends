@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Shigeyoshi Kurokawa", "given": "Shigeyoshi", "family": "Kurokawa" },
+  "born": "1961",
+  "nationality": "JPN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1988,
+    "mainClub": "c0296-1914",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1985", "club": "c0296-1914" },
+      { "season": "1986", "clubName": "Mokryeong FC" },
+      { "season": "1987", "clubName": "Mokryeong FC" },
+      { "season": "1988", "club": "c0296-1914" },
+      { "season": "1989", "club": "c0296-1914" },
+      { "season": "1990", "club": "c0463-1903" },
+      { "season": "1991", "club": "c0463-1903" },
+      { "season": "1992", "club": "c0463-1903" },
+      { "season": "1993", "club": "c0463-1903" },
+      { "season": "1994", "club": "c0463-1903" },
+      { "season": "1995", "club": "c0463-1903" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FOO" }
+  }
+}

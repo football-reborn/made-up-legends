@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Bruno Montesinos", "given": "Bruno", "family": "Montesinos" },
+  "born": "1906",
+  "nationality": "FRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1929,
+    "mainClub": "c0132-1895",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1924", "club": "c0256-1888" },
+      { "season": "1925", "club": "c0256-1888" },
+      { "season": "1926", "club": "c0256-1888" },
+      { "season": "1927", "club": "c0256-1888" },
+      { "season": "1928", "club": "c0256-1888" },
+      { "season": "1929", "club": "c0256-1888" },
+      { "season": "1929/30", "club": "c0648-1970" },
+      { "season": "1930/31", "club": "c0291-1909" },
+      { "season": "1931/32", "club": "c0132-1895" },
+      { "season": "1932/33", "club": "c0132-1895" },
+      { "season": "1933/34", "clubName": "FC Gorskerk" },
+      { "season": "1934/35", "clubName": "FC Gorskerk" },
+      { "season": "1935/36", "clubName": "FC Gorskerk" },
+      { "season": "1936/37", "clubName": "FC Gorskerk" },
+      { "season": "1937/38", "clubName": "FC Gorskerk" },
+      { "season": "1938/39", "clubName": "FC Gorskerk" },
+      { "season": "1939/40", "club": "c0371-1915" },
+      { "season": "1940", "club": "c0270-1925" },
+      { "season": "1940", "club": "c0633-1897" },
+      { "season": "1941/42", "clubName": "FC Gorskerk" },
+      { "season": "1941", "club": "c0270-1925" },
+      { "season": "1942", "club": "c0270-1925" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "U20", "from": 1926, "to": 1926 },
+      { "team": "FRA", "from": 1927, "to": 1927 },
+      { "team": "FRA", "from": 1928, "to": 1928 },
+      { "team": "FRA", "from": 1929, "to": 1929 },
+      { "team": "FRA", "from": 1930, "to": 1930 },
+      { "team": "FRA", "from": 1931, "to": 1931 },
+      { "team": "FRA", "from": 1932, "to": 1932 },
+      { "team": "FRA", "from": 1933, "to": 1933 },
+      { "team": "FRA", "from": 1934, "to": 1934 },
+      { "team": "FRA", "from": 1935, "to": 1935 },
+      { "team": "FRA", "from": 1936, "to": 1936 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EIK" }
+  }
+}

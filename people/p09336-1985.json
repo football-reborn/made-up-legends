@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Jimmy Richards", "given": "Jimmy", "family": "Richards" },
+  "born": "1985",
+  "nationality": "ENG",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2017,
+    "mainClub": "c0994-1908",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c0994-1908" },
+      { "season": "2007/08", "club": "c0994-1908" },
+      { "season": "2008/09", "club": "c0994-1908" },
+      { "season": "2009/10", "club": "c0994-1908" },
+      { "season": "2010/11", "club": "c0994-1908" },
+      { "season": "2011/12", "club": "c0994-1908" },
+      { "season": "2012/13", "club": "c0994-1908" },
+      { "season": "2013/14", "club": "c1833-1948", "apps": 29, "goals": 0 },
+      { "season": "2014/15", "club": "c1833-1948", "apps": 30, "goals": 0 },
+      { "season": "2015/16", "club": "c1833-1948", "apps": 30, "goals": 0 },
+      { "season": "2016/17", "club": "c0994-1908", "apps": 21, "goals": 1 },
+      { "season": "2017/18", "club": "c0357-1966", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "clubName": "Union Sportive Qasr Sabah" },
+      { "season": "2019/20", "club": "c1655-1952", "apps": 27, "goals": 0 },
+      { "season": "2020/21", "club": "c1345-1995", "apps": 11, "goals": 0 },
+      { "season": "2021/22", "club": "c1345-1995", "apps": 2, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 2007, "to": 2007 },
+      { "team": "ENG", "from": 2008, "to": 2008 },
+      { "team": "ENG", "from": 2009, "to": 2009 },
+      { "team": "ENG", "from": 2010, "to": 2010 },
+      { "team": "ENG", "from": 2011, "to": 2011 },
+      { "team": "ENG", "from": 2012, "to": 2012 },
+      { "team": "ENG", "from": 2013, "to": 2013 },
+      { "team": "ENG", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DVU" }
+  }
+}

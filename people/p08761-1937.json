@@ -1,0 +1,31 @@
+{
+  "name": { "known": "Ricardo Gazzola", "given": "Ricardo", "family": "Gazzola" },
+  "born": "1937",
+  "nationality": "BRA",
+  "coach": {
+    "stature": 118,
+    "formation": "4-2-3-1",
+    "otherFormations": ["4-1-4-1", "1-3-3-3", "4-5-1"],
+    "characteristics": { "mentality": 2, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "team": "c0764-1922", "from": 1971, "to": 1971 },
+      { "team": "c0645-1926", "from": 1971, "to": 1971 },
+      { "team": "c0345-1930", "from": 1971, "to": 1973 },
+      { "team": "c1251-1930", "from": 1973, "to": 1973 },
+      { "team": "c0132-1895", "from": 1973, "to": 1974 },
+      { "team": "c0640-1924", "from": 1974, "to": 1976 },
+      { "team": "c0873-1900", "from": 1976, "to": 1979 },
+      { "team": "c1799-1910", "from": 1979, "to": 1981 },
+      { "team": "c0018-1943", "from": 1981, "to": 1984 },
+      { "team": "c1712-1908", "from": 1984, "to": 1986 },
+      { "team": "c1248-1950", "from": 1986, "to": 1987 },
+      { "team": "c0254-1920", "from": 1987, "to": 1989 },
+      { "team": "c0132-1895", "from": 1990, "to": 1990 },
+      { "team": "c0640-1924", "from": 1990, "to": 1991 },
+      { "team": "c1248-1950", "from": 1994, "to": 1994 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TDD" }
+  }
+}

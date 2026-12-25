@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Derek Fletcher", "given": "Derek", "family": "Fletcher" },
+  "born": "1930",
+  "nationality": "SCO",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1959,
+    "mainClub": "c1157-1934",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 61,
+        "agility": 118,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1948/49", "clubName": "FC Dordijk" },
+      { "season": "1949/50", "clubName": "FC Dordijk" },
+      { "season": "1950/51", "clubName": "FC Dordijk" },
+      { "season": "1951", "clubName": "Mirainha FC" },
+      { "season": "1952/53", "club": "c0308-1904" },
+      { "season": "1953/54", "clubName": "Quick Veenveld", "apps": 24, "goals": 2 },
+      { "season": "1953/54", "club": "c1426-1959", "apps": 14, "goals": 1 },
+      { "season": "1955/56", "club": "c1157-1934", "apps": 18, "goals": 0 },
+      { "season": "1955/56", "club": "c1127-1925", "apps": 15, "goals": 0 },
+      { "season": "1956/57", "club": "c1728-1916", "apps": 11, "goals": 0 },
+      { "season": "1957/58", "club": "c0454-1963", "apps": 26, "goals": 0 },
+      { "season": "1958/59", "club": "c1092-1985", "apps": 15, "goals": 0 },
+      { "season": "1959/60", "club": "c1092-1985", "apps": 1, "goals": 0 },
+      { "season": "1959/60", "club": "c0512-1903", "apps": 0, "goals": 0 },
+      { "season": "1960/61", "clubName": "Atlético Torinha", "apps": 23, "goals": 1 },
+      { "season": "1960/61", "clubName": "FC Baitai", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1958, "to": 1958, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BLR" }
+  }
+}

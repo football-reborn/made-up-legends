@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Francisco Barahona", "given": "Francisco", "family": "Barahona" },
+  "born": "1972",
+  "nationality": "CHI",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2000,
+    "mainClub": "c0095-1906",
+    "categories": {
+      "technical": 99,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 23,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 42,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 80,
+        "agility": 61,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1989/90", "club": "c1822-1986" },
+      { "season": "1990/91", "club": "c1822-1986" },
+      { "season": "1991/92", "club": "c1572-1940" },
+      { "season": "1992/93", "club": "c1572-1940" },
+      { "season": "1993/94", "club": "c1572-1940" },
+      { "season": "1994/95", "club": "c0019-1899", "apps": 15, "goals": 1 },
+      { "season": "1995/96", "club": "c0558-1871" },
+      { "season": "1996/97", "club": "c0558-1871" },
+      { "season": "1997/98", "club": "c0558-1871" },
+      { "season": "1998/99", "club": "c0095-1906", "apps": 24, "goals": 1 },
+      { "season": "1999/00", "club": "c0095-1906", "apps": 25, "goals": 0 },
+      { "season": "2000/01", "club": "c0095-1906", "apps": 23, "goals": 1 },
+      { "season": "2001/02", "club": "c0095-1906", "apps": 23, "goals": 0 },
+      { "season": "2002/03", "club": "c0095-1906", "apps": 7, "goals": 0 },
+      { "season": "2003/04", "club": "c1809-1876", "apps": 1, "goals": 0 },
+      { "season": "2005/06", "club": "c1822-1986" },
+      { "season": "2006/07", "club": "c1822-1986" },
+      { "season": "2007/08", "club": "c1822-1986" },
+      { "season": "2008/09", "club": "c1822-1986" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1991, "to": 1991, "caps": 0, "goals": 0 },
+      { "team": "CHI", "from": 1992, "to": 1992, "caps": 6, "goals": 0 },
+      { "team": "CHI", "from": 1993, "to": 1993, "caps": 5, "goals": 0 },
+      { "team": "CHI", "from": 1994, "to": 1994, "caps": 9, "goals": 2 },
+      { "team": "CHI", "from": 1995, "to": 1995, "caps": 11, "goals": 0 },
+      { "team": "CHI", "from": 1996, "to": 1996, "caps": 13, "goals": 0 },
+      { "team": "CHI", "from": 1997, "to": 1997, "caps": 7, "goals": 1 },
+      { "team": "CHI", "from": 1998, "to": 1998, "caps": 8, "goals": 0 },
+      { "team": "CHI", "from": 1999, "to": 1999 },
+      { "team": "CHI", "from": 2000, "to": 2000 },
+      { "team": "CHI", "from": 2001, "to": 2001 },
+      { "team": "CHI", "from": 2002, "to": 2002, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ARH" }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "name": { "known": "Rodrigo Carrillo", "given": "Rodrigo", "family": "Carrillo" },
+  "born": "1912",
+  "nationality": "ESP",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1938,
+    "mainClub": "c0378-1895",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 7,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 80,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 7,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 42,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 175,
+        "handling": 156,
+        "parrying": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 80,
+        "sweeping": 80,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 42,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1931/32", "club": "c1627-1957" },
+      { "season": "1932/33", "club": "c1627-1957" },
+      { "season": "1933/34", "club": "c1627-1957" },
+      { "season": "1934/35", "club": "c0378-1895" },
+      { "season": "1935/36", "club": "c0378-1895" },
+      { "season": "1936/37", "club": "c0378-1895" },
+      { "season": "1937/38", "club": "c0378-1895" },
+      { "season": "1938/39", "club": "c0378-1895" },
+      { "season": "1939/40", "club": "c0378-1895" },
+      { "season": "1940/41", "club": "c0378-1895" },
+      { "season": "1941/42", "club": "c0378-1895" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LHB" }
+  }
+}

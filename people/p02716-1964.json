@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Ioan Comșa", "given": "Ioan", "family": "Comșa" },
+  "born": "1964",
+  "nationality": "ROU",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1996,
+    "mainClub": "c0601-1897",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 99,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1984/85", "club": "c0895-1889" },
+      { "season": "1985/86", "club": "c0895-1889" },
+      { "season": "1986/87", "club": "c0952-1902", "apps": 24, "goals": 1 },
+      { "season": "1987/88", "club": "c0945-1930", "apps": 7, "goals": 0 },
+      { "season": "1987/88", "club": "c0601-1897", "apps": 13, "goals": 0 },
+      { "season": "1988/89", "club": "c0601-1897", "apps": 28, "goals": 1 },
+      { "season": "1989/90", "club": "c0601-1897", "apps": 25, "goals": 1 },
+      { "season": "1990/91", "club": "c0601-1897", "apps": 10, "goals": 1 },
+      { "season": "1991/92", "club": "c0601-1897", "apps": 21, "goals": 0 },
+      { "season": "1992/93", "club": "c0080-1889", "apps": 26, "goals": 2 },
+      { "season": "1993/94", "club": "c0601-1897", "apps": 12, "goals": 0 },
+      { "season": "1993/94", "club": "c0080-1889", "apps": 13, "goals": 1 },
+      { "season": "1994/95", "club": "c0044-1939", "apps": 19, "goals": 0 },
+      { "season": "1995/96", "club": "c0058-1930", "apps": 10, "goals": 0 },
+      { "season": "1996/97", "club": "c0058-1930", "apps": 13, "goals": 0 },
+      { "season": "1997/98", "club": "c0058-1930", "apps": 15, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1988, "to": 1988, "caps": 3, "goals": 0 },
+      { "team": "ROU", "from": 1989, "to": 1989, "caps": 1, "goals": 0 },
+      { "team": "ROU", "from": 1990, "to": 1990, "caps": 6, "goals": 0 },
+      { "team": "ROU", "from": 1991, "to": 1991, "caps": 2, "goals": 0 },
+      { "team": "ROU", "from": 1992, "to": 1992, "caps": 1, "goals": 0 },
+      { "team": "ROU", "from": 1993, "to": 1993, "caps": 1, "goals": 0 },
+      { "team": "ROU", "from": 1994, "to": 1994, "caps": 2, "goals": 0 },
+      { "team": "ROU", "from": 1995, "to": 1995, "caps": 9, "goals": 0 },
+      { "team": "ROU", "from": 1996, "to": 1996, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RGT" }
+  }
+}

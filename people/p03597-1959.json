@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Michał Kalisiak", "given": "Michał", "family": "Kalisiak" },
+  "born": "1959",
+  "nationality": "POL",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1984,
+    "mainClub": "c1857-1933",
+    "categories": {
+      "technical": 194,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 213,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1977/78", "club": "c1064-1927" },
+      { "season": "1978/79", "club": "c1064-1927", "apps": 2, "goals": 0 },
+      { "season": "1979/80", "club": "c1064-1927", "apps": 0, "goals": 0 },
+      { "season": "1979/80", "clubName": "Radnik Dobrograd", "apps": 13, "goals": 2 },
+      { "season": "1979/80", "club": "c1076-1956", "apps": 11, "goals": 2 },
+      { "season": "1980/81", "club": "c1064-1927", "apps": 9, "goals": 0 },
+      { "season": "1980/81", "clubName": "Radnik Dobrograd", "apps": 3, "goals": 0 },
+      { "season": "1980/81", "club": "c1076-1956", "apps": 5, "goals": 0 },
+      { "season": "1981/82", "club": "c1857-1933", "apps": 26, "goals": 1 },
+      { "season": "1982/83", "club": "c1064-1927", "apps": 1, "goals": 0 },
+      { "season": "1982/83", "club": "c1857-1933", "apps": 7, "goals": 0 },
+      { "season": "1983/84", "club": "c1076-1956", "apps": 8, "goals": 0 },
+      { "season": "1983/84", "club": "c1857-1933", "apps": 12, "goals": 0 },
+      { "season": "1984/85", "club": "c1076-1956", "apps": 27, "goals": 0 },
+      { "season": "1985/86", "club": "c1076-1956", "apps": 20, "goals": 0 },
+      { "season": "1986/87", "club": "c1076-1956", "apps": 1, "goals": 0 },
+      { "season": "1986/87", "club": "c0938-1997", "apps": 13, "goals": 1 },
+      { "season": "1987/88", "club": "c1220-2016", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "squad": "U21", "from": 1979, "to": 1979 },
+      { "team": "POL", "from": 1980, "to": 1980 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KDA" }
+  }
+}

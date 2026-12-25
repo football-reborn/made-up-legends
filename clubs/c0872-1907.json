@@ -1,0 +1,17 @@
+{
+  "name": "Libertas Lavilengo",
+  "shortName": "LAE",
+  "country": "ITA",
+  "founded": "1907",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-fess", "charge": "hasta" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#dc3a2c", "socks": "#3a72c8" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#3a72c8", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Belia Taurorum", "cloneShortName": "BIA" }
+  }
+}

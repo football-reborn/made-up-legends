@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Arthur Lammertink", "given": "Arthur", "family": "Lammertink" },
+  "born": "1903",
+  "nationality": "NED",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1929,
+    "mainClub": "c0002-1898",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 99,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1921/22", "club": "c1549-1889", "apps": 4, "goals": 0 },
+      { "season": "1922/23", "club": "c1549-1889", "apps": 12, "goals": 2 },
+      { "season": "1923/24", "club": "c1549-1889", "apps": 3, "goals": 1 },
+      { "season": "1924/25", "club": "c1549-1889", "apps": 11, "goals": 0 },
+      { "season": "1925/26", "club": "c0002-1898", "apps": 31, "goals": 4 },
+      { "season": "1926/27", "club": "c0002-1898", "apps": 34, "goals": 4 },
+      { "season": "1927/28", "club": "c0002-1898", "apps": 29, "goals": 10 },
+      { "season": "1928/29", "club": "c0002-1898", "apps": 32, "goals": 9 },
+      { "season": "1929/30", "club": "c0002-1898", "apps": 19, "goals": 5 },
+      { "season": "1930/31", "club": "c0609-1896", "apps": 27, "goals": 4 },
+      { "season": "1931/32", "club": "c0609-1896", "apps": 27, "goals": 3 },
+      { "season": "1932/33", "club": "c0609-1896", "apps": 19, "goals": 0 },
+      { "season": "1933/34", "clubName": "FC Corneşti" },
+      { "season": "1934/35", "clubName": "FC Corneşti" },
+      { "season": "1934/35", "clubName": "Unirea Târeşti" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U18", "from": 1920, "to": 1920 },
+      { "team": "NED", "squad": "B", "from": 1927, "to": 1927 },
+      { "team": "NED", "squad": "B", "from": 1928, "to": 1928 },
+      { "team": "NED", "from": 1928, "to": 1928 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VIH" }
+  }
+}

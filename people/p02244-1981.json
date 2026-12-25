@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Sergei Oleynik", "given": "Sergei", "family": "Oleynik" },
+  "born": "1981",
+  "nationality": "RUS",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2006,
+    "mainClub": "c0641-1920",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "c0641-1920", "apps": 24, "goals": 5 },
+      { "season": "2003/04", "club": "c0641-1920", "apps": 16, "goals": 1 },
+      { "season": "2004/05", "club": "c0641-1920", "apps": 30, "goals": 5 },
+      { "season": "2005/06", "club": "c0641-1920", "apps": 38, "goals": 13 },
+      { "season": "2006/07", "club": "c0641-1920", "apps": 33, "goals": 8 },
+      { "season": "2007/08", "club": "c0641-1920", "apps": 33, "goals": 3 },
+      { "season": "2008/09", "club": "c0279-1987" },
+      { "season": "2009/10", "club": "c0279-1987" },
+      { "season": "2014/15", "club": "c0912-1900", "apps": 7, "goals": 0 },
+      { "season": "2015/16", "club": "c0912-1900", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "from": 2004, "to": 2004, "caps": 1, "goals": 1 },
+      { "team": "RUS", "from": 2005, "to": 2005 },
+      { "team": "RUS", "from": 2006, "to": 2006, "caps": 14, "goals": 1 },
+      { "team": "RUS", "from": 2007, "to": 2007, "caps": 10, "goals": 2 },
+      { "team": "RUS", "from": 2008, "to": 2008, "caps": 13, "goals": 0 },
+      { "team": "RUS", "from": 2009, "to": 2009, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LSE" }
+  }
+}

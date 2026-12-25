@@ -1,0 +1,128 @@
+{
+  "name": { "known": "James Murphy", "given": "James", "family": "Murphy" },
+  "born": "1947",
+  "nationality": "IRL",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1972,
+    "mainClub": "c1294-1891",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1966", "club": "c1366-1919", "apps": 22, "goals": 11 },
+      { "season": "1967", "club": "c1366-1919", "apps": 20, "goals": 5 },
+      { "season": "1968", "club": "c1366-1919", "apps": 18, "goals": 10 },
+      { "season": "1969", "club": "c1366-1919", "apps": 20, "goals": 9 },
+      { "season": "1970", "club": "c1043-1908", "apps": 23, "goals": 9 },
+      { "season": "1971", "club": "c1043-1908", "apps": 24, "goals": 6 },
+      { "season": "1972", "club": "c1043-1908", "apps": 20, "goals": 15 },
+      { "season": "1972/73", "club": "c1294-1891", "apps": 26, "goals": 10 },
+      { "season": "1973/74", "club": "c1294-1891", "apps": 28, "goals": 11 },
+      { "season": "1974/75", "club": "c1294-1891", "apps": 26, "goals": 8 },
+      { "season": "1975/76", "club": "c0609-1896", "apps": 12, "goals": 1 },
+      { "season": "1976/77", "club": "c0609-1896", "apps": 0, "goals": 0 },
+      { "season": "1977", "club": "c1043-1908", "apps": 4, "goals": 1 },
+      { "season": "1978", "club": "c1043-1908", "apps": 18, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "IRL", "squad": "U18", "from": 1965, "to": 1965 },
+      { "team": "IRL", "squad": "U19", "from": 1966, "to": 1966 },
+      { "team": "IRL", "squad": "U21", "from": 1967, "to": 1967 },
+      { "team": "IRL", "from": 1970, "to": 1970, "caps": 2, "goals": 0 },
+      { "team": "IRL", "from": 1971, "to": 1971, "caps": 3, "goals": 1 },
+      { "team": "IRL", "from": 1972, "to": 1972, "caps": 7, "goals": 2 },
+      { "team": "IRL", "from": 1973, "to": 1973, "caps": 9, "goals": 3 },
+      { "team": "IRL", "from": 1974, "to": 1974, "caps": 5, "goals": 2 },
+      { "team": "IRL", "from": 1975, "to": 1975, "caps": 6, "goals": 0 },
+      { "team": "IRL", "from": 1976, "to": 1976, "caps": 1, "goals": 0 },
+      { "team": "IRL", "from": 1977, "to": 1977, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZHL" }
+  }
+}

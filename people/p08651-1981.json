@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Ayan Dimitrov", "given": "Ayan", "family": "Dimitrov" },
+  "born": "1981",
+  "nationality": "BUL",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2007,
+    "mainClub": "c0902-1920",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 156,
+        "oneOnOnes": 156,
+        "gkPositioning": 213,
+        "distribution": 118,
+        "sweeping": 61,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1995/96", "clubName": "Juventud Calanera" },
+      { "season": "1996/97", "clubName": "Juventud Calanera" },
+      { "season": "1997/98", "clubName": "Juventud Calanera" },
+      { "season": "1998/99", "clubName": "Juventud Calanera" },
+      { "season": "1999/00", "clubName": "Juventud Calanera" },
+      { "season": "2000/01", "clubName": "Valeide FC" },
+      { "season": "2001/02", "club": "c0902-1920" },
+      { "season": "2002/03", "club": "c0902-1920" },
+      { "season": "2003/04", "club": "c0902-1920" },
+      { "season": "2004/05", "club": "c0902-1920" },
+      { "season": "2005/06", "club": "c0902-1920" },
+      { "season": "2006/07", "club": "c0902-1920" },
+      { "season": "2007/08", "club": "c1860-1921" },
+      { "season": "2008/09", "club": "c1860-1921" },
+      { "season": "2009/10", "club": "c1860-1921" },
+      { "season": "2010/11", "club": "c1860-1921" },
+      { "season": "2011/12", "club": "c1860-1921" },
+      { "season": "2012/13", "club": "c1860-1921" },
+      { "season": "2013", "clubName": "FK Norvik" },
+      { "season": "2014", "clubName": "FK Norvik" },
+      { "season": "2015", "clubName": "FK Norvik" },
+      { "season": "2016", "clubName": "FK Norvik" },
+      { "season": "2016", "club": "c0415-1978" },
+      { "season": "2017", "club": "c0415-1978" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 2004, "to": 2004 },
+      { "team": "BUL", "from": 2005, "to": 2005 },
+      { "team": "BUL", "from": 2006, "to": 2006 },
+      { "team": "BUL", "from": 2007, "to": 2007 },
+      { "team": "BUL", "from": 2008, "to": 2008 },
+      { "team": "BUL", "from": 2009, "to": 2009 },
+      { "team": "BUL", "from": 2010, "to": 2010 },
+      { "team": "BUL", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CIP" }
+  }
+}

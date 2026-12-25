@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Jonas Møller", "given": "Jonas", "family": "Møller" },
+  "born": "1969",
+  "nationality": "DEN",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1995,
+    "mainClub": "c1571-1933",
+    "categories": {
+      "technical": 156,
+      "physical": 213,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 232,
+        "strength": 250,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1987", "club": "c0801-1947", "apps": 9, "goals": 3 },
+      { "season": "1988", "club": "c0801-1947", "apps": 22, "goals": 10 },
+      { "season": "1989", "club": "c0801-1947", "apps": 12, "goals": 7 },
+      { "season": "1989", "club": "c0474-1917", "apps": 26, "goals": 12 },
+      { "season": "1989/90", "club": "c1214-1943", "apps": 14, "goals": 3 },
+      { "season": "1990/91", "club": "c0049-1919", "apps": 17, "goals": 5 },
+      { "season": "1990/91", "club": "c1214-1943", "apps": 15, "goals": 1 },
+      { "season": "1991/92", "club": "c0642-1921", "apps": 53, "goals": 25 },
+      { "season": "1992/93", "club": "c1571-1933", "apps": 14, "goals": 3 },
+      { "season": "1993/94", "club": "c1571-1933", "apps": 38, "goals": 10 },
+      { "season": "1994/95", "club": "c1571-1933", "apps": 36, "goals": 9 },
+      { "season": "1995/96", "club": "c1571-1933", "apps": 23, "goals": 2 },
+      { "season": "1996/97", "club": "c1815-1882", "apps": 29, "goals": 3 },
+      { "season": "1997/98", "club": "c1815-1882", "apps": 13, "goals": 2 },
+      { "season": "1998/99", "club": "c1815-1882", "apps": 33, "goals": 10 },
+      { "season": "1999/00", "club": "c0855-1966", "apps": 34, "goals": 19 },
+      { "season": "2000/01", "club": "c0855-1966", "apps": 17, "goals": 4 },
+      { "season": "2000/01", "club": "c1825-1972", "apps": 15, "goals": 6 },
+      { "season": "2001/02", "club": "c1825-1972", "apps": 23, "goals": 5 },
+      { "season": "2002/03", "club": "c1825-1972", "apps": 33, "goals": 15 },
+      { "season": "2003/04", "club": "c0165-1970", "apps": 31, "goals": 6 },
+      { "season": "2004/05", "club": "c0165-1970", "apps": 37, "goals": 14 },
+      { "season": "2005", "club": "c0462-1929", "apps": 22, "goals": 6 },
+      { "season": "2006", "club": "c0462-1929", "apps": 23, "goals": 1 },
+      { "season": "2007", "clubName": "Huneia", "apps": 30, "goals": 12 },
+      { "season": "2008", "clubName": "Huneia", "apps": 48, "goals": 18 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "squad": "U20", "from": 1989, "to": 1989 },
+      { "team": "DEN", "from": 1989, "to": 1989, "caps": 0, "goals": 0 },
+      { "team": "DEN", "from": 1990, "to": 1990, "caps": 6, "goals": 1 },
+      { "team": "DEN", "from": 1991, "to": 1991, "caps": 11, "goals": 2 },
+      { "team": "DEN", "from": 1992, "to": 1992, "caps": 6, "goals": 2 },
+      { "team": "DEN", "from": 1993, "to": 1993, "caps": 8, "goals": 2 },
+      { "team": "DEN", "from": 1994, "to": 1994, "caps": 5, "goals": 1 },
+      { "team": "DEN", "from": 1995, "to": 1995, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FFQ" }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Sylvio dos Santos Filho", "given": "Sylvio", "family": "dos Santos Filho" },
+  "born": "1991",
+  "nationality": "BRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2017,
+    "mainClub": "c1861-1942",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 250,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 232,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 80,
+        "gameReading": 156,
+        "tacticalDiscipline": 99,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2015", "club": "c1610-1964", "apps": 11, "goals": 5 },
+      { "season": "2015/16", "clubName": "Racing Club Beaucourt", "apps": 23, "goals": 18 },
+      { "season": "2015/16", "club": "c0672-1916", "apps": 1, "goals": 0 },
+      { "season": "2016/17", "club": "c0672-1916", "apps": 27, "goals": 10 },
+      { "season": "2017/18", "club": "c1861-1942", "apps": 25, "goals": 17 },
+      { "season": "2018/19", "club": "c1740-1932", "apps": 29, "goals": 10 },
+      { "season": "2019/20", "club": "c0424-1963", "apps": 27, "goals": 7 },
+      { "season": "2020/21", "club": "c0424-1963", "apps": 10, "goals": 6 },
+      { "season": "2020/21", "club": "c1682-1899", "apps": 11, "goals": 1 },
+      { "season": "2021/22", "club": "c1682-1899", "apps": 24, "goals": 9 },
+      { "season": "2022/23", "club": "c1682-1899", "apps": 28, "goals": 14 },
+      { "season": "2023/24", "club": "c1682-1899", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2018, "to": 2018, "caps": 3, "goals": 1 },
+      { "team": "BRA", "from": 2019, "to": 2019, "caps": 0, "goals": 0 },
+      { "team": "BRA", "from": 2020, "to": 2020, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WNR" }
+  }
+}

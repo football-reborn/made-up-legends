@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Yuichiro Takagi", "given": "Yuichiro", "family": "Takagi" },
+  "born": "1907",
+  "nationality": "JPN",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1933,
+    "mainClub": "c0106-1891",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1924", "club": "c0690-1915" },
+      { "season": "1925", "club": "c0690-1915" },
+      { "season": "1926", "club": "c0690-1915" },
+      { "season": "1927", "club": "c0690-1915" },
+      { "season": "1927/28", "clubName": "Atlético Guaraópolis" },
+      { "season": "1927/28", "club": "c0648-1970" },
+      { "season": "1928/29", "club": "c1729-1910", "apps": 12, "goals": 5 },
+      { "season": "1929/30", "club": "c1729-1910", "apps": 22, "goals": 8 },
+      { "season": "1930/31", "club": "c1799-1910", "apps": 21, "goals": 2 },
+      { "season": "1931/32", "club": "c1483-1902", "apps": 27, "goals": 5 },
+      { "season": "1932/33", "club": "c1793-1898", "apps": 19, "goals": 2 },
+      { "season": "1933/34", "club": "c0106-1891", "apps": 21, "goals": 3 },
+      { "season": "1934/35", "club": "c0106-1891", "apps": 17, "goals": 8 },
+      { "season": "1935/36", "club": "c0106-1891", "apps": 2, "goals": 0 },
+      { "season": "1936", "club": "c0461-1918" },
+      { "season": "1936/37", "club": "c0100-1898", "apps": 2, "goals": 0 },
+      { "season": "1937", "club": "c0690-1915" },
+      { "season": "1937", "club": "c0461-1918" },
+      { "season": "1938", "club": "c0690-1915" },
+      { "season": "1938", "clubName": "SC Hagenheim" },
+      { "season": "1939", "clubName": "SC Hagenheim" },
+      { "season": "1939", "clubName": "América de Tupacema" },
+      { "season": "1940", "clubName": "América de Tupacema" },
+      { "season": "1941", "clubName": "América de Tupacema" }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 1927, "to": 1927, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZAP" }
+  }
+}

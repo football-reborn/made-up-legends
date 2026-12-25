@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Carlos Pereira", "given": "Carlos", "family": "Pereira" },
+  "born": "1981",
+  "nationality": "BRA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2005,
+    "mainClub": "c0080-1889",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 232,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 232,
+        "longShots": 232,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 250,
+        "flexibility": 232,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 232,
+        "determination": 232,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "c0080-1889" },
+      { "season": "1999/00", "club": "c0080-1889" },
+      { "season": "2000/01", "club": "c0080-1889" },
+      { "season": "2001/02", "club": "c0080-1889" },
+      { "season": "2002/03", "club": "c0080-1889" },
+      { "season": "2003/04", "club": "c0080-1889" },
+      { "season": "2004/05", "club": "c0080-1889" },
+      { "season": "2005/06", "club": "c0080-1889" },
+      { "season": "2006/07", "club": "c0080-1889" },
+      { "season": "2007/08", "club": "c0080-1889" },
+      { "season": "2008/09", "club": "c0080-1889" },
+      { "season": "2009/10", "club": "c0080-1889" },
+      { "season": "2010/11", "club": "c0080-1889" },
+      { "season": "2011/12", "club": "c0080-1889" },
+      { "season": "2012/13", "club": "c0080-1889" },
+      { "season": "2013/14", "club": "c0080-1889" },
+      { "season": "2014/15", "club": "c0080-1889" },
+      { "season": "2015/16", "club": "c0080-1889" },
+      { "season": "2016/17", "club": "c0080-1889" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2003, "to": 2003 },
+      { "team": "BRA", "from": 2004, "to": 2004 },
+      { "team": "BRA", "from": 2005, "to": 2005 },
+      { "team": "BRA", "from": 2006, "to": 2006 },
+      { "team": "BRA", "from": 2007, "to": 2007 },
+      { "team": "BRA", "from": 2008, "to": 2008 },
+      { "team": "BRA", "from": 2009, "to": 2009 },
+      { "team": "BRA", "from": 2010, "to": 2010 },
+      { "team": "BRA", "from": 2011, "to": 2011 },
+      { "team": "BRA", "from": 2012, "to": 2012 },
+      { "team": "BRA", "from": 2013, "to": 2013 },
+      { "team": "BRA", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LEC" }
+  }
+}

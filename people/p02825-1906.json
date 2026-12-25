@@ -1,0 +1,28 @@
+{
+  "name": { "known": "Ernest Fenske", "given": "Ernest", "family": "Fenske" },
+  "born": "1906",
+  "nationality": "GER",
+  "coach": {
+    "stature": 99,
+    "formation": "2-3-5",
+    "otherFormations": ["2-3-2-3", "3-2-2-3"],
+    "characteristics": { "mentality": 5, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "team": "c1713-1908", "from": 1940, "to": 1940 },
+      { "team": "c0215-1900", "from": 1942, "to": 1942 },
+      { "teamName": "Sporting Qingling", "from": 1942, "to": 1943 },
+      { "team": "c0020-1923", "from": 1943, "to": 1943 },
+      { "team": "c1712-1908", "from": 1943, "to": 1947 },
+      { "team": "c1729-1910", "from": 1947, "to": 1948 },
+      { "team": "c1133-1909", "from": 1948, "to": 1949 },
+      { "team": "c1477-1921", "from": 1949, "to": 1952 },
+      { "team": "c1717-1930", "from": 1953, "to": 1954 },
+      { "team": "c1477-1921", "from": 1954, "to": 1957 },
+      { "team": "c1799-1910", "from": 1957, "to": 1957 },
+      { "team": "c0979-1927", "from": 1965, "to": 1965 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DTX" }
+  }
+}

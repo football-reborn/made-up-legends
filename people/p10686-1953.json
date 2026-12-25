@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Emil Larsson", "given": "Emil", "family": "Larsson" },
+  "born": "1953",
+  "nationality": "SWE",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1979,
+    "mainClub": "c0509-1919",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1973/74", "club": "c0273-1906" },
+      { "season": "1974/75", "club": "c0273-1906", "apps": 23, "goals": 0 },
+      { "season": "1975/76", "club": "c0273-1906", "apps": 34, "goals": 2 },
+      { "season": "1976/77", "club": "c0273-1906", "apps": 17, "goals": 1 },
+      { "season": "1976/77", "club": "c0791-1896", "apps": 8, "goals": 0 },
+      { "season": "1977/78", "club": "c0509-1919", "apps": 23, "goals": 0 },
+      { "season": "1978/79", "club": "c0509-1919", "apps": 31, "goals": 0 },
+      { "season": "1979/80", "club": "c0509-1919", "apps": 33, "goals": 2 },
+      { "season": "1980/81", "club": "c0509-1919", "apps": 24, "goals": 1 },
+      { "season": "1981/82", "club": "c0509-1919", "apps": 32, "goals": 0 },
+      { "season": "1982/83", "club": "c0509-1919", "apps": 16, "goals": 0 },
+      { "season": "1983/84", "club": "c0509-1919", "apps": 19, "goals": 0 },
+      { "season": "1984/85", "club": "c0273-1906", "apps": 18, "goals": 0 },
+      { "season": "1985/86", "club": "c0273-1906", "apps": 35, "goals": 2 },
+      { "season": "1986/87", "club": "c0273-1906", "apps": 24, "goals": 0 },
+      { "season": "1987/88", "club": "c0273-1906", "apps": 37, "goals": 0 },
+      { "season": "1988/89", "club": "c0273-1906", "apps": 30, "goals": 0 },
+      { "season": "1989/90", "club": "c0273-1906", "apps": 35, "goals": 1 },
+      { "season": "1990", "club": "c0273-1906", "apps": 19, "goals": 0 },
+      { "season": "1991", "club": "c0273-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1980, "to": 1980, "caps": 2, "goals": 1 },
+      { "team": "SWE", "from": 1981, "to": 1981, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CCI" }
+  }
+}

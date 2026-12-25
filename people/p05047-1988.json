@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Marcelo Fiorio", "given": "Marcelo", "family": "Fiorio" },
+  "born": "1988",
+  "nationality": "PAR",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 4 },
+      { "position": "RFW", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2017,
+    "mainClub": "c1326-1901",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2007/08", "club": "c1709-1908" },
+      { "season": "2008/09", "club": "c1709-1908" },
+      { "season": "2009/10", "club": "c1709-1908" },
+      { "season": "2011/12", "club": "c0627-1899" },
+      { "season": "2011/12", "club": "c1326-1901", "apps": 23, "goals": 28 },
+      { "season": "2012/13", "club": "c1326-1901", "apps": 18, "goals": 28 },
+      { "season": "2013/14", "club": "c1326-1901", "apps": 23, "goals": 20 },
+      { "season": "2014/15", "club": "c1326-1901", "apps": 21, "goals": 16 },
+      { "season": "2015/16", "club": "c1326-1901", "apps": 16, "goals": 8 },
+      { "season": "2016/17", "club": "c1326-1901", "apps": 11, "goals": 7 },
+      { "season": "2017/18", "club": "c1681-1949" },
+      { "season": "2018/19", "club": "c1681-1949" },
+      { "season": "2019/20", "club": "c1688-1900" },
+      { "season": "2020/21", "club": "c1644-2006" },
+      { "season": "2023/24", "club": "c0627-1899" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 2012, "to": 2012 },
+      { "team": "PAR", "from": 2013, "to": 2013 },
+      { "team": "PAR", "from": 2014, "to": 2014 },
+      { "team": "PAR", "from": 2015, "to": 2015 },
+      { "team": "PAR", "from": 2016, "to": 2016 },
+      { "team": "PAR", "from": 2017, "to": 2017 },
+      { "team": "PAR", "from": 2018, "to": 2018 },
+      { "team": "PAR", "from": 2019, "to": 2019 },
+      { "team": "PAR", "from": 2020, "to": 2020 },
+      { "team": "PAR", "from": 2021, "to": 2021 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MEB" }
+  }
+}

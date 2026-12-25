@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Sotiris Konstantinou", "given": "Sotiris", "family": "Konstantinou" },
+  "born": "1993",
+  "nationality": "GRE",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "both",
+    "stature": 213,
+    "primeYear": 2019,
+    "mainClub": "c0538-1995",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2012", "club": "c1340-1984", "apps": 21, "goals": 3 },
+      { "season": "2013", "club": "c1340-1984", "apps": 21, "goals": 5 },
+      { "season": "2014", "club": "c1340-1984", "apps": 23, "goals": 7 },
+      { "season": "2015", "club": "c1340-1984", "apps": 17, "goals": 1 },
+      { "season": "2016", "club": "c1438-1975", "apps": 8, "goals": 0 },
+      { "season": "2016", "club": "c1005-1985", "apps": 14, "goals": 2 },
+      { "season": "2017", "club": "c1342-1994", "apps": 23, "goals": 3 },
+      { "season": "2018", "club": "c0538-1995", "apps": 9, "goals": 0 },
+      { "season": "2019", "club": "c0538-1995", "apps": 3, "goals": 0 },
+      { "season": "2020", "club": "c1456-2005", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "squad": "U20", "from": 2011, "to": 2011 },
+      { "team": "GRE", "squad": "U20", "from": 2012, "to": 2012 },
+      { "team": "GRE", "squad": "U20", "from": 2013, "to": 2013 },
+      { "team": "GRE", "squad": "U23", "from": 2013, "to": 2013 },
+      { "team": "GRE", "squad": "U23", "from": 2014, "to": 2014 },
+      { "team": "GRE", "squad": "U23", "from": 2015, "to": 2015 },
+      { "team": "GRE", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "THW" }
+  }
+}

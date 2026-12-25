@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Benoît Delmotte", "given": "Benoît", "family": "Delmotte" },
+  "born": "1983",
+  "nationality": "FRA",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "c0378-1895",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "c1741-1949" },
+      { "season": "2003/04", "club": "c1741-1949" },
+      { "season": "2003/04", "club": "c0218-1937", "apps": 15, "goals": 0 },
+      { "season": "2003/04", "club": "c0254-1920" },
+      { "season": "2004/05", "club": "c1741-1949" },
+      { "season": "2004/05", "club": "c0254-1920", "apps": 19, "goals": 0 },
+      { "season": "2005/06", "club": "c1741-1949" },
+      { "season": "2005/06", "club": "c0254-1920", "apps": 12, "goals": 0 },
+      { "season": "2006/07", "club": "c1741-1949" },
+      { "season": "2006/07", "club": "c0254-1920", "apps": 6, "goals": 0 },
+      { "season": "2007/08", "club": "c1741-1949" },
+      { "season": "2007/08", "club": "c0254-1920", "apps": 0, "goals": 0 },
+      { "season": "2008/09", "club": "c1741-1949" },
+      { "season": "2008/09", "club": "c0254-1920", "apps": 0, "goals": 0 },
+      { "season": "2009/10", "club": "c0640-1924", "apps": 33, "goals": 0 },
+      { "season": "2010/11", "club": "c0378-1895", "apps": 25, "goals": 0 },
+      { "season": "2011/12", "club": "c0378-1895", "apps": 30, "goals": 1 },
+      { "season": "2012/13", "club": "c0378-1895", "apps": 36, "goals": 1 },
+      { "season": "2013/14", "club": "c0378-1895", "apps": 27, "goals": 1 },
+      { "season": "2014/15", "club": "c0378-1895", "apps": 25, "goals": 1 },
+      { "season": "2015/16", "club": "c0378-1895", "apps": 25, "goals": 0 },
+      { "season": "2016/17", "club": "c0378-1895", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "U16", "from": 1999, "to": 1999 },
+      { "team": "FRA", "squad": "U17", "from": 1999, "to": 1999 },
+      { "team": "FRA", "squad": "U18", "from": 1999, "to": 1999 },
+      { "team": "FRA", "squad": "U18", "from": 2000, "to": 2000 },
+      { "team": "FRA", "squad": "U20", "from": 2002, "to": 2002 },
+      { "team": "FRA", "squad": "U23", "from": 2005, "to": 2005 },
+      { "team": "FRA", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "FRA", "squad": "Olympic", "from": 2005, "to": 2005 },
+      { "team": "FRA", "from": 2015, "to": 2015 },
+      { "team": "FRA", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AFH" }
+  }
+}

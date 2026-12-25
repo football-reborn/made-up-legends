@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Pablo Irala", "given": "Pablo", "family": "Irala" },
+  "born": "1961",
+  "nationality": "PAR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1987,
+    "mainClub": "c0717-1877",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 232,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1976", "clubName": "Atlético Oredilla" },
+      { "season": "1977", "clubName": "Atlético Oredilla" },
+      { "season": "1978", "clubName": "Atlético Oredilla" },
+      { "season": "1979", "clubName": "Atlético Oredilla" },
+      { "season": "1980", "clubName": "Atlético Oredilla" },
+      { "season": "1981", "clubName": "Atlético Oredilla" },
+      { "season": "1981/82", "club": "c0173-1905", "apps": 34, "goals": 11 },
+      { "season": "1982/83", "club": "c0173-1905", "apps": 32, "goals": 8 },
+      { "season": "1983/84", "club": "c0173-1905", "apps": 19, "goals": 4 },
+      { "season": "1984/85", "club": "c0717-1877" },
+      { "season": "1985/86", "club": "c0717-1877" },
+      { "season": "1986/87", "club": "c0717-1877" },
+      { "season": "1987/88", "club": "c0717-1877" },
+      { "season": "1988", "clubName": "Atlético Oredilla" },
+      { "season": "1988/89", "club": "c1692-1879" },
+      { "season": "1989/90", "club": "c1692-1879" },
+      { "season": "1990/91", "club": "c1338-1908" },
+      { "season": "1991/92", "club": "c1338-1908" },
+      { "season": "1992/93", "club": "c1338-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "squad": "U21", "from": 1980, "to": 1980 },
+      { "team": "PAR", "squad": "U21", "from": 1981, "to": 1981 },
+      { "team": "PAR", "from": 1980, "to": 1980 },
+      { "team": "PAR", "from": 1981, "to": 1981 },
+      { "team": "PAR", "from": 1982, "to": 1982 },
+      { "team": "PAR", "from": 1983, "to": 1983 },
+      { "team": "PAR", "from": 1984, "to": 1984 },
+      { "team": "PAR", "from": 1985, "to": 1985 },
+      { "team": "PAR", "from": 1986, "to": 1986 },
+      { "team": "PAR", "from": 1987, "to": 1987 },
+      { "team": "PAR", "from": 1988, "to": 1988 },
+      { "team": "PAR", "from": 1989, "to": 1989 },
+      { "team": "PAR", "from": 1990, "to": 1990 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OCI" }
+  }
+}

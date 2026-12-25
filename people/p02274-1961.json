@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Dean Sowerby", "given": "Dean", "family": "Sowerby" },
+  "born": "1961",
+  "nationality": "ENG",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1988,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 232,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1979/80", "club": "c0132-1895" },
+      { "season": "1980/81", "club": "c0132-1895" },
+      { "season": "1981/82", "club": "c0132-1895" },
+      { "season": "1982/83", "club": "c0132-1895" },
+      { "season": "1982/83", "club": "c0241-1952" },
+      { "season": "1983/84", "club": "c0132-1895" },
+      { "season": "1984/85", "club": "c0280-1902" },
+      { "season": "1985/86", "club": "c0280-1902" },
+      { "season": "1986/87", "club": "c0280-1902" },
+      { "season": "1987/88", "club": "c1666-1899" },
+      { "season": "1988/89", "club": "c0280-1902" },
+      { "season": "1989/90", "club": "c0378-1895" },
+      { "season": "1990/91", "club": "c0378-1895" },
+      { "season": "1991/92", "club": "c0376-1907", "apps": 14, "goals": 1 },
+      { "season": "1992/93", "club": "c0248-1927", "apps": 15, "goals": 0 },
+      { "season": "1993/94", "club": "c0248-1927", "apps": 24, "goals": 2 },
+      { "season": "1994/95", "club": "c0766-1920", "apps": 34, "goals": 0 },
+      { "season": "1995/96", "club": "c0766-1920", "apps": 32, "goals": 0 },
+      { "season": "1996/97", "club": "c0766-1920", "apps": 35, "goals": 0 },
+      { "season": "1997/98", "club": "c0766-1920", "apps": 37, "goals": 1 },
+      { "season": "1998/99", "club": "c0766-1920", "apps": 10, "goals": 0 },
+      { "season": "1999/00", "club": "c0766-1920", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U18", "from": 1979, "to": 1979 },
+      { "team": "ENG", "squad": "U21", "from": 1982, "to": 1982 },
+      { "team": "ENG", "squad": "U21", "from": 1983, "to": 1983 },
+      { "team": "ENG", "squad": "U23", "from": 1983, "to": 1983 },
+      { "team": "ENG", "from": 1983, "to": 1983 },
+      { "team": "ENG", "from": 1984, "to": 1984 },
+      { "team": "ENG", "from": 1985, "to": 1985 },
+      { "team": "ENG", "from": 1986, "to": 1986 },
+      { "team": "ENG", "from": 1987, "to": 1987 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YDT" }
+  }
+}

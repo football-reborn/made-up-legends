@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Arne Sjöholm", "given": "Arne", "family": "Sjöholm" },
+  "born": "1998",
+  "nationality": "SWE",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2024,
+    "mainClub": "c1505-1895",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 232,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 250,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 250,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c1195-1948", "apps": 19, "goals": 7 },
+      { "season": "2017/18", "club": "c1195-1948", "apps": 1, "goals": 0 },
+      { "season": "2018/19", "club": "c1195-1948", "apps": 6, "goals": 0 },
+      { "season": "2018/19", "club": "c0446-1910", "apps": 15, "goals": 3 },
+      { "season": "2019/20", "club": "c1195-1948", "apps": 1, "goals": 1 },
+      { "season": "2019/20", "club": "c0494-1906", "apps": 33, "goals": 3 },
+      { "season": "2020/21", "club": "c0494-1906", "apps": 19, "goals": 6 },
+      { "season": "2021/22", "club": "c0494-1906", "apps": 25, "goals": 11 },
+      { "season": "2022/23", "club": "c0494-1906", "apps": 35, "goals": 16 },
+      { "season": "2023/24", "club": "c1505-1895", "apps": 34, "goals": 12 },
+      { "season": "2024/25", "club": "c1505-1895", "apps": 27, "goals": 10 },
+      { "season": "2025/26", "club": "c1505-1895", "apps": 29, "goals": 6 },
+      { "season": "2026/27", "club": "c1505-1895", "apps": 33, "goals": 10 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "U18", "from": 2015, "to": 2015 },
+      { "team": "SWE", "squad": "U19", "from": 2016, "to": 2016 },
+      { "team": "SWE", "squad": "U19", "from": 2017, "to": 2017 },
+      { "team": "SWE", "squad": "U20", "from": 2017, "to": 2017 },
+      { "team": "SWE", "squad": "U20", "from": 2018, "to": 2018 },
+      { "team": "SWE", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "SWE", "from": 2023, "to": 2023, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BPG" }
+  }
+}

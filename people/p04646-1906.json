@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Pierre Khal", "given": "Pierre", "family": "Khal" },
+  "born": "1906",
+  "nationality": "LBN",
+  "appearance": { "height": 169 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1931,
+    "mainClub": "c0353-1915",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 194,
+        "finishing": 250,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 175,
+        "leadership": 213,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 250,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1934", "club": "c0353-1915" },
+      { "season": "1938", "club": "c0696-1930" },
+      { "season": "1939", "club": "c0696-1930" }
+    ],
+    "nationalTeam": [
+      { "team": "LBN", "from": 1934, "to": 1934 },
+      { "team": "LBN", "from": 1935, "to": 1935 },
+      { "team": "LBN", "from": 1936, "to": 1936 },
+      { "team": "LBN", "from": 1937, "to": 1937 },
+      { "team": "LBN", "from": 1938, "to": 1938 },
+      { "team": "LBN", "from": 1939, "to": 1939 }
+    ]
+  },
+  "coach": {
+    "stature": 175,
+    "formation": "2-3-2-3",
+    "otherFormations": ["1-2-5-2", "1-3-3-1-2", "3-2-2-3", "1-3-3-3"],
+    "characteristics": { "mentality": 3, "discipline": 1, "reading": 0, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "c1583-1968", "from": 1940, "to": 1942 },
+      { "team": "c0453-1961", "from": 1942, "to": 1945 },
+      { "team": "c1586-1899", "from": 1945, "to": 1945 },
+      { "team": "c0357-1966", "from": 1947, "to": 1951 },
+      { "teamName": "Mokbong SC", "from": 1951, "to": 1951 },
+      { "team": "c0357-1966", "from": 1951, "to": 1951 },
+      { "team": "c0046-1984", "from": 1954, "to": 1954 },
+      { "team": "c0453-1961", "from": 1954, "to": 1956 },
+      { "teamName": "FK Linberg", "from": 1956, "to": 1956 },
+      { "team": "c1583-1968", "from": 1957, "to": 1957 },
+      { "teamName": "FK Linberg", "from": 1958, "to": 1959 },
+      { "teamName": "Dorsa City", "from": 1960, "to": 1962 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CPK" }
+  }
+}

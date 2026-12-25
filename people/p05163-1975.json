@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Nicolas Ebanga", "given": "Nicolas", "family": "Ebanga" },
+  "born": "1975",
+  "nationality": "CMR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2002,
+    "mainClub": "c0064-1903",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1998", "club": "c0064-1903" },
+      { "season": "1999", "club": "c0064-1903" },
+      { "season": "2000", "club": "c0064-1903" },
+      { "season": "2001", "club": "c0064-1903" },
+      { "season": "2001", "club": "c1432-1893" },
+      { "season": "2001/02", "club": "c0122-2004" },
+      { "season": "2002/03", "club": "c0122-2004" },
+      { "season": "2003", "club": "c0064-1903" },
+      { "season": "2004", "club": "c0064-1903" },
+      { "season": "2005", "club": "c0064-1903" },
+      { "season": "2006", "club": "c0064-1903" },
+      { "season": "2007", "club": "c0064-1903" },
+      { "season": "2008", "club": "c0064-1903" },
+      { "season": "2009", "clubName": "AC Caldeago" }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 2000, "to": 2000 },
+      { "team": "CMR", "from": 2001, "to": 2001 },
+      { "team": "CMR", "from": 2002, "to": 2002 },
+      { "team": "CMR", "from": 2003, "to": 2003 },
+      { "team": "CMR", "from": 2004, "to": 2004 },
+      { "team": "CMR", "from": 2005, "to": 2005 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SEA" }
+  }
+}

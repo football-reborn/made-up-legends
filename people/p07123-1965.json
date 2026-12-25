@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Dimas Sobreira", "given": "Dimas", "family": "Sobreira" },
+  "born": "1965",
+  "nationality": "POR",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1992,
+    "mainClub": "c0413-1907",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 156,
+        "leadership": 232,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 250,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 118,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1981/82", "club": "c1435-1927", "apps": 5, "goals": 1 },
+      { "season": "1982/83", "club": "c1435-1927", "apps": 7, "goals": 2 },
+      { "season": "1983/84", "club": "c1435-1927", "apps": 21, "goals": 4 },
+      { "season": "1984/85", "club": "c1435-1927", "apps": 31, "goals": 3 },
+      { "season": "1985/86", "club": "c1435-1927", "apps": 31, "goals": 3 },
+      { "season": "1986/87", "club": "c1198-1924", "apps": 28, "goals": 10 },
+      { "season": "1987/88", "club": "c1198-1924", "apps": 26, "goals": 1 },
+      { "season": "1988/89", "club": "c1198-1924", "apps": 30, "goals": 6 },
+      { "season": "1989/90", "club": "c1198-1924", "apps": 31, "goals": 6 },
+      { "season": "1990/91", "club": "c0764-1922", "apps": 37, "goals": 15 },
+      { "season": "1991/92", "club": "c0413-1907", "apps": 35, "goals": 18 },
+      { "season": "1992/93", "club": "c0413-1907", "apps": 17, "goals": 2 },
+      { "season": "1993/94", "club": "c1477-1921", "apps": 3, "goals": 0 },
+      { "season": "1994/95", "clubName": "Asazawa United", "apps": 13, "goals": 10 },
+      { "season": "1994/95", "club": "c1435-1927", "apps": 27, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 1992, "to": 1992, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FYN" }
+  }
+}

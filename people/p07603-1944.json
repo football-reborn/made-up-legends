@@ -1,0 +1,151 @@
+{
+  "name": { "known": "Antônio Prates", "given": "Antônio", "family": "Prates" },
+  "born": "1944",
+  "nationality": "BRA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 },
+      { "position": "LAM", "level": 1 },
+      { "position": "RAM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1970,
+    "mainClub": "c0633-1897",
+    "categories": {
+      "technical": 194,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 156,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1964", "club": "c0770-1907" },
+      { "season": "1965", "club": "c0633-1897" },
+      { "season": "1966", "club": "c0633-1897" },
+      { "season": "1967", "club": "c0633-1897" },
+      { "season": "1968", "club": "c0633-1897" },
+      { "season": "1969", "club": "c0633-1897" },
+      { "season": "1970", "club": "c0633-1897" },
+      { "season": "1971", "club": "c0633-1897" },
+      { "season": "1972", "club": "c0633-1897" },
+      { "season": "1973", "club": "c0633-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1965, "to": 1965 },
+      { "team": "BRA", "from": 1966, "to": 1966 },
+      { "team": "BRA", "from": 1967, "to": 1967 },
+      { "team": "BRA", "from": 1968, "to": 1968 },
+      { "team": "BRA", "from": 1969, "to": 1969 },
+      { "team": "BRA", "from": 1970, "to": 1970 },
+      { "team": "BRA", "from": 1971, "to": 1971 },
+      { "team": "BRA", "from": 1972, "to": 1972 },
+      { "team": "BRA", "from": 1973, "to": 1973 }
+    ]
+  },
+  "coach": {
+    "stature": 137,
+    "formation": "4-3-2-1",
+    "otherFormations": ["4-2-3-1"],
+    "characteristics": { "mentality": 3, "developing": -1, "motivating": 0 },
+    "spells": [
+      { "team": "c1598-1915", "from": 1978, "to": 1978 },
+      { "team": "c1598-1915", "from": 1980, "to": 1983 },
+      { "team": "c0018-1943", "from": 1983, "to": 1983 },
+      { "team": "c0018-1943", "from": 1983, "to": 1984 },
+      { "team": "c1515-1911", "from": 1984, "to": 1984 },
+      { "team": "c1796-1899", "from": 1987, "to": 1987 },
+      { "teamName": "Union Sportive Jubera", "from": 1987, "to": 1987 },
+      { "team": "c1796-1899", "from": 1987, "to": 1991 },
+      { "team": "c1717-1930", "from": 1991, "to": 1994 },
+      { "team": "c1064-1927", "from": 1994, "to": 2000 },
+      { "team": "c1717-1930", "from": 2000, "to": 2001 },
+      { "team": "c1799-1910", "from": 2001, "to": 2003 },
+      { "team": "c1477-1921", "from": 2005, "to": 2009 },
+      { "team": "ITA", "from": 2009, "to": 2011 },
+      { "team": "c0873-1900", "from": 2011, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VSP" }
+  }
+}

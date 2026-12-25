@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Sergio Caballero", "given": "Sergio", "family": "Caballero" },
+  "born": "1984",
+  "nationality": "ARG",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2009,
+    "mainClub": "c0475-1926",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2001", "club": "c1258-1920" },
+      { "season": "2002", "club": "c1258-1920" },
+      { "season": "2003", "club": "c1258-1920" },
+      { "season": "2004", "club": "c1258-1920" },
+      { "season": "2005/06", "club": "c1472-1908", "apps": 34, "goals": 3 },
+      { "season": "2006/07", "clubName": "FC Jingol" },
+      { "season": "2007/08", "clubName": "FC Jingol" },
+      { "season": "2007/08", "clubName": "União Barroela", "apps": 32, "goals": 2 },
+      { "season": "2008", "club": "c1258-1920" },
+      { "season": "2008/09", "clubName": "FC Jingol" },
+      { "season": "2008/09", "club": "c1685-1936" },
+      { "season": "2009", "club": "c1258-1920" },
+      { "season": "2009/10", "clubName": "FC Jingol" },
+      { "season": "2009/10", "club": "c0242-2009", "apps": 32, "goals": 6 },
+      { "season": "2010/11", "club": "c0242-2009", "apps": 17, "goals": 1 },
+      { "season": "2011/12", "club": "c0637-1911" },
+      { "season": "2015/16", "club": "c0475-1926" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2004, "to": 2004 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HTP" }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Petr Smutný", "given": "Petr", "family": "Smutný" },
+  "born": "1986",
+  "nationality": "CZE",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2012,
+    "mainClub": "c0333-1949",
+    "categories": {
+      "technical": 118,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 23,
+        "offTheBall": 250,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2006", "club": "c1706-1910", "apps": 48, "goals": 16 },
+      { "season": "2007", "club": "c1677-1931" },
+      { "season": "2008/09", "club": "c1677-1931" },
+      { "season": "2009/10", "club": "c1706-1910" },
+      { "season": "2010", "club": "c1677-1931" },
+      { "season": "2010", "club": "c1844-1928" },
+      { "season": "2011", "club": "c0333-1949" },
+      { "season": "2012", "club": "c0333-1949" },
+      { "season": "2012", "club": "c0622-1990", "apps": 14, "goals": 3 },
+      { "season": "2013", "club": "c0201-1999", "apps": 18, "goals": 1 },
+      { "season": "2014", "club": "c0650-1929" },
+      { "season": "2015", "club": "c1276-1998" },
+      { "season": "2015", "club": "c1441-1944" },
+      { "season": "2016", "club": "c1433-1950" },
+      { "season": "2017", "club": "c1433-1950" },
+      { "season": "2018", "clubName": "Mezőegyház SC" },
+      { "season": "2018", "club": "c0801-1947", "apps": 5, "goals": 0 },
+      { "season": "2019", "clubName": "Holvang IK" },
+      { "season": "2020", "clubName": "Holvang IK" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "squad": "U20", "from": 2006, "to": 2006 },
+      { "team": "CZE", "from": 2007, "to": 2007, "caps": 3, "goals": 0 },
+      { "team": "CZE", "from": 2008, "to": 2008 },
+      { "team": "CZE", "from": 2009, "to": 2009 },
+      { "team": "CZE", "from": 2010, "to": 2010 },
+      { "team": "CZE", "from": 2011, "to": 2011 },
+      { "team": "CZE", "from": 2012, "to": 2012, "caps": 9, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FQQ" }
+  }
+}

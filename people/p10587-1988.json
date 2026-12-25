@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Spiros Fragoulis", "given": "Spiros", "family": "Fragoulis" },
+  "born": "1988",
+  "nationality": "GRE",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2014,
+    "mainClub": "c0423-1903",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 42,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 61,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 137,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 250,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 99,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c1139-1904", "apps": 7, "goals": 0 },
+      { "season": "2007/08", "club": "c1139-1904", "apps": 21, "goals": 0 },
+      { "season": "2008/09", "club": "c1139-1904", "apps": 16, "goals": 1 },
+      { "season": "2009/10", "club": "c1139-1904", "apps": 17, "goals": 0 },
+      { "season": "2010/11", "club": "c1139-1904", "apps": 30, "goals": 0 },
+      { "season": "2011/12", "club": "c1139-1904", "apps": 30, "goals": 3 },
+      { "season": "2012/13", "club": "c1139-1904", "apps": 21, "goals": 1 },
+      { "season": "2013/14", "club": "c0423-1903", "apps": 14, "goals": 0 },
+      { "season": "2014/15", "club": "c0423-1903", "apps": 32, "goals": 0 },
+      { "season": "2015/16", "club": "c0423-1903", "apps": 14, "goals": 1 },
+      { "season": "2016/17", "club": "c0423-1903", "apps": 23, "goals": 0 },
+      { "season": "2017/18", "club": "c0423-1903", "apps": 7, "goals": 0 },
+      { "season": "2018/19", "club": "c0423-1903", "apps": 10, "goals": 0 },
+      { "season": "2019/20", "club": "c0423-1903", "apps": 18, "goals": 0 },
+      { "season": "2020/21", "club": "c1764-1896", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "squad": "U20", "from": 2008, "to": 2008 },
+      { "team": "GRE", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "GRE", "squad": "U21", "from": 2010, "to": 2010 },
+      { "team": "GRE", "from": 2014, "to": 2014, "caps": 5, "goals": 0 },
+      { "team": "GRE", "from": 2015, "to": 2015, "caps": 7, "goals": 0 },
+      { "team": "GRE", "from": 2016, "to": 2016, "caps": 6, "goals": 0 },
+      { "team": "GRE", "from": 2017, "to": 2017, "caps": 4, "goals": 0 },
+      { "team": "GRE", "from": 2018, "to": 2018, "caps": 9, "goals": 0 },
+      { "team": "GRE", "from": 2019, "to": 2019, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OIE" }
+  }
+}

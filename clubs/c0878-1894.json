@@ -1,0 +1,17 @@
+{
+  "name": "Linby Boldklub",
+  "shortName": "LIB",
+  "country": "DEN",
+  "founded": "1894",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "chief", "charge": "falco" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#dc3a2c", "socks": "#ecc42a" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#ecc42a", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Fontanum Coronarum", "cloneShortName": "FNA" }
+  }
+}

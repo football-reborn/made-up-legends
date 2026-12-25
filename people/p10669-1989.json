@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Ismail Sayed", "given": "Ismail", "family": "Sayed" },
+  "born": "1989",
+  "nationality": "EGY",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2015,
+    "mainClub": "c0161-1906",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c1310-1944" },
+      { "season": "2005/06", "club": "c0161-1906" },
+      { "season": "2006/07", "club": "c0161-1906" },
+      { "season": "2007/08", "club": "c0161-1906" },
+      { "season": "2008/09", "club": "c0161-1906" },
+      { "season": "2009/10", "club": "c0161-1906" },
+      { "season": "2010/11", "club": "c0161-1906" },
+      { "season": "2011/12", "club": "c0161-1906" },
+      { "season": "2012/13", "club": "c0161-1906" },
+      { "season": "2013/14", "club": "c0161-1906" },
+      { "season": "2014/15", "club": "c0161-1906" },
+      { "season": "2015/16", "club": "c0356-1930" },
+      { "season": "2016/17", "clubName": "Clairlieu FC" },
+      { "season": "2017/18", "clubName": "Clairlieu FC" },
+      { "season": "2018/19", "clubName": "Clairlieu FC" },
+      { "season": "2019/20", "clubName": "Miralia FC" },
+      { "season": "2020/21", "clubName": "Miralia FC" }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WDR" }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Gerard Szymański", "given": "Gerard", "family": "Szymański" },
+  "born": "1978",
+  "nationality": "POL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2004,
+    "mainClub": "c0156-1883",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 250,
+        "longPassing": 232,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 156,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 250,
+        "elevation": 232,
+        "reactions": 250,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 250,
+        "leadership": 250,
+        "flair": 156,
+        "determination": 250,
+        "aggression": 250,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 250,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 118,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1997/98", "club": "c0156-1883" },
+      { "season": "1998/99", "club": "c0156-1883" },
+      { "season": "1999/00", "club": "c0156-1883" },
+      { "season": "2000/01", "club": "c0156-1883" },
+      { "season": "2001/02", "club": "c0156-1883" },
+      { "season": "2002/03", "club": "c0156-1883" },
+      { "season": "2003/04", "club": "c0156-1883" },
+      { "season": "2004/05", "club": "c0156-1883" },
+      { "season": "2005/06", "club": "c1526-1940" },
+      { "season": "2006/07", "club": "c1526-1940" },
+      { "season": "2007/08", "club": "c1526-1940" },
+      { "season": "2008/09", "club": "c0451-1903" },
+      { "season": "2009/10", "club": "c0411-1912", "apps": 30, "goals": 10 },
+      { "season": "2010/11", "club": "c0411-1912", "apps": 27, "goals": 10 },
+      { "season": "2011/12", "club": "c0411-1912", "apps": 17, "goals": 13 }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 2002, "to": 2002 },
+      { "team": "POL", "from": 2003, "to": 2003 },
+      { "team": "POL", "from": 2004, "to": 2004 },
+      { "team": "POL", "from": 2005, "to": 2005 },
+      { "team": "POL", "from": 2006, "to": 2006 },
+      { "team": "POL", "from": 2007, "to": 2007 },
+      { "team": "POL", "from": 2008, "to": 2008 },
+      { "team": "POL", "from": 2009, "to": 2009 },
+      { "team": "POL", "from": 2010, "to": 2010 },
+      { "team": "POL", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HHG" }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": { "known": "Sergei Hnatyuk", "given": "Sergei", "family": "Hnatyuk" },
+  "born": "1922",
+  "nationality": "URS",
+  "coach": {
+    "stature": 250,
+    "formation": "4-4-2",
+    "otherFormations": ["4-3-3"],
+    "characteristics": { "mentality": 3, "discipline": 0, "reading": 2, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "team": "c1217-1921", "from": 1957, "to": 1957 },
+      { "team": "c1149-1908", "from": 1963, "to": 1963 },
+      { "team": "URS", "from": 1966, "to": 1967 },
+      { "team": "c1410-1918", "from": 1967, "to": 1967 },
+      { "team": "c1533-1918", "from": 1969, "to": 1969 },
+      { "team": "c1145-1928", "from": 1968, "to": 1974 },
+      { "team": "URS", "from": 1976, "to": 1976 },
+      { "team": "c0393-1920", "from": 1980, "to": 1991 },
+      { "team": "URS", "from": 1980, "to": 1984 },
+      { "teamName": "Calstead County", "from": 1993, "to": 1995 },
+      { "team": "c1145-1928", "from": 1995, "to": 1997 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PSL" }
+  }
+}

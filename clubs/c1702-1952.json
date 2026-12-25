@@ -1,0 +1,17 @@
+{
+  "name": "Union Sportive Rosange",
+  "shortName": "RNE",
+  "country": "BEL",
+  "founded": "1952",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-pale", "charge": "sol" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" },
+      "away": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Nervetum Rosarum", "cloneShortName": "SXC" }
+  }
+}

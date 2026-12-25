@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Erich Fries", "given": "Erich", "family": "Fries" },
+  "born": "1971",
+  "nationality": "GER",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1996,
+    "mainClub": "c0886-1910",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1992/93", "club": "c0886-1910", "apps": 7, "goals": 1 },
+      { "season": "1993/94", "club": "c0886-1910", "apps": 28, "goals": 4 },
+      { "season": "1994/95", "club": "c0886-1910", "apps": 40, "goals": 3 },
+      { "season": "1995/96", "club": "c0886-1910", "apps": 14, "goals": 0 },
+      { "season": "1995/96", "club": "c1455-1872", "apps": 9, "goals": 0 },
+      { "season": "1996/97", "club": "c1455-1872", "apps": 41, "goals": 2 },
+      { "season": "1997/98", "club": "c1455-1872", "apps": 39, "goals": 3 },
+      { "season": "1998/99", "club": "c1455-1872", "apps": 14, "goals": 1 },
+      { "season": "1999/00", "club": "c1455-1872", "apps": 26, "goals": 1 },
+      { "season": "2000/01", "club": "c0886-1910", "apps": 26, "goals": 1 },
+      { "season": "2001/02", "club": "c0886-1910", "apps": 31, "goals": 0 },
+      { "season": "2002/03", "club": "c0886-1910", "apps": 8, "goals": 0 },
+      { "season": "2003/04", "club": "c0886-1910", "apps": 20, "goals": 0 },
+      { "season": "2004/05", "club": "c0886-1910", "apps": 27, "goals": 1 },
+      { "season": "2005/06", "club": "c0886-1910", "apps": 28, "goals": 2 },
+      { "season": "2006/07", "club": "c0210-1888", "apps": 19, "goals": 0 },
+      { "season": "2007/08", "club": "c0210-1888", "apps": 25, "goals": 1 },
+      { "season": "2015/16", "club": "c0838-1948", "comeback": true }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "U21", "from": 1993, "to": 1993 },
+      { "team": "GER", "squad": "B", "from": 1994, "to": 1994 },
+      { "team": "GER", "squad": "B", "from": 1995, "to": 1995 },
+      { "team": "GER", "from": 1997, "to": 1997, "caps": 7, "goals": 0 },
+      { "team": "GER", "from": 1998, "to": 1998, "caps": 5, "goals": 2 },
+      { "team": "GER", "from": 1999, "to": 1999 },
+      { "team": "GER", "from": 2000, "to": 2000, "caps": 9, "goals": 1 },
+      { "team": "GER", "from": 2001, "to": 2001, "caps": 10, "goals": 0 },
+      { "team": "GER", "from": 2002, "to": 2002, "caps": 3, "goals": 1 },
+      { "team": "GER", "from": 2003, "to": 2003, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AJZ" }
+  }
+}

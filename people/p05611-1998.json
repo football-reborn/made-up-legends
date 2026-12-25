@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Diego da Silva", "given": "Diego", "family": "da Silva" },
+  "born": "1998",
+  "nationality": "URU",
+  "appearance": { "height": 194 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "c0544-1952",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 213,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0544-1952", "apps": 9, "goals": 0 },
+      { "season": "2019/20", "club": "c1767-1931", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c0544-1952", "apps": 15, "goals": 1 },
+      { "season": "2021/22", "club": "c0544-1952", "apps": 12, "goals": 1 },
+      { "season": "2021/22", "club": "c1767-1931", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "club": "c0544-1952", "apps": 8, "goals": 0 },
+      { "season": "2022/23", "club": "c1767-1931", "apps": 1, "goals": 0 },
+      { "season": "2023/24", "club": "c0544-1952", "apps": 12, "goals": 1 },
+      { "season": "2024/25", "club": "c0544-1952", "apps": 1, "goals": 0 },
+      { "season": "2024/25", "club": "c1767-1931", "apps": 0, "goals": 0 },
+      { "season": "2024", "clubName": "Sloboda Lipoograd", "apps": 16, "goals": 0 },
+      { "season": "2024/25", "club": "c0446-1910", "apps": 13, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PSD" }
+  }
+}

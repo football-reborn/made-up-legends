@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Boris Kožul", "given": "Boris", "family": "Kožul" },
+  "born": "1972",
+  "nationality": "CRO",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2000,
+    "mainClub": "c1267-1972",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 61,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 175,
+        "distribution": 99,
+        "sweeping": 80,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 42,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1992/93", "club": "c1267-1972" },
+      { "season": "1993/94", "club": "c1267-1972" },
+      { "season": "1994/95", "club": "c1267-1972" },
+      { "season": "1995/96", "club": "c1267-1972" },
+      { "season": "1996/97", "club": "c1267-1972" },
+      { "season": "1997/98", "club": "c0495-1913", "apps": 24, "goals": 0 },
+      { "season": "1998/99", "club": "c0495-1913", "apps": 27, "goals": 0 },
+      { "season": "1999/00", "club": "c0495-1913", "apps": 30, "goals": 0 },
+      { "season": "2000/01", "club": "c0495-1913", "apps": 37, "goals": 0 },
+      { "season": "2001/02", "club": "c0495-1913", "apps": 29, "goals": 0 },
+      { "season": "2002/03", "club": "c0495-1913", "apps": 32, "goals": 0 },
+      { "season": "2003/04", "club": "c0514-1910", "apps": 31, "goals": 0 },
+      { "season": "2004/05", "club": "c0514-1910", "apps": 29, "goals": 0 },
+      { "season": "2005/06", "club": "c0514-1910", "apps": 33, "goals": 0 },
+      { "season": "2006/07", "club": "c0514-1910", "apps": 33, "goals": 0 },
+      { "season": "2007/08", "club": "c0514-1910", "apps": 33, "goals": 0 },
+      { "season": "2008/09", "club": "c0514-1910", "apps": 26, "goals": 0 },
+      { "season": "2009/10", "club": "c0084-1900", "apps": 23, "goals": 0 },
+      { "season": "2010/11", "club": "c1700-1885", "apps": 22, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "from": 2002, "to": 2002 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZFN" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Guillermo Valencia", "given": "Guillermo", "family": "Valencia" },
+  "born": "1936",
+  "nationality": "CHI",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1962,
+    "mainClub": "c0002-1898",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1955/56", "clubName": "Viktoria Steinbrück", "apps": 23, "goals": 15 },
+      { "season": "1955/56", "club": "c0002-1898", "apps": 0, "goals": 0 },
+      { "season": "1955/56", "club": "c0630-1886", "apps": 5, "goals": 0 },
+      { "season": "1955/56", "clubName": "Polisportiva Gavisate", "apps": 1, "goals": 0 },
+      { "season": "1956/57", "clubName": "Viktoria Steinbrück", "apps": 28, "goals": 10 },
+      { "season": "1956/57", "club": "c0002-1898", "apps": 0, "goals": 0 },
+      { "season": "1957/58", "club": "c0002-1898", "apps": 0, "goals": 0 },
+      { "season": "1957/58", "club": "c0609-1896", "apps": 10, "goals": 1 },
+      { "season": "1958/59", "club": "c1638-1906", "apps": 24, "goals": 3 },
+      { "season": "1959/60", "club": "c0609-1896", "apps": 29, "goals": 4 },
+      { "season": "1960/61", "club": "c0609-1896", "apps": 23, "goals": 4 },
+      { "season": "1961/62", "club": "c0609-1896", "apps": 30, "goals": 9 },
+      { "season": "1962/63", "club": "c0609-1896", "apps": 24, "goals": 0 },
+      { "season": "1963/64", "club": "c0609-1896", "apps": 28, "goals": 7 },
+      { "season": "1964/65", "club": "c0609-1896", "apps": 25, "goals": 4 },
+      { "season": "1965/66", "club": "c0609-1896", "apps": 9, "goals": 3 },
+      { "season": "1966/67", "club": "c0609-1896", "apps": 8, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "squad": "U17", "from": 1952, "to": 1952 },
+      { "team": "CHI", "squad": "U16", "from": 1952, "to": 1952 },
+      { "team": "CHI", "squad": "U18", "from": 1953, "to": 1953 },
+      { "team": "CHI", "squad": "U19", "from": 1954, "to": 1954 },
+      { "team": "CHI", "from": 1955, "to": 1955, "caps": 4, "goals": 1 },
+      { "team": "CHI", "from": 1956, "to": 1956, "caps": 0, "goals": 0 },
+      { "team": "CHI", "from": 1957, "to": 1957, "caps": 3, "goals": 1 },
+      { "team": "CHI", "from": 1958, "to": 1958, "caps": 1, "goals": 0 },
+      { "team": "CHI", "from": 1959, "to": 1959, "caps": 8, "goals": 0 },
+      { "team": "CHI", "squad": "U23", "from": 1956, "to": 1956 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ROF" }
+  }
+}

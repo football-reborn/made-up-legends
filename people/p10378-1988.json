@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Sepp Kloth", "given": "Sepp", "family": "Kloth" },
+  "born": "1988",
+  "nationality": "GER",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "LMF", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2014,
+    "mainClub": "c1122-1930",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c1106-1916" },
+      { "season": "2007/08", "club": "c1106-1916" },
+      { "season": "2008/09", "club": "c1106-1916" },
+      { "season": "2009/10", "club": "c1106-1916" },
+      { "season": "2010/11", "clubName": "Atletico Marke" },
+      { "season": "2011/12", "club": "c1122-1930" },
+      { "season": "2012/13", "club": "c1122-1930" },
+      { "season": "2013/14", "club": "c1122-1930" },
+      { "season": "2014/15", "club": "c1122-1930" },
+      { "season": "2015/16", "club": "c1122-1930" },
+      { "season": "2016/17", "club": "c1122-1930" },
+      { "season": "2017/18", "club": "c1122-1930" },
+      { "season": "2018/19", "club": "c1122-1930" },
+      { "season": "2019/20", "club": "c1122-1930" },
+      { "season": "2020/21", "club": "c1122-1930" },
+      { "season": "2021/22", "club": "c0551-1901" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 2011, "to": 2011 },
+      { "team": "GER", "from": 2012, "to": 2012 },
+      { "team": "GER", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UKA" }
+  }
+}

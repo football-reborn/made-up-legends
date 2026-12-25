@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Karl Mäder", "given": "Karl", "family": "Mäder" },
+  "born": "1976",
+  "nationality": "SUI",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2002,
+    "mainClub": "c1561-1906",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1994", "club": "c1314-1906" },
+      { "season": "1995", "club": "c1314-1906" },
+      { "season": "1996", "club": "c1314-1906" },
+      { "season": "1997", "clubName": "Grupo Desportivo Penainha" },
+      { "season": "1998", "club": "c1561-1906", "apps": 24, "goals": 17 },
+      { "season": "1999", "club": "c1561-1906", "apps": 22, "goals": 22 },
+      { "season": "2000", "club": "c1561-1906", "apps": 19, "goals": 8 },
+      { "season": "2001/02", "club": "c1561-1906", "apps": 11, "goals": 5 },
+      { "season": "2002/03", "club": "c1561-1906", "apps": 11, "goals": 5 },
+      { "season": "2004/05", "club": "c0956-1908" },
+      { "season": "2005/06", "club": "c0956-1908" },
+      { "season": "2006/07", "club": "c0956-1908" },
+      { "season": "2007", "club": "c0956-1908" },
+      { "season": "2008", "club": "c0956-1908" },
+      { "season": "2009", "club": "c0956-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1999, "to": 1999 },
+      { "team": "SUI", "from": 2000, "to": 2000 },
+      { "team": "SUI", "from": 2001, "to": 2001 },
+      { "team": "SUI", "from": 2002, "to": 2002 },
+      { "team": "SUI", "from": 2003, "to": 2003 },
+      { "team": "SUI", "from": 2004, "to": 2004 },
+      { "team": "SUI", "from": 2005, "to": 2005 },
+      { "team": "SUI", "from": 2006, "to": 2006 },
+      { "team": "SUI", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QPE" }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Ricardo Kızıltepe", "given": "Ricardo", "family": "Kızıltepe" },
+  "born": "1985",
+  "nationality": "SUI",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "c1505-1895",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2005/06", "clubName": "Erovagücü" },
+      { "season": "2006/07", "club": "c1505-1895", "apps": 11, "goals": 0 },
+      { "season": "2007/08", "club": "c1505-1895", "apps": 30, "goals": 7 },
+      { "season": "2008/09", "club": "c1505-1895", "apps": 36, "goals": 4 },
+      { "season": "2009/10", "club": "c1505-1895", "apps": 21, "goals": 3 },
+      { "season": "2010/11", "club": "c1505-1895", "apps": 24, "goals": 8 },
+      { "season": "2011/12", "club": "c1505-1895", "apps": 20, "goals": 0 },
+      { "season": "2012/13", "club": "c1553-1901", "apps": 32, "goals": 11 },
+      { "season": "2013/14", "club": "c1553-1901", "apps": 30, "goals": 12 },
+      { "season": "2014/15", "club": "c1553-1901", "apps": 19, "goals": 4 },
+      { "season": "2015/16", "club": "c1553-1901", "apps": 28, "goals": 6 },
+      { "season": "2016/17", "club": "c1551-1865", "apps": 32, "goals": 19 },
+      { "season": "2017/18", "club": "c1551-1865", "apps": 31, "goals": 8 },
+      { "season": "2018/19", "club": "c1551-1865", "apps": 28, "goals": 18 },
+      { "season": "2019/20", "club": "c1551-1865", "apps": 21, "goals": 6 },
+      { "season": "2020/21", "club": "c0424-1963", "apps": 33, "goals": 20 }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 2019, "to": 2019, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WAA" }
+  }
+}

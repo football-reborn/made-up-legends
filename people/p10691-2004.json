@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Oscar Benmoussa", "given": "Oscar", "family": "Benmoussa" },
+  "born": "2004",
+  "nationality": "NOR",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2023,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 213,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 213,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2023", "club": "c0467-1896", "apps": 33, "goals": 1 },
+      { "season": "2024", "club": "c0467-1896", "apps": 12, "goals": 4 },
+      { "season": "2024/25", "club": "c0376-1907", "apps": 23, "goals": 1 },
+      { "season": "2025/26", "club": "c0979-1927", "apps": 6, "goals": 3 },
+      { "season": "2026/27", "club": "c0979-1927", "apps": 4, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "squad": "U17", "from": 2021, "to": 2021 },
+      { "team": "NOR", "squad": "U17", "from": 2022, "to": 2022 },
+      { "team": "NOR", "squad": "U20", "from": 2023, "to": 2023 },
+      { "team": "NOR", "squad": "U20", "from": 2024, "to": 2024 },
+      { "team": "NOR", "from": 2024, "to": 2024, "caps": 3, "goals": 0 },
+      { "team": "NOR", "from": 2025, "to": 2025, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CDD" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Ain Fajr SC",
+  "shortName": "AIF",
+  "country": "QAT",
+  "founded": "1978",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "corona" },
+  "kits": [
+    {
+      "home": { "shirt": "#8054c0", "shorts": "#efe6d4", "socks": "#8054c0" },
+      "away": { "shirt": "#efe6d4", "shorts": "#8054c0", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Quercanum Liliorum", "cloneShortName": "QRN" }
+  }
+}

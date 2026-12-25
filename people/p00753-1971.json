@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Óscar Bustíos", "given": "Óscar", "family": "Bustíos" },
+  "born": "1971",
+  "nationality": "PER",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1997,
+    "mainClub": "c1179-1928",
+    "categories": {
+      "technical": 175,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 250,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 232,
+        "strength": 250,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 250,
+        "flexibility": 194,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 137,
+        "offTheBall": 250,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 232,
+        "consistency": 213,
+        "ambition": 250,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1990", "clubName": "Fortuna Erlenheim" },
+      { "season": "1991", "club": "c1179-1928" },
+      { "season": "1992", "club": "c1179-1928" },
+      { "season": "1993", "club": "c1179-1928" },
+      { "season": "1994", "club": "c1179-1928" },
+      { "season": "1995", "club": "c1179-1928" },
+      { "season": "1996", "club": "c1179-1928" },
+      { "season": "1997", "club": "c1179-1928" },
+      { "season": "1997", "club": "c1668-1919" },
+      { "season": "1998", "club": "c1668-1919" },
+      { "season": "1999", "club": "c0696-1930" },
+      { "season": "2000", "club": "c0696-1930" },
+      { "season": "2001", "club": "c0335-1936" },
+      { "season": "2002", "club": "c0335-1936" },
+      { "season": "2003", "club": "c0335-1936" },
+      { "season": "2004", "club": "c0335-1936" },
+      { "season": "2005", "club": "c0335-1936" },
+      { "season": "2006", "club": "c1202-1922" },
+      { "season": "2007", "club": "c1202-1922" },
+      { "season": "2008", "club": "c1706-1910" },
+      { "season": "2009", "club": "c1202-1922" },
+      { "season": "2010", "club": "c1202-1922" },
+      { "season": "2011", "clubName": "Polonia Volets" }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 1994, "to": 1994 },
+      { "team": "PER", "from": 1995, "to": 1995 },
+      { "team": "PER", "from": 1996, "to": 1996 },
+      { "team": "PER", "from": 1997, "to": 1997 },
+      { "team": "PER", "from": 1999, "to": 1999 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TSL" }
+  }
+}

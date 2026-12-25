@@ -1,0 +1,29 @@
+{
+  "name": { "known": "Giacinto Scarfò", "given": "Giacinto", "family": "Scarfò" },
+  "born": "1915",
+  "nationality": "ITA",
+  "coach": {
+    "stature": 137,
+    "formation": "1-3-3-1-2",
+    "otherFormations": ["2-3-5", "3-2-2-3", "1-3-3-3", "4-2-4", "2-3-2-3", "1-2-5-2"],
+    "characteristics": { "mentality": 3, "developing": 1, "motivating": -1 },
+    "spells": [
+      { "team": "c0899-1917", "from": 1942, "to": 1948 },
+      { "teamName": "Oakcombe Athletic", "from": 1948, "to": 1951 },
+      { "team": "c0899-1917", "from": 1951, "to": 1951 },
+      { "teamName": "1. FC Weidenbrück", "from": 1951, "to": 1953 },
+      { "team": "c1028-1947", "from": 1953, "to": 1961 },
+      { "team": "c0031-1920", "from": 1961, "to": 1963 },
+      { "team": "c1028-1947", "from": 1963, "to": 1965 },
+      { "team": "c0989-1959", "from": 1965, "to": 1968 },
+      { "teamName": "FC Seohwa", "from": 1968, "to": 1972 },
+      { "teamName": "Torpedo Radoets", "from": 1974, "to": 1974 },
+      { "teamName": "Unione Sportiva Savaago", "from": 1975, "to": 1977 },
+      { "team": "MNE", "from": 1979, "to": 1982 },
+      { "team": "SRB", "from": 1982, "to": 1982 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IAQ" }
+  }
+}

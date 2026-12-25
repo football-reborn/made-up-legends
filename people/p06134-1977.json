@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Mark van Dorsten", "given": "Mark", "family": "van Dorsten" },
+  "born": "1977",
+  "nationality": "NED",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2004,
+    "mainClub": "c0314-1874",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 80,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1995/96", "clubName": "SC Qasr Zahra", "apps": 6, "goals": 0 },
+      { "season": "1995/96", "club": "c0314-1874", "apps": 0, "goals": 0 },
+      { "season": "1996/97", "club": "c0314-1874", "apps": 0, "goals": 0 },
+      { "season": "1997/98", "club": "c0314-1874", "apps": 21, "goals": 0 },
+      { "season": "1998/99", "club": "c0314-1874", "apps": 13, "goals": 0 },
+      { "season": "1999/00", "club": "c0314-1874", "apps": 19, "goals": 0 },
+      { "season": "2000/01", "club": "c0314-1874", "apps": 20, "goals": 2 },
+      { "season": "2001/02", "club": "c0314-1874", "apps": 18, "goals": 0 },
+      { "season": "2002/03", "club": "c0204-1878", "apps": 13, "goals": 0 },
+      { "season": "2003/04", "club": "c0204-1878", "apps": 21, "goals": 0 },
+      { "season": "2004/05", "club": "c0204-1878", "apps": 8, "goals": 0 },
+      { "season": "2005/06", "club": "c0204-1878", "apps": 5, "goals": 0 },
+      { "season": "2007/08", "club": "c0314-1874", "apps": 14, "goals": 0 },
+      { "season": "2008/09", "club": "c0314-1874", "apps": 3, "goals": 0 },
+      { "season": "2008/09", "club": "c0832-1905", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U16", "from": 1993, "to": 1993 },
+      { "team": "NED", "squad": "U16", "from": 1994, "to": 1994 },
+      { "team": "NED", "squad": "U18", "from": 1995, "to": 1995 },
+      { "team": "NED", "squad": "U18", "from": 1996, "to": 1996 },
+      { "team": "NED", "squad": "U20", "from": 1997, "to": 1997 },
+      { "team": "NED", "squad": "U21", "from": 1997, "to": 1997 },
+      { "team": "NED", "squad": "U21", "from": 1998, "to": 1998 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BDR" }
+  }
+}

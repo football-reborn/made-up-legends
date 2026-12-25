@@ -1,0 +1,27 @@
+{
+  "name": { "known": "Akis Kouloumpidis", "given": "Akis", "family": "Kouloumpidis" },
+  "born": "1945",
+  "nationality": "GRE",
+  "coach": {
+    "stature": 99,
+    "formation": "1-2-5-2",
+    "otherFormations": ["4-1-2-1-2"],
+    "characteristics": { "mentality": 2, "developing": 2, "motivating": 1 },
+    "spells": [
+      { "team": "c1754-1902", "from": 1974, "to": 1980 },
+      { "team": "c1638-1906", "from": 1981, "to": 1982 },
+      { "teamName": "Bab Baida FC", "from": 1982, "to": 1985 },
+      { "team": "c0424-1963", "from": 1986, "to": 1987 },
+      { "team": "c1754-1902", "from": 1987, "to": 1989 },
+      { "team": "c0609-1896", "from": 1989, "to": 1992 },
+      { "team": "c0194-1948", "from": 1994, "to": 1994 },
+      { "team": "c0630-1886", "from": 1994, "to": 1996 },
+      { "team": "c1512-1898", "from": 1996, "to": 1998 },
+      { "team": "c0609-1896", "from": 1998, "to": 1998 },
+      { "team": "c1512-1898", "from": 2000, "to": 2001 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TSA" }
+  }
+}

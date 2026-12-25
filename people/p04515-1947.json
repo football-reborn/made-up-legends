@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Ken Wolverton", "given": "Ken", "family": "Wolverton" },
+  "born": "1947",
+  "nationality": "ENG",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1973,
+    "mainClub": "c0806-1910",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1962", "clubName": "Metalist Zlatsk" },
+      { "season": "1963", "clubName": "Metalist Zlatsk" },
+      { "season": "1964", "clubName": "Metalist Zlatsk" },
+      { "season": "1964", "club": "c0382-1901", "apps": 28, "goals": 3 },
+      { "season": "1965", "club": "c0382-1901" },
+      { "season": "1965", "club": "c1668-1919" },
+      { "season": "1966", "club": "c0382-1901" },
+      { "season": "1967", "club": "c0382-1901" },
+      { "season": "1968", "club": "c0808-1906" },
+      { "season": "1969", "club": "c0808-1906" },
+      { "season": "1970", "club": "c0808-1906" },
+      { "season": "1970/71", "club": "c0806-1910" },
+      { "season": "1971/72", "club": "c0806-1910" },
+      { "season": "1972/73", "club": "c0806-1910" },
+      { "season": "1973/74", "club": "c0806-1910" },
+      { "season": "1974/75", "club": "c0553-1971" },
+      { "season": "1975/76", "club": "c0553-1971" },
+      { "season": "1976/77", "club": "c0553-1971" },
+      { "season": "1977/78", "club": "c0606-1913" },
+      { "season": "1978/79", "club": "c0606-1913" },
+      { "season": "1979/80", "club": "c1338-1908" },
+      { "season": "1980/81", "club": "c0632-2008" },
+      { "season": "1981/82", "club": "c0632-2008" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U20", "from": 1964, "to": 1964 },
+      { "team": "ENG", "squad": "U20", "from": 1965, "to": 1965 },
+      { "team": "ENG", "squad": "U20", "from": 1966, "to": 1966 },
+      { "team": "ENG", "squad": "U20", "from": 1967, "to": 1967 },
+      { "team": "ENG", "squad": "U20", "from": 1968, "to": 1968 },
+      { "team": "ENG", "from": 1968, "to": 1968 },
+      { "team": "ENG", "from": 1969, "to": 1969 },
+      { "team": "ENG", "from": 1970, "to": 1970 },
+      { "team": "ENG", "from": 1971, "to": 1971 },
+      { "team": "ENG", "from": 1972, "to": 1972 },
+      { "team": "ENG", "from": 1973, "to": 1973 },
+      { "team": "ENG", "from": 1974, "to": 1974 },
+      { "team": "ENG", "from": 1975, "to": 1975 },
+      { "team": "ENG", "from": 1976, "to": 1976 },
+      { "team": "ENG", "from": 1977, "to": 1977 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CUR" }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Ivo Kadlec", "given": "Ivo", "family": "Kadlec" },
+  "born": "1909",
+  "nationality": "TCH",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1933,
+    "mainClub": "c1553-1901",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1929/30", "clubName": "Olympique Sidi Hadid" },
+      { "season": "1930/31", "clubName": "Olympique Sidi Hadid" },
+      { "season": "1931/32", "clubName": "Olympique Sidi Hadid" },
+      { "season": "1932/33", "clubName": "Olympique Sidi Hadid" },
+      { "season": "1933/34", "clubName": "Olympique Sidi Hadid" },
+      { "season": "1934/35", "clubName": "Olympique Sidi Hadid" },
+      { "season": "1935/36", "clubName": "Olympique Sidi Hadid" },
+      { "season": "1936/37", "clubName": "Olympique Sidi Hadid" },
+      { "season": "1937/38", "clubName": "Barroães FC" },
+      { "season": "1938/39", "clubName": "Barroães FC" },
+      { "season": "1939/40", "clubName": "Barroães FC" },
+      { "season": "1940/41", "clubName": "Barroães FC" },
+      { "season": "1941/42", "clubName": "Barroães FC" },
+      { "season": "1942/43", "clubName": "Barroães FC" },
+      { "season": "1943/44", "clubName": "Sporting Valeoso" },
+      { "season": "1944/45", "clubName": "Olympique Sidi Hadid" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1932, "to": 1932 },
+      { "team": "TCH", "from": 1933, "to": 1933 },
+      { "team": "TCH", "from": 1934, "to": 1934 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FRY" }
+  }
+}

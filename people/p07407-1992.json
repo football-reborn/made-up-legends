@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Ivan Pecelj", "given": "Ivan", "family": "Pecelj" },
+  "born": "1992",
+  "nationality": "SRB",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2018,
+    "mainClub": "c1555-1909",
+    "categories": {
+      "technical": 42,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 213,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 99,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 232,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 250,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 250,
+        "vision": 175,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 194,
+        "distribution": 194,
+        "sweeping": 213,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 61,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "c1555-1909", "apps": 5, "goals": 0 },
+      { "season": "2014/15", "club": "c1555-1909", "apps": 11, "goals": 0, "conceded": 0 },
+      { "season": "2015/16", "club": "c1555-1909", "apps": 4, "goals": 0, "conceded": 0 },
+      { "season": "2016/17", "club": "c1555-1909", "apps": 1, "goals": 0, "conceded": 37 },
+      { "season": "2017/18", "club": "c1555-1909", "apps": 27, "goals": 0, "conceded": 39 },
+      { "season": "2018/19", "club": "c1555-1909", "apps": 16, "goals": 0, "conceded": 19 },
+      { "season": "2019/20", "club": "c1555-1909", "apps": 35, "goals": 0, "conceded": 44 },
+      { "season": "2020/21", "club": "c1555-1909", "apps": 32, "goals": 0, "conceded": 39 },
+      { "season": "2021/22", "club": "c1085-1930", "apps": 7, "goals": 0 },
+      { "season": "2021/22", "club": "c0010-1909", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "club": "c0760-1962", "apps": 27, "goals": 0, "conceded": 0 },
+      { "season": "2023/24", "club": "c0760-1962", "apps": 30, "goals": 0 },
+      { "season": "2024/25", "club": "c0760-1962", "apps": 30, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "squad": "U17", "from": 2012, "to": 2012 },
+      { "team": "SRB", "squad": "U18", "from": 2013, "to": 2013 },
+      { "team": "SRB", "from": 2021, "to": 2021, "caps": 4, "goals": 0, "conceded": 6 },
+      { "team": "SRB", "from": 2023, "to": 2023, "caps": 9, "goals": 0, "conceded": 12 },
+      { "team": "SRB", "from": 2024, "to": 2024, "caps": 3, "goals": 0, "conceded": 1 },
+      { "team": "SRB", "from": 2025, "to": 2025, "caps": 1, "goals": 0, "conceded": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SUB" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Wolfgang Grieb", "given": "Wolfgang", "family": "Grieb" },
+  "born": "1966",
+  "nationality": "GER",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1992,
+    "mainClub": "c0676-1901",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 80,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 118,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1984/85", "clubName": "Yenikale FK" },
+      { "season": "1985/86", "clubName": "Yenikale FK" },
+      { "season": "1986/87", "clubName": "Yenikale FK" },
+      { "season": "1987/88", "club": "c0303-1927" },
+      { "season": "1988/89", "club": "c0303-1927" },
+      { "season": "1989/90", "club": "c0303-1927" },
+      { "season": "1990/91", "club": "c0303-1927" },
+      { "season": "1991/92", "club": "c0676-1901" },
+      { "season": "1992/93", "club": "c0676-1901" },
+      { "season": "1993/94", "club": "c0676-1901" },
+      { "season": "1994/95", "club": "c0676-1901" },
+      { "season": "1995/96", "club": "c0676-1901" },
+      { "season": "1996/97", "club": "c0676-1901" },
+      { "season": "1997/98", "club": "c0676-1901" },
+      { "season": "1998/99", "club": "c0676-1901" },
+      { "season": "1999/00", "club": "c0676-1901" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1988, "to": 1988, "caps": 1, "goals": 0 },
+      { "team": "GER", "from": 1989, "to": 1989 },
+      { "team": "GER", "from": 1990, "to": 1990, "caps": 1, "goals": 0 },
+      { "team": "GER", "from": 1991, "to": 1991, "caps": 6, "goals": 0 },
+      { "team": "GER", "from": 1992, "to": 1992, "caps": 2, "goals": 0 },
+      { "team": "GER", "from": 1993, "to": 1993, "caps": 2, "goals": 3 },
+      { "team": "GER", "from": 1994, "to": 1994, "caps": 2, "goals": 0 },
+      { "team": "GER", "from": 1995, "to": 1995, "caps": 3, "goals": 0 },
+      { "team": "GER", "from": 1996, "to": 1996 },
+      { "team": "GER", "from": 1997, "to": 1997, "caps": 1, "goals": 3 },
+      { "team": "GER", "from": 1998, "to": 1998, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VLM" }
+  }
+}

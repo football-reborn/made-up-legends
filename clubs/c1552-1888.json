@@ -1,0 +1,17 @@
+{
+  "name": "SV Hasselfeld",
+  "shortName": "HSL",
+  "country": "GER",
+  "founded": "1888",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "hasta" },
+  "kits": [
+    {
+      "home": { "shirt": "#88282e", "shorts": "#efe6d4", "socks": "#88282e" },
+      "away": { "shirt": "#efe6d4", "shorts": "#88282e", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Arvetum Liliorum", "cloneShortName": "ATU" }
+  }
+}

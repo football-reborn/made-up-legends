@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Enrique Ferrada", "given": "Enrique", "family": "Ferrada" },
+  "born": "1945",
+  "nationality": "CHI",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1971,
+    "mainClub": "c0004-1913",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 232,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 250,
+        "versatility": 194,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1963/64", "club": "c0608-1990" },
+      { "season": "1964/65", "club": "c0608-1990" },
+      { "season": "1965/66", "clubName": "Jeunesse Clairbourg" },
+      { "season": "1966/67", "clubName": "Jeunesse Clairbourg" },
+      { "season": "1967/68", "clubName": "Jeunesse Clairbourg" },
+      { "season": "1968/69", "club": "c0004-1913" },
+      { "season": "1969/70", "club": "c0004-1913" },
+      { "season": "1970/71", "club": "c0004-1913" },
+      { "season": "1971/72", "clubName": "Sporting Namryeong", "apps": 34, "goals": 3 },
+      { "season": "1972/73", "clubName": "Sporting Namryeong", "apps": 32, "goals": 3 },
+      { "season": "1973/74", "clubName": "Sporting Namryeong", "apps": 33, "goals": 5 },
+      { "season": "1974/75", "club": "c0609-1896", "apps": 18, "goals": 1 },
+      { "season": "1975/76", "club": "c0609-1896", "apps": 27, "goals": 1 },
+      { "season": "1976/77", "club": "c0609-1896", "apps": 30, "goals": 3 },
+      { "season": "1977/78", "club": "c0609-1896", "apps": 24, "goals": 4 },
+      { "season": "1978/79", "club": "c0004-1913", "apps": 34, "goals": 1 },
+      { "season": "1979/80", "club": "c0004-1913", "apps": 25, "goals": 1 },
+      { "season": "1980/81", "club": "c0004-1913", "apps": 26, "goals": 6 },
+      { "season": "1981/82", "club": "c0608-1990" },
+      { "season": "1982/83", "club": "c0608-1990" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1969, "to": 1969 },
+      { "team": "CHI", "from": 1970, "to": 1970 },
+      { "team": "CHI", "from": 1971, "to": 1971 },
+      { "team": "CHI", "from": 1972, "to": 1972 },
+      { "team": "CHI", "from": 1973, "to": 1973 },
+      { "team": "CHI", "from": 1974, "to": 1974 },
+      { "team": "CHI", "from": 1975, "to": 1975 },
+      { "team": "CHI", "from": 1976, "to": 1976 },
+      { "team": "CHI", "from": 1977, "to": 1977 },
+      { "team": "CHI", "from": 1978, "to": 1978 },
+      { "team": "CHI", "from": 1979, "to": 1979 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AQC" }
+  }
+}

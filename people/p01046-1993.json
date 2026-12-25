@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Frederico de Oliveira", "given": "Frederico", "family": "de Oliveira" },
+  "born": "1993",
+  "nationality": "BRA",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2019,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 156,
+        "balance": 213,
+        "strength": 250,
+        "stamina": 175,
+        "elevation": 232,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 250,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2013", "club": "c0883-1916", "apps": 15, "goals": 1 },
+      { "season": "2014", "club": "c0883-1916", "apps": 14, "goals": 1 },
+      { "season": "2015", "club": "c0883-1916", "apps": 23, "goals": 3 },
+      { "season": "2016", "club": "c0883-1916", "apps": 5, "goals": 0 },
+      { "season": "2016/17", "club": "c0865-1887", "apps": 29, "goals": 2 },
+      { "season": "2017/18", "club": "c0865-1887", "apps": 22, "goals": 1 },
+      { "season": "2018/19", "club": "c0865-1887", "apps": 3, "goals": 0 },
+      { "season": "2019/20", "club": "c0865-1887", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c0865-1887", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U21", "from": 2013, "to": 2013 },
+      { "team": "BRA", "squad": "U21", "from": 2014, "to": 2014 },
+      { "team": "BRA", "squad": "U21", "from": 2015, "to": 2015 },
+      { "team": "BRA", "squad": "U21", "from": 2016, "to": 2016 },
+      { "team": "BRA", "from": 2016, "to": 2016, "caps": 7, "goals": 1 },
+      { "team": "BRA", "from": 2017, "to": 2017, "caps": 9, "goals": 0 },
+      { "team": "BRA", "from": 2018, "to": 2018, "caps": 6, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RZI" }
+  }
+}

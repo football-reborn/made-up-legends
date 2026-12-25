@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Antônio dos Santos", "given": "Antônio", "family": "dos Santos" },
+  "born": "1977",
+  "nationality": "BRA",
+  "appearance": { "height": 169 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2003,
+    "mainClub": "c0643-1975",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 194,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 250,
+        "balance": 250,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 250,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1998", "club": "c0643-1975" },
+      { "season": "1999", "club": "c0643-1975" },
+      { "season": "2000", "club": "c0643-1975" },
+      { "season": "2001", "club": "c0643-1975" },
+      { "season": "2002", "club": "c0643-1975" },
+      { "season": "2003", "club": "c0643-1975" },
+      { "season": "2004", "club": "c0643-1975" },
+      { "season": "2005", "club": "c0643-1975" },
+      { "season": "2006", "club": "c0643-1975" },
+      { "season": "2007", "club": "c0643-1975" },
+      { "season": "2008", "club": "c0643-1975" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2001, "to": 2001 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NKM" }
+  }
+}

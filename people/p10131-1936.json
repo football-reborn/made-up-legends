@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Enes Mârza", "given": "Enes", "family": "Mârza" },
+  "born": "1936",
+  "nationality": "ROU",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1959,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1955/56", "clubName": "Okbong City" },
+      { "season": "1955/56", "club": "c0772-1931" },
+      { "season": "1956/57", "club": "c0772-1931" },
+      { "season": "1957/58", "club": "c0376-1907", "apps": 21, "goals": 1 },
+      { "season": "1958/59", "club": "c0376-1907", "apps": 27, "goals": 1 },
+      { "season": "1959/60", "club": "c0376-1907", "apps": 28, "goals": 0 },
+      { "season": "1960/61", "club": "c0376-1907", "apps": 15, "goals": 0 },
+      { "season": "1961/62", "club": "c0376-1907", "apps": 27, "goals": 0 },
+      { "season": "1962/63", "club": "c0376-1907", "apps": 28, "goals": 1 },
+      { "season": "1963/64", "club": "c0376-1907", "apps": 28, "goals": 1 },
+      { "season": "1964/65", "club": "c0376-1907", "apps": 22, "goals": 1 },
+      { "season": "1965/66", "club": "c0376-1907", "apps": 16, "goals": 0 },
+      { "season": "1966/67", "club": "c0376-1907", "apps": 3, "goals": 0 },
+      { "season": "1967/68", "club": "c0376-1907", "apps": 1, "goals": 0 },
+      { "season": "1968/69", "club": "c0376-1907", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "squad": "B", "from": 1959, "to": 1959 },
+      { "team": "ROU", "squad": "B", "from": 1960, "to": 1960 },
+      { "team": "ROU", "squad": "B", "from": 1961, "to": 1961 },
+      { "team": "ROU", "from": 1961, "to": 1961, "caps": 0, "goals": 0 },
+      { "team": "ROU", "from": 1962, "to": 1962 },
+      { "team": "ROU", "from": 1963, "to": 1963, "caps": 3, "goals": 0 },
+      { "team": "ROU", "from": 1964, "to": 1964, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BON" }
+  }
+}

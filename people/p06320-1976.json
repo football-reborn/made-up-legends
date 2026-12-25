@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Mihai Radu", "given": "Mihai", "family": "Radu" },
+  "born": "1976",
+  "nationality": "ROU",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2003,
+    "mainClub": "c0806-1910",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 213,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 250,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 137,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 250,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1995/96", "club": "c1861-1942" },
+      { "season": "1996/97", "club": "c1861-1942" },
+      { "season": "1997/98", "club": "c1861-1942" },
+      { "season": "1998/99", "clubName": "FC Gorskerk" },
+      { "season": "1999/00", "clubName": "FC Gorskerk" },
+      { "season": "2000/01", "clubName": "FC Gorskerk" },
+      { "season": "2001/02", "club": "c0806-1910", "apps": 27, "goals": 2 },
+      { "season": "2002/03", "club": "c0806-1910", "apps": 3, "goals": 0 },
+      { "season": "2003/04", "club": "c1248-1950" },
+      { "season": "2004/05", "club": "c1861-1942", "apps": 16, "goals": 7 },
+      { "season": "2005/06", "club": "c1861-1942", "apps": 14, "goals": 9 },
+      { "season": "2006/07", "club": "c1764-1896" },
+      { "season": "2007/08", "club": "c1764-1896" },
+      { "season": "2008/09", "club": "c1764-1896" },
+      { "season": "2009/10", "club": "c1709-1908", "apps": 24, "goals": 5 },
+      { "season": "2010/11", "club": "c1709-1908", "apps": 28, "goals": 7 },
+      { "season": "2011/12", "clubName": "Çamdere İdman Yurdu" },
+      { "season": "2011/12", "club": "c1679-1917", "apps": 29, "goals": 11 },
+      { "season": "2012/13", "clubName": "Çamdere İdman Yurdu" },
+      { "season": "2012/13", "club": "c1679-1917", "apps": 29, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "squad": "U21", "from": 1998, "to": 1998 },
+      { "team": "ROU", "from": 2006, "to": 2006, "caps": 4, "goals": 0 },
+      { "team": "ROU", "from": 2007, "to": 2007 },
+      { "team": "ROU", "from": 2008, "to": 2008 },
+      { "team": "ROU", "from": 2009, "to": 2009, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SIA" }
+  }
+}

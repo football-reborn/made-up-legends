@@ -1,0 +1,17 @@
+{
+  "name": "Club Navamar",
+  "shortName": "NVM",
+  "country": "URU",
+  "founded": "1918",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "porta" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#efe6d4", "socks": "#7fbcdc" },
+      "away": { "shirt": "#efe6d4", "shorts": "#7fbcdc", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Fontetum Fulminum", "cloneShortName": "MTN" }
+  }
+}

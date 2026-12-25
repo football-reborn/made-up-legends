@@ -1,0 +1,17 @@
+{
+  "name": "Alsvik IF",
+  "shortName": "ASV",
+  "country": "NOR",
+  "founded": "1917",
+  "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "cervus" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#3a72c8", "socks": "#7fbcdc" },
+      "away": { "shirt": "#3a72c8", "shorts": "#7fbcdc", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Tarvanum Taurorum", "cloneShortName": "ANX" }
+  }
+}

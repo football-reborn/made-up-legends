@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Vadis Adewunmi", "given": "Vadis", "family": "Adewunmi" },
+  "born": "1996",
+  "nationality": "BEL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2022,
+    "mainClub": "c0194-1948",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c1803-1926", "apps": 34, "goals": 12 },
+      { "season": "2018/19", "club": "c1747-1907", "apps": 31, "goals": 8 },
+      { "season": "2019/20", "club": "c1747-1907", "apps": 33, "goals": 12 },
+      { "season": "2020/21", "club": "c0722-1966", "apps": 29, "goals": 13 },
+      { "season": "2021/22", "club": "c0722-1966", "apps": 31, "goals": 18 },
+      { "season": "2022/23", "club": "c0194-1948", "apps": 34, "goals": 17 },
+      { "season": "2023/24", "club": "c0194-1948", "apps": 32, "goals": 16 },
+      { "season": "2024/25", "club": "c0194-1948", "apps": 34, "goals": 20 },
+      { "season": "2025/26", "club": "c0194-1948", "apps": 18, "goals": 6 },
+      { "season": "2025/26", "club": "c1108-1881", "apps": 20, "goals": 2 },
+      { "season": "2025/26", "club": "c1586-1899", "apps": 16, "goals": 8 },
+      { "season": "2025/26", "club": "c0717-1877", "apps": 17, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "BEL", "from": 2022, "to": 2022, "caps": 4, "goals": 0 },
+      { "team": "BEL", "from": 2023, "to": 2023, "caps": 1, "goals": 1 },
+      { "team": "BEL", "from": 2024, "to": 2024, "caps": 0, "goals": 0 },
+      { "team": "BEL", "from": 2025, "to": 2025, "caps": 9, "goals": 3 },
+      { "team": "BEL", "from": 2026, "to": 2026, "caps": 8, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ALB" }
+  }
+}

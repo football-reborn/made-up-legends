@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Cristián Fernández", "given": "Cristián", "family": "Fernández" },
+  "born": "1937",
+  "nationality": "CHI",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1960,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 99,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 61,
+        "longShots": 23,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 80,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 118,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 61,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 80,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1957/58", "club": "c0376-1907" },
+      { "season": "1958/59", "club": "c0376-1907" },
+      { "season": "1959/60", "club": "c0376-1907" },
+      { "season": "1960/61", "club": "c0376-1907" },
+      { "season": "1961/62", "club": "c0376-1907" },
+      { "season": "1962/63", "club": "c0376-1907" },
+      { "season": "1963/64", "club": "c0376-1907" },
+      { "season": "1964/65", "club": "c0376-1907" },
+      { "season": "1965/66", "club": "c0132-1895" },
+      { "season": "1966/67", "club": "c0132-1895" },
+      { "season": "1967/68", "club": "c0132-1895" },
+      { "season": "1968/69", "club": "c0132-1895" },
+      { "season": "1969/70", "club": "c0132-1895" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1966, "to": 1966 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LCN" }
+  }
+}

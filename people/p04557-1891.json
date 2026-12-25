@@ -1,0 +1,29 @@
+{
+  "name": { "known": "Jacob Tahiri", "given": "Jacob", "family": "Tahiri" },
+  "born": "1891",
+  "nationality": "DEN",
+  "coach": {
+    "stature": 118,
+    "formation": "2-3-2-3",
+    "otherFormations": ["3-2-2-3", "2-3-5"],
+    "characteristics": { "mentality": 4, "developing": -1, "motivating": -1 },
+    "spells": [
+      { "team": "c0530-1891", "from": 1923, "to": 1925 },
+      { "team": "c1294-1891", "from": 1925, "to": 1928 },
+      { "teamName": "Unione Sportiva Zerbamonte", "from": 1928, "to": 1930 },
+      { "teamName": "Racing Castiverde", "from": 1930, "to": 1932 },
+      { "team": "c0530-1891", "from": 1932, "to": 1936 },
+      { "teamName": "Hartworth Athletic", "from": 1936, "to": 1937 },
+      { "team": "c1329-1905", "from": 1937, "to": 1939 },
+      { "team": "c1640-1904", "from": 1939, "to": 1939 },
+      { "teamName": "Strandköping IK", "from": 1939, "to": 1941 },
+      { "team": "c0630-1886", "from": 1941, "to": 1947 },
+      { "team": "c1509-1887", "from": 1947, "to": 1949 },
+      { "team": "c1510-1894", "from": 1949, "to": 1949 },
+      { "team": "c1774-1898", "from": 1949, "to": 1952 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DUR" }
+  }
+}

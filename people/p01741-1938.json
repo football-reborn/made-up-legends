@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Nicolás Olave", "given": "Nicolás", "family": "Olave" },
+  "born": "1938",
+  "nationality": "CHI",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1963,
+    "mainClub": "c0672-1916",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1955/56", "club": "c1152-1941" },
+      { "season": "1956/57", "club": "c1152-1941" },
+      { "season": "1957/58", "club": "c0903-1941" },
+      { "season": "1958/59", "club": "c0903-1941" },
+      { "season": "1959/60", "club": "c0672-1916" },
+      { "season": "1960/61", "club": "c0672-1916" },
+      { "season": "1961/62", "club": "c0672-1916" },
+      { "season": "1962/63", "club": "c0672-1916" },
+      { "season": "1963/64", "club": "c0672-1916" },
+      { "season": "1964/65", "club": "c0672-1916" },
+      { "season": "1965/66", "club": "c0672-1916" },
+      { "season": "1966/67", "club": "c0197-1996" },
+      { "season": "1966/67", "club": "c0542-1965" },
+      { "season": "1967/68", "club": "c0008-1898" },
+      { "season": "1968/69", "club": "c1555-1909" },
+      { "season": "1969/70", "club": "c1555-1909" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "squad": "U21", "from": 1959, "to": 1959 },
+      { "team": "CHI", "squad": "U21", "from": 1960, "to": 1960 },
+      { "team": "CHI", "from": 1962, "to": 1962, "caps": 6, "goals": 0 },
+      { "team": "CHI", "from": 1963, "to": 1963, "caps": 11, "goals": 0 },
+      { "team": "CHI", "from": 1994, "to": 1994, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GDL" }
+  }
+}

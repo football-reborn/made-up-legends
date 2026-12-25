@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Sebastian Coleman", "given": "Sebastian", "family": "Coleman" },
+  "born": "1960",
+  "nationality": "IRL",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1987,
+    "mainClub": "c0902-1920",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 232,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1978/79", "clubName": "Ittihad Ain Fajr", "apps": 11, "goals": 1 },
+      { "season": "1979/80", "clubName": "Ittihad Ain Fajr", "apps": 15, "goals": 5 },
+      { "season": "1979/80", "club": "c1453-1925", "apps": 0, "goals": 0 },
+      { "season": "1980/81", "club": "c1453-1925", "apps": 10, "goals": 2 },
+      { "season": "1981/82", "club": "c0106-1891", "apps": 2, "goals": 0 },
+      { "season": "1982/83", "club": "c0388-1915", "apps": 16, "goals": 3 },
+      { "season": "1983/84", "club": "c1815-1882", "apps": 7, "goals": 1 },
+      { "season": "1984/85", "clubName": "AC Bredora", "apps": 20, "goals": 5 },
+      { "season": "1985/86", "clubName": "AC Bredora", "apps": 19, "goals": 13 },
+      { "season": "1985/86", "club": "c0902-1920", "apps": 7, "goals": 1 },
+      { "season": "1985/86", "clubName": "Progresul Caraia", "apps": 1, "goals": 2 },
+      { "season": "1986/87", "club": "c0902-1920", "apps": 26, "goals": 13 },
+      { "season": "1987/88", "club": "c1469-1869", "apps": 19, "goals": 5 },
+      { "season": "1987/88", "clubName": "Atromitos Limaki", "apps": 10, "goals": 2 },
+      { "season": "1988/89", "clubName": "Atromitos Limaki", "apps": 0, "goals": 0 },
+      { "season": "1988/89", "club": "c0451-1903", "apps": 24, "goals": 10 },
+      { "season": "1990", "clubName": "Nadi Bab Safi", "apps": 5, "goals": 1 },
+      { "season": "1990/91", "club": "c0451-1903", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "IRL", "squad": "U19", "from": 1979, "to": 1979 },
+      { "team": "IRL", "squad": "U20", "from": 1980, "to": 1980 },
+      { "team": "IRL", "squad": "U21", "from": 1980, "to": 1980 },
+      { "team": "IRL", "squad": "U21", "from": 1981, "to": 1981 },
+      { "team": "IRL", "squad": "U21", "from": 1982, "to": 1982 },
+      { "team": "IRL", "from": 1981, "to": 1981, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EGS" }
+  }
+}

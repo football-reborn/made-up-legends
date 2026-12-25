@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Carlos Darío Recalde", "given": "Carlos", "family": "Darío Recalde" },
+  "born": "1990",
+  "nationality": "PAR",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2016,
+    "mainClub": "c1716-1934",
+    "categories": {
+      "technical": 137,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 80,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c0873-1900", "apps": 0, "goals": 0 },
+      { "season": "2009/10", "club": "c0151-1915", "apps": 16, "goals": 0 },
+      { "season": "2010/11", "club": "c1795-1897", "apps": 18, "goals": 0 },
+      { "season": "2011/12", "club": "c1795-1897", "apps": 16, "goals": 1 },
+      { "season": "2012/13", "club": "c1795-1897", "apps": 23, "goals": 4 },
+      { "season": "2013/14", "club": "c1795-1897", "apps": 37, "goals": 4 },
+      { "season": "2014/15", "club": "c1795-1897", "apps": 34, "goals": 2 },
+      { "season": "2015/16", "clubName": "SC Weidenheim", "apps": 34, "goals": 2 },
+      { "season": "2016/17", "club": "c1735-1922", "apps": 34, "goals": 4 },
+      { "season": "2017/18", "club": "c1716-1934", "apps": 35, "goals": 4 },
+      { "season": "2018/19", "club": "c1716-1934", "apps": 35, "goals": 3 },
+      { "season": "2019/20", "club": "c1716-1934", "apps": 27, "goals": 7 },
+      { "season": "2020/21", "club": "c1716-1934", "apps": 32, "goals": 3 },
+      { "season": "2021/22", "club": "c1716-1934", "apps": 31, "goals": 4 },
+      { "season": "2022/23", "club": "c1728-1916", "apps": 35, "goals": 1 },
+      { "season": "2023/24", "clubName": "Tazo County", "apps": 31, "goals": 2 },
+      { "season": "2024/25", "clubName": "Tazo County", "apps": 20, "goals": 1 },
+      { "season": "2025/26", "clubName": "Tazo County", "apps": 10, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XXB" }
+  }
+}

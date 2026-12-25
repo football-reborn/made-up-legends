@@ -1,0 +1,145 @@
+{
+  "name": { "known": "Gervais Brissi", "given": "Gervais", "family": "Brissi" },
+  "born": "1983",
+  "nationality": "CIV",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "RDF", "level": 1 },
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2009,
+    "mainClub": "c0232-1927",
+    "categories": {
+      "technical": 61,
+      "physical": 80,
+      "mental": 80,
+      "tactical": 80,
+      "goalkeeping": 194,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 42,
+        "agility": 61,
+        "balance": 42,
+        "strength": 61,
+        "stamina": 80,
+        "elevation": 61,
+        "reactions": 194,
+        "flexibility": 61,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 61,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 80,
+        "aggression": 42,
+        "bravery": 61,
+        "stability": 42,
+        "concentration": 137,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 23,
+        "offTheBall": 61,
+        "anticipation": 118,
+        "vision": 61,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 80,
+        "tacticalDiscipline": 61,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 175,
+        "parrying": 213,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 213,
+        "distribution": 175,
+        "sweeping": 194,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 42,
+        "professionalism": 42,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2003", "club": "c0232-1927" },
+      { "season": "2004", "club": "c0232-1927" },
+      { "season": "2005", "club": "c0232-1927" },
+      { "season": "2006", "club": "c0232-1927" },
+      { "season": "2007", "club": "c0232-1927" },
+      { "season": "2008", "club": "c0232-1927" },
+      { "season": "2009", "club": "c0351-1949" },
+      { "season": "2009", "club": "c0232-1927" },
+      { "season": "2010", "club": "c0351-1949" },
+      { "season": "2011", "club": "c0351-1949" },
+      { "season": "2011", "club": "c0463-1903" },
+      { "season": "2012", "club": "c1202-1922" },
+      { "season": "2012", "club": "c0463-1903" },
+      { "season": "2013", "club": "c1202-1922" },
+      { "season": "2014", "clubName": "Asteras Kalakastro" },
+      { "season": "2015", "clubName": "Asteras Kalakastro" },
+      { "season": "2016", "clubName": "Asteras Kalakastro" },
+      { "season": "2017", "clubName": "Dynamo Tunban" },
+      { "season": "2017", "clubName": "Atlético Penaança" },
+      { "season": "2018", "clubName": "Dynamo Magove" },
+      { "season": "2019", "club": "c1179-1928" },
+      { "season": "2020", "clubName": "Seogol SC" },
+      { "season": "2021", "clubName": "Seogol SC" }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "from": 2004, "to": 2004 },
+      { "team": "CIV", "from": 2005, "to": 2005 },
+      { "team": "CIV", "from": 2006, "to": 2006 },
+      { "team": "CIV", "from": 2007, "to": 2007 },
+      { "team": "CIV", "from": 2008, "to": 2008 },
+      { "team": "CIV", "from": 2009, "to": 2009 },
+      { "team": "CIV", "from": 2010, "to": 2010 },
+      { "team": "CIV", "from": 2011, "to": 2011 },
+      { "team": "CIV", "from": 2012, "to": 2012 },
+      { "team": "CIV", "from": 2013, "to": 2013 },
+      { "team": "CIV", "from": 2014, "to": 2014 },
+      { "team": "CIV", "from": 2015, "to": 2015 },
+      { "team": "CIV", "from": 2016, "to": 2016 },
+      { "team": "CIV", "from": 2017, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MKU" }
+  }
+}

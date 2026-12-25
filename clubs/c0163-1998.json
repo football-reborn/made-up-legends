@@ -1,0 +1,17 @@
+{
+  "name": "Balova Belediyespor",
+  "shortName": "BAO",
+  "country": "TUR",
+  "founded": "1998",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "luna" },
+  "kits": [
+    {
+      "home": { "shirt": "#50b04a", "shorts": "#efe6d4", "socks": "#50b04a" },
+      "away": { "shirt": "#efe6d4", "shorts": "#50b04a", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Valvetum Gladiorum", "cloneShortName": "VAV" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Górnik Novoava",
+  "shortName": "FMV",
+  "country": "BUL",
+  "founded": "1930",
+  "colours": { "primary": "#88282e", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "cervus" },
+  "kits": [
+    {
+      "home": { "shirt": "#88282e", "shorts": "#1b1712", "socks": "#88282e" },
+      "away": { "shirt": "#1b1712", "shorts": "#88282e", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Falina Liliorum", "cloneShortName": "WXG" }
+  }
+}

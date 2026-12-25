@@ -1,0 +1,17 @@
+{
+  "name": "Strandby Boldklub",
+  "shortName": "SRD",
+  "country": "SWE",
+  "founded": "1924",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "pons" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" },
+      "away": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Album Apium", "cloneShortName": "DLV" }
+  }
+}

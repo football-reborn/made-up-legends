@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Nemanja Antić", "given": "Nemanja", "family": "Antić" },
+  "born": "1983",
+  "nationality": "SRB",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2009,
+    "mainClub": "c1051-2009",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "c0842-1928" },
+      { "season": "2002/03", "club": "c0401-1931" },
+      { "season": "2003/04", "club": "c0625-1890" },
+      { "season": "2004/05", "club": "c0625-1890" },
+      { "season": "2005/06", "club": "c1226-1914" },
+      { "season": "2006/07", "club": "c1226-1914" },
+      { "season": "2007/08", "club": "c1226-1914" },
+      { "season": "2007/08", "club": "c1186-1910", "apps": 4, "goals": 0 },
+      { "season": "2008/09", "club": "c0405-1933", "apps": 15, "goals": 0 },
+      { "season": "2008", "club": "c1276-1998" },
+      { "season": "2008", "club": "c1051-2009" },
+      { "season": "2009", "club": "c1051-2009" },
+      { "season": "2009/10", "club": "c0100-1898", "apps": 8, "goals": 0 },
+      { "season": "2010/11", "club": "c0856-1965" },
+      { "season": "2011/12", "clubName": "Entente Bab Zahra" },
+      { "season": "2013/14", "clubName": "Okhwa City" },
+      { "season": "2014", "clubName": "Chalaki FC" },
+      { "season": "2015", "club": "c0142-1944" },
+      { "season": "2015/16", "club": "c1047-1910" }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "squad": "U17", "from": 1998, "to": 1998 },
+      { "team": "SRB", "squad": "U17", "from": 1999, "to": 1999 },
+      { "team": "SRB", "squad": "U17", "from": 2000, "to": 2000 },
+      { "team": "SRB", "squad": "U20", "from": 2000, "to": 2000 },
+      { "team": "SRB", "squad": "U20", "from": 2001, "to": 2001 },
+      { "team": "SRB", "squad": "U20", "from": 2002, "to": 2002 },
+      { "team": "SRB", "squad": "U20", "from": 2003, "to": 2003 },
+      { "team": "SRB", "from": 2002, "to": 2002 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CLS" }
+  }
+}

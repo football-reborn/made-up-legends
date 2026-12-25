@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Ron Pawley", "given": "Ron", "family": "Pawley" },
+  "born": "1958",
+  "nationality": "ENG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1983,
+    "mainClub": "c0199-1874",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1977/78", "club": "c1069-1906" },
+      { "season": "1978/79", "club": "c1069-1906" },
+      { "season": "1979/80", "club": "c1069-1906" },
+      { "season": "1980/81", "club": "c0961-1871", "apps": 22, "goals": 7 },
+      { "season": "1981/82", "club": "c0961-1871", "apps": 18, "goals": 4 },
+      { "season": "1982/83", "club": "c0199-1874", "apps": 29, "goals": 13 },
+      { "season": "1983/84", "club": "c0199-1874", "apps": 26, "goals": 6 },
+      { "season": "1984/85", "club": "c0199-1874", "apps": 27, "goals": 11 },
+      { "season": "1985/86", "club": "c0199-1874", "apps": 3, "goals": 0 },
+      { "season": "1985/86", "club": "c0621-1886", "apps": 3, "goals": 0 },
+      { "season": "1986/87", "club": "c0199-1874", "apps": 0, "goals": 0 },
+      { "season": "1986/87", "club": "c0967-1890", "apps": 9, "goals": 1 },
+      { "season": "1987/88", "club": "c0362-1972", "apps": 0, "goals": 0 },
+      { "season": "1988/89", "club": "c0895-1889" },
+      { "season": "1989/90", "club": "c0895-1889" },
+      { "season": "1989/90", "club": "c0945-1930" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U20", "from": 1977, "to": 1977 },
+      { "team": "ENG", "squad": "U20", "from": 1978, "to": 1978 },
+      { "team": "ENG", "squad": "U21", "from": 1979, "to": 1979 },
+      { "team": "ENG", "squad": "U21", "from": 1980, "to": 1980 },
+      { "team": "ENG", "from": 1981, "to": 1981, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 1982, "to": 1982 },
+      { "team": "ENG", "from": 1983, "to": 1983, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 1984, "to": 1984, "caps": 2, "goals": 0 },
+      { "team": "ENG", "from": 1985, "to": 1985, "caps": 4, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TDA" }
+  }
+}

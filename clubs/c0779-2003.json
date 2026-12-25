@@ -1,0 +1,17 @@
+{
+  "name": "Jebel Sabah SC",
+  "shortName": "JEE",
+  "country": "EGY",
+  "founded": "2003",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "rosa" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" },
+      "away": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Doretum Draconum", "cloneShortName": "DET" }
+  }
+}

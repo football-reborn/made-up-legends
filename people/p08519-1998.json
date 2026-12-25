@@ -1,0 +1,112 @@
+{
+  "name": { "known": "Mario Farkas", "given": "Mario", "family": "Farkas" },
+  "born": "1998",
+  "nationality": "AUT",
+  "appearance": { "height": 195 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "c0777-1967",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c1517-1991", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c1517-1991", "apps": 2, "goals": 1 },
+      { "season": "2021/22", "club": "c1517-1991", "apps": 25, "goals": 3 },
+      { "season": "2022/23", "club": "c1517-1991", "apps": 23, "goals": 2 },
+      { "season": "2023/24", "club": "c1517-1991", "apps": 27, "goals": 9 },
+      { "season": "2024/25", "club": "c1517-1991", "apps": 25, "goals": 20 },
+      { "season": "2024/25", "club": "c1804-2007", "apps": 10, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 2025, "to": 2025, "caps": 8, "goals": 6 },
+      { "team": "AUT", "from": 2026, "to": 2026, "caps": 10, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EOG" }
+  }
+}

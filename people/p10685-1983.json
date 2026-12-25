@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Willy Kohlbrenner", "given": "Willy", "family": "Kohlbrenner" },
+  "born": "1983",
+  "nationality": "SUI",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2009,
+    "mainClub": "c1762-1888",
+    "categories": {
+      "technical": 99,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 213,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 61,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 118,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 61,
+        "offTheBall": 61,
+        "anticipation": 213,
+        "vision": 99,
+        "decisions": 194,
+        "communication": 250,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 232,
+        "oneOnOnes": 232,
+        "gkPositioning": 250,
+        "distribution": 194,
+        "sweeping": 232,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2002/03", "clubName": "Hwaryeong SC" },
+      { "season": "2002/03", "club": "c0502-1909" },
+      { "season": "2003/04", "club": "c1762-1888" },
+      { "season": "2004/05", "club": "c1762-1888" },
+      { "season": "2005/06", "club": "c1762-1888" },
+      { "season": "2006/07", "club": "c1762-1888" },
+      { "season": "2007/08", "club": "c1762-1888" },
+      { "season": "2009/10", "club": "c1676-1898" },
+      { "season": "2010/11", "club": "c1676-1898" },
+      { "season": "2011/12", "club": "c1676-1898" },
+      { "season": "2012/13", "club": "c1676-1898" },
+      { "season": "2014/15", "club": "c0007-1895" },
+      { "season": "2015/16", "club": "c0007-1895" },
+      { "season": "2016/17", "club": "c0007-1895" },
+      { "season": "2017/18", "club": "c0007-1895" },
+      { "season": "2018/19", "club": "c0632-2008" },
+      { "season": "2019/20", "club": "c1508-1906" },
+      { "season": "2020/21", "club": "c1508-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 2006, "to": 2006 },
+      { "team": "SUI", "from": 2007, "to": 2007 },
+      { "team": "SUI", "from": 2008, "to": 2008 },
+      { "team": "SUI", "from": 2009, "to": 2009 },
+      { "team": "SUI", "from": 2010, "to": 2010 },
+      { "team": "SUI", "from": 2011, "to": 2011 },
+      { "team": "SUI", "from": 2012, "to": 2012 },
+      { "team": "SUI", "from": 2013, "to": 2013 },
+      { "team": "SUI", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MDJ" }
+  }
+}

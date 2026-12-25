@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Jason Lerno", "given": "Jason", "family": "Lerno" },
+  "born": "1948",
+  "nationality": "BEL",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1978,
+    "mainClub": "c0475-1926",
+    "categories": {
+      "technical": 213,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 232,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 232,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 232,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1965", "club": "c0247-1939" },
+      { "season": "1966", "club": "c0247-1939" },
+      { "season": "1967", "club": "c0247-1939", "apps": 15, "goals": 2 },
+      { "season": "1968", "club": "c0247-1939", "apps": 26, "goals": 0 },
+      { "season": "1969", "club": "c0247-1939", "apps": 17, "goals": 2 },
+      { "season": "1970/71", "club": "c0247-1939", "apps": 1, "goals": 0 },
+      { "season": "1970/71", "club": "c0640-1924", "apps": 32, "goals": 0 },
+      { "season": "1971/72", "club": "c0132-1895", "apps": 33, "goals": 2 },
+      { "season": "1972/73", "club": "c0475-1926", "apps": 24, "goals": 1 },
+      { "season": "1973/74", "club": "c0475-1926", "apps": 27, "goals": 2 },
+      { "season": "1974/75", "club": "c1586-1899", "apps": 6, "goals": 0 },
+      { "season": "1975/76", "club": "c1586-1899", "apps": 11, "goals": 0 },
+      { "season": "1976/77", "club": "c1586-1899" },
+      { "season": "1976/77", "club": "c0356-1930", "apps": 31, "goals": 3 },
+      { "season": "1977/78", "club": "c0640-1924", "apps": 30, "goals": 1 },
+      { "season": "1978/79", "club": "c0640-1924", "apps": 22, "goals": 0 },
+      { "season": "1979/80", "club": "c0988-1957", "apps": 30, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "squad": "U17", "from": 1965, "to": 1965 },
+      { "team": "BEL", "from": 1968, "to": 1968, "caps": 3, "goals": 1 },
+      { "team": "BEL", "from": 1970, "to": 1970, "caps": 3, "goals": 0 },
+      { "team": "BEL", "from": 1971, "to": 1971, "caps": 2, "goals": 1 },
+      { "team": "BEL", "from": 1972, "to": 1972, "caps": 10, "goals": 0 },
+      { "team": "BEL", "from": 1973, "to": 1973, "caps": 3, "goals": 0 },
+      { "team": "BEL", "from": 1974, "to": 1974, "caps": 8, "goals": 1 },
+      { "team": "BEL", "from": 1976, "to": 1976, "caps": 0, "goals": 0 },
+      { "team": "BEL", "from": 1977, "to": 1977, "caps": 7, "goals": 1 },
+      { "team": "BEL", "from": 1978, "to": 1978, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FFW" }
+  }
+}

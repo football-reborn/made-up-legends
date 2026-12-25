@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Rudolf Pengel", "given": "Rudolf", "family": "Pengel" },
+  "born": "1999",
+  "nationality": "NED",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "c1170-1909",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c1170-1909" },
+      { "season": "2016/17", "club": "c1170-1909" },
+      { "season": "2017/18", "club": "c1170-1909" },
+      { "season": "2018/19", "club": "c1170-1909" },
+      { "season": "2020/21", "club": "c1744-1914" },
+      { "season": "2021/22", "club": "c1744-1914" },
+      { "season": "2022/23", "club": "c1170-1909" },
+      { "season": "2023/24", "club": "c1170-1909" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2016, "to": 2016 },
+      { "team": "NED", "from": 2017, "to": 2017 },
+      { "team": "NED", "from": 2018, "to": 2018 },
+      { "team": "NED", "from": 2019, "to": 2019 },
+      { "team": "NED", "from": 2020, "to": 2020 },
+      { "team": "NED", "from": 2021, "to": 2021 },
+      { "team": "NED", "from": 2022, "to": 2022 },
+      { "team": "NED", "from": 2023, "to": 2023 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CWE" }
+  }
+}

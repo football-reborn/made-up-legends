@@ -1,0 +1,17 @@
+{
+  "name": "SpVgg Weidenstedt",
+  "shortName": "WEE",
+  "country": "LIE",
+  "founded": "1934",
+  "colours": { "primary": "#ecc42a", "secondary": "#88282e" },
+  "crest": { "partition": "per-fess", "charge": "sol" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#88282e", "socks": "#ecc42a" },
+      "away": { "shirt": "#88282e", "shorts": "#ecc42a", "socks": "#88282e" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Nervina Luporum", "cloneShortName": "NEN" }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Alexandre Macedo Lopes", "given": "Alexandre", "family": "Macedo Lopes" },
+  "born": "1983",
+  "nationality": "POR",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2009,
+    "mainClub": "c1825-1972",
+    "categories": {
+      "technical": 42,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 42,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 61,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 118,
+        "sweeping": 80,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 194,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1999/00", "clubName": "Mezőtelek SC" },
+      { "season": "2000/01", "clubName": "Mezőtelek SC" },
+      { "season": "2001/02", "clubName": "Mezőtelek SC" },
+      { "season": "2002/03", "clubName": "Mezőtelek SC" },
+      { "season": "2003/04", "club": "c1825-1972" },
+      { "season": "2007/08", "club": "c1825-1972", "apps": 30, "conceded": 36 },
+      { "season": "2008/09", "club": "c1825-1972", "apps": 32, "conceded": 38 },
+      { "season": "2009/10", "club": "c1825-1972", "apps": 4, "conceded": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "squad": "U17", "from": 2000, "to": 2000 },
+      { "team": "POR", "squad": "U18", "from": 2000, "to": 2000 },
+      { "team": "POR", "squad": "U18", "from": 2001, "to": 2001 },
+      { "team": "POR", "squad": "U19", "from": 2001, "to": 2001 },
+      { "team": "POR", "squad": "U19", "from": 2002, "to": 2002 },
+      { "team": "POR", "squad": "U21", "from": 2002, "to": 2002 },
+      { "team": "POR", "squad": "U21", "from": 2003, "to": 2003 },
+      { "team": "POR", "squad": "U21", "from": 2004, "to": 2004 },
+      { "team": "POR", "from": 2005, "to": 2005, "caps": 2, "goals": 0 },
+      { "team": "POR", "from": 2006, "to": 2006 },
+      { "team": "POR", "from": 2007, "to": 2007, "caps": 2, "goals": 0 },
+      { "team": "POR", "from": 2008, "to": 2008, "caps": 4, "goals": 0 },
+      { "team": "POR", "from": 2009, "to": 2009, "caps": 6, "goals": 0 },
+      { "team": "POR", "from": 2010, "to": 2010, "caps": 1, "goals": 0 },
+      { "team": "POR", "from": 2011, "to": 2011, "caps": 0, "goals": 0 },
+      { "team": "POR", "from": 2012, "to": 2012, "caps": 0, "goals": 0 },
+      { "team": "POR", "from": 2005, "to": 2005, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "POR", "from": 2007, "to": 2007, "caps": 1, "goals": 0, "conceded": 1 },
+      { "team": "POR", "from": 2008, "to": 2008, "caps": 3, "goals": 0, "conceded": 3 },
+      { "team": "POR", "from": 2009, "to": 2009, "caps": 6, "goals": 0, "conceded": 8 },
+      { "team": "POR", "from": 2012, "to": 2012, "caps": 2, "goals": 0, "conceded": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GDE" }
+  }
+}

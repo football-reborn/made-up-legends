@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Kamil Ondrušek", "given": "Kamil", "family": "Ondrušek" },
+  "born": "1987",
+  "nationality": "CZE",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2013,
+    "mainClub": "c0283-1908",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c0386-1938", "apps": 27, "goals": 6 },
+      { "season": "2007/08", "club": "c0106-1891", "apps": 17, "goals": 1 },
+      { "season": "2008/09", "club": "c0029-1893", "apps": 28, "goals": 5 },
+      { "season": "2009/10", "club": "c1567-1883", "apps": 5, "goals": 0 },
+      { "season": "2010/11", "club": "c0312-1895", "apps": 0, "goals": 0 },
+      { "season": "2010/11", "club": "c0283-1908", "apps": 12, "goals": 2 },
+      { "season": "2011/12", "club": "c1587-1889", "apps": 32, "goals": 5 },
+      { "season": "2012/13", "club": "c1587-1889", "apps": 28, "goals": 2 },
+      { "season": "2013/14", "club": "c1587-1889", "apps": 28, "goals": 1 },
+      { "season": "2014/15", "club": "c1587-1889", "apps": 19, "goals": 0 },
+      { "season": "2015/16", "club": "c1587-1889", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "clubName": "Zalahely SC", "apps": 8, "goals": 0 },
+      { "season": "2016/17", "club": "c0454-1963", "apps": 3, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2007, "to": 2007, "caps": 8, "goals": 3 },
+      { "team": "CZE", "from": 2008, "to": 2008, "caps": 12, "goals": 2 },
+      { "team": "CZE", "from": 2009, "to": 2009, "caps": 10, "goals": 1 },
+      { "team": "CZE", "from": 2010, "to": 2010, "caps": 13, "goals": 3 },
+      { "team": "CZE", "from": 2011, "to": 2011, "caps": 7, "goals": 0 },
+      { "team": "CZE", "from": 2012, "to": 2012, "caps": 9, "goals": 1 },
+      { "team": "CZE", "from": 2013, "to": 2013, "caps": 3, "goals": 1 },
+      { "team": "CZE", "from": 2014, "to": 2014, "caps": 6, "goals": 0 },
+      { "team": "CZE", "from": 2015, "to": 2015 },
+      { "team": "CZE", "from": 2016, "to": 2016 },
+      { "team": "CZE", "from": 2017, "to": 2017 },
+      { "team": "CZE", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JNG" }
+  }
+}

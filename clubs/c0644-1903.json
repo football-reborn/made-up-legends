@@ -1,0 +1,17 @@
+{
+  "name": "Gimnasia Monverde",
+  "shortName": "MON",
+  "country": "CRC",
+  "founded": "1903",
+  "colours": { "primary": "#3a72c8", "secondary": "#2e3d7a" },
+  "crest": { "partition": "bordure", "charge": "spica" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#2e3d7a", "socks": "#3a72c8" },
+      "away": { "shirt": "#2e3d7a", "shorts": "#3a72c8", "socks": "#2e3d7a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Luparia Cervorum", "cloneShortName": "LPR" }
+  }
+}

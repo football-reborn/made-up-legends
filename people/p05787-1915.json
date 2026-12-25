@@ -1,0 +1,127 @@
+{
+  "name": { "known": "József Kerekes", "given": "József", "family": "Kerekes" },
+  "born": "1915",
+  "nationality": "HUN",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1939,
+    "mainClub": "c0780-1929",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 232,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 250,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1933/34", "club": "c0440-1897", "apps": 12, "goals": 0 },
+      { "season": "1934/35", "club": "c0440-1897", "apps": 20, "goals": 0 },
+      { "season": "1935/36", "club": "c0440-1897", "apps": 14, "goals": 0 },
+      { "season": "1936/37", "club": "c0440-1897", "apps": 29, "goals": 1 },
+      { "season": "1937/38", "club": "c0440-1897", "apps": 36, "goals": 1 },
+      { "season": "1938/39", "club": "c1183-1888", "apps": 14, "goals": 0 },
+      { "season": "1939/40", "club": "c1183-1888", "apps": 37, "goals": 0 },
+      { "season": "1940/41", "club": "c1183-1888", "apps": 32, "goals": 0 },
+      { "season": "1941/42", "club": "c0780-1929" },
+      { "season": "1942/43", "club": "c0780-1929" },
+      { "season": "1943/44", "club": "c0780-1929" },
+      { "season": "1944/45", "club": "c1825-1972" },
+      { "season": "1944/45", "club": "c1831-1924" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "squad": "U23", "from": 1938, "to": 1938 },
+      { "team": "HUN", "from": 1938, "to": 1938, "caps": 2, "goals": 0 },
+      { "team": "HUN", "from": 1939, "to": 1939, "caps": 1, "goals": 0 },
+      { "team": "HUN", "from": 1940, "to": 1940, "caps": 5, "goals": 1 },
+      { "team": "HUN", "from": 1941, "to": 1941, "caps": 4, "goals": 1 },
+      { "team": "HUN", "from": 1942, "to": 1942, "caps": 3, "goals": 0 },
+      { "team": "HUN", "from": 1943, "to": 1943, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SZO" }
+  }
+}

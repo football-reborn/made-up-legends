@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Cosmin Arsene", "given": "Cosmin", "family": "Arsene" },
+  "born": "1913",
+  "nationality": "ROU",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1938,
+    "mainClub": "c1364-1893",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 194,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 61,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1932/33", "club": "c0700-1889" },
+      { "season": "1933/34", "club": "c0700-1889" },
+      { "season": "1934/35", "club": "c0700-1889" },
+      { "season": "1935/36", "club": "c1364-1893" },
+      { "season": "1936/37", "club": "c1364-1893" },
+      { "season": "1937/38", "club": "c1364-1893" },
+      { "season": "1938/39", "club": "c1364-1893" },
+      { "season": "1939/40", "club": "c1364-1893" },
+      { "season": "1940/41", "club": "c1364-1893" },
+      { "season": "1941/42", "club": "c1364-1893" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1933, "to": 1933 },
+      { "team": "ROU", "from": 1934, "to": 1934 },
+      { "team": "ROU", "from": 1935, "to": 1935 },
+      { "team": "ROU", "from": 1936, "to": 1936 },
+      { "team": "ROU", "from": 1937, "to": 1937 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GIO" }
+  }
+}

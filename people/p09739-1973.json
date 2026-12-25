@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Nedim Kaymak", "given": "Nedim", "family": "Kaymak" },
+  "born": "1973",
+  "nationality": "TUR",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 1994,
+    "mainClub": "c1348-1967",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1988/89", "club": "c1373-1943" },
+      { "season": "1989/90", "club": "c1373-1943" },
+      { "season": "1990/91", "club": "c1373-1943" },
+      { "season": "1991/92", "club": "c1373-1943" },
+      { "season": "1992/93", "club": "c1373-1943" },
+      { "season": "1992/93", "clubName": "Atlético Calinha" },
+      { "season": "1993/94", "club": "c1373-1943" },
+      { "season": "1994/95", "club": "c1373-1943" },
+      { "season": "1995/96", "club": "c1373-1943" },
+      { "season": "1996/97", "club": "c0625-1890" },
+      { "season": "1997/98", "club": "c0625-1890" },
+      { "season": "1998/99", "club": "c0625-1890" },
+      { "season": "1999", "club": "c1235-1999" },
+      { "season": "2000/01", "club": "c1373-1943" },
+      { "season": "2000", "club": "c1235-1999" },
+      { "season": "2001/02", "club": "c1348-1967" },
+      { "season": "2002/03", "club": "c0901-1915", "apps": 3, "goals": 0 },
+      { "season": "2003", "clubName": "Jinhai United" },
+      { "season": "2003/04", "clubName": "Qingquan United", "apps": 9, "goals": 0 },
+      { "season": "2004/05", "clubName": "Sporting Louedo" },
+      { "season": "2005/06", "clubName": "Holfield Albion" },
+      { "season": "2005", "clubName": "Estudiantes de Rivenueva" },
+      { "season": "2006", "clubName": "Estudiantes de Rivenueva" }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "squad": "U21", "from": 1993, "to": 1993 },
+      { "team": "TUR", "squad": "U21", "from": 1994, "to": 1994 },
+      { "team": "TUR", "squad": "U21", "from": 1995, "to": 1995 },
+      { "team": "TUR", "squad": "U21", "from": 1996, "to": 1996 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RZM" }
+  }
+}

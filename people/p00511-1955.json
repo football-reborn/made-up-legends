@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Christos Kollias", "given": "Christos", "family": "Kollias" },
+  "born": "1955",
+  "nationality": "GRE",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1981,
+    "mainClub": "c1512-1898",
+    "categories": {
+      "technical": 194,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1971/72", "club": "c1647-1906" },
+      { "season": "1972/73", "club": "c1647-1906" },
+      { "season": "1973/74", "club": "c0536-1897" },
+      { "season": "1974/75", "club": "c0010-1909", "apps": 21, "goals": 0 },
+      { "season": "1975/76", "club": "c0010-1909", "apps": 11, "goals": 0 },
+      { "season": "1976/77", "club": "c0010-1909", "apps": 14, "goals": 0 },
+      { "season": "1977/78", "club": "c1512-1898" },
+      { "season": "1978/79", "club": "c1512-1898" },
+      { "season": "1979/80", "club": "c1512-1898" },
+      { "season": "1980/81", "club": "c1512-1898" },
+      { "season": "1981/82", "club": "c1512-1898" },
+      { "season": "1982/83", "club": "c1790-1900", "apps": 28, "goals": 1 },
+      { "season": "1983/84", "club": "c1790-1900", "apps": 21, "goals": 0 },
+      { "season": "1984/85", "club": "c1790-1900", "apps": 10, "goals": 0 },
+      { "season": "1985/86", "club": "c1294-1891", "apps": 29, "goals": 0 },
+      { "season": "1986/87", "club": "c1294-1891", "apps": 27, "goals": 0 },
+      { "season": "1987/88", "club": "c1239-2014", "apps": 14, "goals": 2 },
+      { "season": "1988/89", "club": "c1239-2014", "apps": 10, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "squad": "U20", "from": 1973, "to": 1973 },
+      { "team": "GRE", "squad": "U21", "from": 1973, "to": 1973 },
+      { "team": "GRE", "squad": "U21", "from": 1974, "to": 1974 },
+      { "team": "GRE", "squad": "U21", "from": 1975, "to": 1975 },
+      { "team": "GRE", "squad": "U21", "from": 1976, "to": 1976 },
+      { "team": "GRE", "from": 1977, "to": 1977, "caps": 3, "goals": 0 },
+      { "team": "GRE", "from": 1978, "to": 1978, "caps": 8, "goals": 0 },
+      { "team": "GRE", "from": 1979, "to": 1979, "caps": 2, "goals": 0 },
+      { "team": "GRE", "from": 1980, "to": 1980 },
+      { "team": "GRE", "from": 1981, "to": 1981, "caps": 1, "goals": 0 },
+      { "team": "GRE", "from": 1982, "to": 1982, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RPV" }
+  }
+}

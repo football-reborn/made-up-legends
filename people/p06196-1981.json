@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Sami Rintala", "given": "Sami", "family": "Rintala" },
+  "born": "1981",
+  "nationality": "FIN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2007,
+    "mainClub": "c1129-1912",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 232,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 250,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 194,
+        "anticipation": 250,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 194,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 250,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 250,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2000/01", "club": "c1654-1906" },
+      { "season": "2001/02", "club": "c1654-1906" },
+      { "season": "2002/03", "club": "c1654-1906" },
+      { "season": "2003/04", "club": "c1129-1912", "apps": 32, "goals": 6 },
+      { "season": "2004/05", "club": "c1129-1912", "apps": 26, "goals": 3 },
+      { "season": "2005/06", "club": "c1129-1912", "apps": 23, "goals": 1 },
+      { "season": "2006/07", "club": "c1129-1912", "apps": 34, "goals": 5 },
+      { "season": "2007/08", "club": "c1129-1912", "apps": 30, "goals": 4 },
+      { "season": "2008/09", "club": "c1129-1912", "apps": 28, "goals": 1 },
+      { "season": "2009/10", "club": "c1129-1912", "apps": 19, "goals": 1 },
+      { "season": "2010/11", "club": "c0873-1900", "apps": 3, "goals": 0 },
+      { "season": "2011", "club": "c1654-1906", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FIN", "from": 2001, "to": 2001, "caps": 4, "goals": 4 },
+      { "team": "FIN", "from": 2002, "to": 2002, "caps": 10, "goals": 7 },
+      { "team": "FIN", "from": 2003, "to": 2003 },
+      { "team": "FIN", "from": 2004, "to": 2004 }
+    ]
+  },
+  "coach": {
+    "stature": 137,
+    "formation": "4-4-2",
+    "characteristics": { "width": 5, "pressing": 5, "mentality": 3, "reading": -2, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "team": "c1668-1919", "from": 2009, "to": 2009 },
+      { "teamName": "FC Mokhwa", "from": 2011, "to": 2013 },
+      { "team": "c0382-1901", "from": 2013, "to": 2013 },
+      { "team": "c1844-1928", "from": 2013, "to": 2014 },
+      { "team": "c0279-1987", "from": 2016, "to": 2017 },
+      { "team": "c1706-1910", "from": 2017, "to": 2017 },
+      { "team": "c0177-1917", "from": 2017, "to": 2017 },
+      { "team": "c0469-1911", "from": 2019, "to": 2019 },
+      { "team": "c1668-1919", "from": 2019, "to": 2021 },
+      { "team": "c1844-1928", "from": 2021, "to": 2023 },
+      { "team": "c1839-1925", "from": 2024, "to": 2026 },
+      { "team": "c0062-1903", "from": 2026, "to": 2026 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SOP" }
+  }
+}

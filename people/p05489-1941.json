@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Lothar Weißhaupt", "given": "Lothar", "family": "Weißhaupt" },
+  "born": "1941",
+  "nationality": "GER",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1968,
+    "mainClub": "c0154-1910",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 175,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1958/59", "club": "c0154-1910" },
+      { "season": "1959/60", "club": "c0154-1910" },
+      { "season": "1960/61", "club": "c0154-1910" },
+      { "season": "1961/62", "club": "c0154-1910" },
+      { "season": "1962/63", "club": "c0154-1910" },
+      { "season": "1963/64", "club": "c0154-1910" },
+      { "season": "1964/65", "club": "c0154-1910" },
+      { "season": "1965/66", "club": "c0154-1910" },
+      { "season": "1966/67", "club": "c0154-1910" },
+      { "season": "1967/68", "club": "c0154-1910" },
+      { "season": "1968/69", "club": "c0154-1910" },
+      { "season": "1969/70", "club": "c0154-1910" },
+      { "season": "1970/71", "club": "c0994-1908" },
+      { "season": "1971/72", "club": "c0994-1908" },
+      { "season": "1972/73", "club": "c0994-1908" },
+      { "season": "1974/75", "clubName": "Grupo Desportivo Espedo" },
+      { "season": "1975/76", "clubName": "Grupo Desportivo Espedo" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1963, "to": 1963 },
+      { "team": "GER", "from": 1964, "to": 1964 },
+      { "team": "GER", "from": 1965, "to": 1965 },
+      { "team": "GER", "from": 1966, "to": 1966 },
+      { "team": "GER", "from": 1967, "to": 1967 },
+      { "team": "GER", "from": 1968, "to": 1968 },
+      { "team": "GER", "from": 1969, "to": 1969 },
+      { "team": "GER", "from": 1970, "to": 1970 },
+      { "team": "GER", "from": 1971, "to": 1971 },
+      { "team": "GER", "from": 1972, "to": 1972 },
+      { "team": "GER", "from": 1973, "to": 1973 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KTA" }
+  }
+}

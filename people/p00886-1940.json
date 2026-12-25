@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Héctor Paz", "given": "Héctor", "family": "Paz" },
+  "born": "1940",
+  "nationality": "URU",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1965,
+    "mainClub": "c0469-1911",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 175,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1961", "club": "c0347-1901" },
+      { "season": "1962", "club": "c0347-1901" },
+      { "season": "1963", "club": "c0347-1901" },
+      { "season": "1964", "club": "c1838-1912", "apps": 7, "goals": 0 },
+      { "season": "1965", "club": "c0469-1911", "apps": 17, "goals": 1 },
+      { "season": "1965/66", "club": "c0473-1891", "apps": 12, "goals": 2 },
+      { "season": "1966", "club": "c0469-1911" },
+      { "season": "1967", "club": "c0469-1911" },
+      { "season": "1967/68", "club": "c0239-1953", "apps": 11, "goals": 4 },
+      { "season": "1969", "club": "c0347-1901" },
+      { "season": "1970", "club": "c1433-1950", "apps": 12, "goals": 0 },
+      { "season": "1970", "club": "c1258-1920" },
+      { "season": "1971", "club": "c1258-1920" },
+      { "season": "1972", "clubName": "Real Talalejo" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1960, "to": 1960 },
+      { "team": "URU", "from": 1961, "to": 1961 },
+      { "team": "URU", "from": 1962, "to": 1962 },
+      { "team": "URU", "squad": "Olympic", "from": 1963, "to": 1963 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SLI" }
+  }
+}

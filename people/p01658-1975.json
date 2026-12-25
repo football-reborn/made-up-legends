@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Åke Edvinsson", "given": "Åke", "family": "Edvinsson" },
+  "born": "1975",
+  "nationality": "SWE",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2001,
+    "mainClub": "c1057-1949",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 250,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 250,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1990/91", "clubName": "Mizuta City", "apps": 3, "goals": 0 },
+      { "season": "1991/92", "clubName": "Mizuta City", "apps": 5, "goals": 2 },
+      { "season": "1992/93", "clubName": "Mizuta City", "apps": 24, "goals": 5 },
+      { "season": "1993/94", "clubName": "Mizuta City", "apps": 22, "goals": 4 },
+      { "season": "1994/95", "club": "c0403-1907", "apps": 22, "goals": 5 },
+      { "season": "1995/96", "club": "c0403-1907", "apps": 21, "goals": 1 },
+      { "season": "1996/97", "club": "c0403-1907", "apps": 18, "goals": 3 },
+      { "season": "1997/98", "club": "c0403-1907", "apps": 14, "goals": 1 },
+      { "season": "1997/98", "club": "c0031-1920", "apps": 10, "goals": 1 },
+      { "season": "1998/99", "club": "c0031-1920", "apps": 15, "goals": 3 },
+      { "season": "1999/00", "club": "c0031-1920", "apps": 2, "goals": 0 },
+      { "season": "2000/01", "club": "c1057-1949", "apps": 23, "goals": 11 },
+      { "season": "2001/02", "club": "c1057-1949", "apps": 30, "goals": 15 },
+      { "season": "2002/03", "club": "c1057-1949", "apps": 12, "goals": 1 },
+      { "season": "2002/03", "club": "c0512-1903", "apps": 2, "goals": 0 },
+      { "season": "2003/04", "club": "c0512-1903", "apps": 28, "goals": 12 },
+      { "season": "2004/05", "club": "c0512-1903", "apps": 20, "goals": 6 },
+      { "season": "2005/06", "club": "c1057-1949", "apps": 8, "goals": 3 },
+      { "season": "2005/06", "club": "c0512-1903", "apps": 3, "goals": 0 },
+      { "season": "2006/07", "club": "c0111-1965", "apps": 31, "goals": 11 },
+      { "season": "2007/08", "club": "c0111-1965", "apps": 27, "goals": 2 },
+      { "season": "2008/09", "club": "c0066-1965", "apps": 24, "goals": 6 },
+      { "season": "2010/11", "clubName": "Hwari City" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "U21", "from": 1995, "to": 1995 },
+      { "team": "SWE", "squad": "U21", "from": 1996, "to": 1996 },
+      { "team": "SWE", "squad": "U21", "from": 1997, "to": 1997 },
+      { "team": "SWE", "from": 2002, "to": 2002, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XUX" }
+  }
+}

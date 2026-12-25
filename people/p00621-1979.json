@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Laureano Kamga", "given": "Laureano", "family": "Kamga" },
+  "born": "1979",
+  "nationality": "CMR",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "LMF", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2005,
+    "mainClub": "c0575-1893",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1998/99", "clubName": "FC Valeani" },
+      { "season": "1999/00", "clubName": "FC Valeani" },
+      { "season": "2000/01", "clubName": "FC Valeani" },
+      { "season": "2001/02", "club": "c0575-1893" },
+      { "season": "2002/03", "club": "c0575-1893" },
+      { "season": "2003/04", "club": "c0575-1893" },
+      { "season": "2004/05", "club": "c0575-1893" },
+      { "season": "2005/06", "club": "c0575-1893" },
+      { "season": "2006/07", "club": "c0428-1884", "apps": 27, "goals": 3 },
+      { "season": "2007/08", "club": "c0428-1884", "apps": 31, "goals": 4 },
+      { "season": "2008/09", "club": "c0428-1884", "apps": 29, "goals": 3 },
+      { "season": "2009", "club": "c0754-1896", "apps": 14, "goals": 2 },
+      { "season": "2010", "club": "c0754-1896", "apps": 24, "goals": 4 },
+      { "season": "2011", "club": "c0754-1896", "apps": 24, "goals": 5 },
+      { "season": "2012/13", "club": "c0572-1995" },
+      { "season": "2013/14", "club": "c0572-1995" },
+      { "season": "2014/15", "club": "c0572-1995" },
+      { "season": "2015/16", "club": "c0572-1995" },
+      { "season": "2016/17", "club": "c0572-1995" },
+      { "season": "2017/18", "club": "c0572-1995" }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 2007, "to": 2007, "caps": 2, "goals": 0 },
+      { "team": "CMR", "from": 2009, "to": 2009, "caps": 4, "goals": 0 },
+      { "team": "CMR", "from": 2010, "to": 2010 },
+      { "team": "CMR", "from": 2011, "to": 2011 },
+      { "team": "CMR", "from": 2012, "to": 2012 },
+      { "team": "CMR", "from": 2013, "to": 2013 },
+      { "team": "CMR", "from": 2014, "to": 2014 },
+      { "team": "CMR", "from": 2015, "to": 2015, "caps": 2, "goals": 1 },
+      { "team": "CMR", "from": 2016, "to": 2016, "caps": 4, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HNE" }
+  }
+}

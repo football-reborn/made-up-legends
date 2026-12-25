@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Totis Chatzakis", "given": "Totis", "family": "Chatzakis" },
+  "born": "1986",
+  "nationality": "GRE",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CDM", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2012,
+    "mainClub": "c0790-1904",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2005/06", "clubName": "AS Rocheange" },
+      { "season": "2006/07", "clubName": "AS Rocheange" },
+      { "season": "2007/08", "clubName": "AS Rocheange" },
+      { "season": "2008/09", "clubName": "AS Rocheange" },
+      { "season": "2009/10", "club": "c0502-1909" },
+      { "season": "2010/11", "club": "c0502-1909" },
+      { "season": "2010/11", "club": "c0790-1904" },
+      { "season": "2011/12", "club": "c0790-1904" },
+      { "season": "2012/13", "club": "c0790-1904" },
+      { "season": "2013/14", "club": "c0790-1904" },
+      { "season": "2014/15", "club": "c0790-1904" },
+      { "season": "2014/15", "club": "c0087-1920" },
+      { "season": "2015/16", "club": "c0087-1920" },
+      { "season": "2016/17", "clubName": "Hegytelek Vasutas" },
+      { "season": "2017/18", "clubName": "Hegytelek Vasutas" },
+      { "season": "2017/18", "clubName": "Jebel Wardah Club", "apps": 5, "goals": 0 },
+      { "season": "2017/18", "club": "c0491-1915" },
+      { "season": "2019/20", "club": "c1168-1975" },
+      { "season": "2019/20", "club": "c1447-1931", "apps": 27, "goals": 0 },
+      { "season": "2020/21", "clubName": "Tadmore United" },
+      { "season": "2021/22", "clubName": "Shanhe United", "apps": 12, "goals": 2 },
+      { "season": "2022/23", "clubName": "Holsund FF", "apps": 11, "goals": 1 },
+      { "season": "2023/24", "clubName": "AE Agiaissa" }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 2009, "to": 2009 },
+      { "team": "GRE", "from": 2010, "to": 2010 },
+      { "team": "GRE", "from": 2011, "to": 2011 },
+      { "team": "GRE", "from": 2012, "to": 2012 },
+      { "team": "GRE", "from": 2013, "to": 2013 },
+      { "team": "GRE", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YCJ" }
+  }
+}

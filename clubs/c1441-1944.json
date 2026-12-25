@@ -1,0 +1,17 @@
+{
+  "name": "Sporting Calamonte",
+  "shortName": "CLO",
+  "country": "COL",
+  "founded": "1944",
+  "colours": { "primary": "#7fbcdc", "secondary": "#ec729c" },
+  "crest": { "partition": "per-bend-sinister", "charge": "quercus" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#ec729c", "socks": "#7fbcdc" },
+      "away": { "shirt": "#ec729c", "shorts": "#7fbcdc", "socks": "#ec729c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Castum Cervorum", "cloneShortName": "MKC" }
+  }
+}

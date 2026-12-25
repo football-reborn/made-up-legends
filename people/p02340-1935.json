@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Képler Jesus", "given": "Képler", "family": "Jesus" },
+  "born": "1935",
+  "nationality": "POR",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1963,
+    "mainClub": "c0536-1897",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1955/56", "club": "c0536-1897" },
+      { "season": "1956/57", "club": "c0536-1897" },
+      { "season": "1957/58", "club": "c0536-1897" },
+      { "season": "1958/59", "club": "c0536-1897" },
+      { "season": "1959/60", "club": "c0536-1897" },
+      { "season": "1960/61", "club": "c0536-1897" },
+      { "season": "1961/62", "club": "c0536-1897" },
+      { "season": "1962/63", "club": "c0536-1897" },
+      { "season": "1963/64", "club": "c0536-1897" },
+      { "season": "1964/65", "club": "c0536-1897" },
+      { "season": "1965/66", "club": "c0536-1897" },
+      { "season": "1966/67", "club": "c0536-1897" },
+      { "season": "1967/68", "club": "c0536-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 1959, "to": 1959 },
+      { "team": "POR", "from": 1960, "to": 1960 },
+      { "team": "POR", "from": 1961, "to": 1961 },
+      { "team": "POR", "from": 1962, "to": 1962 },
+      { "team": "POR", "from": 1963, "to": 1963 },
+      { "team": "POR", "from": 1964, "to": 1964 },
+      { "team": "POR", "from": 1965, "to": 1965 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TMQ" }
+  }
+}

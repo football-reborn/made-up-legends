@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Ilie Rieger", "given": "Ilie", "family": "Rieger" },
+  "born": "1917",
+  "nationality": "ROU",
+  "appearance": { "height": 169 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1943,
+    "mainClub": "c1701-1954",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1938/39", "club": "c1701-1954" },
+      { "season": "1939/40", "club": "c1701-1954" },
+      { "season": "1940/41", "club": "c1701-1954" },
+      { "season": "1941/42", "club": "c1701-1954" },
+      { "season": "1942/43", "club": "c1701-1954" },
+      { "season": "1943/44", "club": "c1701-1954" },
+      { "season": "1944/45", "club": "c1701-1954" },
+      { "season": "1945/46", "club": "c1701-1954" },
+      { "season": "1946/47", "club": "c1701-1954" },
+      { "season": "1947/48", "club": "c1701-1954" },
+      { "season": "1948/49", "club": "c1701-1954" },
+      { "season": "1949/50", "club": "c1701-1954" },
+      { "season": "1950/51", "clubName": "Hegyfalva TE" },
+      { "season": "1950/51", "clubName": "Nadi Ras Zahra" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1940, "to": 1940 },
+      { "team": "ROU", "from": 1941, "to": 1941 },
+      { "team": "ROU", "from": 1942, "to": 1942 },
+      { "team": "ROU", "from": 1943, "to": 1943 },
+      { "team": "ROU", "from": 1944, "to": 1944 },
+      { "team": "ROU", "from": 1945, "to": 1945 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IUL" }
+  }
+}

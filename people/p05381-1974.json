@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Abdel El-Daly", "given": "Abdel", "family": "El-Daly" },
+  "born": "1974",
+  "nationality": "EGY",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2001,
+    "mainClub": "c0393-1920",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 42,
+        "agility": 137,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 175,
+        "gkPositioning": 213,
+        "distribution": 118,
+        "sweeping": 80,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1993/94", "club": "c1408-1942" },
+      { "season": "1994/95", "club": "c0902-1920" },
+      { "season": "1995/96", "club": "c0902-1920" },
+      { "season": "1996/97", "club": "c0902-1920" },
+      { "season": "1998/99", "club": "c0902-1920", "apps": 16, "goals": 0 },
+      { "season": "1998/99", "club": "c1074-1920" },
+      { "season": "1999/00", "club": "c0216-1939" },
+      { "season": "2000", "club": "c0393-1920" },
+      { "season": "2001", "club": "c0393-1920" },
+      { "season": "2002", "club": "c0393-1920" },
+      { "season": "2003", "club": "c0393-1920" },
+      { "season": "2004", "club": "c0393-1920" },
+      { "season": "2004/05", "clubName": "Oakley", "apps": 14, "goals": 0 },
+      { "season": "2005/06", "club": "c0403-1907" },
+      { "season": "2006/07", "club": "c0403-1907" },
+      { "season": "2007", "clubName": "Yarima Wanderers", "apps": 15, "goals": 0 },
+      { "season": "2008/09", "club": "c0065-1916" },
+      { "season": "2009/10", "club": "c0065-1916" }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "from": 1999, "to": 1999, "caps": 4, "goals": 0, "conceded": 0 },
+      { "team": "EGY", "from": 2000, "to": 2000 },
+      { "team": "EGY", "from": 2001, "to": 2001, "caps": 1, "goals": 0, "conceded": 1 },
+      { "team": "EGY", "from": 2002, "to": 2002, "caps": 2, "goals": 0, "conceded": 4 },
+      { "team": "EGY", "from": 2003, "to": 2003, "caps": 3, "goals": 0, "conceded": 3 },
+      { "team": "EGY", "from": 2004, "to": 2004, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "EGY", "from": 2005, "to": 2005 },
+      { "team": "EGY", "from": 2006, "to": 2006, "caps": 1, "goals": 0, "conceded": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PRD" }
+  }
+}

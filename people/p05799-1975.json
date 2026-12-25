@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Rodrigo Barraza", "given": "Rodrigo", "family": "Barraza" },
+  "born": "1975",
+  "nationality": "ARG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CDF", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2001,
+    "mainClub": "c0868-1897",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 80,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 118,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 99,
+        "offTheBall": 80,
+        "anticipation": 118,
+        "vision": 80,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 99,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1995", "clubName": "Peniha SC" },
+      { "season": "1996", "clubName": "Peniha SC" },
+      { "season": "1997", "clubName": "Peniha SC" },
+      { "season": "1998", "club": "c0462-1929" },
+      { "season": "1998", "club": "c1432-1893", "apps": 9, "goals": 0 },
+      { "season": "1999", "club": "c0071-1916", "apps": 15, "goals": 1 },
+      { "season": "2000", "club": "c0071-1916", "apps": 14, "goals": 0 },
+      { "season": "2001", "club": "c1839-1925", "apps": 19, "goals": 3 },
+      { "season": "2002", "club": "c1839-1925", "apps": 9, "goals": 1 },
+      { "season": "2003/04", "club": "c0868-1897", "apps": 24, "goals": 2 },
+      { "season": "2003", "club": "c1839-1925", "apps": 14, "goals": 7 },
+      { "season": "2004/05", "club": "c0868-1897", "apps": 21, "goals": 4 },
+      { "season": "2005/06", "club": "c0868-1897", "apps": 27, "goals": 4 },
+      { "season": "2006/07", "club": "c0868-1897", "apps": 21, "goals": 3 },
+      { "season": "2007/08", "club": "c0868-1897", "apps": 20, "goals": 0 },
+      { "season": "2008/09", "club": "c0868-1897", "apps": 22, "goals": 5 },
+      { "season": "2009/10", "club": "c0868-1897", "apps": 33, "goals": 0 },
+      { "season": "2010/11", "club": "c0868-1897", "apps": 6, "goals": 0 },
+      { "season": "2011/12", "club": "c0868-1897", "apps": 11, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2002, "to": 2002, "caps": 4, "goals": 1 },
+      { "team": "ARG", "from": 2003, "to": 2003, "caps": 6, "goals": 2 },
+      { "team": "ARG", "from": 2004, "to": 2004 },
+      { "team": "ARG", "from": 2005, "to": 2005, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OGW" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Hwahwa City",
+  "shortName": "HWW",
+  "country": "KOR",
+  "founded": "1969",
+  "colours": { "primary": "#a59c8c", "secondary": "#50b04a" },
+  "crest": { "partition": "per-saltire", "charge": "clavis" },
+  "kits": [
+    {
+      "home": { "shirt": "#a59c8c", "shorts": "#50b04a", "socks": "#a59c8c" },
+      "away": { "shirt": "#50b04a", "shorts": "#a59c8c", "socks": "#50b04a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Beletum Gladiorum", "cloneShortName": "VGK" }
+  }
+}

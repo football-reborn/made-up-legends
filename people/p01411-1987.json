@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Josef Kofron", "given": "Josef", "family": "Kofron" },
+  "born": "1987",
+  "nationality": "AUT",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2013,
+    "mainClub": "c0229-1905",
+    "categories": {
+      "technical": 61,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 194,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 61,
+        "agility": 118,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 80,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 42,
+        "offTheBall": 61,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 80,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 194,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 175,
+        "oneOnOnes": 213,
+        "gkPositioning": 194,
+        "distribution": 175,
+        "sweeping": 175,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2007", "club": "c0229-1905" },
+      { "season": "2008", "club": "c0229-1905" },
+      { "season": "2009", "club": "c0229-1905" },
+      { "season": "2010", "club": "c0229-1905" },
+      { "season": "2011", "club": "c0229-1905" },
+      { "season": "2011", "clubName": "Eintracht Schönhausen" },
+      { "season": "2012", "club": "c0229-1905" },
+      { "season": "2013", "club": "c0229-1905" },
+      { "season": "2013/14", "club": "c0369-1902" },
+      { "season": "2014/15", "club": "c0369-1902" },
+      { "season": "2015/16", "club": "c0369-1902" },
+      { "season": "2016/17", "club": "c0369-1902" },
+      { "season": "2018", "club": "c1476-1906" },
+      { "season": "2019", "club": "c1476-1906" },
+      { "season": "2020", "club": "c1476-1906" },
+      { "season": "2021", "club": "c1476-1906" },
+      { "season": "2022", "club": "c1476-1906" },
+      { "season": "2023", "club": "c1476-1906" },
+      { "season": "2024", "club": "c1476-1906" },
+      { "season": "2024", "club": "c1706-1910" },
+      { "season": "2024", "club": "c1479-1920" }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 2012, "to": 2012 },
+      { "team": "AUT", "from": 2013, "to": 2013 },
+      { "team": "AUT", "from": 2014, "to": 2014 },
+      { "team": "AUT", "from": 2015, "to": 2015 },
+      { "team": "AUT", "from": 2016, "to": 2016 },
+      { "team": "AUT", "from": 2017, "to": 2017 },
+      { "team": "AUT", "from": 2018, "to": 2018 },
+      { "team": "AUT", "from": 2019, "to": 2019 },
+      { "team": "AUT", "from": 2020, "to": 2020 },
+      { "team": "AUT", "from": 2021, "to": 2021 },
+      { "team": "AUT", "from": 2022, "to": 2022 },
+      { "team": "AUT", "from": 2023, "to": 2023 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XDQ" }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Héctor López Martínez", "given": "Héctor", "family": "López Martínez" },
+  "born": "1985",
+  "nationality": "ESP",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2011,
+    "mainClub": "c0902-1920",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 232,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 250,
+        "offTheBall": 175,
+        "anticipation": 250,
+        "vision": 232,
+        "decisions": 250,
+        "communication": 250,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c1850-1950" },
+      { "season": "2008/09", "club": "c0902-1920" },
+      { "season": "2009/10", "club": "c0902-1920" },
+      { "season": "2010/11", "club": "c0902-1920" },
+      { "season": "2011/12", "club": "c0902-1920" },
+      { "season": "2012/13", "club": "c0902-1920" },
+      { "season": "2014/15", "club": "c1764-1896" },
+      { "season": "2015/16", "club": "c1764-1896" },
+      { "season": "2016/17", "clubName": "VfL Schöntal", "apps": 33, "goals": 1 },
+      { "season": "2017/18", "club": "c0825-1958" },
+      { "season": "2018/19", "clubName": "Entente Qasr Nur" },
+      { "season": "2018/19", "club": "c0423-1903" },
+      { "season": "2019/20", "clubName": "Entente Qasr Nur" },
+      { "season": "2019/20", "club": "c0423-1903" },
+      { "season": "2020/21", "clubName": "Entente Qasr Nur" },
+      { "season": "2020/21", "club": "c0423-1903" },
+      { "season": "2021/22", "clubName": "Entente Qasr Nur" },
+      { "season": "2021/22", "club": "c0423-1903" },
+      { "season": "2022/23", "club": "c0423-1903" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2007, "to": 2007, "caps": 4, "goals": 0 },
+      { "team": "ESP", "from": 2008, "to": 2008, "caps": 7, "goals": 0 },
+      { "team": "ESP", "from": 2009, "to": 2009, "caps": 2, "goals": 0 },
+      { "team": "ESP", "from": 2010, "to": 2010, "caps": 4, "goals": 0 },
+      { "team": "ESP", "from": 2011, "to": 2011, "caps": 11, "goals": 2 },
+      { "team": "ESP", "from": 2012, "to": 2012, "caps": 5, "goals": 0 },
+      { "team": "ESP", "from": 2013, "to": 2013, "caps": 1, "goals": 0 },
+      { "team": "ESP", "from": 2014, "to": 2014, "caps": 1, "goals": 1 },
+      { "team": "ESP", "from": 2015, "to": 2015, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JUG" }
+  }
+}

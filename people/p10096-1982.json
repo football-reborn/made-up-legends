@@ -1,0 +1,135 @@
+{
+  "name": { "known": "César Arellano", "given": "César", "family": "Arellano" },
+  "born": "1982",
+  "nationality": "CHI",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2008,
+    "mainClub": "c1145-1928",
+    "categories": {
+      "technical": 99,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 213,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 250,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 137,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 80,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 175,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 232,
+        "gkPositioning": 232,
+        "distribution": 175,
+        "sweeping": 213,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 232,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1998", "clubName": "Quick Leebroek", "apps": 18, "goals": 0 },
+      { "season": "1999", "clubName": "Quick Leebroek", "apps": 15, "goals": 0 },
+      { "season": "2000", "club": "c1145-1928", "apps": 11, "goals": 0 },
+      { "season": "2000", "club": "c0943-1920", "apps": 13, "goals": 0 },
+      { "season": "2001", "club": "c0943-1920", "apps": 24, "goals": 0 },
+      { "season": "2002", "club": "c0943-1920", "apps": 6, "goals": 0 },
+      { "season": "2003", "club": "c1149-1908", "apps": 0, "goals": 0 },
+      { "season": "2004", "club": "c1149-1908", "apps": 0, "goals": 0 },
+      { "season": "2005", "club": "c1149-1908", "apps": 3, "goals": 0 },
+      { "season": "2006", "club": "c1854-1930", "apps": 29, "goals": 0 },
+      { "season": "2007", "club": "c1145-1928", "apps": 12, "goals": 0 },
+      { "season": "2007", "club": "c1869-1988", "apps": 10, "goals": 0 },
+      { "season": "2008", "club": "c1145-1928", "apps": 23, "goals": 0 },
+      { "season": "2009", "club": "c1145-1928", "apps": 21, "goals": 0 },
+      { "season": "2010/11", "club": "c1149-1908", "apps": 7, "goals": 0 },
+      { "season": "2010/11", "club": "c1228-1993", "apps": 11, "goals": 0 },
+      { "season": "2011/12", "club": "c1228-1993", "apps": 27, "goals": 0 },
+      { "season": "2012/13", "club": "c1145-1928", "apps": 20, "goals": 0 },
+      { "season": "2012/13", "club": "c1228-1993", "apps": 5, "goals": 0 },
+      { "season": "2013/14", "club": "c1145-1928", "apps": 22, "goals": 0 },
+      { "season": "2014/15", "club": "c1145-1928", "apps": 23, "goals": 0 },
+      { "season": "2015/16", "clubName": "Strandvang SK", "apps": 13, "goals": 0 },
+      { "season": "2016/17", "clubName": "Strandvang SK", "apps": 15, "goals": 0 },
+      { "season": "2017/18", "clubName": "Strandvang SK", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 2006, "to": 2006, "caps": 4, "goals": 0, "conceded": 4 },
+      { "team": "CHI", "from": 2007, "to": 2007, "caps": 1, "goals": 0, "conceded": 0 },
+      { "team": "CHI", "from": 2011, "to": 2011, "caps": 1, "goals": 0, "conceded": 1 },
+      { "team": "CHI", "from": 2012, "to": 2012, "caps": 1, "goals": 0, "conceded": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JEA" }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Benoît Cazals", "given": "Benoît", "family": "Cazals" },
+  "born": "1935",
+  "nationality": "FRA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1963,
+    "mainClub": "c1560-1883",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "nationalTeam": [
+      { "team": "FRA", "from": 1961, "to": 1961 },
+      { "team": "FRA", "from": 1962, "to": 1962 },
+      { "team": "FRA", "from": 1963, "to": 1963 },
+      { "team": "FRA", "from": 1964, "to": 1964 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HAM" }
+  }
+}

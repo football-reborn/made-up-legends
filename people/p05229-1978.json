@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Igor Shirokov", "given": "Igor", "family": "Shirokov" },
+  "born": "1978",
+  "nationality": "RUS",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2004,
+    "mainClub": "c0522-1945",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 99,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 213,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1997/98", "club": "c1720-1924", "apps": 21, "goals": 2 },
+      { "season": "1998/99", "club": "c1720-1924", "apps": 23, "goals": 1 },
+      { "season": "1999/00", "club": "c1720-1924", "apps": 27, "goals": 4 },
+      { "season": "2000/01", "club": "c1720-1924", "apps": 33, "goals": 8 },
+      { "season": "2001/02", "club": "c0522-1945" },
+      { "season": "2002/03", "club": "c0522-1945" },
+      { "season": "2003/04", "club": "c0522-1945" },
+      { "season": "2004/05", "club": "c0522-1945" },
+      { "season": "2005/06", "club": "c0522-1945" },
+      { "season": "2006/07", "club": "c0522-1945" },
+      { "season": "2007/08", "club": "c0522-1945" },
+      { "season": "2008/09", "club": "c0640-1924", "apps": 34, "goals": 3 },
+      { "season": "2009/10", "club": "c0026-1915", "apps": 35, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "squad": "U21", "from": 1998, "to": 1998 },
+      { "team": "RUS", "squad": "U21", "from": 1999, "to": 1999 },
+      { "team": "RUS", "from": 1999, "to": 1999, "caps": 1, "goals": 0 },
+      { "team": "RUS", "from": 2000, "to": 2000, "caps": 9, "goals": 1 },
+      { "team": "RUS", "from": 2001, "to": 2001, "caps": 10, "goals": 0 },
+      { "team": "RUS", "from": 2002, "to": 2002, "caps": 6, "goals": 0 },
+      { "team": "RUS", "from": 2003, "to": 2003, "caps": 1, "goals": 1 },
+      { "team": "RUS", "from": 2004, "to": 2004, "caps": 5, "goals": 0 },
+      { "team": "RUS", "from": 2005, "to": 2005, "caps": 4, "goals": 0 },
+      { "team": "RUS", "from": 2006, "to": 2006, "caps": 9, "goals": 2 },
+      { "team": "RUS", "from": 2007, "to": 2007, "caps": 3, "goals": 1 },
+      { "team": "RUS", "from": 2008, "to": 2008, "caps": 12, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CUZ" }
+  }
+}

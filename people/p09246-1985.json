@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Radomir Đuka", "given": "Radomir", "family": "Đuka" },
+  "born": "1985",
+  "nationality": "MNE",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2011,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 213,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 232,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2005/06", "club": "c0280-1902", "apps": 14, "goals": 0 },
+      { "season": "2006/07", "club": "c0280-1902", "apps": 16, "goals": 0 },
+      { "season": "2007/08", "club": "c0280-1902", "apps": 23, "goals": 0 },
+      { "season": "2008/09", "club": "c0280-1902", "apps": 34, "goals": 1 },
+      { "season": "2009/10", "club": "c0280-1902", "apps": 40, "goals": 0 },
+      { "season": "2010/11", "club": "c0280-1902", "apps": 34, "goals": 1 },
+      { "season": "2011/12", "club": "c0280-1902", "apps": 31, "goals": 2 },
+      { "season": "2012/13", "club": "c0280-1902", "apps": 35, "goals": 0 },
+      { "season": "2013/14", "club": "c0280-1902", "apps": 19, "goals": 1 },
+      { "season": "2014/15", "club": "c0280-1902", "apps": 33, "goals": 1 },
+      { "season": "2015/16", "club": "c0280-1902", "apps": 18, "goals": 0 },
+      { "season": "2016/17", "club": "c1666-1899", "apps": 26, "goals": 0 },
+      { "season": "2017/18", "club": "c1666-1899", "apps": 32, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "MNE", "squad": "U18", "from": 2004, "to": 2004 },
+      { "team": "MNE", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "MNE", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "MNE", "from": 2008, "to": 2008, "caps": 10, "goals": 2 },
+      { "team": "MNE", "from": 2009, "to": 2009, "caps": 6, "goals": 0 },
+      { "team": "MNE", "from": 2010, "to": 2010, "caps": 9, "goals": 1 },
+      { "team": "MNE", "from": 2011, "to": 2011, "caps": 3, "goals": 0 },
+      { "team": "MNE", "from": 2012, "to": 2012, "caps": 8, "goals": 0 },
+      { "team": "MNE", "from": 2013, "to": 2013, "caps": 4, "goals": 0 },
+      { "team": "MNE", "from": 2014, "to": 2014, "caps": 7, "goals": 0 },
+      { "team": "MNE", "from": 2015, "to": 2015, "caps": 3, "goals": 1 },
+      { "team": "MNE", "from": 2016, "to": 2016, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RDN" }
+  }
+}

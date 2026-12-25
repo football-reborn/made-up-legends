@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Roberto Larrechea", "given": "Roberto", "family": "Larrechea" },
+  "born": "1962",
+  "nationality": "ARG",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1988,
+    "mainClub": "c1483-1902",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 250,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1980", "club": "c0467-1896" },
+      { "season": "1981", "club": "c0467-1896" },
+      { "season": "1982/83", "club": "c0467-1896", "apps": 1, "goals": 0 },
+      { "season": "1983/84", "club": "c0467-1896", "apps": 23, "goals": 1 },
+      { "season": "1984/85", "club": "c0467-1896", "apps": 33, "goals": 2 },
+      { "season": "1985/86", "club": "c0870-1906", "apps": 32, "goals": 1 },
+      { "season": "1986/87", "club": "c0019-1899", "apps": 24, "goals": 0 },
+      { "season": "1987/88", "club": "c0019-1899", "apps": 16, "goals": 1 },
+      { "season": "1988/89", "club": "c1483-1902", "apps": 32, "goals": 4 },
+      { "season": "1989/90", "club": "c1483-1902", "apps": 38, "goals": 6 },
+      { "season": "1990/91", "club": "c1483-1902", "apps": 36, "goals": 3 },
+      { "season": "1991", "club": "c0527-1977", "apps": 0, "goals": 0 },
+      { "season": "1992", "club": "c0527-1977", "apps": 29, "goals": 10 },
+      { "season": "1993", "club": "c0527-1977", "apps": 27, "goals": 10 },
+      { "season": "1993/94", "clubName": "Club Calarosa", "apps": 15, "goals": 0 },
+      { "season": "1994/95", "clubName": "Club Calarosa", "apps": 6, "goals": 1 },
+      { "season": "1995/96", "clubName": "Club Calarosa", "apps": 35, "goals": 3 },
+      { "season": "1996/97", "clubName": "Club Calarosa", "apps": 28, "goals": 0 },
+      { "season": "1997/98", "clubName": "Club Calarosa", "apps": 13, "goals": 0 },
+      { "season": "1998/99", "clubName": "Club Calarosa", "apps": 27, "goals": 0 },
+      { "season": "1999/00", "club": "c0762-1910", "apps": 15, "goals": 4 },
+      { "season": "2000/01", "club": "c0762-1910", "apps": 16, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1984, "to": 1984, "caps": 1, "goals": 1 },
+      { "team": "ARG", "from": 1985, "to": 1985, "caps": 4, "goals": 2 },
+      { "team": "ARG", "from": 1986, "to": 1986, "caps": 7, "goals": 1 },
+      { "team": "ARG", "from": 1987, "to": 1987, "caps": 9, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RGG" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Bruno Ollé", "given": "Bruno", "family": "Ollé" },
+  "born": "1970",
+  "nationality": "FRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "CFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1990,
+    "mainClub": "c0552-1965",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 250,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 232,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 232,
+        "strength": 156,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 250,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 250,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 250,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 250,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1990/91", "club": "c0535-1966", "apps": 7, "goals": 0 },
+      { "season": "1991/92", "club": "c0535-1966", "apps": 22, "goals": 4 },
+      { "season": "1992/93", "club": "c0535-1966", "apps": 22, "goals": 10 },
+      { "season": "1993/94", "club": "c0552-1965", "apps": 20, "goals": 2 },
+      { "season": "1994", "club": "c0552-1965" },
+      { "season": "1995", "club": "c0552-1965", "apps": 35, "goals": 6 },
+      { "season": "1996", "club": "c0552-1965", "apps": 40, "goals": 9 },
+      { "season": "1997", "club": "c0552-1965", "apps": 40, "goals": 11 },
+      { "season": "1998", "club": "c0552-1965", "apps": 28, "goals": 4 },
+      { "season": "1999", "club": "c0552-1965", "apps": 29, "goals": 1 },
+      { "season": "2000", "club": "c0552-1965", "apps": 34, "goals": 5 },
+      { "season": "2001", "club": "c0552-1965", "apps": 28, "goals": 4 },
+      { "season": "2002", "club": "c0552-1965", "apps": 4, "goals": 0 },
+      { "season": "2003", "club": "c0552-1965", "apps": 23, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1993, "to": 1993, "caps": 2, "goals": 0 },
+      { "team": "FRA", "from": 1994, "to": 1994, "caps": 10, "goals": 1 },
+      { "team": "FRA", "from": 1995, "to": 1995, "caps": 5, "goals": 0 },
+      { "team": "FRA", "from": 1996, "to": 1996, "caps": 8, "goals": 1 },
+      { "team": "FRA", "from": 1997, "to": 1997, "caps": 15, "goals": 0 },
+      { "team": "FRA", "from": 1998, "to": 1998, "caps": 6, "goals": 0 },
+      { "team": "FRA", "from": 1999, "to": 1999, "caps": 12, "goals": 0 },
+      { "team": "FRA", "from": 2000, "to": 2000, "caps": 2, "goals": 0 },
+      { "team": "FRA", "from": 2001, "to": 2001, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WRH" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Clube Ferães",
+  "shortName": "FEA",
+  "country": "POR",
+  "founded": "1906",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend-sinister", "charge": "hasta" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#3a72c8", "socks": "#efe6d4" },
+      "away": { "shirt": "#3a72c8", "shorts": "#efe6d4", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Album Luporum", "cloneShortName": "DLS" }
+  }
+}

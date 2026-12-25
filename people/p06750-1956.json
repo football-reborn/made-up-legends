@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Peter Fridlund", "given": "Peter", "family": "Fridlund" },
+  "born": "1956",
+  "nationality": "SWE",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 3 }
+    ],
+    "foot": "both",
+    "stature": 232,
+    "primeYear": 1982,
+    "mainClub": "c0535-1966",
+    "categories": {
+      "technical": 213,
+      "physical": 232,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 213,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 250,
+        "balance": 213,
+        "strength": 250,
+        "stamina": 250,
+        "elevation": 194,
+        "reactions": 250,
+        "flexibility": 213,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 232,
+        "roleLearning": 213,
+        "consistency": 250,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1980/81", "club": "c0535-1966", "apps": 22, "goals": 0 },
+      { "season": "1981/82", "club": "c0535-1966", "apps": 19, "goals": 1 },
+      { "season": "1982/83", "club": "c0535-1966", "apps": 22, "goals": 1 },
+      { "season": "1983/84", "club": "c0535-1966", "apps": 18, "goals": 0 },
+      { "season": "1984/85", "club": "c0535-1966", "apps": 22, "goals": 2 },
+      { "season": "1985/86", "club": "c0535-1966", "apps": 21, "goals": 1 },
+      { "season": "1986/87", "club": "c1015-1967", "apps": 20, "goals": 0 },
+      { "season": "1987", "club": "c1015-1967" },
+      { "season": "1988", "club": "c1015-1967", "apps": 25, "goals": 0 },
+      { "season": "1989", "club": "c1488-1974", "apps": 22, "goals": 1 },
+      { "season": "1990", "club": "c1488-1974", "apps": 35, "goals": 1 },
+      { "season": "1991", "club": "c1488-1974", "apps": 27, "goals": 0 },
+      { "season": "1992", "club": "c1488-1974", "apps": 15, "goals": 0 },
+      { "season": "1993", "club": "c1633-1954", "apps": 11, "goals": 0 },
+      { "season": "1994", "club": "c1633-1954", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1980, "to": 1980, "caps": 3, "goals": 1 },
+      { "team": "SWE", "from": 1981, "to": 1981, "caps": 5, "goals": 1 },
+      { "team": "SWE", "from": 1982, "to": 1982, "caps": 6, "goals": 0 },
+      { "team": "SWE", "from": 1983, "to": 1983, "caps": 1, "goals": 1 },
+      { "team": "SWE", "from": 1984, "to": 1984, "caps": 1, "goals": 1 },
+      { "team": "SWE", "from": 1985, "to": 1985, "caps": 0, "goals": 0 },
+      { "team": "SWE", "from": 1986, "to": 1986, "caps": 0, "goals": 0 },
+      { "team": "SWE", "from": 1987, "to": 1987, "caps": 9, "goals": 0 },
+      { "team": "SWE", "from": 1988, "to": 1988, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PFG" }
+  }
+}

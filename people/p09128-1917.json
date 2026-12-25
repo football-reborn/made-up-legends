@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Carlos García", "given": "Carlos", "family": "García" },
+  "born": "1917",
+  "nationality": "MEX",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1942,
+    "mainClub": "c1839-1925",
+    "categories": {
+      "technical": 99,
+      "physical": 118,
+      "mental": 99,
+      "tactical": 99,
+      "goalkeeping": 7,
+      "intangibles": 99
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 137,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 61,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 99,
+        "leadership": 61,
+        "flair": 118,
+        "determination": 118,
+        "aggression": 61,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 80,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1929", "clubName": "Clube Olielo" },
+      { "season": "1932", "clubName": "Real Miratejo" },
+      { "season": "1933", "club": "c0134-1898" },
+      { "season": "1934", "club": "c0134-1898" },
+      { "season": "1935", "club": "c1101-1911" },
+      { "season": "1935", "clubName": "Changshan City" },
+      { "season": "1936", "club": "c1839-1925" },
+      { "season": "1937", "club": "c1839-1925" },
+      { "season": "1938", "club": "c1839-1925" },
+      { "season": "1939", "club": "c1839-1925" },
+      { "season": "1940", "club": "c1839-1925" },
+      { "season": "1940", "club": "c0064-1903" },
+      { "season": "1941", "club": "c0064-1903" },
+      { "season": "1941", "clubName": "Gloria Slaia" },
+      { "season": "1941", "club": "c0462-1929" },
+      { "season": "1941", "club": "c0102-1905" },
+      { "season": "1942", "club": "c1839-1925" },
+      { "season": "1942", "club": "c0462-1929" },
+      { "season": "1942", "club": "c0102-1905" },
+      { "season": "1942", "club": "c0461-1918" },
+      { "season": "1943", "club": "c1839-1925" },
+      { "season": "1944", "club": "c1839-1925" },
+      { "season": "1944", "clubName": "Quick Zandhoven" },
+      { "season": "1945", "club": "c1839-1925" },
+      { "season": "1945", "club": "c0462-1929" },
+      { "season": "1945", "clubName": "Quick Zandhoven" },
+      { "season": "1946", "club": "c1839-1925" },
+      { "season": "1946", "clubName": "Quick Zandhoven" },
+      { "season": "1947", "club": "c1839-1925" },
+      { "season": "1947", "club": "c0690-1915" },
+      { "season": "1948", "club": "c1839-1925" },
+      { "season": "1949", "club": "c1839-1925" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1940, "to": 1940 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VNH" }
+  }
+}

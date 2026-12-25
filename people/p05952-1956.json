@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Dominique Selmani", "given": "Dominique", "family": "Selmani" },
+  "born": "1956",
+  "nationality": "SUI",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1982,
+    "mainClub": "c1065-1923",
+    "categories": {
+      "technical": 7,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 7,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 42,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 175,
+        "parrying": 213,
+        "aerialCommand": 156,
+        "oneOnOnes": 156,
+        "gkPositioning": 194,
+        "distribution": 42,
+        "sweeping": 61,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 42,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1976/77", "club": "c1065-1923" },
+      { "season": "1977/78", "club": "c1065-1923" },
+      { "season": "1978/79", "club": "c1065-1923" },
+      { "season": "1979/80", "club": "c1065-1923" },
+      { "season": "1980/81", "club": "c1065-1923" },
+      { "season": "1981/82", "club": "c1065-1923" },
+      { "season": "1982/83", "club": "c1065-1923" },
+      { "season": "1983/84", "club": "c1372-1945", "apps": 23, "goals": 0 },
+      { "season": "1984/85", "club": "c1372-1945", "apps": 23, "goals": 0 },
+      { "season": "1985/86", "club": "c0898-1928", "apps": 15, "goals": 0 },
+      { "season": "1986/87", "club": "c1786-1969" },
+      { "season": "1986/87", "club": "c1555-1909", "apps": 8, "goals": 0 },
+      { "season": "1987/88", "club": "c0894-1915" },
+      { "season": "1987/88", "clubName": "Mezőtelek SC", "apps": 24, "goals": 0 },
+      { "season": "1988/89", "clubName": "Mezőtelek SC", "apps": 30, "goals": 0 },
+      { "season": "1989/90", "club": "c0165-1970", "apps": 23, "goals": 0 },
+      { "season": "1990/91", "club": "c0165-1970", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1978, "to": 1978 },
+      { "team": "SUI", "from": 1979, "to": 1979 },
+      { "team": "SUI", "from": 1980, "to": 1980 },
+      { "team": "SUI", "from": 1981, "to": 1981 },
+      { "team": "SUI", "from": 1982, "to": 1982 },
+      { "team": "SUI", "from": 1983, "to": 1983 },
+      { "team": "SUI", "from": 1984, "to": 1984 },
+      { "team": "SUI", "from": 1985, "to": 1985 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XAN" }
+  }
+}

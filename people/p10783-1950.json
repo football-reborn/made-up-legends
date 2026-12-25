@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Wout Vandeput", "given": "Wout", "family": "Vandeput" },
+  "born": "1950",
+  "nationality": "BEL",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1977,
+    "mainClub": "c1738-1907",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1967/68", "clubName": "Étoile Dumarve" },
+      { "season": "1968/69", "clubName": "Étoile Dumarve" },
+      { "season": "1969/70", "clubName": "Étoile Dumarve" },
+      { "season": "1970/71", "club": "c1656-1920" },
+      { "season": "1971/72", "club": "c1656-1920" },
+      { "season": "1972/73", "club": "c1656-1920" },
+      { "season": "1973/74", "club": "c1738-1907", "apps": 13, "goals": 5 },
+      { "season": "1974/75", "club": "c1738-1907", "apps": 22, "goals": 10 },
+      { "season": "1975/76", "club": "c1738-1907", "apps": 19, "goals": 12 },
+      { "season": "1976/77", "club": "c1738-1907", "apps": 26, "goals": 20 },
+      { "season": "1977/78", "club": "c1738-1907", "apps": 26, "goals": 13 },
+      { "season": "1978/79", "club": "c1738-1907", "apps": 24, "goals": 13 },
+      { "season": "1979/80", "club": "c1738-1907", "apps": 24, "goals": 3 },
+      { "season": "1980/81", "club": "c1738-1907", "apps": 21, "goals": 1 },
+      { "season": "1981/82", "club": "c1738-1907", "apps": 26, "goals": 0 },
+      { "season": "1982/83", "club": "c1738-1907", "apps": 19, "goals": 0 },
+      { "season": "1983/84", "club": "c1738-1907", "apps": 21, "goals": 0 },
+      { "season": "1984/85", "club": "c1738-1907", "apps": 26, "goals": 0 },
+      { "season": "1985/86", "club": "c1738-1907", "apps": 11, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1974, "to": 1974 },
+      { "team": "BEL", "from": 1975, "to": 1975 },
+      { "team": "BEL", "from": 1976, "to": 1976 },
+      { "team": "BEL", "from": 1977, "to": 1977 },
+      { "team": "BEL", "from": 1978, "to": 1978 },
+      { "team": "BEL", "from": 1979, "to": 1979 },
+      { "team": "BEL", "from": 1980, "to": 1980 },
+      { "team": "BEL", "from": 1981, "to": 1981 },
+      { "team": "BEL", "from": 1982, "to": 1982 },
+      { "team": "BEL", "from": 1983, "to": 1983 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BKX" }
+  }
+}

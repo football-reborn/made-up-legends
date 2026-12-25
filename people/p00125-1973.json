@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Gabriel Pradella", "given": "Gabriel", "family": "Pradella" },
+  "born": "1973",
+  "nationality": "ARG",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "LAM", "level": 1 },
+      { "position": "RAM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1997,
+    "mainClub": "c0106-1891",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1989/90", "club": "c1622-1930" },
+      { "season": "1990/91", "club": "c1622-1930" },
+      { "season": "1991/92", "club": "c1622-1930" },
+      { "season": "1992/93", "club": "c1622-1930" },
+      { "season": "1993/94", "club": "c1622-1930" },
+      { "season": "1994/95", "club": "c1622-1930" },
+      { "season": "1995/96", "club": "c1622-1930" },
+      { "season": "1996/97", "club": "c1018-1917" },
+      { "season": "1997/98", "club": "c1018-1917" },
+      { "season": "1998/99", "club": "c0106-1891" },
+      { "season": "1999/00", "club": "c0106-1891" },
+      { "season": "1999/00", "club": "c1436-1934", "apps": 33, "goals": 9 },
+      { "season": "2000/01", "club": "c1622-1930", "apps": 10, "goals": 5 },
+      { "season": "2000/01", "club": "c0106-1891" },
+      { "season": "2000/01", "club": "c1436-1934", "apps": 9, "goals": 2 },
+      { "season": "2001/02", "club": "c1622-1930" },
+      { "season": "2001/02", "club": "c1372-1945" },
+      { "season": "2003/04", "club": "c0766-1920" },
+      { "season": "2003/04", "club": "c0194-1948", "apps": 17, "goals": 0 },
+      { "season": "2005/06", "club": "c1622-1930", "apps": 25, "goals": 10 },
+      { "season": "2006/07", "club": "c1622-1930", "apps": 23, "goals": 5 },
+      { "season": "2006/07", "club": "c1018-1917", "apps": 11, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1996, "to": 1996 },
+      { "team": "ARG", "from": 1997, "to": 1997 },
+      { "team": "ARG", "from": 1998, "to": 1998 },
+      { "team": "ARG", "from": 1999, "to": 1999 },
+      { "team": "ARG", "from": 2000, "to": 2000 },
+      { "team": "ARG", "from": 2001, "to": 2001 },
+      { "team": "ARG", "from": 2002, "to": 2002 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IVN" }
+  }
+}

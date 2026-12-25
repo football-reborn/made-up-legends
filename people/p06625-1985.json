@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Pavel Akhmetov", "given": "Pavel", "family": "Akhmetov" },
+  "born": "1985",
+  "nationality": "RUS",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2011,
+    "mainClub": "c1712-1908",
+    "categories": {
+      "technical": 23,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 213,
+        "vision": 118,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 175,
+        "distribution": 137,
+        "sweeping": 80,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 175,
+        "roleLearning": 118,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2005/06", "clubName": "Kenuju Athletic", "apps": 12, "conceded": 11 },
+      { "season": "2006/07", "clubName": "Kenuju Athletic", "apps": 9, "conceded": 9 },
+      { "season": "2007/08", "clubName": "Kenuju Athletic", "apps": 37, "conceded": 36 },
+      { "season": "2008/09", "club": "c1712-1908", "apps": 30, "conceded": 26 },
+      { "season": "2009/10", "club": "c1712-1908", "apps": 34, "conceded": 43 },
+      { "season": "2010/11", "club": "c1712-1908", "apps": 34, "conceded": 37 },
+      { "season": "2011/12", "club": "c1712-1908", "apps": 34, "conceded": 33 },
+      { "season": "2012/13", "club": "c1712-1908", "apps": 30, "conceded": 37 },
+      { "season": "2013/14", "club": "c1712-1908", "apps": 26, "conceded": 53 },
+      { "season": "2014/15", "club": "c1712-1908", "apps": 36, "conceded": 34 },
+      { "season": "2015/16", "club": "c1712-1908", "apps": 29, "conceded": 41 },
+      { "season": "2016/17", "club": "c0018-1943", "apps": 31, "conceded": 39 },
+      { "season": "2017/18", "club": "c0018-1943", "apps": 33, "conceded": 49 },
+      { "season": "2018/19", "club": "c0018-1943", "apps": 31, "conceded": 44 },
+      { "season": "2019/20", "club": "c1799-1910", "apps": 4, "conceded": 5 },
+      { "season": "2020/21", "club": "c0870-1906", "apps": 32, "conceded": 51 },
+      { "season": "2021/22", "club": "c0870-1906", "apps": 32, "conceded": 43 },
+      { "season": "2022/23", "club": "c1133-1909", "apps": 14, "conceded": 25 },
+      { "season": "2023/24", "club": "c1133-1909", "apps": 31, "conceded": 41 },
+      { "season": "2024/25", "club": "c1265-1905", "apps": 0, "conceded": 0 },
+      { "season": "2025", "clubName": "Thornstead Athletic", "apps": 1, "conceded": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PEU" }
+  }
+}

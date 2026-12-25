@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Boaz Pumphrey", "given": "Boaz", "family": "Pumphrey" },
+  "born": "1986",
+  "nationality": "WAL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2012,
+    "mainClub": "c0956-1908",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 137,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2003/04", "club": "c0957-1952" },
+      { "season": "2004/05", "club": "c0957-1952" },
+      { "season": "2005/06", "club": "c0957-1952" },
+      { "season": "2006/07", "clubName": "Szentegyház SE" },
+      { "season": "2007/08", "clubName": "Szentegyház SE" },
+      { "season": "2008/09", "club": "c0956-1908" },
+      { "season": "2009/10", "club": "c0956-1908" },
+      { "season": "2010/11", "club": "c0956-1908" },
+      { "season": "2011/12", "club": "c0956-1908" },
+      { "season": "2012/13", "club": "c0956-1908" },
+      { "season": "2013/14", "club": "c0956-1908" },
+      { "season": "2014/15", "club": "c0956-1908" },
+      { "season": "2015/16", "club": "c0539-1924" },
+      { "season": "2016/17", "club": "c0539-1924" },
+      { "season": "2017/18", "club": "c0156-1883" },
+      { "season": "2018/19", "clubName": "Cornani" },
+      { "season": "2019/20", "clubName": "Asteras Paliia" },
+      { "season": "2019/20", "club": "c0411-1912" },
+      { "season": "2020/21", "club": "c0411-1912" },
+      { "season": "2021/22", "club": "c0411-1912" }
+    ],
+    "nationalTeam": [
+      { "team": "WAL", "from": 2009, "to": 2009 },
+      { "team": "WAL", "from": 2010, "to": 2010 },
+      { "team": "WAL", "from": 2011, "to": 2011 },
+      { "team": "WAL", "from": 2012, "to": 2012 },
+      { "team": "WAL", "from": 2013, "to": 2013 },
+      { "team": "WAL", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CZL" }
+  }
+}

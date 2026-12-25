@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Ernő Kisfaludi", "given": "Ernő", "family": "Kisfaludi" },
+  "born": "1921",
+  "nationality": "HUN",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1946,
+    "mainClub": "c0522-1945",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1938/39", "club": "c0978-1924" },
+      { "season": "1939/40", "club": "c0978-1924" },
+      { "season": "1940/41", "club": "c0978-1924" },
+      { "season": "1941/42", "club": "c0978-1924" },
+      { "season": "1942/43", "club": "c0978-1924" },
+      { "season": "1943/44", "club": "c0978-1924" },
+      { "season": "1944/45", "clubName": "Hwanae City" },
+      { "season": "1944/45", "clubName": "Sport Club Jurunema" },
+      { "season": "1945/46", "club": "c0522-1945" },
+      { "season": "1946/47", "club": "c0522-1945" },
+      { "season": "1947/48", "club": "c0522-1945" },
+      { "season": "1948/49", "club": "c1117-1936", "apps": 14, "goals": 0 },
+      { "season": "1949/50", "club": "c1117-1936", "apps": 19, "goals": 0 },
+      { "season": "1950/51", "clubName": "SC Bab Safi" },
+      { "season": "1951/52", "clubName": "Bjørfors SK" },
+      { "season": "1952/53", "clubName": "Bjørfors SK" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MYD" }
+  }
+}

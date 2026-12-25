@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Gaël Marcel", "given": "Gaël", "family": "Marcel" },
+  "born": "1913",
+  "nationality": "FRA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1937,
+    "mainClub": "c0018-1943",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 99,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1932/33", "clubName": "Real Monzal", "apps": 24, "goals": 0 },
+      { "season": "1933/34", "clubName": "Körpatak SE", "apps": 30, "goals": 1 },
+      { "season": "1934/35", "club": "c1128-1926", "apps": 15, "goals": 0 },
+      { "season": "1935/36", "club": "c1128-1926", "apps": 24, "goals": 0 },
+      { "season": "1936/37", "club": "c1128-1926", "apps": 32, "goals": 2 },
+      { "season": "1937/38", "club": "c0018-1943", "apps": 30, "goals": 5 },
+      { "season": "1938/39", "club": "c0018-1943", "apps": 34, "goals": 1 },
+      { "season": "1939/40", "club": "c0018-1943", "apps": 1, "goals": 0 },
+      { "season": "1939/40", "club": "c1796-1899", "apps": 26, "goals": 0 },
+      { "season": "1940/41", "club": "c0018-1943", "apps": 0, "goals": 0 },
+      { "season": "1941/42", "club": "c1128-1926", "apps": 28, "goals": 2 },
+      { "season": "1941/42", "club": "c0018-1943" },
+      { "season": "1941/42", "club": "c1846-2022", "apps": 15, "goals": 1 },
+      { "season": "1942/43", "club": "c1737-1909", "apps": 27, "goals": 1 },
+      { "season": "1943/44", "club": "c1737-1909", "apps": 29, "goals": 0 },
+      { "season": "1944/45", "club": "c1737-1909", "apps": 8, "goals": 0 },
+      { "season": "1944/45", "club": "c0867-1927", "apps": 13, "goals": 1 },
+      { "season": "1946/47", "club": "c0867-1927", "apps": 41, "goals": 1 },
+      { "season": "1947/48", "club": "c0867-1927", "apps": 18, "goals": 1 },
+      { "season": "1948/49", "club": "c0867-1927", "apps": 8, "goals": 1 },
+      { "season": "1949/50", "clubName": "Mizuoka SC", "apps": 17, "goals": 0 },
+      { "season": "1950/51", "clubName": "União Cerança", "apps": 24, "goals": 0 },
+      { "season": "1951/52", "clubName": "União Cerança", "apps": 8, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "U17", "from": 1930, "to": 1930 },
+      { "team": "FRA", "squad": "U17", "from": 1931, "to": 1931 },
+      { "team": "FRA", "squad": "U18", "from": 1930, "to": 1930 },
+      { "team": "FRA", "squad": "U18", "from": 1931, "to": 1931 },
+      { "team": "FRA", "squad": "U19", "from": 1931, "to": 1931 },
+      { "team": "FRA", "squad": "U21", "from": 1935, "to": 1935 },
+      { "team": "FRA", "squad": "U21", "from": 1936, "to": 1936 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DZM" }
+  }
+}

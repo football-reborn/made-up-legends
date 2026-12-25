@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Volkan Babaoğlu", "given": "Volkan", "family": "Babaoğlu" },
+  "born": "1935",
+  "nationality": "TUR",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1963,
+    "mainClub": "c0795-1969",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1957", "club": "c0795-1969", "apps": 14, "goals": 0 },
+      { "season": "1958", "club": "c0795-1969", "apps": 12, "goals": 0 },
+      { "season": "1959", "club": "c0795-1969", "apps": 19, "goals": 0 },
+      { "season": "1960", "club": "c1005-1985", "apps": 4, "goals": 0 },
+      { "season": "1961", "club": "c1005-1985", "apps": 18, "goals": 1 },
+      { "season": "1962", "club": "c1005-1985", "apps": 17, "goals": 1 },
+      { "season": "1963", "club": "c1005-1985", "apps": 8, "goals": 1 },
+      { "season": "1964", "club": "c1005-1985", "apps": 10, "goals": 0 },
+      { "season": "1965", "club": "c1005-1985", "apps": 14, "goals": 0 },
+      { "season": "1966", "club": "c0737-1969", "apps": 6, "goals": 0 },
+      { "season": "1967", "club": "c0737-1969", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 1963, "to": 1963, "caps": 11, "goals": 0 },
+      { "team": "TUR", "from": 1964, "to": 1964, "caps": 15, "goals": 0 },
+      { "team": "TUR", "from": 1965, "to": 1965, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CWN" }
+  }
+}

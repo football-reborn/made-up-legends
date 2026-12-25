@@ -1,0 +1,142 @@
+{
+  "name": { "known": "Aarón Márquez", "given": "Aarón", "family": "Márquez" },
+  "born": "1953",
+  "nationality": "MEX",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1984,
+    "mainClub": "c0489-1930",
+    "categories": {
+      "technical": 213,
+      "physical": 232,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 232,
+        "shortPassing": 250,
+        "longPassing": 232,
+        "crossing": 213,
+        "heading": 232,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 250,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 213,
+        "leadership": 250,
+        "flair": 213,
+        "determination": 232,
+        "aggression": 232,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 137,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 250,
+        "versatility": 213,
+        "adaptability": 250,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1971", "club": "c1479-1920" },
+      { "season": "1972", "club": "c1479-1920" },
+      { "season": "1973", "club": "c1479-1920" },
+      { "season": "1974", "club": "c1479-1920" },
+      { "season": "1975", "club": "c1479-1920" },
+      { "season": "1976", "club": "c1479-1920" },
+      { "season": "1976/77", "club": "c0489-1930" },
+      { "season": "1977/78", "club": "c0489-1930" },
+      { "season": "1978", "club": "c1479-1920" },
+      { "season": "1979", "club": "c1479-1920" },
+      { "season": "1980", "club": "c1479-1920" },
+      { "season": "1980/81", "clubName": "FC Jingol" },
+      { "season": "1981/82", "clubName": "FC Jingol" },
+      { "season": "1982/83", "clubName": "FC Jingol" },
+      { "season": "1983", "club": "c1479-1920" },
+      { "season": "1984", "club": "c1479-1920" },
+      { "season": "1985", "club": "c1479-1920" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1976, "to": 1976, "caps": 0, "goals": 0 },
+      { "team": "MEX", "from": 1977, "to": 1977, "caps": 2, "goals": 0 },
+      { "team": "MEX", "from": 1978, "to": 1978, "caps": 0, "goals": 0 },
+      { "team": "MEX", "from": 1981, "to": 1981, "caps": 3, "goals": 0 },
+      { "team": "MEX", "from": 1982, "to": 1982, "caps": 2, "goals": 0 }
+    ]
+  },
+  "coach": {
+    "stature": 137,
+    "formation": "4-5-1",
+    "otherFormations": ["4-4-1-1", "3-3-1-3", "1-2-5-2", "1-3-3-3", "5-3-2"],
+    "characteristics": { "mentality": 3, "developing": -1, "motivating": -1 },
+    "spells": [
+      { "teamName": "TSV Lindenbrück", "from": 1983, "to": 1988 },
+      { "team": "c1790-1900", "from": 1988, "to": 1994 },
+      { "team": "c0002-1898", "from": 2006, "to": 2010 },
+      { "team": "GER", "from": 2010, "to": 2011 },
+      { "team": "c0280-1902", "from": 2012, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BBJ" }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Rami Hellqvist", "given": "Rami", "family": "Hellqvist" },
+  "born": "1906",
+  "nationality": "SWE",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "CDF", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1934,
+    "mainClub": "c1093-1953",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 250,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 175,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 250,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 213,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 232,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1930/31", "club": "c1093-1953" },
+      { "season": "1931/32", "club": "c1093-1953" },
+      { "season": "1932", "club": "c0550-1996", "apps": 16, "goals": 1 },
+      { "season": "1933/34", "club": "c1093-1953" },
+      { "season": "1934/35", "club": "c0504-1974", "apps": 10, "goals": 1 },
+      { "season": "1935/36", "clubName": "Hwabong FC", "apps": 20, "goals": 3 },
+      { "season": "1936/37", "club": "c1085-1930", "apps": 16, "goals": 1 },
+      { "season": "1937/38", "clubName": "FC Shancheng" },
+      { "season": "1938/39", "clubName": "FC Shancheng" },
+      { "season": "1939/40", "clubName": "FC Shancheng" },
+      { "season": "1940/41", "clubName": "FC Shancheng" },
+      { "season": "1941/42", "clubName": "FC Shancheng" },
+      { "season": "1942/43", "clubName": "FC Shancheng" },
+      { "season": "1943/44", "clubName": "FC Shancheng" },
+      { "season": "1944/45", "clubName": "FC Shancheng" },
+      { "season": "1945/46", "clubName": "FC Shancheng" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1926, "to": 1926, "caps": 2, "goals": 2 },
+      { "team": "SWE", "from": 1927, "to": 1927, "caps": 2, "goals": 1 },
+      { "team": "SWE", "from": 1928, "to": 1928, "caps": 4, "goals": 2 },
+      { "team": "SWE", "from": 1929, "to": 1929, "caps": 6, "goals": 0 },
+      { "team": "SWE", "from": 1930, "to": 1930, "caps": 12, "goals": 0 },
+      { "team": "SWE", "from": 1931, "to": 1931, "caps": 5, "goals": 1 },
+      { "team": "SWE", "from": 1932, "to": 1932, "caps": 4, "goals": 0 },
+      { "team": "SWE", "from": 1933, "to": 1933, "caps": 0, "goals": 0 },
+      { "team": "SWE", "from": 1934, "to": 1934, "caps": 7, "goals": 0 },
+      { "team": "SWE", "from": 1935, "to": 1935, "caps": 3, "goals": 0 },
+      { "team": "SWE", "from": 1936, "to": 1936, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MOL" }
+  }
+}

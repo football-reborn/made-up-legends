@@ -1,0 +1,17 @@
+{
+  "name": "Sporting Torredilla",
+  "shortName": "TRD",
+  "country": "ESP",
+  "founded": "1918",
+  "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "flamma" },
+  "kits": [
+    {
+      "home": { "shirt": "#50b04a", "shorts": "#efe6d4", "socks": "#50b04a" },
+      "away": { "shirt": "#efe6d4", "shorts": "#50b04a", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Verbona Falconum", "cloneShortName": "VBO" }
+  }
+}

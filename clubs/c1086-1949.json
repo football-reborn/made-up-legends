@@ -1,0 +1,17 @@
+{
+  "name": "Olympique Lokelsa",
+  "shortName": "LOK",
+  "country": "CMR",
+  "founded": "1949",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#1b1712", "socks": "#ec7820" },
+      "away": { "shirt": "#1b1712", "shorts": "#ec7820", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Calvetum Pontium", "cloneShortName": "CLT" }
+  }
+}

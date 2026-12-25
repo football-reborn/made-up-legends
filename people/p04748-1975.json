@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Mario Carpinetti", "given": "Mario", "family": "Carpinetti" },
+  "born": "1975",
+  "nationality": "ARG",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2003,
+    "mainClub": "c1856-1951",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 7,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 156,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 118,
+        "leadership": 137,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 61,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 156,
+        "gkPositioning": 232,
+        "distribution": 118,
+        "sweeping": 61,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1995/96", "club": "c1856-1951" },
+      { "season": "1996/97", "club": "c1856-1951" },
+      { "season": "1997/98", "club": "c1856-1951" },
+      { "season": "1998/99", "club": "c1856-1951" },
+      { "season": "1999/00", "club": "c1856-1951" },
+      { "season": "2000/01", "club": "c1856-1951" },
+      { "season": "2001/02", "club": "c1856-1951" },
+      { "season": "2002/03", "club": "c1856-1951" },
+      { "season": "2004/05", "club": "c1867-1914" },
+      { "season": "2005/06", "club": "c1867-1914" },
+      { "season": "2006/07", "club": "c1551-1865", "apps": 18, "goals": 0 },
+      { "season": "2007/08", "club": "c1867-1914" },
+      { "season": "2008/09", "club": "c1867-1914" },
+      { "season": "2009/10", "clubName": "Apollon Limpolis" },
+      { "season": "2010/11", "clubName": "Espérance Courbourg" },
+      { "season": "2011/12", "clubName": "Bab Fajr FC" },
+      { "season": "2012/13", "clubName": "Bab Fajr FC" },
+      { "season": "2013/14", "clubName": "Bab Fajr FC" },
+      { "season": "2014/15", "clubName": "Independiente Calatejo" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1999, "to": 1999 },
+      { "team": "ARG", "from": 2000, "to": 2000 },
+      { "team": "ARG", "from": 2001, "to": 2001 },
+      { "team": "ARG", "from": 2002, "to": 2002 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HQI" }
+  }
+}

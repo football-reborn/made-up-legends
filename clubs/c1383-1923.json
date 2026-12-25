@@ -1,0 +1,17 @@
+{
+  "name": "Sloboda Vesets",
+  "shortName": "VST",
+  "country": "BUL",
+  "founded": "1923",
+  "colours": { "primary": "#ecc42a", "secondary": "#8e5a2e" },
+  "crest": { "partition": "per-chevron", "charge": "corona" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#8e5a2e", "socks": "#ecc42a" },
+      "away": { "shirt": "#8e5a2e", "shorts": "#ecc42a", "socks": "#8e5a2e" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Faletum Aquilarum", "cloneShortName": "NRZ" }
+  }
+}

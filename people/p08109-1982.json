@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Taye Oyibo", "given": "Taye", "family": "Oyibo" },
+  "born": "1982",
+  "nationality": "NGA",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2008,
+    "mainClub": "c0652-1928",
+    "categories": {
+      "technical": 61,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 213,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 99,
+        "crossing": 7,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 250,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 232,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 250,
+        "aggression": 137,
+        "bravery": 250,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 232,
+        "aerialCommand": 194,
+        "oneOnOnes": 250,
+        "gkPositioning": 213,
+        "distribution": 213,
+        "sweeping": 156,
+        "penaltySaving": 232
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 194,
+        "injuryResistance": 232,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "2002", "clubName": "Unión Riverejo" },
+      { "season": "2003", "clubName": "Unión Riverejo" },
+      { "season": "2004", "clubName": "Unión Riverejo" },
+      { "season": "2005", "clubName": "Unión Riverejo" },
+      { "season": "2006", "clubName": "Unión Riverejo" },
+      { "season": "2007", "club": "c0652-1928" },
+      { "season": "2008", "club": "c0652-1928" },
+      { "season": "2009", "club": "c0652-1928" },
+      { "season": "2010", "club": "c0652-1928" },
+      { "season": "2011", "club": "c0652-1928" },
+      { "season": "2012", "club": "c0652-1928" },
+      { "season": "2013", "club": "c0652-1928" },
+      { "season": "2014", "club": "c0652-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PKT" }
+  }
+}

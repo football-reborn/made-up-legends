@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Mohamed Abdel Halim", "given": "Mohamed", "family": "Abdel Halim" },
+  "born": "1906",
+  "nationality": "EGY",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 2 },
+      { "position": "CFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1931,
+    "mainClub": "c0637-1911",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 250,
+        "finishing": 194,
+        "longShots": 232,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 213,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 250,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 232,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 250,
+        "anticipation": 232,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 232,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1924/25", "club": "c0637-1911" },
+      { "season": "1925/26", "club": "c0637-1911" },
+      { "season": "1926/27", "club": "c0637-1911" },
+      { "season": "1927/28", "club": "c0637-1911" },
+      { "season": "1928/29", "club": "c0637-1911" },
+      { "season": "1929/30", "club": "c0637-1911" },
+      { "season": "1930/31", "club": "c0637-1911" },
+      { "season": "1931/32", "club": "c0637-1911" },
+      { "season": "1932/33", "club": "c0637-1911" },
+      { "season": "1933/34", "club": "c0637-1911" },
+      { "season": "1934/35", "club": "c0637-1911" },
+      { "season": "1935/36", "club": "c0637-1911" },
+      { "season": "1936/37", "club": "c0637-1911" },
+      { "season": "1937/38", "club": "c0637-1911" },
+      { "season": "1938/39", "club": "c0637-1911" },
+      { "season": "1939/40", "club": "c0637-1911" }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "from": 1927, "to": 1927 },
+      { "team": "EGY", "from": 1928, "to": 1928 },
+      { "team": "EGY", "from": 1929, "to": 1929 },
+      { "team": "EGY", "from": 1930, "to": 1930 },
+      { "team": "EGY", "from": 1931, "to": 1931 },
+      { "team": "EGY", "from": 1932, "to": 1932 },
+      { "team": "EGY", "from": 1933, "to": 1933 },
+      { "team": "EGY", "from": 1934, "to": 1934 },
+      { "team": "EGY", "from": 1935, "to": 1935 },
+      { "team": "EGY", "from": 1936, "to": 1936 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AKE" }
+  }
+}

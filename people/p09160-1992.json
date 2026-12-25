@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Josep Batlle", "given": "Josep", "family": "Batlle" },
+  "born": "1992",
+  "nationality": "ESP",
+  "appearance": { "height": 165 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2018,
+    "mainClub": "c0496-1898",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c0451-1903", "apps": 1, "goals": 0 },
+      { "season": "2010/11", "club": "c0451-1903", "apps": 6, "goals": 1 },
+      { "season": "2011/12", "club": "c0451-1903", "apps": 33, "goals": 16 },
+      { "season": "2012/13", "club": "c0451-1903", "apps": 39, "goals": 12 },
+      { "season": "2013/14", "club": "c0451-1903", "apps": 14, "goals": 6 },
+      { "season": "2013/14", "club": "c0773-1976", "apps": 14, "goals": 6 },
+      { "season": "2014/15", "club": "c0495-1913", "apps": 20, "goals": 1 },
+      { "season": "2015/16", "club": "c0773-1976", "apps": 24, "goals": 8 },
+      { "season": "2016/17", "club": "c0360-1921", "apps": 9, "goals": 0 },
+      { "season": "2016/17", "club": "c1248-1950", "apps": 10, "goals": 0 },
+      { "season": "2017/18", "club": "c0496-1898", "apps": 19, "goals": 1 },
+      { "season": "2018/19", "club": "c0496-1898", "apps": 12, "goals": 2 },
+      { "season": "2019/20", "club": "c1002-1976", "apps": 17, "goals": 4 },
+      { "season": "2020/21", "clubName": "VfB Obertal", "apps": 4, "goals": 1 },
+      { "season": "2021/22", "clubName": "VfB Obertal" },
+      { "season": "2022", "clubName": "Sloboda Slavava", "apps": 11, "goals": 6 },
+      { "season": "2022/23", "club": "c0505-1946", "apps": 8, "goals": 1 },
+      { "season": "2023/24", "club": "c0505-1946", "apps": 8, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2013, "to": 2013, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QUG" }
+  }
+}

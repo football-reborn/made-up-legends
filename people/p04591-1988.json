@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Stanislav Pashov", "given": "Stanislav", "family": "Pashov" },
+  "born": "1988",
+  "nationality": "BUL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2014,
+    "mainClub": "c0601-1897",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 232,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 250,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c0905-1900", "apps": 20, "goals": 1 },
+      { "season": "2008/09", "club": "c0601-1897" },
+      { "season": "2009/10", "club": "c0601-1897" },
+      { "season": "2010/11", "club": "c0601-1897" },
+      { "season": "2011/12", "club": "c0601-1897" },
+      { "season": "2012/13", "club": "c0601-1897" },
+      { "season": "2013/14", "club": "c0601-1897" },
+      { "season": "2015", "club": "c1076-1956" },
+      { "season": "2016", "club": "c1076-1956" },
+      { "season": "2016/17", "club": "c1555-1909", "apps": 9, "goals": 1 },
+      { "season": "2016/17", "club": "c0895-1889", "apps": 10, "goals": 0 },
+      { "season": "2017/18", "club": "c0059-1973" },
+      { "season": "2018/19", "club": "c1393-1956", "apps": 10, "goals": 0 },
+      { "season": "2019/20", "club": "c1511-1994" },
+      { "season": "2019/20", "club": "c1709-1908", "apps": 1, "goals": 0 },
+      { "season": "2020/21", "club": "c1414-1905" },
+      { "season": "2021/22", "club": "c1414-1905" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "BUL", "squad": "U21", "from": 2010, "to": 2010 },
+      { "team": "BUL", "squad": "U21", "from": 2011, "to": 2011 },
+      { "team": "BUL", "from": 2013, "to": 2013 },
+      { "team": "BUL", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MHQ" }
+  }
+}

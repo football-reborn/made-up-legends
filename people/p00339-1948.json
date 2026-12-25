@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Peter Stewart", "given": "Peter", "family": "Stewart" },
+  "born": "1948",
+  "nationality": "SCO",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1974,
+    "mainClub": "c0040-1894",
+    "categories": {
+      "technical": 42,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 213,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 61,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 194,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 156,
+        "leadership": 194,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 61,
+        "offTheBall": 7,
+        "anticipation": 194,
+        "vision": 61,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 232,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 175,
+        "sweeping": 118,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 61,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1967/68", "club": "c0040-1894" },
+      { "season": "1967/68", "club": "c0514-1910" },
+      { "season": "1968/69", "club": "c0040-1894" },
+      { "season": "1968/69", "club": "c0514-1910" },
+      { "season": "1969/70", "club": "c0040-1894" },
+      { "season": "1969/70", "club": "c0514-1910" },
+      { "season": "1970/71", "club": "c0040-1894" },
+      { "season": "1970/71", "club": "c0514-1910" },
+      { "season": "1971/72", "club": "c0040-1894" },
+      { "season": "1971/72", "club": "c0514-1910" },
+      { "season": "1972/73", "club": "c0040-1894" },
+      { "season": "1972/73", "club": "c0514-1910" },
+      { "season": "1973/74", "club": "c0040-1894" },
+      { "season": "1973/74", "club": "c0514-1910" },
+      { "season": "1974/75", "club": "c0040-1894" },
+      { "season": "1974/75", "club": "c0514-1910" },
+      { "season": "1975/76", "club": "c0040-1894" },
+      { "season": "1975/76", "club": "c0514-1910" },
+      { "season": "1976/77", "club": "c0040-1894" },
+      { "season": "1976/77", "club": "c0514-1910" }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1969, "to": 1969 },
+      { "team": "SCO", "from": 1970, "to": 1970 },
+      { "team": "SCO", "from": 1971, "to": 1971 },
+      { "team": "SCO", "from": 1972, "to": 1972 },
+      { "team": "SCO", "from": 1973, "to": 1973 },
+      { "team": "SCO", "from": 1974, "to": 1974 },
+      { "team": "SCO", "from": 1975, "to": 1975 },
+      { "team": "SCO", "from": 1976, "to": 1976 },
+      { "team": "SCO", "from": 1977, "to": 1977 },
+      { "team": "SCO", "from": 1978, "to": 1978 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IAN" }
+  }
+}

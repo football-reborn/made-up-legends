@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Rolf Martinsen", "given": "Rolf", "family": "Martinsen" },
+  "born": "2001",
+  "nationality": "NOR",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "RDF", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "c0886-1910",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2021/22", "club": "c1171-1898", "apps": 13, "goals": 1 },
+      { "season": "2021/22", "club": "c0173-1905", "apps": 11, "goals": 0 },
+      { "season": "2022/23", "club": "c0173-1905", "apps": 33, "goals": 1 },
+      { "season": "2023/24", "club": "c0173-1905", "apps": 31, "goals": 2 },
+      { "season": "2024/25", "club": "c0886-1910", "apps": 22, "goals": 0 },
+      { "season": "2025/26", "club": "c0886-1910", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "from": 2022, "to": 2022, "caps": 2, "goals": 0 },
+      { "team": "NOR", "from": 2023, "to": 2023, "caps": 5, "goals": 0 },
+      { "team": "NOR", "from": 2024, "to": 2024, "caps": 1, "goals": 1 },
+      { "team": "NOR", "from": 2025, "to": 2025, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ISG" }
+  }
+}

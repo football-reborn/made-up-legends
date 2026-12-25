@@ -1,0 +1,43 @@
+{
+  "name": { "known": "Ángel Sanabria", "given": "Ángel", "family": "Sanabria" },
+  "born": "1919",
+  "nationality": "PAR",
+  "coach": {
+    "stature": 213,
+    "formation": "4-3-3",
+    "otherFormations": ["4-3-2-1", "4-4-2", "4-1-2-1-2", "1-3-3-1-2", "4-5-1", "4-3-1-2"],
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 3,
+      "discipline": -1,
+      "reading": 1,
+      "developing": 1,
+      "motivating": 2
+    },
+    "spells": [
+      { "team": "c0489-1930", "from": 1952, "to": 1958 },
+      { "team": "c0978-1924", "from": 1958, "to": 1960 },
+      { "team": "c0790-1904", "from": 1960, "to": 1961 },
+      { "teamName": "Be Quick Berhoven", "from": 1963, "to": 1964 },
+      { "team": "c0539-1924", "from": 1964, "to": 1964 },
+      { "team": "c0457-1947", "from": 1966, "to": 1967 },
+      { "team": "CIV", "from": 1967, "to": 1967 },
+      { "team": "TUN", "from": 1967, "to": 1971 },
+      { "team": "c1186-1910", "from": 1971, "to": 1972 },
+      { "team": "c1246-1977", "from": 1973, "to": 1974 },
+      { "team": "MAR", "from": 1974, "to": 1974 },
+      { "teamName": "Yeşilkale Gençlik", "from": 1974, "to": 1975 },
+      { "team": "MLI", "from": 1975, "to": 1975 },
+      { "team": "c1612-1902", "from": 1975, "to": 1977 },
+      { "team": "SEN", "from": 1979, "to": 1982 },
+      { "team": "c1377-1953", "from": 1982, "to": 1982 },
+      { "team": "c1612-1902", "from": 1982, "to": 1984 },
+      { "teamName": "Rajuso FC", "from": 1984, "to": 1984 },
+      { "team": "MLI", "from": 1987, "to": 1989 },
+      { "team": "TUN", "from": 1989, "to": 1991 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VQS" }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Damián Riveros", "given": "Damián", "family": "Riveros" },
+  "born": "1995",
+  "nationality": "PAR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "c0340-2016",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2015", "club": "c0340-2016", "apps": 1, "goals": 0 },
+      { "season": "2016", "clubName": "Bankello Harriers", "apps": 20, "goals": 0 },
+      { "season": "2016", "club": "c0340-2016" },
+      { "season": "2017", "club": "c0340-2016", "apps": 11, "goals": 0 },
+      { "season": "2018", "club": "c0340-2016", "apps": 16, "goals": 0 },
+      { "season": "2019", "club": "c0229-1905", "apps": 22, "goals": 2 },
+      { "season": "2019", "club": "c0340-2016" },
+      { "season": "2020", "club": "c0340-2016", "apps": 4, "goals": 0 },
+      { "season": "2020", "club": "c0273-1906" },
+      { "season": "2021", "club": "c0340-2016" },
+      { "season": "2021", "club": "c0342-1918" },
+      { "season": "2022", "club": "c0340-2016" },
+      { "season": "2022", "club": "c1668-1919" },
+      { "season": "2023", "club": "c1668-1919" },
+      { "season": "2023/24", "club": "c0239-1953" },
+      { "season": "2024", "club": "c1668-1919" },
+      { "season": "2025", "club": "c1668-1919" },
+      { "season": "2026", "club": "c1668-1919" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 2025, "to": 2025, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TAZ" }
+  }
+}

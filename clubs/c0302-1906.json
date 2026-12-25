@@ -1,0 +1,17 @@
+{
+  "name": "Clube Atlético Tupapava",
+  "shortName": "TUA",
+  "country": "BRA",
+  "founded": "1906",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend", "charge": "gladius" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#ecc42a", "socks": "#dc3a2c" },
+      "away": { "shirt": "#ecc42a", "shorts": "#dc3a2c", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Tarvia Undarum", "cloneShortName": "TVI" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Real Mirador",
+  "shortName": "MID",
+  "country": "ESP",
+  "founded": "1916",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "apis" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#ecc42a", "socks": "#dc3a2c" },
+      "away": { "shirt": "#ecc42a", "shorts": "#dc3a2c", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Marvacum Turrium", "cloneShortName": "MAC" }
+  }
+}

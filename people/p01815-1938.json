@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Jan Ghanmi", "given": "Jan", "family": "Ghanmi" },
+  "born": "1938",
+  "nationality": "SWE",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1964,
+    "mainClub": "c1174-1956",
+    "categories": {
+      "technical": 23,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 194,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 80,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 80,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 232,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 156,
+        "sweeping": 99,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1960", "club": "c1174-1956" },
+      { "season": "1961", "club": "c1174-1956" },
+      { "season": "1962", "club": "c1174-1956" },
+      { "season": "1963", "club": "c1174-1956" },
+      { "season": "1964", "club": "c1174-1956" },
+      { "season": "1965", "club": "c1174-1956" },
+      { "season": "1966", "club": "c1174-1956" },
+      { "season": "1967", "club": "c1174-1956" },
+      { "season": "1968", "club": "c1174-1956" },
+      { "season": "1969", "club": "c1174-1956" },
+      { "season": "1970", "club": "c1174-1956" },
+      { "season": "1971", "club": "c1174-1956" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1961, "to": 1961 },
+      { "team": "SWE", "from": 1962, "to": 1962 },
+      { "team": "SWE", "from": 1963, "to": 1963 },
+      { "team": "SWE", "from": 1964, "to": 1964 },
+      { "team": "SWE", "from": 1965, "to": 1965 },
+      { "team": "SWE", "from": 1966, "to": 1966 },
+      { "team": "SWE", "from": 1967, "to": 1967 },
+      { "team": "SWE", "from": 1968, "to": 1968 },
+      { "team": "SWE", "from": 1969, "to": 1969 },
+      { "team": "SWE", "from": 1970, "to": 1970 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HJX" }
+  }
+}

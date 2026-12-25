@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Robert Bratanić", "given": "Robert", "family": "Bratanić" },
+  "born": "1979",
+  "nationality": "CRO",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2002,
+    "mainClub": "c1762-1888",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1997/98", "club": "c1762-1888" },
+      { "season": "1998/99", "club": "c1762-1888" },
+      { "season": "1999/00", "club": "c1762-1888" },
+      { "season": "2000/01", "club": "c1762-1888" },
+      { "season": "2001/02", "club": "c1762-1888" },
+      { "season": "2002/03", "club": "c1762-1888" },
+      { "season": "2003/04", "club": "c1762-1888" },
+      { "season": "2004/05", "club": "c1762-1888" },
+      { "season": "2005/06", "club": "c1762-1888" },
+      { "season": "2006/07", "club": "c1762-1888" },
+      { "season": "2007/08", "club": "c1762-1888" },
+      { "season": "2008/09", "club": "c1762-1888" }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "from": 2000, "to": 2000 },
+      { "team": "CRO", "from": 2001, "to": 2001 },
+      { "team": "CRO", "from": 2002, "to": 2002 },
+      { "team": "CRO", "from": 2003, "to": 2003 },
+      { "team": "CRO", "from": 2004, "to": 2004 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MOW" }
+  }
+}

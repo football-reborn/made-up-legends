@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Antonín Bitnar", "given": "Antonín", "family": "Bitnar" },
+  "born": "1966",
+  "nationality": "TCH",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1992,
+    "mainClub": "c0256-1888",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 250,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 232,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1984", "club": "c0256-1888" },
+      { "season": "1985", "club": "c0256-1888" },
+      { "season": "1986", "club": "c0256-1888" },
+      { "season": "1987", "club": "c0256-1888" },
+      { "season": "1988", "club": "c0256-1888" },
+      { "season": "1989", "club": "c0256-1888" },
+      { "season": "1990", "club": "c0256-1888" },
+      { "season": "1991", "club": "c0256-1888" },
+      { "season": "1992", "club": "c0256-1888" },
+      { "season": "1993", "club": "c0256-1888" },
+      { "season": "1994", "club": "c0256-1888" },
+      { "season": "1995", "club": "c0382-1901", "apps": 13, "goals": 9 },
+      { "season": "1996", "club": "c0382-1901", "apps": 2, "goals": 0 },
+      { "season": "1997", "club": "c0382-1901", "apps": 2, "goals": 0 },
+      { "season": "1998", "clubName": "Gökyurt SK", "apps": 15, "goals": 1 },
+      { "season": "1998", "clubName": "SS Bredora" },
+      { "season": "1999", "clubName": "SS Bredora" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1988, "to": 1988 },
+      { "team": "TCH", "from": 1989, "to": 1989 },
+      { "team": "TCH", "from": 1990, "to": 1990 },
+      { "team": "TCH", "from": 1991, "to": 1991 },
+      { "team": "TCH", "from": 1992, "to": 1992 },
+      { "team": "TCH", "from": 1993, "to": 1993 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XXC" }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Kevin Dragičević", "given": "Kevin", "family": "Dragičević" },
+  "born": "1998",
+  "nationality": "GER",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2024,
+    "mainClub": "c0088-1902",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2016", "clubName": "IK Linnäs" },
+      { "season": "2017", "club": "c1437-1948", "apps": 0, "goals": 0 },
+      { "season": "2018", "club": "c1437-1948", "apps": 20, "goals": 0 },
+      { "season": "2018", "clubName": "Hwaseong SC", "apps": 2, "goals": 0 },
+      { "season": "2019", "club": "c1437-1948", "apps": 12, "goals": 1 },
+      { "season": "2019", "clubName": "Hwaseong SC", "apps": 2, "goals": 0 },
+      { "season": "2020", "club": "c1437-1948", "apps": 21, "goals": 0 },
+      { "season": "2021", "club": "c1437-1948", "apps": 29, "goals": 3 },
+      { "season": "2022", "club": "c1437-1948", "apps": 14, "goals": 0 },
+      { "season": "2022/23", "club": "c0088-1902", "apps": 21, "goals": 0 },
+      { "season": "2023/24", "club": "c0088-1902", "apps": 19, "goals": 0 },
+      { "season": "2024/25", "club": "c0088-1902", "apps": 8, "goals": 0 },
+      { "season": "2024/25", "club": "c0450-1940", "apps": 9, "goals": 0 },
+      { "season": "2025/26", "club": "c0450-1940", "apps": 28, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "U17", "from": 2015, "to": 2015 },
+      { "team": "GER", "squad": "U23", "from": 2018, "to": 2018 },
+      { "team": "GER", "from": 2021, "to": 2021, "caps": 1, "goals": 1 },
+      { "team": "GER", "from": 2022, "to": 2022, "caps": 1, "goals": 0 },
+      { "team": "GER", "from": 2023, "to": 2023, "caps": 8, "goals": 1 },
+      { "team": "GER", "from": 2024, "to": 2024, "caps": 2, "goals": 1 },
+      { "team": "GER", "from": 2025, "to": 2025, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NFL" }
+  }
+}

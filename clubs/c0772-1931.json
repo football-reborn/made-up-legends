@@ -1,0 +1,17 @@
+{
+  "name": "Independiente Torrenera",
+  "shortName": "TRE",
+  "country": "ESP",
+  "founded": "1931",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ec7820" },
+  "crest": { "partition": "per-fess", "charge": "pons" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#ec7820", "socks": "#dc3a2c" },
+      "away": { "shirt": "#ec7820", "shorts": "#dc3a2c", "socks": "#ec7820" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Lunaria Ventorum", "cloneShortName": "LAR" }
+  }
+}

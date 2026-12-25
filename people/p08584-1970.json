@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Reinaldo Villordo", "given": "Reinaldo", "family": "Villordo" },
+  "born": "1970",
+  "nationality": "ARG",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1999,
+    "mainClub": "c0461-1918",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1991", "clubName": "Virtus Dornatino" },
+      { "season": "1992", "clubName": "Virtus Dornatino" },
+      { "season": "1992", "club": "c0461-1918" },
+      { "season": "1993", "club": "c0461-1918" },
+      { "season": "1994", "club": "c0461-1918" },
+      { "season": "1995", "club": "c0062-1903" },
+      { "season": "1996/97", "club": "c0979-1927", "apps": 31, "goals": 6 },
+      { "season": "1997/98", "club": "c0979-1927", "apps": 30, "goals": 9 },
+      { "season": "1998/99", "club": "c0979-1927", "apps": 28, "goals": 7 },
+      { "season": "1999", "club": "c1101-1911" },
+      { "season": "2000", "club": "c1101-1911" },
+      { "season": "2001", "club": "c1101-1911" },
+      { "season": "2002", "club": "c1101-1911" },
+      { "season": "2003", "club": "c1101-1911" },
+      { "season": "2004", "club": "c1101-1911" },
+      { "season": "2005", "club": "c1101-1911" },
+      { "season": "2006", "club": "c1101-1911" },
+      { "season": "2007", "club": "c1101-1911" },
+      { "season": "2008", "club": "c1101-1911" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1993, "to": 1993, "caps": 5, "goals": 0 },
+      { "team": "ARG", "from": 1994, "to": 1994, "caps": 5, "goals": 5 },
+      { "team": "ARG", "from": 1995, "to": 1995, "caps": 6, "goals": 3 },
+      { "team": "ARG", "from": 1996, "to": 1996 },
+      { "team": "ARG", "from": 1997, "to": 1997 },
+      { "team": "ARG", "from": 1998, "to": 1998 },
+      { "team": "ARG", "from": 1999, "to": 1999 },
+      { "team": "ARG", "from": 2000, "to": 2000, "caps": 1, "goals": 2 },
+      { "team": "ARG", "from": 2001, "to": 2001, "caps": 6, "goals": 0 },
+      { "team": "ARG", "from": 2002, "to": 2002 },
+      { "team": "ARG", "from": 2003, "to": 2003 },
+      { "team": "ARG", "from": 2004, "to": 2004 },
+      { "team": "ARG", "from": 2005, "to": 2005, "caps": 1, "goals": 1 },
+      { "team": "ARG", "from": 2006, "to": 2006, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FNO" }
+  }
+}

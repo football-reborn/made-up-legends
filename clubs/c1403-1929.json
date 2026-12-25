@@ -1,0 +1,17 @@
+{
+  "name": "Slovan Vesov",
+  "shortName": "GAC",
+  "country": "CZE",
+  "founded": "1929",
+  "colours": { "primary": "#2e3d7a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-chevron", "charge": "equus" },
+  "kits": [
+    {
+      "home": { "shirt": "#2e3d7a", "shorts": "#dc3a2c", "socks": "#2e3d7a" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#2e3d7a", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Orvia Taurorum", "cloneShortName": "KJD" }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Eduard Zednik", "given": "Eduard", "family": "Zednik" },
+  "born": "1903",
+  "nationality": "AUT",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 1929,
+    "mainClub": "c0717-1877",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 137,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1920/21", "club": "c0676-1901", "apps": 16, "goals": 1 },
+      { "season": "1921/22", "club": "c0676-1901", "apps": 13, "goals": 3 },
+      { "season": "1922/23", "club": "c0676-1901", "apps": 29, "goals": 5 },
+      { "season": "1923/24", "club": "c0717-1877", "apps": 26, "goals": 3 },
+      { "season": "1924/25", "club": "c0717-1877", "apps": 13, "goals": 1 },
+      { "season": "1925/26", "club": "c0717-1877", "apps": 23, "goals": 3 },
+      { "season": "1926/27", "club": "c0717-1877", "apps": 33, "goals": 9 },
+      { "season": "1927/28", "club": "c0717-1877", "apps": 29, "goals": 8 },
+      { "season": "1928/29", "club": "c0717-1877", "apps": 11, "goals": 1 },
+      { "season": "1929/30", "club": "c0717-1877", "apps": 11, "goals": 0 },
+      { "season": "1930/31", "club": "c0717-1877", "apps": 1, "goals": 0 },
+      { "season": "1930/31", "club": "c0676-1901", "apps": 27, "goals": 7 },
+      { "season": "1931/32", "club": "c0161-1906", "apps": 28, "goals": 8 },
+      { "season": "1932/33", "club": "c0254-1920", "apps": 25, "goals": 5 },
+      { "season": "1933/34", "club": "c0019-1899", "apps": 18, "goals": 3 },
+      { "season": "1934/35", "club": "c0676-1901", "apps": 18, "goals": 7 },
+      { "season": "1935", "clubName": "FC Xizhou", "apps": 30, "goals": 12 },
+      { "season": "1936", "clubName": "FC Xizhou", "apps": 19, "goals": 6 },
+      { "season": "1937", "clubName": "FC Xizhou", "apps": 28, "goals": 10 },
+      { "season": "1937/38", "club": "c1515-1911", "apps": 10, "goals": 0 },
+      { "season": "1938/39", "club": "c0925-2006", "apps": 10, "goals": 0 },
+      { "season": "1939/40", "club": "c0044-1939", "apps": 28, "goals": 4 },
+      { "season": "1940/41", "club": "c0168-1930", "apps": 9, "goals": 1 },
+      { "season": "1941", "club": "c1405-1969", "apps": 24, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "squad": "U21", "from": 1922, "to": 1922 },
+      { "team": "AUT", "squad": "U21", "from": 1923, "to": 1923 },
+      { "team": "AUT", "from": 1922, "to": 1922, "caps": 5, "goals": 0 },
+      { "team": "AUT", "from": 1923, "to": 1923, "caps": 8, "goals": 2 },
+      { "team": "AUT", "from": 1924, "to": 1924, "caps": 12, "goals": 2 },
+      { "team": "AUT", "from": 1925, "to": 1925, "caps": 12, "goals": 0 },
+      { "team": "AUT", "from": 1926, "to": 1926, "caps": 6, "goals": 2 },
+      { "team": "AUT", "from": 1927, "to": 1927, "caps": 10, "goals": 4 },
+      { "team": "AUT", "from": 1928, "to": 1928, "caps": 14, "goals": 2 },
+      { "team": "AUT", "from": 1929, "to": 1929, "caps": 8, "goals": 1 },
+      { "team": "AUT", "from": 1930, "to": 1930, "caps": 10, "goals": 0 },
+      { "team": "AUT", "from": 1931, "to": 1931, "caps": 9, "goals": 3 },
+      { "team": "AUT", "from": 1932, "to": 1932, "caps": 14, "goals": 7 },
+      { "team": "AUT", "from": 1933, "to": 1933, "caps": 7, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BNC" }
+  }
+}

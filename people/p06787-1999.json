@@ -1,0 +1,117 @@
+{
+  "name": { "known": "John Opoku", "given": "John", "family": "Opoku" },
+  "born": "1999",
+  "nationality": "GHA",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "c1690-1901",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2019/20", "clubName": "Seodong SC", "apps": 1, "goals": 0 },
+      { "season": "2020/21", "clubName": "Seodong SC", "apps": 3, "goals": 1 },
+      { "season": "2020/21", "club": "c0504-1974" },
+      { "season": "2021/22", "club": "c1690-1901", "apps": 22, "goals": 1 },
+      { "season": "2021", "clubName": "Tell Fajr Club", "apps": 1, "goals": 0 },
+      { "season": "2022/23", "club": "c1690-1901", "apps": 7, "goals": 0 },
+      { "season": "2022/23", "club": "c0307-1913", "apps": 3, "goals": 0 },
+      { "season": "2023/24", "clubName": "Tama United" },
+      { "season": "2024", "club": "c0745-1902" }
+    ],
+    "nationalTeam": [
+      { "team": "GHA", "squad": "U17", "from": 2018, "to": 2018 },
+      { "team": "GHA", "from": 2018, "to": 2018, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LNT" }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Bruno Soler Ortega", "given": "Bruno", "family": "Soler Ortega" },
+  "born": "1998",
+  "nationality": "ESP",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "c0717-1877",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 99,
+        "flair": 232,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 99,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 232,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c0544-1952", "apps": 15, "goals": 1 },
+      { "season": "2019/20", "club": "c0544-1952", "apps": 29, "goals": 21 },
+      { "season": "2019/20", "club": "c1767-1931", "apps": 1, "goals": 0 },
+      { "season": "2020/21", "club": "c1767-1931", "apps": 24, "goals": 5 },
+      { "season": "2021/22", "club": "c1767-1931", "apps": 30, "goals": 16 },
+      { "season": "2022/23", "club": "c0193-2008", "apps": 31, "goals": 14 },
+      { "season": "2023/24", "club": "c0193-2008", "apps": 33, "goals": 13 },
+      { "season": "2024/25", "club": "c0717-1877", "apps": 30, "goals": 11 },
+      { "season": "2025/26", "club": "c0717-1877", "apps": 3, "goals": 1 },
+      { "season": "2026/27", "club": "c0717-1877", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U17", "from": 2017, "to": 2017 },
+      { "team": "ESP", "squad": "U17", "from": 2018, "to": 2018 },
+      { "team": "ESP", "squad": "U19", "from": 2019, "to": 2019 },
+      { "team": "ESP", "from": 2020, "to": 2020, "caps": 7, "goals": 1 },
+      { "team": "ESP", "from": 2021, "to": 2021, "caps": 11, "goals": 3 },
+      { "team": "ESP", "from": 2022, "to": 2022, "caps": 8, "goals": 6 },
+      { "team": "ESP", "from": 2023, "to": 2023, "caps": 12, "goals": 5 },
+      { "team": "ESP", "from": 2024, "to": 2024, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CNG" }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Alberto Díaz Ruiz-Cabello", "given": "Alberto", "family": "Díaz Ruiz-Cabello" },
+  "born": "1946",
+  "nationality": "ESP",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1971,
+    "mainClub": "c0610-1904",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 156,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1962/63", "clubName": "Entente Boisignac" },
+      { "season": "1963/64", "clubName": "Entente Boisignac" },
+      { "season": "1964/65", "clubName": "Entente Boisignac" },
+      { "season": "1965/66", "clubName": "Entente Boisignac" },
+      { "season": "1966/67", "clubName": "Entente Boisignac" },
+      { "season": "1967/68", "clubName": "Entente Boisignac" },
+      { "season": "1968/69", "clubName": "Entente Boisignac" },
+      { "season": "1969/70", "club": "c0610-1904" },
+      { "season": "1970/71", "club": "c0610-1904" },
+      { "season": "1971/72", "club": "c0610-1904" },
+      { "season": "1972/73", "club": "c0610-1904" },
+      { "season": "1973/74", "club": "c0610-1904" },
+      { "season": "1974/75", "club": "c0610-1904" },
+      { "season": "1975/76", "club": "c0610-1904" },
+      { "season": "1976/77", "clubName": "Entente Boisignac", "apps": 20, "goals": 6 },
+      { "season": "1977/78", "clubName": "Entente Boisignac", "apps": 6, "goals": 0 },
+      { "season": "1978/79", "clubName": "Entente Boisignac", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1965, "to": 1965 },
+      { "team": "ESP", "from": 1966, "to": 1966 },
+      { "team": "ESP", "from": 1967, "to": 1967 },
+      { "team": "ESP", "from": 1968, "to": 1968 },
+      { "team": "ESP", "from": 1969, "to": 1969 },
+      { "team": "ESP", "from": 1970, "to": 1970 },
+      { "team": "ESP", "from": 1971, "to": 1971 },
+      { "team": "ESP", "from": 1972, "to": 1972 },
+      { "team": "ESP", "from": 1973, "to": 1973 },
+      { "team": "ESP", "from": 1974, "to": 1974 },
+      { "team": "ESP", "from": 1975, "to": 1975 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PSK" }
+  }
+}

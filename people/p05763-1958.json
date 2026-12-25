@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Youri Filippi", "given": "Youri", "family": "Filippi" },
+  "born": "1958",
+  "nationality": "FRA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1984,
+    "mainClub": "c1144-1914",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 194,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 250,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1976/77", "club": "c0947-1944" },
+      { "season": "1977/78", "club": "c0947-1944" },
+      { "season": "1978/79", "club": "c0947-1944" },
+      { "season": "1979/80", "club": "c0947-1944" },
+      { "season": "1979/80", "club": "c0949-1944" },
+      { "season": "1980/81", "club": "c0949-1944" },
+      { "season": "1981/82", "club": "c1144-1914" },
+      { "season": "1982/83", "club": "c1144-1914", "apps": 29, "goals": 1 },
+      { "season": "1983/84", "club": "c1144-1914", "apps": 29, "goals": 4 },
+      { "season": "1984/85", "club": "c1144-1914", "apps": 26, "goals": 2 },
+      { "season": "1985/86", "club": "c1144-1914", "apps": 29, "goals": 4 },
+      { "season": "1986/87", "clubName": "FC Florova", "apps": 30, "goals": 6 },
+      { "season": "1987/88", "clubName": "FC Florova", "apps": 29, "goals": 2 },
+      { "season": "1988/89", "clubName": "FC Florova", "apps": 34, "goals": 7 },
+      { "season": "1989/90", "club": "c1294-1891", "apps": 26, "goals": 2 },
+      { "season": "1990/91", "club": "c1294-1891", "apps": 35, "goals": 4 },
+      { "season": "1991/92", "club": "c1294-1891", "apps": 32, "goals": 5 },
+      { "season": "1992/93", "club": "c1294-1891", "apps": 29, "goals": 2 },
+      { "season": "1993/94", "club": "c1643-1913" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1978, "to": 1978, "caps": 2, "goals": 0 },
+      { "team": "FRA", "from": 1979, "to": 1979, "caps": 3, "goals": 0 },
+      { "team": "FRA", "from": 1980, "to": 1980, "caps": 8, "goals": 0 },
+      { "team": "FRA", "from": 1981, "to": 1981, "caps": 2, "goals": 0 },
+      { "team": "FRA", "from": 1982, "to": 1982, "caps": 4, "goals": 0 },
+      { "team": "FRA", "from": 1983, "to": 1983, "caps": 5, "goals": 0 },
+      { "team": "FRA", "from": 1984, "to": 1984, "caps": 12, "goals": 1 },
+      { "team": "FRA", "from": 1985, "to": 1985, "caps": 15, "goals": 0 },
+      { "team": "FRA", "from": 1986, "to": 1986, "caps": 9, "goals": 1 },
+      { "team": "FRA", "from": 1987, "to": 1987, "caps": 2, "goals": 0 },
+      { "team": "FRA", "from": 1988, "to": 1988, "caps": 2, "goals": 0 },
+      { "team": "FRA", "from": 1989, "to": 1989, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GTF" }
+  }
+}

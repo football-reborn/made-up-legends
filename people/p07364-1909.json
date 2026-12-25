@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Ladislav Pölz", "given": "Ladislav", "family": "Pölz" },
+  "born": "1909",
+  "nationality": "TCH",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1935,
+    "mainClub": "c0436-1891",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1927/28", "club": "c1801-1961", "apps": 6, "goals": 0 },
+      { "season": "1928/29", "club": "c1801-1961", "apps": 8, "goals": 1 },
+      { "season": "1928/29", "club": "c0436-1891", "apps": 0, "goals": 0 },
+      { "season": "1929/30", "club": "c1748-1911", "apps": 27, "goals": 2 },
+      { "season": "1930/31", "club": "c1748-1911", "apps": 12, "goals": 0 },
+      { "season": "1931/32", "clubName": "Paratinga FC", "apps": 9, "goals": 1 },
+      { "season": "1932/33", "clubName": "Chimia Roşiia", "apps": 14, "goals": 0 },
+      { "season": "1933/34", "club": "c1320-2007", "apps": 0, "goals": 0 },
+      { "season": "1934/35", "club": "c1320-2007", "apps": 13, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1930, "to": 1930 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZUN" }
+  }
+}

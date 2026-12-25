@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Vidin Tsonchev", "given": "Vidin", "family": "Tsonchev" },
+  "born": "1949",
+  "nationality": "BUL",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1977,
+    "mainClub": "c0917-1900",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1964", "club": "c0426-1907", "apps": 1, "goals": 0 },
+      { "season": "1965", "club": "c0426-1907", "apps": 6, "goals": 0 },
+      { "season": "1966", "club": "c0426-1907", "apps": 19, "goals": 0 },
+      { "season": "1967", "club": "c0426-1907", "apps": 21, "goals": 8 },
+      { "season": "1968", "club": "c1360-1910", "apps": 23, "goals": 2 },
+      { "season": "1969", "club": "c1654-1906", "apps": 28, "goals": 3 },
+      { "season": "1970", "club": "c1654-1906", "apps": 29, "goals": 4 },
+      { "season": "1971", "club": "c1654-1906", "apps": 14, "goals": 2 },
+      { "season": "1971/72", "club": "c0026-1915", "apps": 18, "goals": 4 },
+      { "season": "1972/73", "club": "c0026-1915", "apps": 14, "goals": 3 },
+      { "season": "1973/74", "club": "c0026-1915", "apps": 4, "goals": 0 },
+      { "season": "1974", "club": "c1364-1893", "apps": 24, "goals": 1 },
+      { "season": "1975", "club": "c0917-1900" },
+      { "season": "1976", "club": "c0917-1900" },
+      { "season": "1977", "club": "c0917-1900" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "squad": "U17", "from": 1966, "to": 1966 },
+      { "team": "BUL", "squad": "U19", "from": 1967, "to": 1967 },
+      { "team": "BUL", "squad": "U21", "from": 1968, "to": 1968 },
+      { "team": "BUL", "squad": "U21", "from": 1969, "to": 1969 },
+      { "team": "BUL", "squad": "U21", "from": 1970, "to": 1970 },
+      { "team": "BUL", "from": 1969, "to": 1969, "caps": 1, "goals": 0 },
+      { "team": "BUL", "from": 1970, "to": 1970, "caps": 2, "goals": 0 },
+      { "team": "BUL", "from": 1971, "to": 1971, "caps": 0, "goals": 0 },
+      { "team": "BUL", "from": 1972, "to": 1972, "caps": 1, "goals": 1 },
+      { "team": "BUL", "from": 1973, "to": 1973, "caps": 1, "goals": 0 },
+      { "team": "BUL", "from": 1974, "to": 1974, "caps": 1, "goals": 1 },
+      { "team": "BUL", "from": 1975, "to": 1975, "caps": 1, "goals": 0 },
+      { "team": "BUL", "from": 1976, "to": 1976, "caps": 1, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RYM" }
+  }
+}

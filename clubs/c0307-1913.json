@@ -1,0 +1,17 @@
+{
+  "name": "Clube Penainha",
+  "shortName": "PEH",
+  "country": "POR",
+  "founded": "1913",
+  "colours": { "primary": "#ecc42a", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-pale", "charge": "ancora" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#2e3d7a", "socks": "#ecc42a" },
+      "away": { "shirt": "#2e3d7a", "shorts": "#ecc42a", "socks": "#2e3d7a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Arvium Montium", "cloneShortName": "VZQ" }
+  }
+}

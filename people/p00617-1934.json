@@ -1,0 +1,141 @@
+{
+  "name": { "known": "František Hejl", "given": "František", "family": "Hejl" },
+  "born": "1934",
+  "nationality": "TCH",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1960,
+    "mainClub": "c0808-1906",
+    "categories": {
+      "technical": 213,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 250,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 213,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 232,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 250,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1954", "club": "c0808-1906" },
+      { "season": "1955", "club": "c0808-1906" },
+      { "season": "1956", "club": "c0808-1906" },
+      { "season": "1957", "club": "c0808-1906" },
+      { "season": "1958", "club": "c0808-1906" },
+      { "season": "1959", "club": "c0808-1906" },
+      { "season": "1960", "club": "c0808-1906" },
+      { "season": "1961", "club": "c0808-1906" },
+      { "season": "1962", "club": "c0808-1906" },
+      { "season": "1963", "club": "c0808-1906" },
+      { "season": "1964", "club": "c0808-1906" },
+      { "season": "1965/66", "club": "c0808-1906" },
+      { "season": "1966/67", "club": "c0808-1906" },
+      { "season": "1967/68", "club": "c0808-1906" },
+      { "season": "1968/69", "club": "c0808-1906" },
+      { "season": "1969/70", "club": "c0808-1906" },
+      { "season": "1970/71", "club": "c0808-1906" },
+      { "season": "1971/72", "club": "c0808-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1953, "to": 1953, "caps": 0, "goals": 0 },
+      { "team": "TCH", "from": 1954, "to": 1954, "caps": 1, "goals": 0 },
+      { "team": "TCH", "from": 1955, "to": 1955, "caps": 1, "goals": 1 },
+      { "team": "TCH", "from": 1956, "to": 1956, "caps": 9, "goals": 1 },
+      { "team": "TCH", "from": 1957, "to": 1957, "caps": 4, "goals": 0 },
+      { "team": "TCH", "from": 1958, "to": 1958, "caps": 1, "goals": 0 },
+      { "team": "TCH", "from": 1959, "to": 1959, "caps": 2, "goals": 0 },
+      { "team": "TCH", "from": 1960, "to": 1960, "caps": 1, "goals": 0 },
+      { "team": "TCH", "from": 1961, "to": 1961, "caps": 1, "goals": 1 },
+      { "team": "TCH", "from": 1962, "to": 1962, "caps": 1, "goals": 1 },
+      { "team": "TCH", "from": 1963, "to": 1963, "caps": 1, "goals": 1 },
+      { "team": "TCH", "from": 1964, "to": 1964, "caps": 5, "goals": 1 },
+      { "team": "TCH", "from": 1965, "to": 1965, "caps": 3, "goals": 1 },
+      { "team": "TCH", "from": 1966, "to": 1966, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AEO" }
+  }
+}

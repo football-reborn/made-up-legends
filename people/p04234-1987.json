@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Eduardo Jurado", "given": "Eduardo", "family": "Jurado" },
+  "born": "1987",
+  "nationality": "ESP",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2013,
+    "mainClub": "c1619-1928",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c1297-1996", "apps": 20, "goals": 0 },
+      { "season": "2005/06", "clubName": "Jeunesse Tukeltu" },
+      { "season": "2005/06", "clubName": "Olympique Beaucourt" },
+      { "season": "2006/07", "clubName": "Olympique Beaucourt" },
+      { "season": "2007/08", "club": "c1373-1943", "apps": 32, "goals": 0 },
+      { "season": "2009", "club": "c0523-2013" },
+      { "season": "2010", "club": "c0523-2013" },
+      { "season": "2010/11", "club": "c0672-1916", "apps": 16, "goals": 0 },
+      { "season": "2011", "club": "c0523-2013" },
+      { "season": "2011/12", "club": "c0672-1916", "apps": 8, "goals": 0 },
+      { "season": "2012/13", "club": "c1390-1913", "apps": 4, "goals": 0 },
+      { "season": "2012/13", "club": "c1619-1928" },
+      { "season": "2013/14", "club": "c1619-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2006, "to": 2006 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RLU" }
+  }
+}

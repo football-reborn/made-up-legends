@@ -1,0 +1,135 @@
+{
+  "name": { "known": "David Kubiš", "given": "David", "family": "Kubiš" },
+  "born": "1981",
+  "nationality": "SVK",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "LMF", "level": 3 },
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2007,
+    "mainClub": "c1455-1872",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2000/01", "club": "c1455-1872", "apps": 8, "goals": 0 },
+      { "season": "2001/02", "club": "c1455-1872", "apps": 41, "goals": 0 },
+      { "season": "2002/03", "club": "c1455-1872", "apps": 41, "goals": 0 },
+      { "season": "2003/04", "club": "c1455-1872", "apps": 31, "goals": 0 },
+      { "season": "2004/05", "club": "c1455-1872", "apps": 37, "goals": 1 },
+      { "season": "2005/06", "club": "c1455-1872", "apps": 32, "goals": 1 },
+      { "season": "2006/07", "club": "c1455-1872", "apps": 33, "goals": 1 },
+      { "season": "2007/08", "club": "c1455-1872", "apps": 34, "goals": 4 },
+      { "season": "2008/09", "club": "c1455-1872", "apps": 32, "goals": 1 },
+      { "season": "2009/10", "club": "c1455-1872", "apps": 17, "goals": 1 },
+      { "season": "2009/10", "club": "c1567-1883", "apps": 12, "goals": 0 },
+      { "season": "2010/11", "club": "c1567-1883", "apps": 22, "goals": 1 },
+      { "season": "2011/12", "club": "c1567-1883", "apps": 15, "goals": 0 },
+      { "season": "2012/13", "club": "c1108-1881", "apps": 42, "goals": 1 },
+      { "season": "2013/14", "club": "c1108-1881", "apps": 39, "goals": 1 },
+      { "season": "2014/15", "club": "c1108-1881", "apps": 39, "goals": 1 },
+      { "season": "2015/16", "club": "c1108-1881", "apps": 41, "goals": 2 },
+      { "season": "2016/17", "club": "c1108-1881", "apps": 30, "goals": 1 },
+      { "season": "2017/18", "club": "c1108-1881", "apps": 18, "goals": 0 },
+      { "season": "2017/18", "clubName": "Najm Umm Baida" }
+    ],
+    "nationalTeam": [
+      { "team": "SVK", "from": 2006, "to": 2006, "caps": 3, "goals": 0 },
+      { "team": "SVK", "from": 2007, "to": 2007, "caps": 3, "goals": 0 },
+      { "team": "SVK", "from": 2008, "to": 2008, "caps": 6, "goals": 0 },
+      { "team": "SVK", "from": 2009, "to": 2009, "caps": 7, "goals": 0 },
+      { "team": "SVK", "from": 2010, "to": 2010, "caps": 8, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DWZ" }
+  }
+}

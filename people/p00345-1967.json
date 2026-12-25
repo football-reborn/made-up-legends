@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Alexi Ferreira", "given": "Alexi", "family": "Ferreira" },
+  "born": "1967",
+  "nationality": "BRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1993,
+    "mainClub": "c1825-1972",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1986/87", "club": "c0357-1966" },
+      { "season": "1987/88", "club": "c0357-1966", "apps": 25, "goals": 1 },
+      { "season": "1988/89", "club": "c0357-1966", "apps": 23, "goals": 1 },
+      { "season": "1989/90", "club": "c0357-1966", "apps": 27, "goals": 7 },
+      { "season": "1990/91", "club": "c0357-1966", "apps": 27, "goals": 2 },
+      { "season": "1991/92", "club": "c0357-1966", "apps": 0, "goals": 0 },
+      { "season": "1991/92", "club": "c1825-1972", "apps": 25, "goals": 3 },
+      { "season": "1992/93", "club": "c1825-1972", "apps": 15, "goals": 3 },
+      { "season": "1993/94", "club": "c0357-1966", "apps": 13, "goals": 0 },
+      { "season": "1993/94", "club": "c1825-1972", "apps": 3, "goals": 0 },
+      { "season": "1994/95", "club": "c0357-1966", "apps": 30, "goals": 12 },
+      { "season": "1995/96", "club": "c0161-1906", "apps": 25, "goals": 5 },
+      { "season": "1996/97", "club": "c0161-1906", "apps": 26, "goals": 0 },
+      { "season": "1997/98", "club": "c1825-1972", "apps": 3, "goals": 0 },
+      { "season": "1998/99", "club": "c0360-1921", "apps": 10, "goals": 1 },
+      { "season": "1999/00", "club": "c0044-1939", "apps": 30, "goals": 9 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U21", "from": 1987, "to": 1987 },
+      { "team": "BRA", "squad": "U21", "from": 1988, "to": 1988 },
+      { "team": "BRA", "from": 1990, "to": 1990 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YUA" }
+  }
+}

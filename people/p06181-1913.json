@@ -1,0 +1,25 @@
+{
+  "name": { "known": "Levin Kuck", "given": "Levin", "family": "Kuck" },
+  "born": "1913",
+  "nationality": "GER",
+  "coach": {
+    "stature": 137,
+    "formation": "1-3-3-3",
+    "otherFormations": ["2-3-5", "2-3-2-3", "1-3-3-1-2"],
+    "characteristics": { "mentality": 3, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "teamName": "Tiszapatak TE", "from": 1953, "to": 1956 },
+      { "teamName": "Sporting Cereira", "from": 1956, "to": 1958 },
+      { "teamName": "Quick Hoogloo", "from": 1958, "to": 1960 },
+      { "team": "c1614-1911", "from": 1960, "to": 1961 },
+      { "team": "c1218-1923", "from": 1961, "to": 1961 },
+      { "teamName": "Liponik", "from": 1961, "to": 1963 },
+      { "teamName": "Lundnäs BK", "from": 1963, "to": 1964 },
+      { "teamName": "Anoona FC", "from": 1964, "to": 1965 },
+      { "team": "c1614-1911", "from": 1965, "to": 1967 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XDE" }
+  }
+}

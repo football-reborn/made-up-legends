@@ -1,0 +1,17 @@
+{
+  "name": "Raldale Athletic",
+  "shortName": "RLD",
+  "country": "WAL",
+  "founded": "1914",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "ursus" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" },
+      "away": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Dorina Leonum", "cloneShortName": "POW" }
+  }
+}

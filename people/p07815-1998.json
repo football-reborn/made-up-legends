@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Alan Nott", "given": "Alan", "family": "Nott" },
+  "born": "1998",
+  "nationality": "ENG",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c0566-1878",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2019", "club": "c0062-1903", "apps": 10, "goals": 0 },
+      { "season": "2020", "club": "c0062-1903", "apps": 26, "goals": 1 },
+      { "season": "2021", "club": "c0062-1903", "apps": 34, "goals": 1 },
+      { "season": "2022", "club": "c0062-1903", "apps": 31, "goals": 0 },
+      { "season": "2023", "club": "c0062-1903", "apps": 12, "goals": 0 },
+      { "season": "2023/24", "club": "c0566-1878", "apps": 33, "goals": 0 },
+      { "season": "2024/25", "club": "c0566-1878", "apps": 35, "goals": 1 },
+      { "season": "2025/26", "club": "c0566-1878", "apps": 8, "goals": 0 },
+      { "season": "2026/27", "club": "c0566-1878", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 2022, "to": 2022, "caps": 3, "goals": 0 },
+      { "team": "ENG", "from": 2023, "to": 2023, "caps": 6, "goals": 1 },
+      { "team": "ENG", "from": 2024, "to": 2024, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EMF" }
+  }
+}

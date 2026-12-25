@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Leandro Herrera", "given": "Leandro", "family": "Herrera" },
+  "born": "1912",
+  "nationality": "ARG",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1937,
+    "mainClub": "c1332-1894",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 175,
+      "intangibles": 99
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 7,
+        "longPassing": 23,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 7,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 23,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 23,
+        "decisions": 80,
+        "communication": 156,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 175,
+        "distribution": 99,
+        "sweeping": 80,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 42,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 80,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 80,
+        "bigGameTemperament": 118
+      }
+    }
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WCW" }
+  }
+}

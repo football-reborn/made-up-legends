@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Yoshito Kubo", "given": "Yoshito", "family": "Kubo" },
+  "born": "1986",
+  "nationality": "JPN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2012,
+    "mainClub": "c0511-1943",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 232,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2001/02", "clubName": "CD Torrealta" },
+      { "season": "2002/03", "clubName": "CD Torrealta" },
+      { "season": "2003/04", "clubName": "CD Torrealta" },
+      { "season": "2004/05", "clubName": "CD Torrealta" },
+      { "season": "2005/06", "club": "c0522-1945", "apps": 3, "goals": 0 },
+      { "season": "2006/07", "clubName": "CD Torrealta" },
+      { "season": "2006/07", "club": "c1120-1989" },
+      { "season": "2006/07", "club": "c0511-1943", "apps": 21, "goals": 12 },
+      { "season": "2007/08", "club": "c0511-1943", "apps": 22, "goals": 13 },
+      { "season": "2008/09", "club": "c0511-1943", "apps": 29, "goals": 8 },
+      { "season": "2009/10", "club": "c0511-1943" },
+      { "season": "2009/10", "club": "c0656-1928", "apps": 8, "goals": 2 },
+      { "season": "2010/11", "club": "c0511-1943" },
+      { "season": "2010/11", "club": "c0656-1928" },
+      { "season": "2011/12", "club": "c1057-1949", "apps": 10, "goals": 3 },
+      { "season": "2012/13", "club": "c0511-1943", "apps": 1, "goals": 1 },
+      { "season": "2012/13", "club": "c1057-1949" },
+      { "season": "2013/14", "club": "c1308-1909", "apps": 7, "goals": 2 },
+      { "season": "2013/14", "club": "c1827-1901" },
+      { "season": "2014/15", "club": "c1057-1949", "apps": 1, "goals": 1 },
+      { "season": "2014/15", "club": "c1308-1909" },
+      { "season": "2015/16", "club": "c0511-1943" },
+      { "season": "2015", "clubName": "Zvezda Brodec" },
+      { "season": "2015", "clubName": "Entente Vilières" }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 2005, "to": 2005, "caps": 4, "goals": 2 },
+      { "team": "JPN", "from": 2006, "to": 2006, "caps": 3, "goals": 0 },
+      { "team": "JPN", "from": 2007, "to": 2007 },
+      { "team": "JPN", "from": 2008, "to": 2008 },
+      { "team": "JPN", "from": 2009, "to": 2009, "caps": 5, "goals": 1 },
+      { "team": "JPN", "from": 2010, "to": 2010, "caps": 0, "goals": 0 },
+      { "team": "JPN", "from": 2011, "to": 2011, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AKV" }
+  }
+}

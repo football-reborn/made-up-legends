@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Frank Wittkowski", "given": "Frank", "family": "Wittkowski" },
+  "born": "1987",
+  "nationality": "GER",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "RDM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "CDF", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2013,
+    "mainClub": "c0672-1916",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c0672-1916" },
+      { "season": "2009/10", "club": "c0672-1916" },
+      { "season": "2010/11", "club": "c0672-1916" },
+      { "season": "2011/12", "club": "c0672-1916" },
+      { "season": "2012/13", "club": "c0672-1916" },
+      { "season": "2013/14", "club": "c0672-1916" },
+      { "season": "2014/15", "club": "c0672-1916" },
+      { "season": "2015/16", "club": "c0672-1916" },
+      { "season": "2016/17", "club": "c1551-1865", "apps": 34, "goals": 0 },
+      { "season": "2017/18", "club": "c1551-1865", "apps": 32, "goals": 0 },
+      { "season": "2018/19", "club": "c1551-1865", "apps": 34, "goals": 1 },
+      { "season": "2019/20", "club": "c1551-1865", "apps": 21, "goals": 0 },
+      { "season": "2020/21", "club": "c1551-1865", "apps": 17, "goals": 0 },
+      { "season": "2021/22", "club": "c1777-1882", "apps": 26, "goals": 0 },
+      { "season": "2022/23", "club": "c1777-1882", "apps": 26, "goals": 1 },
+      { "season": "2023/24", "club": "c1777-1882", "apps": 21, "goals": 0 },
+      { "season": "2024/25", "club": "c1777-1882", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 2010, "to": 2010 },
+      { "team": "GER", "from": 2011, "to": 2011 },
+      { "team": "GER", "from": 2012, "to": 2012 },
+      { "team": "GER", "from": 2013, "to": 2013 },
+      { "team": "GER", "from": 2014, "to": 2014 },
+      { "team": "GER", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "URB" }
+  }
+}

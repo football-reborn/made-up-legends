@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Michael Kainrath", "given": "Michael", "family": "Kainrath" },
+  "born": "1971",
+  "nationality": "AUT",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RFW", "level": 2 },
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1997,
+    "mainClub": "c0994-1908",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 232,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 250,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1987/88", "club": "c0994-1908", "apps": 0 },
+      { "season": "1988/89", "club": "c0994-1908", "apps": 0 },
+      { "season": "1989/90", "clubName": "União Louelo", "apps": 6 },
+      { "season": "1990/91", "clubName": "União Louelo", "apps": 14 },
+      { "season": "1991/92", "clubName": "União Louelo", "apps": 7 },
+      { "season": "1992/93", "clubName": "União Louelo", "apps": 9 },
+      { "season": "1992/93", "club": "c0773-1976", "apps": 0, "goals": 0 },
+      { "season": "1993/94", "clubName": "União Louelo", "apps": 7 },
+      { "season": "1994/95", "clubName": "União Louelo", "apps": 6 },
+      { "season": "1995/96", "club": "c0994-1908", "apps": 0 },
+      { "season": "1996/97", "club": "c0994-1908", "apps": 6 },
+      { "season": "1997/98", "club": "c0994-1908", "apps": 13 },
+      { "season": "1998/99", "club": "c0994-1908", "apps": 17 },
+      { "season": "1999/00", "club": "c0994-1908", "apps": 7 },
+      { "season": "2000/01", "club": "c0994-1908", "apps": 4 },
+      { "season": "2001/02", "club": "c0994-1908", "apps": 14 },
+      { "season": "2002/03", "club": "c0994-1908", "apps": 9 },
+      { "season": "2003/04", "club": "c0994-1908", "apps": 5 }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 1994, "to": 1994 },
+      { "team": "AUT", "from": 1995, "to": 1995 },
+      { "team": "AUT", "from": 1996, "to": 1996 },
+      { "team": "AUT", "from": 1997, "to": 1997 },
+      { "team": "AUT", "from": 1998, "to": 1998 },
+      { "team": "AUT", "from": 1999, "to": 1999 },
+      { "team": "AUT", "from": 2000, "to": 2000 },
+      { "team": "AUT", "from": 2001, "to": 2001 },
+      { "team": "AUT", "from": 2002, "to": 2002 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CLI" }
+  }
+}

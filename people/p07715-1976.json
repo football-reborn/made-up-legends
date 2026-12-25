@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Tadao Suzuki", "given": "Tadao", "family": "Suzuki" },
+  "born": "1976",
+  "nationality": "JPN",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2002,
+    "mainClub": "c0126-1908",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1996/97", "clubName": "Megakastro FC", "apps": 33, "goals": 5 },
+      { "season": "1997/98", "clubName": "Megakastro FC", "apps": 32, "goals": 2 },
+      { "season": "1998/99", "club": "c0126-1908", "apps": 29, "goals": 3 },
+      { "season": "1999/00", "club": "c0126-1908", "apps": 32, "goals": 0 },
+      { "season": "2000/01", "club": "c0126-1908", "apps": 29, "goals": 1 },
+      { "season": "2001/02", "club": "c0126-1908", "apps": 36, "goals": 2 },
+      { "season": "2002/03", "club": "c0126-1908", "apps": 35, "goals": 2 },
+      { "season": "2003/04", "club": "c0126-1908", "apps": 28, "goals": 1 },
+      { "season": "2004/05", "club": "c0126-1908", "apps": 32, "goals": 1 },
+      { "season": "2005/06", "club": "c0126-1908", "apps": 29, "goals": 1 },
+      { "season": "2006/07", "club": "c0126-1908", "apps": 16, "goals": 3 },
+      { "season": "2006/07", "club": "c1795-1897", "apps": 21, "goals": 2 },
+      { "season": "2007/08", "club": "c0019-1899", "apps": 36, "goals": 2 },
+      { "season": "2008/09", "club": "c0869-1908", "apps": 32, "goals": 0 },
+      { "season": "2009/10", "club": "c0869-1908", "apps": 0, "goals": 0 },
+      { "season": "2009/10", "club": "c1797-1917", "apps": 36, "goals": 2 },
+      { "season": "2010/11", "club": "c1797-1917", "apps": 26, "goals": 0 },
+      { "season": "2011/12", "club": "c1797-1917", "apps": 23, "goals": 1 },
+      { "season": "2012/13", "club": "c1797-1917", "apps": 24, "goals": 1 },
+      { "season": "2013/14", "club": "c0126-1908", "apps": 15, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BXF" }
+  }
+}

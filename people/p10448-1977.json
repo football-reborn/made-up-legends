@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Roberto Vázquez", "given": "Roberto", "family": "Vázquez" },
+  "born": "1977",
+  "nationality": "MEX",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RFW", "level": 3 },
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2003,
+    "mainClub": "c0691-1900",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 250,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1994", "clubName": "Defensor Guacillo" },
+      { "season": "1995", "clubName": "Defensor Guacillo" },
+      { "season": "1996", "clubName": "Defensor Guacillo" },
+      { "season": "1997", "clubName": "Defensor Guacillo" },
+      { "season": "1997", "club": "c0691-1900" },
+      { "season": "1998", "club": "c0691-1900" },
+      { "season": "1999", "club": "c0691-1900" },
+      { "season": "2000", "club": "c0691-1900" },
+      { "season": "2001", "club": "c0062-1903" },
+      { "season": "2002", "club": "c0062-1903" },
+      { "season": "2003", "club": "c0691-1900" },
+      { "season": "2004", "club": "c0691-1900" },
+      { "season": "2005", "club": "c0691-1900" },
+      { "season": "2006", "club": "c0691-1900" },
+      { "season": "2007", "club": "c0691-1900" },
+      { "season": "2008", "club": "c0691-1900" },
+      { "season": "2009", "club": "c0691-1900" },
+      { "season": "2010", "club": "c0691-1900" },
+      { "season": "2011", "club": "c0691-1900" },
+      { "season": "2011", "clubName": "Defensor Guacillo" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 2000, "to": 2000, "caps": 8, "goals": 6 },
+      { "team": "MEX", "from": 2001, "to": 2001, "caps": 5, "goals": 0 },
+      { "team": "MEX", "from": 2002, "to": 2002, "caps": 1, "goals": 0 },
+      { "team": "MEX", "from": 2003, "to": 2003, "caps": 0, "goals": 0 },
+      { "team": "MEX", "from": 2004, "to": 2004, "caps": 4, "goals": 8 },
+      { "team": "MEX", "from": 2005, "to": 2005, "caps": 10, "goals": 13 },
+      { "team": "MEX", "from": 2006, "to": 2006, "caps": 0, "goals": 0 },
+      { "team": "MEX", "from": 2007, "to": 2007, "caps": 5, "goals": 2 },
+      { "team": "MEX", "from": 2008, "to": 2008, "caps": 4, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VCU" }
+  }
+}

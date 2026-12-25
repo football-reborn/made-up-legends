@@ -1,0 +1,17 @@
+{
+  "name": "US Beauange",
+  "shortName": "BEU",
+  "country": "FRA",
+  "founded": "1989",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "apis" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#1b1712", "socks": "#efe6d4" },
+      "away": { "shirt": "#1b1712", "shorts": "#efe6d4", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Valvona Liliorum", "cloneShortName": "VAO" }
+  }
+}

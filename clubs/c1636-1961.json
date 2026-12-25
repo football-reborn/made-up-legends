@@ -1,0 +1,17 @@
+{
+  "name": "TSV Eichheim",
+  "shortName": "EIH",
+  "country": "GER",
+  "founded": "1961",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "luna" },
+  "kits": [
+    {
+      "home": { "shirt": "#88282e", "shorts": "#efe6d4", "socks": "#88282e" },
+      "away": { "shirt": "#efe6d4", "shorts": "#88282e", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Terium Apium", "cloneShortName": "TEI" }
+  }
+}

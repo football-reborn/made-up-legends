@@ -1,0 +1,108 @@
+{
+  "name": { "known": "Alpay Çakır", "given": "Alpay", "family": "Çakır" },
+  "born": "2003",
+  "nationality": "TUR",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "c1782-1950",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2023/24", "club": "c0387-2000", "apps": 8, "goals": 0 },
+      { "season": "2024/25", "club": "c0414-1999", "apps": 27, "goals": 0 },
+      { "season": "2025/26", "club": "c1782-1950", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 2024, "to": 2024, "caps": 3, "goals": 0 },
+      { "team": "TUR", "from": 2025, "to": 2025, "caps": 10, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MOF" }
+  }
+}

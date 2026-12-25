@@ -1,0 +1,17 @@
+{
+  "name": "Normouth Wanderers",
+  "shortName": "NRM",
+  "country": "USA",
+  "founded": "2016",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-chevron", "charge": "falco" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Tarvia Fontium", "cloneShortName": "XWH" }
+  }
+}

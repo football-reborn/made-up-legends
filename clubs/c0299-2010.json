@@ -1,0 +1,17 @@
+{
+  "name": "Clube Atlético Ipatuba",
+  "shortName": "IPN",
+  "country": "BRA",
+  "founded": "2010",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "quarterly", "charge": "quercus" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Terina Ursorum", "cloneShortName": "TIN" }
+  }
+}

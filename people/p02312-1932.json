@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Aleksandr Morshchakov", "given": "Aleksandr", "family": "Morshchakov" },
+  "born": "1932",
+  "nationality": "URS",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1958,
+    "mainClub": "c0532-1937",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 250,
+        "longPassing": 250,
+        "crossing": 194,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 232,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 250,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 250,
+        "versatility": 194,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 232,
+        "roleLearning": 250,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "nationalTeam": [
+      { "team": "URS", "from": 1951, "to": 1951, "caps": 1, "goals": 0 },
+      { "team": "URS", "from": 1952, "to": 1952, "caps": 1, "goals": 0 },
+      { "team": "URS", "from": 1953, "to": 1953, "caps": 3, "goals": 2 },
+      { "team": "URS", "from": 1954, "to": 1954, "caps": 1, "goals": 1 },
+      { "team": "URS", "from": 1955, "to": 1955, "caps": 0, "goals": 0 },
+      { "team": "URS", "from": 1956, "to": 1956, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XQI" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Giorgio Fabris", "given": "Giorgio", "family": "Fabris" },
+  "born": "1983",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2009,
+    "mainClub": "c0238-1929",
+    "categories": {
+      "technical": 137,
+      "physical": 194,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2003", "club": "c0238-1929" },
+      { "season": "2004", "club": "c0238-1929" },
+      { "season": "2005", "club": "c0238-1929" },
+      { "season": "2006", "club": "c0238-1929" },
+      { "season": "2007", "club": "c0238-1929" },
+      { "season": "2008", "club": "c0238-1929" },
+      { "season": "2009", "club": "c0238-1929" },
+      { "season": "2010", "club": "c0238-1929" },
+      { "season": "2011", "club": "c0238-1929" },
+      { "season": "2012", "club": "c0238-1929" },
+      { "season": "2013", "club": "c0238-1929" },
+      { "season": "2014", "club": "c0238-1929" },
+      { "season": "2015", "club": "c0238-1929" },
+      { "season": "2016", "clubName": "Nadi Bab Baida" },
+      { "season": "2017", "clubName": "Nadi Bab Baida" },
+      { "season": "2018", "clubName": "Nadi Bab Baida" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2006, "to": 2006 },
+      { "team": "ITA", "from": 2007, "to": 2007 },
+      { "team": "ITA", "from": 2008, "to": 2008 },
+      { "team": "ITA", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BVY" }
+  }
+}

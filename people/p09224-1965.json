@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Hans Ostermeier", "given": "Hans", "family": "Ostermeier" },
+  "born": "1965",
+  "nationality": "GER",
+  "appearance": { "height": 160 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1991,
+    "mainClub": "c0627-1899",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 232,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1984/85", "clubName": "Olympique Pevebe" },
+      { "season": "1985/86", "clubName": "Olympique Pevebe" },
+      { "season": "1986/87", "clubName": "Olympique Pevebe" },
+      { "season": "1987/88", "club": "c0192-1906" },
+      { "season": "1988/89", "club": "c0192-1906" },
+      { "season": "1989/90", "club": "c0192-1906" },
+      { "season": "1990/91", "club": "c0627-1899" },
+      { "season": "1991/92", "club": "c0627-1899" },
+      { "season": "1992/93", "club": "c0627-1899" },
+      { "season": "1993/94", "club": "c0806-1910" },
+      { "season": "1994/95", "club": "c0806-1910" },
+      { "season": "1995/96", "club": "c0806-1910" },
+      { "season": "1996/97", "club": "c0004-1913" },
+      { "season": "1997/98", "club": "c0004-1913" },
+      { "season": "1998/99", "club": "c0004-1913" },
+      { "season": "1999/00", "club": "c0004-1913" },
+      { "season": "2000/01", "club": "c0004-1913" },
+      { "season": "2001/02", "club": "c0004-1913" },
+      { "season": "2002/03", "club": "c0004-1913" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1989, "to": 1989 },
+      { "team": "GER", "from": 1990, "to": 1990 },
+      { "team": "GER", "from": 1991, "to": 1991 },
+      { "team": "GER", "from": 1992, "to": 1992 },
+      { "team": "GER", "from": 1993, "to": 1993 },
+      { "team": "GER", "from": 1994, "to": 1994 },
+      { "team": "GER", "from": 1995, "to": 1995 },
+      { "team": "GER", "from": 1996, "to": 1996 },
+      { "team": "GER", "from": 1997, "to": 1997 },
+      { "team": "GER", "from": 1998, "to": 1998 },
+      { "team": "GER", "from": 1999, "to": 1999 },
+      { "team": "GER", "from": 2000, "to": 2000 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CZG" }
+  }
+}

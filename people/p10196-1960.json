@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Carl Guzmán", "given": "Carl", "family": "Guzmán" },
+  "born": "1960",
+  "nationality": "GUY",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1986,
+    "mainClub": "c0849-2000",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1976/77", "club": "c0941-1921", "apps": 4, "goals": 0 },
+      { "season": "1977/78", "club": "c0941-1921", "apps": 5, "goals": 0 },
+      { "season": "1977/78", "clubName": "Hegypatak VSC", "apps": 6, "goals": 4 },
+      { "season": "1978/79", "club": "c0941-1921", "apps": 21, "goals": 1 },
+      { "season": "1979/80", "club": "c0941-1921", "apps": 14, "goals": 1 },
+      { "season": "1979/80", "clubName": "Olympique Marville", "apps": 12, "goals": 10 },
+      { "season": "1980/81", "club": "c0941-1921", "apps": 28, "goals": 3 },
+      { "season": "1981/82", "club": "c0941-1921", "apps": 15, "goals": 3 },
+      { "season": "1981/82", "club": "c1694-1928", "apps": 3, "goals": 0 },
+      { "season": "1982/83", "club": "c0941-1921", "apps": 28, "goals": 6 },
+      { "season": "1983/84", "club": "c0941-1921", "apps": 14, "goals": 4 },
+      { "season": "1983/84", "club": "c1045-1927", "apps": 10, "goals": 0 },
+      { "season": "1984/85", "club": "c1010-1937", "apps": 24, "goals": 7 },
+      { "season": "1985/86", "club": "c0849-2000", "apps": 31, "goals": 13 },
+      { "season": "1986/87", "club": "c0849-2000", "apps": 26, "goals": 14 },
+      { "season": "1987/88", "clubName": "Apollon Chalchori", "apps": 13, "goals": 2 },
+      { "season": "1987/88", "clubName": "Sazowa Town", "apps": 12, "goals": 5 },
+      { "season": "1988", "clubName": "Lanning SC", "apps": 13, "goals": 12 },
+      { "season": "1989", "clubName": "Lanning SC", "apps": 28, "goals": 19 },
+      { "season": "1990", "clubName": "Lanning SC", "apps": 7, "goals": 3 },
+      { "season": "1990", "club": "c1474-1951", "apps": 18, "goals": 3 },
+      { "season": "1991", "club": "c1474-1951", "apps": 24, "goals": 23 },
+      { "season": "1992", "club": "c1474-1951", "apps": 26, "goals": 21 },
+      { "season": "1993", "club": "c1474-1951", "apps": 23, "goals": 16 },
+      { "season": "1994", "club": "c1474-1951", "apps": 23, "goals": 20 },
+      { "season": "1995", "club": "c1474-1951", "apps": 22, "goals": 13 },
+      { "season": "1996", "club": "c1474-1951", "apps": 22, "goals": 13 },
+      { "season": "1997", "clubName": "Apollon Palikastro" }
+    ],
+    "nationalTeam": [
+      { "team": "GUY", "squad": "U21", "from": 1979, "to": 1979 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TCN" }
+  }
+}

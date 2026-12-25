@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Budu Bognár", "given": "Budu", "family": "Bognár" },
+  "born": "1909",
+  "nationality": "HUN",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1937,
+    "mainClub": "c0961-1871",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1932/33", "clubName": "Entente Dar Zahra" },
+      { "season": "1933/34", "clubName": "Entente Dar Zahra" },
+      { "season": "1934/35", "clubName": "Entente Dar Zahra" },
+      { "season": "1935/36", "club": "c0961-1871" },
+      { "season": "1936/37", "club": "c0961-1871" },
+      { "season": "1937/38", "club": "c0961-1871" },
+      { "season": "1938/39", "club": "c1567-1883" },
+      { "season": "1939/40", "club": "c1567-1883" },
+      { "season": "1940/41", "club": "c1567-1883" },
+      { "season": "1941/42", "club": "c1567-1883" },
+      { "season": "1942/43", "club": "c1567-1883" },
+      { "season": "1943/44", "club": "c1567-1883" },
+      { "season": "1944/45", "club": "c1567-1883" },
+      { "season": "1945/46", "club": "c1567-1883" },
+      { "season": "1946/47", "club": "c0567-1871" },
+      { "season": "1947/48", "club": "c0567-1871" },
+      { "season": "1948/49", "club": "c0567-1871" },
+      { "season": "1949/50", "club": "c0567-1871" },
+      { "season": "1950/51", "club": "c0567-1871" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1936, "to": 1936, "caps": 4, "goals": 1 },
+      { "team": "HUN", "from": 1937, "to": 1937, "caps": 6, "goals": 0 },
+      { "team": "HUN", "from": 1938, "to": 1938, "caps": 11, "goals": 0 },
+      { "team": "HUN", "from": 1939, "to": 1939, "caps": 5, "goals": 0 },
+      { "team": "HUN", "from": 1940, "to": 1940, "caps": 5, "goals": 0 },
+      { "team": "HUN", "from": 1941, "to": 1941, "caps": 6, "goals": 1 },
+      { "team": "HUN", "from": 1942, "to": 1942 },
+      { "team": "HUN", "from": 1943, "to": 1943 },
+      { "team": "HUN", "from": 1944, "to": 1944, "caps": 9, "goals": 1 },
+      { "team": "HUN", "from": 1945, "to": 1945, "caps": 7, "goals": 0 },
+      { "team": "HUN", "from": 1946, "to": 1946, "caps": 10, "goals": 0 },
+      { "team": "HUN", "from": 1947, "to": 1947, "caps": 1, "goals": 0 },
+      { "team": "HUN", "from": 1948, "to": 1948, "caps": 3, "goals": 1 },
+      { "team": "HUN", "from": 1949, "to": 1949, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GRP" }
+  }
+}

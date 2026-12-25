@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Thanos Stefanakis", "given": "Thanos", "family": "Stefanakis" },
+  "born": "1979",
+  "nationality": "GRE",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2005,
+    "mainClub": "c0729-1999",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 137,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 137,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 42,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2001", "club": "c0883-1916", "apps": 0, "goals": 0 },
+      { "season": "2002", "club": "c0883-1916", "apps": 1, "goals": 0 },
+      { "season": "2003", "club": "c1365-1911", "apps": 22, "goals": 0 },
+      { "season": "2004", "club": "c0745-1902", "apps": 22, "goals": 0 },
+      { "season": "2005", "club": "c0745-1902", "apps": 22, "goals": 0 },
+      { "season": "2006", "club": "c0745-1902", "apps": 22, "goals": 0 },
+      { "season": "2007", "club": "c0745-1902", "apps": 25, "goals": 0 },
+      { "season": "2008", "club": "c0745-1902", "apps": 26, "goals": 0 },
+      { "season": "2009", "club": "c0729-1999", "apps": 25, "goals": 0 },
+      { "season": "2010", "club": "c0729-1999", "apps": 26, "goals": 0 },
+      { "season": "2011", "club": "c0729-1999", "apps": 25, "goals": 0 },
+      { "season": "2012/13", "club": "c0378-1895" },
+      { "season": "2013/14", "club": "c0378-1895" },
+      { "season": "2014", "club": "c0754-1896", "apps": 6, "goals": 0 },
+      { "season": "2015", "club": "c0754-1896", "apps": 26, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 2007, "to": 2007, "caps": 1, "goals": 0, "conceded": 1 },
+      { "team": "GRE", "from": 2008, "to": 2008 },
+      { "team": "GRE", "from": 2009, "to": 2009 },
+      { "team": "GRE", "from": 2010, "to": 2010 },
+      { "team": "GRE", "from": 2011, "to": 2011, "caps": 10, "goals": 0, "conceded": 2 },
+      { "team": "GRE", "from": 2012, "to": 2012, "caps": 6, "goals": 0, "conceded": 6 },
+      { "team": "GRE", "from": 2013, "to": 2013 },
+      { "team": "GRE", "from": 2014, "to": 2014, "caps": 0, "goals": 0, "conceded": 0 },
+      { "team": "GRE", "from": 2015, "to": 2015, "caps": 7, "goals": 0, "conceded": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CZK" }
+  }
+}

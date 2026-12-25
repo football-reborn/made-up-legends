@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Okan Durmuş", "given": "Okan", "family": "Durmuş" },
+  "born": "1981",
+  "nationality": "TUR",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2007,
+    "mainClub": "c1033-1876",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c0620-1903" },
+      { "season": "2005/06", "club": "c0620-1903" },
+      { "season": "2006/07", "club": "c0620-1903" },
+      { "season": "2007/08", "club": "c0620-1903" },
+      { "season": "2008/09", "club": "c1033-1876" },
+      { "season": "2009/10", "club": "c1033-1876" },
+      { "season": "2010/11", "club": "c0436-1891", "apps": 33, "goals": 4 },
+      { "season": "2011/12", "club": "c0436-1891", "apps": 37, "goals": 8 },
+      { "season": "2012/13", "club": "c1587-1889" },
+      { "season": "2013/14", "club": "c1587-1889" },
+      { "season": "2014/15", "club": "c0620-1903" },
+      { "season": "2015/16", "club": "c0620-1903" },
+      { "season": "2016/17", "club": "c0620-1903" },
+      { "season": "2017/18", "club": "c0620-1903" },
+      { "season": "2017/18", "clubName": "Nibanya Rovers" }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 2010, "to": 2010, "caps": 1, "goals": 1 },
+      { "team": "TUR", "from": 2011, "to": 2011, "caps": 2, "goals": 2 },
+      { "team": "TUR", "from": 2012, "to": 2012, "caps": 6, "goals": 4 },
+      { "team": "TUR", "from": 2013, "to": 2013, "caps": 5, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CWF" }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "name": { "known": "José Paes", "given": "José", "family": "Paes" },
+  "born": "1975",
+  "nationality": "BRA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2002,
+    "mainClub": "c0348-1908",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 118,
+        "elevation": 175,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 118,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 61,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1995/96", "clubName": "Club Calarosa", "apps": 14, "goals": 1 },
+      { "season": "1996/97", "clubName": "Club Calarosa", "apps": 21, "goals": 0 },
+      { "season": "1997/98", "clubName": "Club Calarosa", "apps": 13, "goals": 0 },
+      { "season": "1998", "clubName": "IFK Dalholm", "apps": 6, "goals": 0 },
+      { "season": "1999", "club": "c0346-1960", "apps": 30, "goals": 0 },
+      { "season": "1999/00", "club": "c0348-1908", "apps": 16, "goals": 1 },
+      { "season": "2001/02", "club": "c1704-1951", "apps": 15, "goals": 2 },
+      { "season": "2002/03", "club": "c0140-1904", "apps": 25, "goals": 1 },
+      { "season": "2003/04", "club": "c0140-1904", "apps": 26, "goals": 1 },
+      { "season": "2004/05", "club": "c0019-1899", "apps": 5, "goals": 1 },
+      { "season": "2005/06", "club": "c0019-1899", "apps": 19, "goals": 0 },
+      { "season": "2006/07", "club": "c1444-1898", "apps": 15, "goals": 0 },
+      { "season": "2007/08", "club": "c1444-1898", "apps": 4, "goals": 0 },
+      { "season": "2008/09", "clubName": "FC Gorskerk", "apps": 29, "goals": 0 },
+      { "season": "2009/10", "club": "c0273-1906", "apps": 22, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ITX" }
+  }
+}

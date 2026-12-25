@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Shoji Ohara", "given": "Shoji", "family": "Ohara" },
+  "born": "1987",
+  "nationality": "JPN",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "c1230-1914",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 250,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 194,
+        "strength": 99,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2008/09", "clubName": "CF Benallana" },
+      { "season": "2009/10", "clubName": "CF Benallana" },
+      { "season": "2010/11", "clubName": "CF Benallana" },
+      { "season": "2011/12", "clubName": "CF Benallana" },
+      { "season": "2012/13", "clubName": "CF Benallana" },
+      { "season": "2012", "club": "c1230-1914" },
+      { "season": "2013/14", "clubName": "CF Benallana" },
+      { "season": "2013/14", "club": "c1230-1914" },
+      { "season": "2014/15", "clubName": "CF Benallana" },
+      { "season": "2014/15", "club": "c1230-1914" },
+      { "season": "2015/16", "clubName": "CF Benallana" },
+      { "season": "2015/16", "club": "c1230-1914" },
+      { "season": "2016/17", "clubName": "CF Benallana" },
+      { "season": "2016/17", "club": "c1230-1914" },
+      { "season": "2017/18", "clubName": "CF Benallana" },
+      { "season": "2018/19", "club": "c1230-1914" },
+      { "season": "2019/20", "club": "c1230-1914" },
+      { "season": "2020/21", "club": "c1230-1914" },
+      { "season": "2021/22", "club": "c1230-1914" },
+      { "season": "2022/23", "club": "c1230-1914" },
+      { "season": "2023/24", "club": "c1230-1914" }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 2013, "to": 2013 },
+      { "team": "JPN", "from": 2014, "to": 2014 },
+      { "team": "JPN", "from": 2015, "to": 2015 },
+      { "team": "JPN", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PUA" }
+  }
+}

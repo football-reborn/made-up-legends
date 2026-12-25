@@ -1,0 +1,13 @@
+{
+  "formatVersion": "1.1",
+  "kind": "almanac",
+  "name": "Made-Up Legends",
+  "description": "A realistic world we created, with parameters that recall real football from the 1920s to the 2020s.",
+  "year": 2026,
+  "license": "CC-BY-4.0",
+  "authors": ["Football Reborn"],
+  "language": "en",
+  "buildExtensions": {
+    "footballReborn": ["cloneName", "cloneShortName", "dnaCode"]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Club Orelares",
+  "shortName": "ORS",
+  "country": "ESP",
+  "founded": "1909",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "aper" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" },
+      "away": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Terona Delphinorum", "cloneShortName": "IBI" }
+  }
+}

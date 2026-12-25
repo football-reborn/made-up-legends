@@ -1,0 +1,17 @@
+{
+  "name": "AJ Beauville",
+  "shortName": "BUV",
+  "country": "FRA",
+  "founded": "1929",
+  "colours": { "primary": "#ecc42a", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-pale", "charge": "luna" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#7fbcdc", "socks": "#ecc42a" },
+      "away": { "shirt": "#7fbcdc", "shorts": "#ecc42a", "socks": "#7fbcdc" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Cervanum Aquilarum", "cloneShortName": "YGP" }
+  }
+}

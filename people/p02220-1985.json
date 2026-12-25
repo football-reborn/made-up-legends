@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Raheem Clayden", "given": "Raheem", "family": "Clayden" },
+  "born": "1985",
+  "nationality": "ENG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2011,
+    "mainClub": "c0026-1915",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 232,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2005", "club": "c1628-1900", "apps": 29, "goals": 4 },
+      { "season": "2006", "club": "c1628-1900", "apps": 18, "goals": 2 },
+      { "season": "2006/07", "club": "c0026-1915", "apps": 21, "goals": 8 },
+      { "season": "2007/08", "club": "c0026-1915", "apps": 34, "goals": 6 },
+      { "season": "2008/09", "club": "c0026-1915", "apps": 31, "goals": 9 },
+      { "season": "2009/10", "club": "c1269-1909", "apps": 19, "goals": 4 },
+      { "season": "2010/11", "club": "c1269-1909", "apps": 32, "goals": 6 },
+      { "season": "2011/12", "club": "c1269-1909", "apps": 21, "goals": 4 },
+      { "season": "2012", "club": "c0523-2013", "apps": 18, "goals": 4 },
+      { "season": "2013", "club": "c0523-2013", "apps": 8, "goals": 3 },
+      { "season": "2014/15", "club": "c0856-1965", "apps": 30, "goals": 2 },
+      { "season": "2015/16", "club": "c0856-1965", "apps": 35, "goals": 5 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U19", "from": 2004, "to": 2004 },
+      { "team": "ENG", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "ENG", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "ENG", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "ENG", "from": 2008, "to": 2008, "caps": 2, "goals": 2 },
+      { "team": "ENG", "from": 2009, "to": 2009, "caps": 3, "goals": 0 },
+      { "team": "ENG", "from": 2010, "to": 2010, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TVJ" }
+  }
+}

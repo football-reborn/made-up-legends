@@ -1,0 +1,32 @@
+{
+  "name": { "known": "Willy Rüfenacht", "given": "Willy", "family": "Rüfenacht" },
+  "born": "1960",
+  "nationality": "SUI",
+  "coach": {
+    "stature": 118,
+    "formation": "5-3-2",
+    "otherFormations": ["3-3-1-3", "3-4-1-2"],
+    "characteristics": { "mentality": 3, "developing": 0, "motivating": 0 },
+    "spells": [
+      { "team": "URU", "from": 2002, "to": 2003 },
+      { "team": "c1472-1908", "from": 2004, "to": 2004 },
+      { "team": "c0762-1910", "from": 2004, "to": 2006 },
+      { "teamName": "Khor Rimal Club", "from": 2008, "to": 2009 },
+      { "team": "c0270-1925", "from": 2009, "to": 2009 },
+      { "team": "c0633-1897", "from": 2010, "to": 2012 },
+      { "team": "URU", "from": 2012, "to": 2012 },
+      { "team": "PAR", "from": 2012, "to": 2013 },
+      { "team": "c0270-1925", "from": 2013, "to": 2014 },
+      { "team": "c0474-1917", "from": 2015, "to": 2016 },
+      { "teamName": "Rossund BK" },
+      { "teamName": "Be Quick Gorsdam" },
+      { "team": "c0255-1916" },
+      { "teamName": "Sasogo Albion" },
+      { "teamName": "Sporting Brenello" },
+      { "team": "c0770-1907" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DBR" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Demy Lantman", "given": "Demy", "family": "Lantman" },
+  "born": "1982",
+  "nationality": "NED",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2012,
+    "mainClub": "c0979-1927",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 194,
+        "strength": 250,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2001/02", "club": "c1732-1911", "apps": 0, "goals": 0 },
+      { "season": "2001/02", "clubName": "SC Weidenheim", "apps": 10, "goals": 0 },
+      { "season": "2002/03", "clubName": "Dongcheng SC", "apps": 28, "goals": 1 },
+      { "season": "2003/04", "club": "c1134-1909", "apps": 14, "goals": 0 },
+      { "season": "2004/05", "club": "c0126-1908", "apps": 5, "goals": 1 },
+      { "season": "2004/05", "club": "c0870-1906", "apps": 13, "goals": 1 },
+      { "season": "2005/06", "club": "c0126-1908", "apps": 24, "goals": 0 },
+      { "season": "2006/07", "club": "c0126-1908", "apps": 31, "goals": 0 },
+      { "season": "2007/08", "club": "c0979-1927", "apps": 30, "goals": 4 },
+      { "season": "2008/09", "club": "c0979-1927", "apps": 27, "goals": 1 },
+      { "season": "2009/10", "club": "c0979-1927", "apps": 31, "goals": 1 },
+      { "season": "2010/11", "club": "c0979-1927", "apps": 21, "goals": 0 },
+      { "season": "2011/12", "club": "c0979-1927", "apps": 21, "goals": 1 },
+      { "season": "2012/13", "club": "c0979-1927", "apps": 5, "goals": 0 },
+      { "season": "2012/13", "club": "c1444-1898", "apps": 10, "goals": 0 },
+      { "season": "2013/14", "club": "c1444-1898", "apps": 34, "goals": 1 },
+      { "season": "2014/15", "club": "c1444-1898", "apps": 13, "goals": 0 },
+      { "season": "2014/15", "club": "c1128-1926", "apps": 6, "goals": 0 },
+      { "season": "2015/16", "club": "c1128-1926", "apps": 34, "goals": 0 },
+      { "season": "2016/17", "club": "c1128-1926", "apps": 26, "goals": 2 },
+      { "season": "2017/18", "club": "c1128-1926", "apps": 30, "goals": 0 },
+      { "season": "2018/19", "club": "c1128-1926", "apps": 18, "goals": 1 },
+      { "season": "2019/20", "club": "c1128-1926", "apps": 26, "goals": 0 },
+      { "season": "2020/21", "club": "c1128-1926", "apps": 21, "goals": 0 },
+      { "season": "2021/22", "club": "c1797-1917", "apps": 17, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "NED", "from": 2008, "to": 2008, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BBT" }
+  }
+}

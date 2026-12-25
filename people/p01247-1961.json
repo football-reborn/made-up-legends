@@ -1,0 +1,141 @@
+{
+  "name": { "known": "George Wijngaarde", "given": "George", "family": "Wijngaarde" },
+  "born": "1961",
+  "nationality": "NED",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 1987,
+    "mainClub": "c1018-1917",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 175,
+        "longShots": 232,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1977/78", "club": "c1420-1928", "apps": 12, "goals": 1 },
+      { "season": "1978/79", "club": "c1420-1928", "apps": 18, "goals": 4 },
+      { "season": "1980/81", "club": "c1078-2001" },
+      { "season": "1981/82", "club": "c1078-2001" },
+      { "season": "1982/83", "club": "c1078-2001" },
+      { "season": "1983/84", "club": "c1018-1917" },
+      { "season": "1984/85", "club": "c1018-1917" },
+      { "season": "1985/86", "club": "c1018-1917" },
+      { "season": "1986/87", "club": "c1018-1917" },
+      { "season": "1987/88", "club": "c1018-1917" },
+      { "season": "1988/89", "club": "c1252-1910", "apps": 26, "goals": 1 },
+      { "season": "1989/90", "club": "c1252-1910", "apps": 28, "goals": 3 },
+      { "season": "1990/91", "club": "c1252-1910", "apps": 23, "goals": 3 },
+      { "season": "1991/92", "clubName": "Tunmabe FC" },
+      { "season": "1991/92", "clubName": "Zvezda Lipoin" },
+      { "season": "1994/95", "club": "c1372-1945", "apps": 12, "goals": 1 },
+      { "season": "1995/96", "club": "c1372-1945", "apps": 23, "goals": 2 },
+      { "season": "1996/97", "club": "c1372-1945", "apps": 13, "goals": 3 },
+      { "season": "1997/98", "club": "c1870-1917", "apps": 18, "goals": 1 },
+      { "season": "1998/99", "clubName": "Balkalespor" },
+      { "season": "1998/99", "clubName": "VfL Gründorf" },
+      { "season": "1999/00", "clubName": "VfL Gründorf" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1981, "to": 1981 },
+      { "team": "NED", "from": 1982, "to": 1982 },
+      { "team": "NED", "from": 1983, "to": 1983 },
+      { "team": "NED", "from": 1984, "to": 1984 },
+      { "team": "NED", "from": 1985, "to": 1985 },
+      { "team": "NED", "from": 1986, "to": 1986 },
+      { "team": "NED", "from": 1987, "to": 1987 },
+      { "team": "NED", "from": 1988, "to": 1988 },
+      { "team": "NED", "from": 1989, "to": 1989 },
+      { "team": "NED", "from": 1990, "to": 1990 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DMM" }
+  }
+}

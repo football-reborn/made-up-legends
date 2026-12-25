@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Alfred Rexhaj", "given": "Alfred", "family": "Rexhaj" },
+  "born": "1912",
+  "nationality": "SUI",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1936,
+    "mainClub": "c1158-1903",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1928/29", "clubName": "FK Linstad" },
+      { "season": "1929/30", "clubName": "FK Linstad" },
+      { "season": "1930/31", "club": "c0122-2004" },
+      { "season": "1931/32", "clubName": "FC Okbong" },
+      { "season": "1932/33", "clubName": "Petrolul Valeova" },
+      { "season": "1934/35", "club": "c1158-1903" },
+      { "season": "1935/36", "club": "c1158-1903" },
+      { "season": "1936/37", "club": "c0119-1909" },
+      { "season": "1937/38", "club": "c0151-1915" },
+      { "season": "1938/39", "club": "c0151-1915" },
+      { "season": "1939/40", "club": "c0151-1915" },
+      { "season": "1940/41", "club": "c0122-2004", "apps": 23, "goals": 2 },
+      { "season": "1941/42", "club": "c1515-1911" },
+      { "season": "1942/43", "club": "c0138-1918", "apps": 31, "goals": 4 },
+      { "season": "1943/44", "club": "c0138-1918", "apps": 31, "goals": 3 },
+      { "season": "1944/45", "club": "c0122-2004" },
+      { "season": "1945/46", "club": "c1846-2022" },
+      { "season": "1946/47", "club": "c1846-2022" },
+      { "season": "1946/47", "clubName": "VfB Steinhausen" },
+      { "season": "1946/47", "clubName": "Rosville FC" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ODR" }
+  }
+}

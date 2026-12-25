@@ -1,0 +1,17 @@
+{
+  "name": "Sporting Asata",
+  "shortName": "AAT",
+  "country": "JPN",
+  "founded": "1975",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "turris" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" },
+      "away": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Virona Gladiorum", "cloneShortName": "ZZF" }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": { "known": "Roman Baumgartner", "given": "Roman", "family": "Baumgartner" },
+  "born": "1920",
+  "nationality": "AUT",
+  "coach": {
+    "stature": 137,
+    "formation": "4-3-1-2",
+    "otherFormations": ["1-2-5-2"],
+    "characteristics": { "mentality": 3, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "teamName": "Borussia Erlenhausen", "from": 1952, "to": 1953 },
+      { "teamName": "Audace Brerano", "from": 1954, "to": 1960 },
+      { "team": "c1696-1946", "from": 1959, "to": 1975 },
+      { "team": "FRA", "from": 1964, "to": 1966 },
+      { "team": "c0791-1896", "from": 1976, "to": 1977 },
+      { "team": "c0457-1947", "from": 1977, "to": 1981 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BMG" }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "name": { "known": "David Johnstone", "given": "David", "family": "Johnstone" },
+  "born": "1949",
+  "nationality": "SCO",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CDF", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1978,
+    "mainClub": "c0078-1908",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 250,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 232,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1969/70", "club": "c0978-1924" },
+      { "season": "1970/71", "club": "c0978-1924" },
+      { "season": "1971/72", "club": "c0978-1924" },
+      { "season": "1972/73", "club": "c0978-1924" },
+      { "season": "1973/74", "club": "c0078-1908" },
+      { "season": "1974/75", "club": "c0078-1908" },
+      { "season": "1975/76", "club": "c0078-1908" },
+      { "season": "1976/77", "club": "c0078-1908" },
+      { "season": "1976/77", "club": "c0177-1917" },
+      { "season": "1977/78", "clubName": "Hegytelek Vasutas" },
+      { "season": "1977/78", "club": "c1704-1951" },
+      { "season": "1978/79", "club": "c1704-1951" },
+      { "season": "1979/80", "club": "c0782-1974" },
+      { "season": "1980/81", "club": "c0782-1974" },
+      { "season": "1981/82", "club": "c1322-1917" },
+      { "season": "1982/83", "clubName": "Étoile Bir Qamar" }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1971, "to": 1971 },
+      { "team": "SCO", "from": 1972, "to": 1972, "caps": 4, "goals": 1 },
+      { "team": "SCO", "from": 1973, "to": 1973, "caps": 10, "goals": 0 },
+      { "team": "SCO", "from": 1974, "to": 1974, "caps": 7, "goals": 1 },
+      { "team": "SCO", "from": 1975, "to": 1975, "caps": 0, "goals": 0 },
+      { "team": "SCO", "from": 1976, "to": 1976, "caps": 4, "goals": 0 }
+    ]
+  },
+  "coach": {
+    "stature": 232,
+    "formation": "4-1-2-1-2",
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 3,
+      "discipline": 0,
+      "reading": 1,
+      "developing": 0,
+      "motivating": 2
+    },
+    "spells": [
+      { "team": "c0558-1871", "from": 1991, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MHS" }
+  }
+}

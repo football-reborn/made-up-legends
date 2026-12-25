@@ -1,0 +1,17 @@
+{
+  "name": "Talamar FC",
+  "shortName": "TLM",
+  "country": "ESP",
+  "founded": "1949",
+  "colours": { "primary": "#7fbcdc", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "flamma" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#1b1712", "socks": "#7fbcdc" },
+      "away": { "shirt": "#1b1712", "shorts": "#7fbcdc", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Galvia Fontium", "cloneShortName": "DUV" }
+  }
+}

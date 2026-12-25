@@ -1,0 +1,147 @@
+{
+  "name": { "known": "Giorgos Lekkas", "given": "Giorgos", "family": "Lekkas" },
+  "born": "1953",
+  "nationality": "GRE",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1979,
+    "mainClub": "c0371-1915",
+    "categories": {
+      "technical": 156,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 250,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 232,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 250,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1970", "clubName": "Club Talarosa" },
+      { "season": "1970", "club": "c0393-1920" },
+      { "season": "1971", "club": "c0393-1920", "apps": 20, "goals": 7 },
+      { "season": "1972", "club": "c0393-1920", "apps": 29, "goals": 18 },
+      { "season": "1973", "club": "c0393-1920", "apps": 13, "goals": 10 },
+      { "season": "1973/74", "club": "c1510-1894", "apps": 29, "goals": 10 },
+      { "season": "1974/75", "club": "c1510-1894", "apps": 24, "goals": 1 },
+      { "season": "1975/76", "club": "c1510-1894", "apps": 3, "goals": 0 },
+      { "season": "1975/76", "club": "c0371-1915", "apps": 35, "goals": 10 },
+      { "season": "1976/77", "club": "c0371-1915", "apps": 34, "goals": 10 },
+      { "season": "1977/78", "club": "c0371-1915", "apps": 34, "goals": 6 },
+      { "season": "1978/79", "club": "c0371-1915", "apps": 24, "goals": 1 },
+      { "season": "1979/80", "club": "c0371-1915", "apps": 13, "goals": 1 },
+      { "season": "1980", "club": "c0393-1920", "apps": 12, "goals": 9 },
+      { "season": "1981", "club": "c0393-1920", "apps": 30, "goals": 12 },
+      { "season": "1981/82", "club": "c0161-1906", "apps": 12, "goals": 1 },
+      { "season": "1982", "club": "c1854-1930", "apps": 16, "goals": 8 },
+      { "season": "1983", "club": "c1854-1930", "apps": 5, "goals": 0 },
+      { "season": "1983", "club": "c1145-1928", "apps": 11, "goals": 2 },
+      { "season": "1984", "club": "c1145-1928", "apps": 10, "goals": 2 },
+      { "season": "1984", "clubName": "Shanhe FC", "apps": 22, "goals": 3 },
+      { "season": "1985", "club": "c0938-1997", "apps": 42, "goals": 9 },
+      { "season": "1986", "club": "c0938-1997", "apps": 2, "goals": 0 },
+      { "season": "1986", "clubName": "Quick Weskerk", "apps": 8, "goals": 0 },
+      { "season": "1986", "clubName": "FC Tazo", "apps": 25, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 1971, "to": 1971, "caps": 2, "goals": 0 },
+      { "team": "GRE", "from": 1972, "to": 1972, "caps": 3, "goals": 1 },
+      { "team": "GRE", "from": 1973, "to": 1973, "caps": 2, "goals": 2 },
+      { "team": "GRE", "from": 1974, "to": 1974, "caps": 6, "goals": 2 },
+      { "team": "GRE", "from": 1975, "to": 1975, "caps": 9, "goals": 4 },
+      { "team": "GRE", "from": 1976, "to": 1976, "caps": 4, "goals": 0 },
+      { "team": "GRE", "from": 1977, "to": 1977, "caps": 6, "goals": 0 },
+      { "team": "GRE", "from": 1978, "to": 1978, "caps": 8, "goals": 4 },
+      { "team": "GRE", "from": 1979, "to": 1979, "caps": 7, "goals": 4 },
+      { "team": "GRE", "from": 1980, "to": 1980, "caps": 12, "goals": 5 },
+      { "team": "GRE", "from": 1981, "to": 1981, "caps": 10, "goals": 2 },
+      { "team": "GRE", "from": 1982, "to": 1982, "caps": 2, "goals": 1 },
+      { "team": "GRE", "squad": "U20", "from": 1972, "to": 1972 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VDA" }
+  }
+}

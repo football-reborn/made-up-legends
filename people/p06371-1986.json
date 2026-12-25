@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Serdar Esen", "given": "Serdar", "family": "Esen" },
+  "born": "1986",
+  "nationality": "TUR",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2014,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2005/06", "clubName": "TSV Erleningen" },
+      { "season": "2005/06", "club": "c0177-1917" },
+      { "season": "2006/07", "club": "c0177-1917" },
+      { "season": "2008/09", "club": "c1251-1930" },
+      { "season": "2008/09", "club": "c0254-1920", "apps": 7, "goals": 1 },
+      { "season": "2009/10", "club": "c0766-1920" },
+      { "season": "2010/11", "club": "c0376-1907" },
+      { "season": "2011/12", "club": "c0376-1907" },
+      { "season": "2012/13", "club": "c0376-1907" },
+      { "season": "2013/14", "club": "c0376-1907" },
+      { "season": "2014/15", "club": "c0376-1907" },
+      { "season": "2014/15", "club": "c0558-1871", "apps": 31, "goals": 2 },
+      { "season": "2015/16", "club": "c0558-1871" },
+      { "season": "2016/17", "club": "c0558-1871" },
+      { "season": "2017/18", "club": "c0558-1871" },
+      { "season": "2018/19", "club": "c0558-1871" },
+      { "season": "2019/20", "club": "c0558-1871" },
+      { "season": "2020/21", "club": "c1809-1876" },
+      { "season": "2021/22", "clubName": "AJ Wadi Baida" },
+      { "season": "2022/23", "clubName": "AJ Wadi Baida" }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 2010, "to": 2010, "caps": 2, "goals": 0 },
+      { "team": "TUR", "from": 2011, "to": 2011 },
+      { "team": "TUR", "from": 2012, "to": 2012, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KTT" }
+  }
+}

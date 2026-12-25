@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Alexandre Peys", "given": "Alexandre", "family": "Peys" },
+  "born": "1976",
+  "nationality": "BEL",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2002,
+    "mainClub": "c0791-1896",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1994/95", "club": "c0978-1924" },
+      { "season": "1995/96", "club": "c0978-1924" },
+      { "season": "1996/97", "club": "c0978-1924" },
+      { "season": "1997/98", "club": "c0978-1924" },
+      { "season": "1998/99", "club": "c0978-1924" },
+      { "season": "1999/00", "club": "c0078-1908" },
+      { "season": "2000/01", "club": "c0078-1908" },
+      { "season": "2001/02", "club": "c0791-1896" },
+      { "season": "2002/03", "club": "c0791-1896" },
+      { "season": "2003/04", "club": "c0865-1887" },
+      { "season": "2004/05", "club": "c0212-1894" },
+      { "season": "2005/06", "club": "c0212-1894" },
+      { "season": "2006/07", "club": "c0212-1894" },
+      { "season": "2007/08", "club": "c0996-1930" },
+      { "season": "2007/08", "club": "c1349-1941" },
+      { "season": "2007/08", "club": "c0181-1991" },
+      { "season": "2008/09", "club": "c1695-1898", "apps": 13, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1996, "to": 1996 },
+      { "team": "BEL", "from": 1997, "to": 1997 },
+      { "team": "BEL", "from": 1998, "to": 1998 },
+      { "team": "BEL", "from": 1999, "to": 1999 },
+      { "team": "BEL", "from": 2000, "to": 2000 },
+      { "team": "BEL", "from": 2001, "to": 2001 },
+      { "team": "BEL", "from": 2002, "to": 2002 },
+      { "team": "BEL", "from": 2003, "to": 2003 },
+      { "team": "BEL", "from": 2004, "to": 2004 },
+      { "team": "BEL", "from": 2005, "to": 2005 },
+      { "team": "BEL", "from": 2006, "to": 2006 },
+      { "team": "BEL", "from": 2007, "to": 2007 },
+      { "team": "BEL", "from": 2008, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VDL" }
+  }
+}

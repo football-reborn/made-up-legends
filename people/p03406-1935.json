@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Ferdinand Veselý", "given": "Ferdinand", "family": "Veselý" },
+  "born": "1935",
+  "nationality": "TCH",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1963,
+    "mainClub": "c1085-1930",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 137,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 250,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1953/54", "clubName": "Nudorsa Rovers" },
+      { "season": "1954/55", "clubName": "Nudorsa Rovers" },
+      { "season": "1955/56", "clubName": "Nudorsa Rovers" },
+      { "season": "1956/57", "club": "c0790-1904" },
+      { "season": "1957/58", "club": "c0790-1904" },
+      { "season": "1958/59", "club": "c0504-1974" },
+      { "season": "1959/60", "club": "c0504-1974" },
+      { "season": "1960/61", "club": "c1085-1930" },
+      { "season": "1961/62", "club": "c1085-1930" },
+      { "season": "1962/63", "club": "c1085-1930" },
+      { "season": "1963/64", "club": "c1085-1930" },
+      { "season": "1964/65", "club": "c1085-1930" },
+      { "season": "1965/66", "club": "c1085-1930" },
+      { "season": "1966/67", "clubName": "Oknae SC" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1960, "to": 1960 },
+      { "team": "TCH", "from": 1961, "to": 1961 },
+      { "team": "TCH", "from": 1962, "to": 1962 },
+      { "team": "TCH", "from": 1963, "to": 1963 },
+      { "team": "TCH", "from": 1964, "to": 1964 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LMB" }
+  }
+}

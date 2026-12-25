@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Lars Sæle", "given": "Lars", "family": "Sæle" },
+  "born": "1973",
+  "nationality": "NOR",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 2 },
+      { "position": "CFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1997,
+    "mainClub": "c0716-1994",
+    "categories": {
+      "technical": 213,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 250,
+        "shortPassing": 250,
+        "longPassing": 213,
+        "crossing": 213,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 250,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 137,
+        "offTheBall": 250,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 175,
+        "sportsmanship": 250,
+        "roleLearning": 232,
+        "consistency": 250,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1996", "club": "c0716-1994", "apps": 34, "goals": 4 },
+      { "season": "1997", "club": "c0716-1994", "apps": 41, "goals": 5 },
+      { "season": "1998", "club": "c0716-1994", "apps": 29, "goals": 2 },
+      { "season": "1999", "club": "c0716-1994", "apps": 34, "goals": 10 },
+      { "season": "2000", "club": "c0716-1994", "apps": 30, "goals": 4 },
+      { "season": "2001", "club": "c0716-1994", "apps": 34, "goals": 4 },
+      { "season": "2002", "club": "c0716-1994", "apps": 32, "goals": 4 },
+      { "season": "2003", "club": "c0716-1994", "apps": 27, "goals": 4 },
+      { "season": "2004", "club": "c0716-1994", "apps": 30, "goals": 4 },
+      { "season": "2005", "club": "c0716-1994", "apps": 34, "goals": 5 },
+      { "season": "2006", "club": "c0716-1994", "apps": 29, "goals": 7 },
+      { "season": "2007", "club": "c0716-1994", "apps": 30, "goals": 3 },
+      { "season": "2008", "club": "c0716-1994", "apps": 33, "goals": 2 },
+      { "season": "2009", "club": "c0716-1994", "apps": 31, "goals": 9 },
+      { "season": "2010", "club": "c0716-1994", "apps": 32, "goals": 6 },
+      { "season": "2011", "club": "c0716-1994", "apps": 33, "goals": 6 },
+      { "season": "2012", "club": "c0716-1994", "apps": 20, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "from": 1999, "to": 1999, "caps": 3, "goals": 2 },
+      { "team": "NOR", "from": 2000, "to": 2000, "caps": 14, "goals": 1 },
+      { "team": "NOR", "from": 2001, "to": 2001, "caps": 12, "goals": 1 },
+      { "team": "NOR", "from": 2002, "to": 2002, "caps": 13, "goals": 2 },
+      { "team": "NOR", "from": 2003, "to": 2003, "caps": 11, "goals": 0 },
+      { "team": "NOR", "from": 2004, "to": 2004, "caps": 3, "goals": 1 },
+      { "team": "NOR", "from": 2005, "to": 2005, "caps": 8, "goals": 0 },
+      { "team": "NOR", "from": 2006, "to": 2006, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UOK" }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Ismail Lahbib", "given": "Ismail", "family": "Lahbib" },
+  "born": "1995",
+  "nationality": "MAR",
+  "appearance": { "height": 196 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2021,
+    "mainClub": "c1556-2002",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2011/12", "club": "c0004-1913", "apps": 4, "goals": 2 },
+      { "season": "2012/13", "club": "c0004-1913", "apps": 7, "goals": 2 },
+      { "season": "2013/14", "club": "c0004-1913", "apps": 19, "goals": 4 },
+      { "season": "2014/15", "club": "c0004-1913", "apps": 20, "goals": 8 },
+      { "season": "2015/16", "club": "c0004-1913", "apps": 12, "goals": 8 },
+      { "season": "2015/16", "clubName": "Gosa FC", "apps": 15, "goals": 3 },
+      { "season": "2016/17", "club": "c0004-1913", "apps": 13, "goals": 3 },
+      { "season": "2016/17", "club": "c0627-1899", "apps": 18, "goals": 2 },
+      { "season": "2017/18", "club": "c0004-1913", "apps": 34, "goals": 13 },
+      { "season": "2018/19", "club": "c1556-2002", "apps": 32, "goals": 9 },
+      { "season": "2019/20", "club": "c1556-2002", "apps": 28, "goals": 6 },
+      { "season": "2020/21", "club": "c1556-2002", "apps": 28, "goals": 3 },
+      { "season": "2021/22", "club": "c1678-1943", "apps": 31, "goals": 14 },
+      { "season": "2022/23", "club": "c1678-1943", "apps": 31, "goals": 18 },
+      { "season": "2023/24", "club": "c0630-1886", "apps": 29, "goals": 9 },
+      { "season": "2024/25", "club": "c0630-1886", "apps": 4, "goals": 0 },
+      { "season": "2025", "club": "c1005-1985", "apps": 20, "goals": 6 },
+      { "season": "2025/26", "club": "c1294-1891", "apps": 16, "goals": 0 },
+      { "season": "2025/26", "club": "c0424-1963", "apps": 22, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "MAR", "squad": "U17", "from": 2011, "to": 2011 },
+      { "team": "MAR", "squad": "U17", "from": 2012, "to": 2012 },
+      { "team": "MAR", "squad": "U18", "from": 2012, "to": 2012 },
+      { "team": "MAR", "squad": "U19", "from": 2013, "to": 2013 },
+      { "team": "MAR", "from": 2017, "to": 2017, "caps": 1, "goals": 0 },
+      { "team": "MAR", "from": 2018, "to": 2018, "caps": 2, "goals": 0 },
+      { "team": "MAR", "from": 2019, "to": 2019, "caps": 2, "goals": 1 },
+      { "team": "MAR", "from": 2020, "to": 2020, "caps": 4, "goals": 1 },
+      { "team": "MAR", "from": 2023, "to": 2023, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BGP" }
+  }
+}

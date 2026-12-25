@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Fabian Rochat", "given": "Fabian", "family": "Rochat" },
+  "born": "1917",
+  "nationality": "SUI",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CDF", "level": 2 },
+      { "position": "CMF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1948,
+    "mainClub": "c1563-1898",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 250,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1936", "club": "c1563-1898" },
+      { "season": "1937", "club": "c1563-1898" },
+      { "season": "1938", "club": "c1563-1898" },
+      { "season": "1939", "club": "c1563-1898" },
+      { "season": "1940", "club": "c1563-1898" },
+      { "season": "1941", "club": "c1563-1898" },
+      { "season": "1942", "club": "c1563-1898" },
+      { "season": "1943/44", "club": "c1563-1898" },
+      { "season": "1944/45", "club": "c1563-1898" },
+      { "season": "1945/46", "club": "c1563-1898" },
+      { "season": "1946/47", "club": "c1563-1898" },
+      { "season": "1947/48", "club": "c1561-1906" },
+      { "season": "1948/49", "club": "c1561-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1940, "to": 1940 },
+      { "team": "SUI", "from": 1941, "to": 1941 },
+      { "team": "SUI", "from": 1942, "to": 1942 },
+      { "team": "SUI", "from": 1943, "to": 1943 },
+      { "team": "SUI", "from": 1944, "to": 1944 },
+      { "team": "SUI", "from": 1945, "to": 1945 },
+      { "team": "SUI", "from": 1946, "to": 1946 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GUY" }
+  }
+}

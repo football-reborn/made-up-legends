@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Dorin Bartha", "given": "Dorin", "family": "Bartha" },
+  "born": "1978",
+  "nationality": "ROU",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2008,
+    "mainClub": "c0633-1897",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 213,
+        "versatility": 250,
+        "adaptability": 232,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 156,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1999", "club": "c0633-1897" },
+      { "season": "2000", "club": "c0633-1897" },
+      { "season": "2000", "club": "c1478-1922", "apps": 16, "goals": 3 },
+      { "season": "2001/02", "club": "c0633-1897" },
+      { "season": "2002/03", "club": "c0271-1945", "apps": 28, "goals": 3 },
+      { "season": "2003/04", "club": "c0633-1897" },
+      { "season": "2004/05", "club": "c0633-1897" },
+      { "season": "2005", "club": "c0238-1929" },
+      { "season": "2006", "club": "c0238-1929" },
+      { "season": "2007", "club": "c0238-1929" },
+      { "season": "2007", "club": "c0071-1916" },
+      { "season": "2008", "club": "c0071-1916" },
+      { "season": "2009", "club": "c0071-1916" },
+      { "season": "2010", "club": "c0071-1916" },
+      { "season": "2010", "club": "c1101-1911", "apps": 7, "goals": 0 },
+      { "season": "2011", "club": "c0808-1906", "apps": 10, "goals": 1 },
+      { "season": "2012", "club": "c0633-1897" },
+      { "season": "2012", "club": "c0469-1911" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 2002, "to": 2002 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WUR" }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Lionel Lucena", "given": "Lionel", "family": "Lucena" },
+  "born": "1903",
+  "nationality": "ARG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1928,
+    "mainClub": "c1343-1974",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 213,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 80,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1926", "club": "c0737-1969", "apps": 15, "goals": 0 },
+      { "season": "1927", "club": "c0737-1969", "apps": 18, "goals": 1 },
+      { "season": "1928", "club": "c1343-1974", "apps": 22, "goals": 5 },
+      { "season": "1929", "club": "c1343-1974", "apps": 7, "goals": 0 },
+      { "season": "1930", "club": "c1343-1974", "apps": 6, "goals": 0 },
+      { "season": "1931", "club": "c1343-1974", "apps": 2, "goals": 0 },
+      { "season": "1931", "club": "c1342-1994", "apps": 1, "goals": 0 },
+      { "season": "1932", "club": "c1342-1994", "apps": 2, "goals": 0 },
+      { "season": "1932", "club": "c1343-1974", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U20", "from": 1920, "to": 1920 },
+      { "team": "ARG", "squad": "U20", "from": 1921, "to": 1921 },
+      { "team": "ARG", "from": 1922, "to": 1922, "caps": 3, "goals": 1 },
+      { "team": "ARG", "from": 1923, "to": 1923, "caps": 7, "goals": 2 },
+      { "team": "ARG", "from": 1924, "to": 1924, "caps": 2, "goals": 1 },
+      { "team": "ARG", "from": 1925, "to": 1925 },
+      { "team": "ARG", "from": 1926, "to": 1926 },
+      { "team": "ARG", "from": 1927, "to": 1927, "caps": 1, "goals": 1 },
+      { "team": "ARG", "from": 1928, "to": 1928, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GLG" }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "name": { "known": "Ricardo da Silva França", "given": "Ricardo", "family": "da Silva França" },
+  "born": "1982",
+  "nationality": "BRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2008,
+    "mainClub": "c0436-1891",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1996/97", "club": "c0808-1906", "apps": 1, "goals": 0 },
+      { "season": "1997/98", "club": "c0808-1906", "apps": 5, "goals": 0 },
+      { "season": "1998/99", "club": "c0808-1906", "apps": 12, "goals": 5 },
+      { "season": "1999/00", "club": "c0808-1906", "apps": 36, "goals": 18 },
+      { "season": "2000/01", "club": "c1666-1899", "apps": 38, "goals": 6 },
+      { "season": "2001/02", "club": "c1666-1899", "apps": 37, "goals": 19 },
+      { "season": "2002/03", "club": "c1666-1899", "apps": 37, "goals": 17 },
+      { "season": "2003/04", "club": "c1666-1899", "apps": 31, "goals": 12 },
+      { "season": "2004/05", "club": "c1666-1899", "apps": 32, "goals": 20 },
+      { "season": "2005/06", "club": "c0436-1891", "apps": 34, "goals": 23 },
+      { "season": "2006/07", "club": "c0436-1891", "apps": 30, "goals": 12 },
+      { "season": "2007/08", "club": "c0436-1891", "apps": 23, "goals": 17 },
+      { "season": "2008/09", "club": "c0436-1891", "apps": 33, "goals": 26 },
+      { "season": "2009/10", "club": "c0436-1891", "apps": 30, "goals": 24 },
+      { "season": "2010/11", "club": "c0436-1891", "apps": 31, "goals": 20 },
+      { "season": "2011/12", "club": "c0436-1891", "apps": 25, "goals": 21 },
+      { "season": "2012/13", "club": "c0436-1891", "apps": 33, "goals": 21 },
+      { "season": "2013/14", "club": "c0436-1891", "apps": 24, "goals": 16 },
+      { "season": "2014/15", "club": "c0436-1891", "apps": 12, "goals": 4 },
+      { "season": "2015/16", "club": "c0280-1902", "apps": 4, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U17", "from": 1998, "to": 1998 },
+      { "team": "BRA", "squad": "U20", "from": 1999, "to": 1999 },
+      { "team": "BRA", "squad": "U20", "from": 2000, "to": 2000 },
+      { "team": "BRA", "squad": "U20", "from": 2001, "to": 2001 },
+      { "team": "BRA", "from": 2000, "to": 2000, "caps": 2, "goals": 1 },
+      { "team": "BRA", "from": 2001, "to": 2001, "caps": 5, "goals": 0 },
+      { "team": "BRA", "from": 2002, "to": 2002, "caps": 8, "goals": 3 },
+      { "team": "BRA", "from": 2003, "to": 2003, "caps": 7, "goals": 1 },
+      { "team": "BRA", "from": 2004, "to": 2004, "caps": 4, "goals": 1 },
+      { "team": "BRA", "from": 2005, "to": 2005, "caps": 8, "goals": 6 },
+      { "team": "BRA", "from": 2006, "to": 2006, "caps": 7, "goals": 3 },
+      { "team": "BRA", "from": 2007, "to": 2007, "caps": 7, "goals": 6 },
+      { "team": "BRA", "from": 2008, "to": 2008, "caps": 9, "goals": 0 },
+      { "team": "BRA", "from": 2009, "to": 2009, "caps": 11, "goals": 10 },
+      { "team": "BRA", "from": 2010, "to": 2010, "caps": 12, "goals": 1 },
+      { "team": "BRA", "from": 2011, "to": 2011, "caps": 4, "goals": 1 },
+      { "team": "BRA", "from": 2012, "to": 2012, "caps": 5, "goals": 2 },
+      { "team": "BRA", "from": 2013, "to": 2013, "caps": 7, "goals": 3 },
+      { "team": "BRA", "from": 2014, "to": 2014, "caps": 0, "goals": 0 },
+      { "team": "BRA", "from": 2015, "to": 2015, "caps": 4, "goals": 0 },
+      { "team": "BRA", "squad": "U23", "from": 2002, "to": 2002 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ODL" }
+  }
+}

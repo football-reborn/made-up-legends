@@ -1,0 +1,21 @@
+{
+  "name": { "known": "Alexander Bertolin", "given": "Alexander", "family": "Bertolin" },
+  "born": "1901",
+  "nationality": "AUT",
+  "coach": {
+    "stature": 137,
+    "formation": "2-3-5",
+    "otherFormations": ["3-2-2-3", "2-3-2-3"],
+    "characteristics": { "mentality": 5, "developing": -1, "motivating": -1 },
+    "spells": [
+      { "team": "c1373-1943", "from": 1942, "to": 1944 },
+      { "team": "c0018-1943", "from": 1944, "to": 1945 },
+      { "team": "c1563-1898", "from": 1945, "to": 1948 },
+      { "team": "c0393-1920", "from": 1948, "to": 1948 },
+      { "team": "c1373-1943", "from": 1948, "to": 1948 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OCS" }
+  }
+}

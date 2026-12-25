@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Pedro Marcucci", "given": "Pedro", "family": "Marcucci" },
+  "born": "1989",
+  "nationality": "ARG",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2015,
+    "mainClub": "c0965-1902",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 232,
+        "heading": 175,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 137,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 250,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2005/06", "club": "c0156-1883", "apps": 1, "goals": 0 },
+      { "season": "2006/07", "club": "c0156-1883", "apps": 5, "goals": 1 },
+      { "season": "2007/08", "club": "c0156-1883", "apps": 24, "goals": 3 },
+      { "season": "2008/09", "club": "c0156-1883", "apps": 23, "goals": 1 },
+      { "season": "2009/10", "club": "c0106-1891", "apps": 3, "goals": 0 },
+      { "season": "2010/11", "club": "c0693-1878", "apps": 11, "goals": 0 },
+      { "season": "2011/12", "club": "c0099-1891", "apps": 15, "goals": 1 },
+      { "season": "2012/13", "club": "c0099-1891", "apps": 34, "goals": 4 },
+      { "season": "2013/14", "club": "c0099-1891", "apps": 36, "goals": 3 },
+      { "season": "2014/15", "club": "c0099-1891", "apps": 11, "goals": 0 },
+      { "season": "2014/15", "club": "c0434-1878", "apps": 27, "goals": 10 },
+      { "season": "2015/16", "club": "c0434-1878", "apps": 11, "goals": 1 },
+      { "season": "2016/17", "club": "c0434-1878", "apps": 39, "goals": 10 },
+      { "season": "2017/18", "club": "c0434-1878", "apps": 16, "goals": 0 },
+      { "season": "2018/19", "club": "c0434-1878", "apps": 15, "goals": 2 },
+      { "season": "2019/20", "club": "c0965-1902", "apps": 6, "goals": 0 },
+      { "season": "2020/21", "club": "c1814-1892" },
+      { "season": "2020/21", "club": "c1563-1898" },
+      { "season": "2021/22", "club": "c1563-1898" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2012, "to": 2012, "caps": 3, "goals": 0 },
+      { "team": "ARG", "from": 2013, "to": 2013 },
+      { "team": "ARG", "from": 2014, "to": 2014, "caps": 6, "goals": 1 },
+      { "team": "ARG", "from": 2015, "to": 2015, "caps": 5, "goals": 0 },
+      { "team": "ARG", "from": 2016, "to": 2016, "caps": 6, "goals": 0 },
+      { "team": "ARG", "from": 2017, "to": 2017, "caps": 2, "goals": 1 },
+      { "team": "ARG", "from": 2018, "to": 2018 },
+      { "team": "ARG", "from": 2019, "to": 2019, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MBO" }
+  }
+}

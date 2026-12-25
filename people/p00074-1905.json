@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Raúl Hurtado", "given": "Raúl", "family": "Hurtado" },
+  "born": "1905",
+  "nationality": "PER",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1927,
+    "mainClub": "c0382-1901",
+    "categories": {
+      "technical": 23,
+      "physical": 80,
+      "mental": 99,
+      "tactical": 80,
+      "goalkeeping": 175,
+      "intangibles": 99
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 7,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 61,
+        "agility": 61,
+        "balance": 42,
+        "strength": 118,
+        "stamina": 61,
+        "elevation": 61,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 99,
+        "leadership": 80,
+        "flair": 42,
+        "determination": 99,
+        "aggression": 61,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 99,
+        "vision": 23,
+        "decisions": 80,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 80,
+        "sweeping": 61,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 80,
+        "versatility": 23,
+        "adaptability": 42,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 61,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1925/26", "clubName": "Najm Bir Nur" },
+      { "season": "1926/27", "clubName": "Najm Bir Nur" },
+      { "season": "1927/28", "clubName": "Najm Bir Nur" },
+      { "season": "1928/29", "clubName": "Najm Bir Nur" },
+      { "season": "1929/30", "club": "c1685-1936" },
+      { "season": "1930/31", "club": "c1685-1936" },
+      { "season": "1931", "club": "c1685-1936" },
+      { "season": "1932", "club": "c1685-1936" },
+      { "season": "1933/34", "club": "c1685-1936" },
+      { "season": "1934/35", "club": "c1685-1936" },
+      { "season": "1935", "clubName": "Esporte Clube Pirapava" },
+      { "season": "1935/36", "club": "c0382-1901" },
+      { "season": "1936/37", "club": "c0382-1901" },
+      { "season": "1937/38", "club": "c0382-1901" },
+      { "season": "1938", "club": "c0382-1901" },
+      { "season": "1939", "club": "c0382-1901" },
+      { "season": "1940", "club": "c0382-1901" },
+      { "season": "1941", "club": "c0382-1901" },
+      { "season": "1942", "club": "c0382-1901" },
+      { "season": "1942", "club": "c0273-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 1933, "to": 1933, "caps": 2, "goals": 0, "conceded": 0 },
+      { "team": "PER", "from": 1935, "to": 1935, "caps": 3, "goals": 0, "conceded": 1 },
+      { "team": "PER", "from": 1936, "to": 1936, "caps": 9, "goals": 0, "conceded": 10 },
+      { "team": "PER", "from": 1937, "to": 1937, "caps": 1, "goals": 0, "conceded": 3 },
+      { "team": "PER", "from": 1938, "to": 1938, "caps": 0, "goals": 0 },
+      { "team": "PER", "from": 1939, "to": 1939, "caps": 1, "goals": 0, "conceded": 3 },
+      { "team": "PER", "from": 1940, "to": 1940, "caps": 1, "goals": 0, "conceded": 1 },
+      { "team": "PER", "from": 1941, "to": 1941, "caps": 4, "goals": 0, "conceded": 5 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DBU" }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": { "known": "Sergey Buachidze", "given": "Sergey", "family": "Buachidze" },
+  "born": "1921",
+  "nationality": "URS",
+  "coach": {
+    "stature": 99,
+    "formation": "4-4-1-1",
+    "otherFormations": ["4-1-4-1", "4-2-3-1"],
+    "characteristics": { "mentality": 3, "developing": -1, "motivating": 1 },
+    "spells": [
+      { "teamName": "Spartak Slavany", "from": 1950, "to": 1952 },
+      { "team": "c1340-1984", "from": 1954, "to": 1963 },
+      { "team": "KOR", "from": 1962, "to": 1962 },
+      { "team": "c1005-1985", "from": 1965, "to": 1970 },
+      { "team": "KOR", "from": 1965, "to": 1966 },
+      { "teamName": "Fortuna Lindeningen", "from": 1972, "to": 1982 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DZO" }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Agustín Alonso", "given": "Agustín", "family": "Alonso" },
+  "born": "1989",
+  "nationality": "ESP",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2015,
+    "mainClub": "c0990-1975",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 99
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 99,
+        "balance": 99,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 23,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 175,
+        "distribution": 137,
+        "sweeping": 99,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 61,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2010/11", "clubName": "Union Sportive Qasr Sabah" },
+      { "season": "2011/12", "clubName": "Union Sportive Qasr Sabah" },
+      { "season": "2012/13", "club": "c0999-1908" },
+      { "season": "2013/14", "club": "c0999-1908" },
+      { "season": "2014/15", "club": "c0999-1908" },
+      { "season": "2014/15", "club": "c0990-1975" },
+      { "season": "2015/16", "club": "c0999-1908" },
+      { "season": "2015/16", "club": "c0990-1975" },
+      { "season": "2015/16", "clubName": "Académico de Santoso" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2010, "to": 2010 },
+      { "team": "ESP", "from": 2011, "to": 2011 },
+      { "team": "ESP", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DMA" }
+  }
+}

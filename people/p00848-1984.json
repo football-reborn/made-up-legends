@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Máté Rieb", "given": "Máté", "family": "Rieb" },
+  "born": "1984",
+  "nationality": "HUN",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2010,
+    "mainClub": "c0873-1900",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2001/02", "club": "c0122-2004", "apps": 1, "goals": 0 },
+      { "season": "2002/03", "club": "c0122-2004", "apps": 3, "goals": 0 },
+      { "season": "2003/04", "club": "c1845-1918", "apps": 22, "goals": 0 },
+      { "season": "2004/05", "club": "c0122-2004", "apps": 19, "goals": 0 },
+      { "season": "2005/06", "club": "c0122-2004", "apps": 31, "goals": 1 },
+      { "season": "2006/07", "club": "c0122-2004", "apps": 35, "goals": 0 },
+      { "season": "2007/08", "club": "c0122-2004", "apps": 39, "goals": 0 },
+      { "season": "2008/09", "club": "c0122-2004", "apps": 22, "goals": 0 },
+      { "season": "2009/10", "club": "c0873-1900", "apps": 16, "goals": 0 },
+      { "season": "2010/11", "club": "c0873-1900", "apps": 25, "goals": 0 },
+      { "season": "2011/12", "club": "c0212-1894", "apps": 28, "goals": 0 },
+      { "season": "2012/13", "club": "c0212-1894", "apps": 20, "goals": 0 },
+      { "season": "2013/14", "club": "c0212-1894", "apps": 32, "goals": 1 },
+      { "season": "2014/15", "club": "c0212-1894", "apps": 24, "goals": 1 },
+      { "season": "2015/16", "club": "c0212-1894", "apps": 31, "goals": 2 },
+      { "season": "2016/17", "club": "c0212-1894", "apps": 28, "goals": 3 },
+      { "season": "2017/18", "club": "c0212-1894", "apps": 11, "goals": 1 },
+      { "season": "2018/19", "club": "c0212-1894", "apps": 16, "goals": 0 },
+      { "season": "2019/20", "club": "c0212-1894", "apps": 11, "goals": 0 },
+      { "season": "2020/21", "club": "c0316-1877", "apps": 3, "goals": 0 },
+      { "season": "2021/22", "club": "c0316-1877", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "HUN", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "HUN", "from": 2007, "to": 2007, "caps": 2, "goals": 1 },
+      { "team": "HUN", "from": 2008, "to": 2008, "caps": 3, "goals": 1 },
+      { "team": "HUN", "from": 2009, "to": 2009, "caps": 4, "goals": 0 },
+      { "team": "HUN", "from": 2010, "to": 2010, "caps": 2, "goals": 0 },
+      { "team": "HUN", "from": 2011, "to": 2011 },
+      { "team": "HUN", "from": 2012, "to": 2012, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JWR" }
+  }
+}

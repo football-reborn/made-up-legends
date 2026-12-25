@@ -1,0 +1,145 @@
+{
+  "name": { "known": "Emmanuel Traoré", "given": "Emmanuel", "family": "Traoré" },
+  "born": "1968",
+  "nationality": "CIV",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1994,
+    "mainClub": "c1555-1909",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 156,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1987/88", "clubName": "AE Koros" },
+      { "season": "1988/89", "clubName": "AE Koros" },
+      { "season": "1989/90", "clubName": "AE Koros" },
+      { "season": "1991/92", "club": "c1555-1909" },
+      { "season": "1992/93", "club": "c1555-1909" },
+      { "season": "1993/94", "club": "c1555-1909" },
+      { "season": "1994/95", "club": "c1555-1909" },
+      { "season": "1995/96", "club": "c1555-1909" },
+      { "season": "1996/97", "club": "c1555-1909" },
+      { "season": "1997/98", "club": "c0080-1889" },
+      { "season": "1998/99", "club": "c0080-1889" },
+      { "season": "1999/00", "club": "c0080-1889" },
+      { "season": "2001/02", "club": "c1270-1899" },
+      { "season": "2001/02", "club": "c1635-1903" },
+      { "season": "2002/03", "club": "c1635-1903" },
+      { "season": "2003/04", "club": "c1635-1903" }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "from": 1992, "to": 1992 },
+      { "team": "CIV", "from": 1993, "to": 1993 },
+      { "team": "CIV", "from": 1994, "to": 1994 },
+      { "team": "CIV", "from": 1995, "to": 1995 },
+      { "team": "CIV", "from": 1996, "to": 1996 },
+      { "team": "CIV", "from": 1997, "to": 1997 },
+      { "team": "CIV", "from": 1998, "to": 1998 },
+      { "team": "CIV", "from": 1999, "to": 1999 },
+      { "team": "CIV", "from": 2000, "to": 2000 }
+    ]
+  },
+  "coach": {
+    "stature": 137,
+    "formation": "4-2-3-1",
+    "characteristics": { "tempo": 5, "pressing": 5, "mentality": 3, "developing": -1, "motivating": 0 },
+    "spells": [
+      { "team": "c1354-1914", "from": 2001, "to": 2014 },
+      { "team": "ENG", "from": 2014, "to": 2017 },
+      { "team": "UAE", "from": 2017, "to": 2021 },
+      { "teamName": "União Torar", "from": 2021, "to": 2024 },
+      { "teamName": "Dunton Albion", "from": 2024, "to": 2026 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NBH" }
+  }
+}

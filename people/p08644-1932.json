@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Pablo Ruano", "given": "Pablo", "family": "Ruano" },
+  "born": "1932",
+  "nationality": "ARG",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1958,
+    "mainClub": "c1005-1985",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1951", "club": "c0737-1969", "apps": 1, "goals": 0 },
+      { "season": "1955", "club": "c1005-1985" },
+      { "season": "1956", "club": "c1005-1985" },
+      { "season": "1957", "club": "c1005-1985" },
+      { "season": "1958", "club": "c1005-1985" },
+      { "season": "1959", "club": "c1005-1985" },
+      { "season": "1960", "club": "c1005-1985" },
+      { "season": "1961", "club": "c0538-1995" },
+      { "season": "1962", "club": "c0538-1995" },
+      { "season": "1963", "club": "c0538-1995" },
+      { "season": "1964", "club": "c1340-1984", "apps": 7, "goals": 0 },
+      { "season": "1965", "club": "c1340-1984", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1959, "to": 1959 },
+      { "team": "ARG", "from": 1960, "to": 1960 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NAI" }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Mário Carvalho", "given": "Mário", "family": "Carvalho" },
+  "born": "2001",
+  "nationality": "POR",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2022,
+    "mainClub": "c1033-1876",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 250,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 250,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 250,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "c0790-1904", "apps": 6, "goals": 1 },
+      { "season": "2021/22", "club": "c0790-1904", "apps": 1, "goals": 0 },
+      { "season": "2022/23", "club": "c0790-1904", "apps": 31, "goals": 2 },
+      { "season": "2023/24", "club": "c0790-1904", "apps": 28, "goals": 4 },
+      { "season": "2024/25", "club": "c1033-1876", "apps": 20, "goals": 2 },
+      { "season": "2025/26", "club": "c1033-1876", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 2023, "to": 2023, "caps": 10, "goals": 2 },
+      { "team": "POR", "from": 2024, "to": 2024, "caps": 6, "goals": 0 },
+      { "team": "POR", "from": 2025, "to": 2025, "caps": 11, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TPF" }
+  }
+}

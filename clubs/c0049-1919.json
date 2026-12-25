@@ -1,0 +1,17 @@
+{
+  "name": "Almealta FC",
+  "shortName": "AMT",
+  "country": "MEX",
+  "founded": "1919",
+  "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "hasta" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#3a72c8", "socks": "#7fbcdc" },
+      "away": { "shirt": "#3a72c8", "shorts": "#7fbcdc", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Sabum Delphinorum", "cloneShortName": "XVG" }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Iván Pertuz", "given": "Iván", "family": "Pertuz" },
+  "born": "1990",
+  "nationality": "COL",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2016,
+    "mainClub": "c0453-1961",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2007/08", "club": "c1698-1915" },
+      { "season": "2007", "club": "c1818-1967" },
+      { "season": "2008/09", "club": "c0216-1939", "apps": 8, "goals": 7 },
+      { "season": "2009/10", "club": "c0216-1939", "apps": 17, "goals": 7 },
+      { "season": "2010/11", "club": "c0216-1939", "apps": 10, "goals": 1 },
+      { "season": "2011/12", "club": "c0216-1939", "apps": 17, "goals": 6 },
+      { "season": "2012/13", "club": "c0216-1939", "apps": 15, "goals": 8 },
+      { "season": "2013/14", "club": "c0216-1939", "apps": 13, "goals": 0 },
+      { "season": "2014/15", "club": "c0216-1939", "apps": 9, "goals": 3 },
+      { "season": "2014/15", "club": "c1571-1933", "apps": 6, "goals": 0 },
+      { "season": "2015/16", "club": "c1571-1933", "apps": 14, "goals": 0 },
+      { "season": "2016/17", "club": "c0453-1961", "apps": 29, "goals": 6 },
+      { "season": "2017/18", "club": "c0216-1939", "apps": 9, "goals": 1 },
+      { "season": "2018/19", "club": "c0216-1939", "apps": 1, "goals": 0 },
+      { "season": "2018/19", "club": "c0908-2005", "apps": 10, "goals": 1 },
+      { "season": "2019/20", "club": "c0216-1939", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c0216-1939", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "squad": "U20", "from": 2007, "to": 2007 },
+      { "team": "COL", "from": 2008, "to": 2008, "caps": 4, "goals": 3 },
+      { "team": "COL", "from": 2009, "to": 2009, "caps": 4, "goals": 3 },
+      { "team": "COL", "from": 2010, "to": 2010, "caps": 12, "goals": 7 },
+      { "team": "COL", "from": 2011, "to": 2011, "caps": 0, "goals": 0 },
+      { "team": "COL", "from": 2012, "to": 2012, "caps": 5, "goals": 1 },
+      { "team": "COL", "from": 2013, "to": 2013, "caps": 3, "goals": 0 },
+      { "team": "COL", "from": 2014, "to": 2014, "caps": 2, "goals": 0 },
+      { "team": "COL", "from": 2015, "to": 2015, "caps": 1, "goals": 0 },
+      { "team": "COL", "squad": "Olympic", "from": 2008, "to": 2008, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OBI" }
+  }
+}

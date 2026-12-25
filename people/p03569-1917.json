@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Martin Langer", "given": "Martin", "family": "Langer" },
+  "born": "1917",
+  "nationality": "AUT",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1945,
+    "mainClub": "c0818-1920",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1939/40", "club": "c0818-1920" },
+      { "season": "1940/41", "club": "c0818-1920" },
+      { "season": "1941/42", "club": "c0818-1920" },
+      { "season": "1941/42", "club": "c1218-1923", "apps": 19, "goals": 2 },
+      { "season": "1942/43", "club": "c0818-1920" },
+      { "season": "1943/44", "club": "c0818-1920" },
+      { "season": "1944/45", "club": "c0397-1950", "apps": 10, "goals": 1 },
+      { "season": "1945/46", "club": "c0818-1920", "apps": 3, "goals": 0 },
+      { "season": "1945/46", "club": "c1218-1923", "apps": 13, "goals": 3 },
+      { "season": "1946/47", "club": "c1401-1923", "apps": 28, "goals": 4 },
+      { "season": "1948/49", "clubName": "Okhwa City" },
+      { "season": "1949/50", "club": "c1384-1950" },
+      { "season": "1949/50", "clubName": "Atlético Torreverde", "apps": 22, "goals": 1 },
+      { "season": "1950/51", "clubName": "Ratun County", "apps": 28, "goals": 5 },
+      { "season": "1951/52", "clubName": "Real Marbedu", "apps": 12, "goals": 3 },
+      { "season": "1952/53", "clubName": "Real Marbedu", "apps": 11, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 1957, "to": 1957, "caps": 6, "goals": 0 },
+      { "team": "AUT", "from": 1958, "to": 1958, "caps": 6, "goals": 0 },
+      { "team": "AUT", "from": 1963, "to": 1963, "caps": 11, "goals": 1 },
+      { "team": "AUT", "from": 1964, "to": 1964, "caps": 9, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QUH" }
+  }
+}

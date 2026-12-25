@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Mike N'Goran", "given": "Mike", "family": "N'Goran" },
+  "born": "1937",
+  "nationality": "FRA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1961,
+    "mainClub": "c0167-1924",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1955", "club": "c0167-1924" },
+      { "season": "1956", "club": "c0167-1924" },
+      { "season": "1957", "club": "c0167-1924" },
+      { "season": "1958", "club": "c0167-1924" },
+      { "season": "1959", "club": "c0167-1924" },
+      { "season": "1960", "club": "c0167-1924" },
+      { "season": "1961", "club": "c0167-1924" },
+      { "season": "1962", "club": "c0167-1924" },
+      { "season": "1963", "club": "c0167-1924" },
+      { "season": "1964", "club": "c0167-1924" },
+      { "season": "1965", "club": "c0167-1924" },
+      { "season": "1966", "club": "c0167-1924" },
+      { "season": "1967", "club": "c0167-1924" },
+      { "season": "1968", "club": "c0167-1924" },
+      { "season": "1969", "club": "c0167-1924" },
+      { "season": "1970", "club": "c0167-1924" },
+      { "season": "1971", "club": "c0167-1924" },
+      { "season": "1972", "club": "c0167-1924" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1957, "to": 1957 },
+      { "team": "FRA", "from": 1958, "to": 1958 },
+      { "team": "FRA", "from": 1959, "to": 1959 },
+      { "team": "FRA", "from": 1960, "to": 1960 },
+      { "team": "FRA", "from": 1961, "to": 1961 },
+      { "team": "FRA", "from": 1962, "to": 1962 },
+      { "team": "FRA", "from": 1963, "to": 1963 },
+      { "team": "FRA", "from": 1964, "to": 1964 },
+      { "team": "FRA", "from": 1965, "to": 1965 },
+      { "team": "FRA", "from": 1966, "to": 1966 },
+      { "team": "FRA", "from": 1967, "to": 1967 },
+      { "team": "FRA", "from": 1982, "to": 1982 },
+      { "team": "FRA", "from": 1983, "to": 1983 },
+      { "team": "FRA", "from": 1984, "to": 1984 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QXR" }
+  }
+}

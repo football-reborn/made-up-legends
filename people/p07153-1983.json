@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Brian Ledgard", "given": "Brian", "family": "Ledgard" },
+  "born": "1983",
+  "nationality": "ENG",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2009,
+    "mainClub": "c0229-1905",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2003", "club": "c1258-1920" },
+      { "season": "2004", "club": "c1258-1920" },
+      { "season": "2007", "club": "c0340-2016" },
+      { "season": "2007", "club": "c0229-1905" },
+      { "season": "2008", "club": "c0229-1905" },
+      { "season": "2009", "club": "c0229-1905" },
+      { "season": "2009/10", "club": "c1435-1927" },
+      { "season": "2010/11", "club": "c1435-1927" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 2004, "to": 2004 },
+      { "team": "ENG", "from": 2005, "to": 2005 },
+      { "team": "ENG", "from": 2006, "to": 2006 },
+      { "team": "ENG", "from": 2007, "to": 2007 },
+      { "team": "ENG", "from": 2008, "to": 2008 },
+      { "team": "ENG", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JOB" }
+  }
+}

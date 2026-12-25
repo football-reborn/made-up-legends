@@ -1,0 +1,17 @@
+{
+  "name": "FC Huneaşi",
+  "shortName": "HUS",
+  "country": "ROU",
+  "founded": "1931",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "serpens" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#dc3a2c", "socks": "#ecc42a" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#ecc42a", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Beletum Taurorum", "cloneShortName": "VGJ" }
+  }
+}

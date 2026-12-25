@@ -1,0 +1,28 @@
+{
+  "name": { "known": "Mohamed Masoud", "given": "Mohamed", "family": "Masoud" },
+  "born": "1951",
+  "nationality": "EGY",
+  "coach": {
+    "stature": 137,
+    "formation": "4-4-2",
+    "otherFormations": ["3-4-3", "4-3-1-2", "4-2-3-1", "4-3-2-1", "4-6-0"],
+    "characteristics": { "mentality": 3, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "teamName": "Unione Sportiva Castrolengo", "from": 1986, "to": 1989 },
+      { "team": "c0031-1920", "from": 1992, "to": 1999 },
+      { "team": "c0852-1928", "from": 1999, "to": 2003 },
+      { "team": "c0148-1929", "from": 2003, "to": 2005 },
+      { "team": "c0031-1920", "from": 2005, "to": 2008 },
+      { "team": "c0852-1928", "from": 2008, "to": 2009 },
+      { "team": "c1373-1943", "from": 2009, "to": 2009 },
+      { "team": "c0068-1919", "from": 2009, "to": 2010 },
+      { "team": "c0031-1920", "from": 2010, "to": 2014 },
+      { "teamName": "Polonia Zlatec", "from": 2014, "to": 2015 },
+      { "teamName": "Slovan Lipoava", "from": 2015, "to": 2016 },
+      { "team": "BIH", "from": 2022, "to": 2023 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FPB" }
+  }
+}

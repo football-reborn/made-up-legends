@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Riccardo Bacci", "given": "Riccardo", "family": "Bacci" },
+  "born": "1960",
+  "nationality": "ITA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1986,
+    "mainClub": "c0622-1990",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 232,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1977/78", "club": "c0401-1931" },
+      { "season": "1978/79", "club": "c0401-1931" },
+      { "season": "1979/80", "club": "c0401-1931" },
+      { "season": "1980/81", "club": "c0401-1931" },
+      { "season": "1981/82", "club": "c0401-1931" },
+      { "season": "1982", "clubName": "Vikvik Boldklub", "apps": 29, "goals": 2 },
+      { "season": "1983", "club": "c0582-1909", "apps": 25, "goals": 2 },
+      { "season": "1984", "club": "c0582-1909", "apps": 16, "goals": 0 },
+      { "season": "1985", "club": "c0622-1990", "apps": 9, "goals": 2 },
+      { "season": "1986", "club": "c0622-1990", "apps": 0, "goals": 0 },
+      { "season": "1987", "clubName": "RKSV Berkloo", "apps": 7, "goals": 1 },
+      { "season": "1987", "club": "c0906-1960", "apps": 11, "goals": 1 },
+      { "season": "1988", "clubName": "Vikvik Boldklub", "apps": 19, "goals": 1 },
+      { "season": "1989", "clubName": "Gråstad BK", "apps": 19, "goals": 2 },
+      { "season": "1990", "clubName": "Gråstad BK", "apps": 5, "goals": 0 },
+      { "season": "1991", "clubName": "Spartak Belaovsk" },
+      { "season": "1992", "clubName": "Spartak Belaovsk" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U20", "from": 1980, "to": 1980 },
+      { "team": "ITA", "from": 1984, "to": 1984, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BBO" }
+  }
+}

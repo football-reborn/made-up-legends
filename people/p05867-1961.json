@@ -1,0 +1,150 @@
+{
+  "name": { "known": "Oliver Hüsken", "given": "Oliver", "family": "Hüsken" },
+  "born": "1961",
+  "nationality": "GER",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "CMF", "level": 2 },
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1989,
+    "mainClub": "c0589-1932",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 250,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 250,
+        "longPassing": 213,
+        "crossing": 213,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 250,
+        "balance": 250,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 250,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 250,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 250,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 137,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 232,
+        "decisions": 250,
+        "communication": 194,
+        "gameReading": 250,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1980/81", "club": "c0589-1932" },
+      { "season": "1981/82", "club": "c0589-1932" },
+      { "season": "1982/83", "club": "c0589-1932" },
+      { "season": "1983/84", "club": "c0589-1932" },
+      { "season": "1984/85", "club": "c0589-1932" },
+      { "season": "1985/86", "club": "c0589-1932" },
+      { "season": "1986/87", "club": "c0589-1932" },
+      { "season": "1987/88", "club": "c0589-1932" },
+      { "season": "1988/89", "club": "c1860-1921", "apps": 24, "goals": 9 },
+      { "season": "1989/90", "club": "c0978-1924", "apps": 28, "goals": 2 },
+      { "season": "1990/91", "club": "c0978-1924", "apps": 7, "goals": 0 },
+      { "season": "1991/92", "club": "c0406-1967", "apps": 23, "goals": 2 },
+      { "season": "1992/93", "club": "c1148-1940", "apps": 22, "goals": 6 },
+      { "season": "1993/94", "club": "c1148-1940", "apps": 17, "goals": 2 },
+      { "season": "1994/95", "club": "c0166-1955", "apps": 15, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1982, "to": 1982 },
+      { "team": "GER", "from": 1983, "to": 1983 },
+      { "team": "GER", "from": 1984, "to": 1984 },
+      { "team": "GER", "from": 1985, "to": 1985 },
+      { "team": "GER", "from": 1986, "to": 1986 },
+      { "team": "GER", "from": 1987, "to": 1987 },
+      { "team": "GER", "from": 1988, "to": 1988 },
+      { "team": "GER", "from": 1989, "to": 1989 }
+    ]
+  },
+  "coach": {
+    "stature": 99,
+    "formation": "4-6-0",
+    "characteristics": { "pressing": 5, "passingStyle": 1, "mentality": 3, "developing": 1, "motivating": 0 },
+    "spells": [
+      { "team": "c0369-1902", "from": 1993, "to": 1994 },
+      { "team": "c0369-1902", "from": 1996, "to": 1997 },
+      { "team": "c0474-1917", "from": 1997, "to": 1999 },
+      { "teamName": "Erdere Belediyespor", "from": 2000, "to": 2001 },
+      { "team": "COL", "from": 2001, "to": 2004 },
+      { "team": "c0369-1902", "from": 2005, "to": 2005 },
+      { "team": "ARG", "from": 2005, "to": 2011 },
+      { "team": "c0378-1895", "from": 2013, "to": 2015 },
+      { "team": "c0812-1900", "from": 2017, "to": 2019 },
+      { "team": "GUA", "from": 2020, "to": 2020 },
+      { "teamName": "Sporting Huaning", "from": 2022, "to": 2022 },
+      { "team": "c0369-1902", "from": 2025, "to": 2026 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RCD" }
+  }
+}

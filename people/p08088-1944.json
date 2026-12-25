@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Ludovic Sowa", "given": "Ludovic", "family": "Sowa" },
+  "born": "1944",
+  "nationality": "POL",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1970,
+    "mainClub": "c0254-1920",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1962", "club": "c0270-1925" },
+      { "season": "1963", "club": "c0270-1925" },
+      { "season": "1964", "club": "c0270-1925" },
+      { "season": "1965", "club": "c0270-1925" },
+      { "season": "1966", "club": "c0270-1925" },
+      { "season": "1967", "club": "c0270-1925" },
+      { "season": "1968", "club": "c0270-1925" },
+      { "season": "1968/69", "clubName": "Club Calarosa" },
+      { "season": "1969/70", "club": "c0254-1920", "apps": 20, "goals": 2 },
+      { "season": "1970/71", "club": "c1666-1899", "apps": 38, "goals": 23 },
+      { "season": "1971/72", "club": "c0371-1915", "apps": 22, "goals": 1 },
+      { "season": "1972/73", "club": "c0283-1908", "apps": 23, "goals": 6 },
+      { "season": "1973/74", "club": "c0383-1955", "apps": 27, "goals": 12 },
+      { "season": "1974/75", "club": "c0379-1922", "apps": 24, "goals": 2 },
+      { "season": "1975/76", "club": "c0633-1897", "apps": 7, "goals": 3 },
+      { "season": "1976", "clubName": "US Boisignac", "apps": 13, "goals": 7 },
+      { "season": "1977/78", "clubName": "Club Calarosa" },
+      { "season": "1978/79", "club": "c0256-1888", "apps": 22, "goals": 6 },
+      { "season": "1979/80", "club": "c0256-1888", "apps": 21, "goals": 11 }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 1968, "to": 1968, "caps": 2, "goals": 0 },
+      { "team": "POL", "from": 1969, "to": 1969, "caps": 5, "goals": 0 },
+      { "team": "POL", "from": 1970, "to": 1970, "caps": 1, "goals": 0 },
+      { "team": "POL", "from": 1971, "to": 1971 },
+      { "team": "POL", "from": 1972, "to": 1972 },
+      { "team": "POL", "from": 1973, "to": 1973 },
+      { "team": "POL", "from": 1991, "to": 1991, "caps": 12, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VNP" }
+  }
+}

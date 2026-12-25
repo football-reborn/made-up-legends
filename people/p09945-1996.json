@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Franck Bérangier", "given": "Franck", "family": "Bérangier" },
+  "born": "1996",
+  "nationality": "FRA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 2 },
+      { "position": "CDM", "level": 2 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2022,
+    "mainClub": "c0553-1971",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 250,
+        "stamina": 232,
+        "elevation": 232,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 232,
+        "flair": 156,
+        "determination": 232,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 250,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c1741-1949", "apps": 24, "goals": 7 },
+      { "season": "2015/16", "club": "c0254-1920", "apps": 12, "goals": 0 },
+      { "season": "2016/17", "club": "c0254-1920", "apps": 32, "goals": 1 },
+      { "season": "2017/18", "club": "c0002-1898", "apps": 31, "goals": 1 },
+      { "season": "2018/19", "club": "c0002-1898", "apps": 16, "goals": 0 },
+      { "season": "2019/20", "club": "c0002-1898", "apps": 18, "goals": 2 },
+      { "season": "2020/21", "club": "c0002-1898", "apps": 11, "goals": 0 },
+      { "season": "2021/22", "club": "c0553-1971", "apps": 25, "goals": 1 },
+      { "season": "2022/23", "club": "c0553-1971", "apps": 18, "goals": 0 },
+      { "season": "2023/24", "club": "c0553-1971", "apps": 3, "goals": 0 },
+      { "season": "2024/25", "club": "c0553-1971", "apps": 15, "goals": 0 },
+      { "season": "2025/26", "club": "c0553-1971", "apps": 28, "goals": 1 },
+      { "season": "2026/27", "club": "c1738-1907", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "U16", "from": 2012, "to": 2012 },
+      { "team": "FRA", "squad": "U17", "from": 2012, "to": 2012 },
+      { "team": "FRA", "squad": "U17", "from": 2013, "to": 2013 },
+      { "team": "FRA", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "FRA", "squad": "U20", "from": 2016, "to": 2016 },
+      { "team": "FRA", "squad": "U21", "from": 2016, "to": 2016 },
+      { "team": "FRA", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "FRA", "from": 2017, "to": 2017, "caps": 2, "goals": 2 },
+      { "team": "FRA", "from": 2018, "to": 2018, "caps": 6, "goals": 0 },
+      { "team": "FRA", "from": 2019, "to": 2019 },
+      { "team": "FRA", "from": 2020, "to": 2020 },
+      { "team": "FRA", "from": 2021, "to": 2021 },
+      { "team": "FRA", "from": 2022, "to": 2022, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WOT" }
+  }
+}

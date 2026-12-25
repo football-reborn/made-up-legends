@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Trond Knutsen", "given": "Trond", "family": "Knutsen" },
+  "born": "1964",
+  "nationality": "NOR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1993,
+    "mainClub": "c0019-1899",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 80,
+        "balance": 99,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 80,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1981/82", "club": "c0126-1908", "apps": 0, "goals": 0 },
+      { "season": "1982/83", "club": "c1265-1905", "apps": 23, "goals": 0 },
+      { "season": "1983/84", "club": "c1265-1905", "apps": 26, "goals": 0 },
+      { "season": "1984/85", "club": "c0126-1908", "apps": 26, "goals": 1 },
+      { "season": "1985/86", "club": "c0019-1899", "apps": 23, "goals": 1 },
+      { "season": "1986/87", "club": "c0019-1899", "apps": 32, "goals": 4 },
+      { "season": "1987/88", "club": "c0019-1899", "apps": 31, "goals": 1 },
+      { "season": "1988/89", "club": "c0019-1899", "apps": 27, "goals": 3 },
+      { "season": "1989/90", "club": "c0019-1899", "apps": 28, "goals": 2 },
+      { "season": "1990/91", "club": "c0019-1899", "apps": 21, "goals": 3 },
+      { "season": "1991/92", "club": "c0019-1899", "apps": 26, "goals": 2 },
+      { "season": "1992/93", "club": "c0019-1899", "apps": 24, "goals": 1 },
+      { "season": "1993/94", "club": "c0019-1899", "apps": 16, "goals": 1 },
+      { "season": "1994/95", "club": "c0019-1899", "apps": 19, "goals": 1 },
+      { "season": "1995/96", "club": "c0019-1899", "apps": 13, "goals": 0 },
+      { "season": "1996/97", "club": "c0019-1899", "apps": 4, "goals": 0 },
+      { "season": "1997/98", "club": "c0215-1900", "apps": 30, "goals": 1 },
+      { "season": "1998/99", "club": "c0215-1900", "apps": 20, "goals": 3 },
+      { "season": "2001/02", "clubName": "Akkale Gençlik" }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "squad": "U21", "from": 1983, "to": 1983 },
+      { "team": "NOR", "squad": "U21", "from": 1984, "to": 1984 },
+      { "team": "NOR", "squad": "U21", "from": 1985, "to": 1985 },
+      { "team": "NOR", "squad": "U21", "from": 1986, "to": 1986 },
+      { "team": "NOR", "from": 1986, "to": 1986, "caps": 1, "goals": 1 },
+      { "team": "NOR", "from": 1987, "to": 1987, "caps": 0, "goals": 0 },
+      { "team": "NOR", "from": 1988, "to": 1988 },
+      { "team": "NOR", "from": 1989, "to": 1989 },
+      { "team": "NOR", "from": 1990, "to": 1990, "caps": 2, "goals": 0 },
+      { "team": "NOR", "from": 1991, "to": 1991, "caps": 4, "goals": 1 },
+      { "team": "NOR", "from": 1992, "to": 1992, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UOO" }
+  }
+}

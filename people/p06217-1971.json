@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Lukáš Fousek", "given": "Lukáš", "family": "Fousek" },
+  "born": "1971",
+  "nationality": "CZE",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1999,
+    "mainClub": "c1418-1918",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 42,
+        "agility": 118,
+        "balance": 80,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 80,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 156,
+        "gkPositioning": 194,
+        "distribution": 137,
+        "sweeping": 118,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1991/92", "clubName": "FC Namryeong" },
+      { "season": "1992/93", "clubName": "FC Namryeong" },
+      { "season": "1993/94", "clubName": "FC Namryeong" },
+      { "season": "1995", "club": "c1418-1918", "apps": 21, "goals": 0 },
+      { "season": "1996", "club": "c1418-1918" },
+      { "season": "1997/98", "club": "c1418-1918", "apps": 19, "goals": 0 },
+      { "season": "1998/99", "club": "c1418-1918", "apps": 24, "goals": 0 },
+      { "season": "1999/00", "club": "c1418-1918", "apps": 26, "goals": 0 },
+      { "season": "2000/01", "club": "c1418-1918", "apps": 26, "goals": 0 },
+      { "season": "2001/02", "club": "c1418-1918", "apps": 26, "goals": 0 },
+      { "season": "2002/03", "club": "c1418-1918", "apps": 26, "goals": 0 },
+      { "season": "2003/04", "club": "c1418-1918", "apps": 26, "goals": 0 },
+      { "season": "2004/05", "club": "c1418-1918", "apps": 22, "goals": 0 },
+      { "season": "2005/06", "club": "c1853-1945" },
+      { "season": "2009/10", "club": "c0627-1899" },
+      { "season": "2010/11", "club": "c0627-1899" },
+      { "season": "2011/12", "club": "c0627-1899" },
+      { "season": "2012/13", "club": "c0627-1899" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 1993, "to": 1993 },
+      { "team": "CZE", "from": 1994, "to": 1994 },
+      { "team": "CZE", "from": 1995, "to": 1995 },
+      { "team": "CZE", "from": 1996, "to": 1996 },
+      { "team": "CZE", "from": 1997, "to": 1997 },
+      { "team": "CZE", "from": 1998, "to": 1998 },
+      { "team": "CZE", "from": 1999, "to": 1999 },
+      { "team": "CZE", "from": 2000, "to": 2000 },
+      { "team": "CZE", "from": 2001, "to": 2001 },
+      { "team": "CZE", "from": 2002, "to": 2002 },
+      { "team": "CZE", "from": 2003, "to": 2003 },
+      { "team": "CZE", "from": 2004, "to": 2004 },
+      { "team": "CZE", "from": 2005, "to": 2005 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CIE" }
+  }
+}

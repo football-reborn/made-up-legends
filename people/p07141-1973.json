@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Erik Veldkamp", "given": "Erik", "family": "Veldkamp" },
+  "born": "1973",
+  "nationality": "NED",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2000,
+    "mainClub": "c0261-1892",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1999", "clubName": "Pencombe Harriers" },
+      { "season": "2000", "clubName": "Pencombe Harriers" },
+      { "season": "2001", "clubName": "Pencombe Harriers" },
+      { "season": "2002", "clubName": "Pencombe Harriers" },
+      { "season": "2003", "clubName": "Pencombe Harriers" },
+      { "season": "2004", "clubName": "Pencombe Harriers" },
+      { "season": "2005", "clubName": "Pencombe Harriers" },
+      { "season": "2005", "club": "c0353-1915" },
+      { "season": "2006", "club": "c0353-1915" },
+      { "season": "2007", "club": "c0353-1915" },
+      { "season": "2008", "club": "c0353-1915" },
+      { "season": "2009", "club": "c0353-1915" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1999, "to": 1999 },
+      { "team": "NED", "from": 2000, "to": 2000 },
+      { "team": "NED", "from": 2001, "to": 2001 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OSY" }
+  }
+}

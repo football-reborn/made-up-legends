@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Jón Árnason", "given": "Jón", "family": "Árnason" },
+  "born": "1958",
+  "nationality": "ISL",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1985,
+    "mainClub": "c0080-1889",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1979", "club": "c0576-1883" },
+      { "season": "1980", "club": "c0576-1883" },
+      { "season": "1980/81", "club": "c0080-1889", "apps": 31, "goals": 8 },
+      { "season": "1981/82", "club": "c0080-1889", "apps": 19, "goals": 2 },
+      { "season": "1982/83", "club": "c0080-1889", "apps": 31, "goals": 6 },
+      { "season": "1983/84", "club": "c0080-1889", "apps": 25, "goals": 14 },
+      { "season": "1984/85", "club": "c0080-1889", "apps": 27, "goals": 14 },
+      { "season": "1985/86", "club": "c0080-1889", "apps": 21, "goals": 8 },
+      { "season": "1986/87", "club": "c1801-1961" },
+      { "season": "1987/88", "club": "c1801-1961" },
+      { "season": "1988/89", "club": "c1269-1909" },
+      { "season": "1989/90", "clubName": "Espérance Valières" },
+      { "season": "1990/91", "club": "c0173-1905" },
+      { "season": "1990/91", "club": "c0307-1913" }
+    ],
+    "nationalTeam": [
+      { "team": "ISL", "from": 1980, "to": 1980, "caps": 6, "goals": 4 },
+      { "team": "ISL", "from": 1981, "to": 1981, "caps": 1, "goals": 0 },
+      { "team": "ISL", "from": 1982, "to": 1982, "caps": 1, "goals": 1 },
+      { "team": "ISL", "from": 1983, "to": 1983, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CHF" }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": { "known": "Erling Lund", "given": "Erling", "family": "Lund" },
+  "born": "1920",
+  "nationality": "NOR",
+  "coach": {
+    "stature": 175,
+    "formation": "3-3-1-3",
+    "otherFormations": ["4-2-3-1", "4-5-1", "4-1-2-1-2"],
+    "characteristics": { "mentality": 4, "discipline": 1, "reading": 2, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "c0257-1911", "from": 1965, "to": 1965 },
+      { "team": "c0808-1906", "from": 1965, "to": 1969 },
+      { "teamName": "FC Umm Khadra", "from": 1969, "to": 1969 },
+      { "team": "c1484-1909", "from": 1969, "to": 1970 },
+      { "teamName": "Erdere Belediyespor", "from": 1970, "to": 1972 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FGI" }
+  }
+}

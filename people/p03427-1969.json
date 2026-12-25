@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Marcel Couderc", "given": "Marcel", "family": "Couderc" },
+  "born": "1969",
+  "nationality": "FRA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1998,
+    "mainClub": "c0975-1978",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 118,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1992", "club": "c0975-1978", "apps": 23, "goals": 0 },
+      { "season": "1993", "club": "c0975-1978", "apps": 5, "goals": 0 },
+      { "season": "1994", "club": "c0975-1978", "apps": 6, "goals": 0 },
+      { "season": "1995", "club": "c0975-1978", "apps": 28, "goals": 1 },
+      { "season": "1996", "club": "c0975-1978", "apps": 23, "goals": 0 },
+      { "season": "1997", "club": "c0975-1978", "apps": 17, "goals": 0 },
+      { "season": "1998", "club": "c1005-1985", "apps": 8, "goals": 0 },
+      { "season": "1999", "club": "c1005-1985", "apps": 29, "goals": 0 },
+      { "season": "2000", "club": "c1005-1985", "apps": 23, "goals": 0 },
+      { "season": "2001", "club": "c1005-1985", "apps": 24, "goals": 0 },
+      { "season": "2002", "club": "c1005-1985", "apps": 20, "goals": 1 },
+      { "season": "2003", "club": "c1005-1985", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1990, "to": 1990, "caps": 7, "goals": 2 },
+      { "team": "FRA", "from": 1991, "to": 1991 },
+      { "team": "FRA", "from": 1992, "to": 1992, "caps": 5, "goals": 0 },
+      { "team": "FRA", "from": 1993, "to": 1993, "caps": 11, "goals": 2 },
+      { "team": "FRA", "from": 1994, "to": 1994, "caps": 6, "goals": 0 },
+      { "team": "FRA", "from": 1995, "to": 1995 },
+      { "team": "FRA", "from": 1996, "to": 1996 },
+      { "team": "FRA", "from": 1997, "to": 1997, "caps": 5, "goals": 0 },
+      { "team": "FRA", "from": 1998, "to": 1998, "caps": 4, "goals": 0 },
+      { "team": "FRA", "from": 1999, "to": 1999 },
+      { "team": "FRA", "from": 2000, "to": 2000 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RVN" }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Gert Nitzsche", "given": "Gert", "family": "Nitzsche" },
+  "born": "1965",
+  "nationality": "GDR",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1994,
+    "mainClub": "c1666-1899",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 99
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 137,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 80,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 42,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1982", "club": "c1432-1893" },
+      { "season": "1983", "club": "c1432-1893" },
+      { "season": "1984", "club": "c1432-1893" },
+      { "season": "1985", "club": "c1432-1893" },
+      { "season": "1985", "club": "c0221-1912" },
+      { "season": "1986", "club": "c1432-1893" },
+      { "season": "1987", "club": "c1432-1893" },
+      { "season": "1988", "club": "c1432-1893" },
+      { "season": "1988/89", "club": "c1666-1899" },
+      { "season": "1989/90", "club": "c1666-1899" },
+      { "season": "1990/91", "club": "c1666-1899" },
+      { "season": "1991/92", "club": "c1666-1899" },
+      { "season": "1992/93", "club": "c1666-1899" },
+      { "season": "1993/94", "club": "c1666-1899" },
+      { "season": "1994/95", "club": "c1666-1899" },
+      { "season": "1995/96", "club": "c1666-1899" },
+      { "season": "1996/97", "club": "c1666-1899" },
+      { "season": "1997/98", "club": "c1666-1899" },
+      { "season": "1998/99", "club": "c0371-1915", "apps": 28, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "GDR", "squad": "B", "from": 1988, "to": 1988 },
+      { "team": "GDR", "from": 1989, "to": 1989 },
+      { "team": "GDR", "from": 1990, "to": 1990 },
+      { "team": "GDR", "from": 1991, "to": 1991 },
+      { "team": "GDR", "from": 1992, "to": 1992 },
+      { "team": "GDR", "from": 1993, "to": 1993 },
+      { "team": "GDR", "from": 1994, "to": 1994 },
+      { "team": "GDR", "from": 1995, "to": 1995 },
+      { "team": "GDR", "from": 1996, "to": 1996 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KJT" }
+  }
+}

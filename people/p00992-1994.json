@@ -1,0 +1,134 @@
+{
+  "name": { "known": "René Škrabal", "given": "René", "family": "Škrabal" },
+  "born": "1994",
+  "nationality": "CZE",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "CDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2020,
+    "mainClub": "c0720-1879",
+    "categories": {
+      "technical": 99,
+      "physical": 137,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 232,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 250,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 175,
+        "leadership": 232,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 213,
+        "communication": 250,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 232,
+        "parrying": 232,
+        "aerialCommand": 232,
+        "oneOnOnes": 250,
+        "gkPositioning": 250,
+        "distribution": 232,
+        "sweeping": 194,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "c0964-1884" },
+      { "season": "2013/14", "club": "c0964-1884", "apps": 0, "goals": 0 },
+      { "season": "2013/14", "club": "c1244-1895", "apps": 1, "goals": 0, "conceded": 3 },
+      { "season": "2014/15", "club": "c0964-1884", "apps": 0, "goals": 0 },
+      { "season": "2015/16", "club": "c0964-1884", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2015/16", "club": "c1241-1862", "apps": 11, "goals": 0, "conceded": 14 },
+      { "season": "2016/17", "club": "c0964-1884", "apps": 4, "goals": 0, "conceded": 4 },
+      { "season": "2016/17", "club": "c1042-1923", "apps": 8, "goals": 0, "conceded": 10 },
+      { "season": "2017/18", "club": "c0964-1884", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c0566-1878", "apps": 13, "goals": 0, "conceded": 17 },
+      { "season": "2018/19", "club": "c0964-1884", "apps": 2, "goals": 0, "conceded": 3 },
+      { "season": "2019/20", "club": "c0367-1979", "apps": 5, "goals": 0, "conceded": 7 },
+      { "season": "2020/21", "club": "c0964-1884", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2020/21", "club": "c1469-1869", "apps": 18, "goals": 0, "conceded": 23 },
+      { "season": "2021/22", "club": "c0964-1884", "apps": 9, "goals": 0, "conceded": 9 },
+      { "season": "2022/23", "club": "c0964-1884", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2022/23", "club": "c0720-1879", "apps": 38, "goals": 0, "conceded": 46 },
+      { "season": "2023/24", "club": "c0720-1879", "apps": 36, "goals": 0, "conceded": 48 },
+      { "season": "2024/25", "club": "c0720-1879", "apps": 36, "goals": 0, "conceded": 38 },
+      { "season": "2025/26", "club": "c0720-1879", "apps": 34, "goals": 0, "conceded": 48 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "squad": "U17", "from": 2011, "to": 2011 },
+      { "team": "CZE", "squad": "U20", "from": 2011, "to": 2011 },
+      { "team": "CZE", "squad": "U20", "from": 2012, "to": 2012 },
+      { "team": "CZE", "squad": "U20", "from": 2013, "to": 2013 },
+      { "team": "CZE", "from": 2023, "to": 2023, "caps": 14, "goals": 0, "conceded": 3 },
+      { "team": "CZE", "from": 2024, "to": 2024, "caps": 13, "goals": 0, "conceded": 8 },
+      { "team": "CZE", "from": 2025, "to": 2025, "caps": 9, "goals": 0, "conceded": 1 },
+      { "team": "CZE", "from": 2026, "to": 2026, "caps": 13, "goals": 0, "conceded": 6 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZWA" }
+  }
+}

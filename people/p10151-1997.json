@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Pablo Ramón de la Garza", "given": "Pablo", "family": "Ramón de la Garza" },
+  "born": "1997",
+  "nationality": "MEX",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2023,
+    "mainClub": "c0618-2014",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 213,
+        "consistency": 156,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2018", "club": "c0618-2014", "apps": 3, "goals": 0 },
+      { "season": "2018", "clubName": "Clube Atlético Bagebaba", "apps": 3, "goals": 0 },
+      { "season": "2019", "club": "c0618-2014", "apps": 19, "goals": 0 },
+      { "season": "2020", "club": "c0618-2014", "apps": 16, "goals": 0 },
+      { "season": "2021", "club": "c0618-2014", "apps": 26, "goals": 0 },
+      { "season": "2021/22", "club": "c0567-1871", "apps": 7, "goals": 0 },
+      { "season": "2022/23", "club": "c0567-1871", "apps": 17, "goals": 0 },
+      { "season": "2023", "club": "c0618-2014", "apps": 26, "goals": 0 },
+      { "season": "2024", "club": "c0618-2014", "apps": 29, "goals": 1 },
+      { "season": "2024/25", "club": "c1768-1905", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 2021, "to": 2021, "caps": 8, "goals": 0 },
+      { "team": "MEX", "from": 2022, "to": 2022, "caps": 0, "goals": 0 },
+      { "team": "MEX", "from": 2023, "to": 2023, "caps": 7, "goals": 0 },
+      { "team": "MEX", "from": 2024, "to": 2024, "caps": 1, "goals": 1 },
+      { "team": "MEX", "from": 2025, "to": 2025, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KRI" }
+  }
+}

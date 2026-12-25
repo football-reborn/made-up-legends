@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Eduard Valoyes", "given": "Eduard", "family": "Valoyes" },
+  "born": "1997",
+  "nationality": "COL",
+  "appearance": { "height": 195 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2026,
+    "mainClub": "c1101-1911",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2013", "club": "c0071-1916", "apps": 1, "goals": 0 },
+      { "season": "2014", "club": "c0071-1916", "apps": 5, "goals": 0 },
+      { "season": "2015", "club": "c0071-1916", "apps": 0, "goals": 0 },
+      { "season": "2015", "club": "c1096-1904", "apps": 21, "goals": 0 },
+      { "season": "2016", "club": "c0071-1916", "apps": 6, "goals": 0 },
+      { "season": "2016/17", "club": "c0667-1930", "apps": 4, "goals": 1 },
+      { "season": "2017/18", "club": "c0667-1930", "apps": 13, "goals": 1 },
+      { "season": "2018/19", "club": "c0667-1930", "apps": 7, "goals": 0 },
+      { "season": "2019", "club": "c0686-1898", "apps": 35, "goals": 3 },
+      { "season": "2020", "club": "c1101-1911", "apps": 28, "goals": 10 },
+      { "season": "2021", "club": "c1101-1911", "apps": 33, "goals": 6 },
+      { "season": "2022", "club": "c1101-1911", "apps": 26, "goals": 9 },
+      { "season": "2023", "club": "c1101-1911", "apps": 31, "goals": 7 },
+      { "season": "2024", "club": "c1101-1911", "apps": 36, "goals": 9 },
+      { "season": "2025", "club": "c1101-1911", "apps": 0, "goals": 0 },
+      { "season": "2025/26", "club": "c1804-2007", "apps": 22, "goals": 14 },
+      { "season": "2026", "club": "c1101-1911", "apps": 21, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "squad": "U17", "from": 2014, "to": 2014 },
+      { "team": "COL", "squad": "U17", "from": 2015, "to": 2015 },
+      { "team": "COL", "squad": "U20", "from": 2016, "to": 2016 },
+      { "team": "COL", "from": 2016, "to": 2016, "caps": 2, "goals": 0 },
+      { "team": "COL", "from": 2017, "to": 2017 },
+      { "team": "COL", "from": 2018, "to": 2018 },
+      { "team": "COL", "from": 2019, "to": 2019 },
+      { "team": "COL", "from": 2020, "to": 2020 },
+      { "team": "COL", "from": 2021, "to": 2021 },
+      { "team": "COL", "from": 2022, "to": 2022, "caps": 2, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VAB" }
+  }
+}

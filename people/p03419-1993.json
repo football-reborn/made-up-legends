@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Chung-min Kim", "given": "Chung-min", "family": "Kim" },
+  "born": "1993",
+  "nationality": "KOR",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c1740-1932",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 213,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "c1740-1932", "apps": 21, "goals": 0 },
+      { "season": "2014/15", "club": "c1740-1932", "apps": 8, "goals": 0 },
+      { "season": "2015/16", "club": "c1740-1932", "apps": 27, "goals": 2 },
+      { "season": "2016/17", "club": "c1740-1932", "apps": 31, "goals": 1 },
+      { "season": "2017/18", "club": "c1740-1932", "apps": 22, "goals": 2 },
+      { "season": "2018/19", "club": "c0177-1917", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c0914-1911", "apps": 6, "goals": 0 },
+      { "season": "2019/20", "club": "c1568-1913", "apps": 20, "goals": 0 },
+      { "season": "2020/21", "club": "c1568-1913", "apps": 18, "goals": 0 },
+      { "season": "2020/21", "club": "c1277-1930", "apps": 18, "goals": 0 },
+      { "season": "2021/22", "club": "c1277-1930", "apps": 22, "goals": 0 },
+      { "season": "2022/23", "club": "c1277-1930", "apps": 5, "goals": 0 },
+      { "season": "2023/24", "club": "c1463-2000", "apps": 27, "goals": 0 },
+      { "season": "2024/25", "clubName": "Fendale Wanderers", "apps": 3, "goals": 0 },
+      { "season": "2025", "clubName": "AS Umm Baida", "apps": 15, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "KOR", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "KOR", "from": 2017, "to": 2017, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YOE" }
+  }
+}

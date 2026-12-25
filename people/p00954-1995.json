@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Chris Ndikumwami", "given": "Chris", "family": "Ndikumwami" },
+  "born": "1995",
+  "nationality": "AUS",
+  "appearance": { "height": 195 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "c1145-1928",
+    "categories": {
+      "technical": 61,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 118,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 232,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 175,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2013/14", "clubName": "FC Florcea" },
+      { "season": "2014/15", "clubName": "FC Florcea" },
+      { "season": "2015/16", "clubName": "Sporting Mayamar" },
+      { "season": "2016/17", "clubName": "CS Huneova" },
+      { "season": "2017", "clubName": "Achilles Dorhoven" },
+      { "season": "2018", "clubName": "Achilles Dorhoven" },
+      { "season": "2019", "clubName": "Achilles Dorhoven" },
+      { "season": "2020", "clubName": "Achilles Dorhoven" },
+      { "season": "2021", "clubName": "Achilles Dorhoven" },
+      { "season": "2021", "clubName": "Deniztepe Gençlik" },
+      { "season": "2022", "clubName": "Deniztepe Gençlik" },
+      { "season": "2023", "club": "c1633-1954", "apps": 0 },
+      { "season": "2023", "clubName": "Deniztepe Gençlik" },
+      { "season": "2024", "club": "c1633-1954", "apps": 0 },
+      { "season": "2024", "clubName": "Alsdal IF" },
+      { "season": "2025", "clubName": "Yeniova SK", "apps": 8, "goals": 0 },
+      { "season": "2025/26", "clubName": "Alsdal IF" },
+      { "season": "2026/27", "clubName": "Eintracht Kirchbach", "apps": 0, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "AUS", "from": 2019, "to": 2019, "caps": 1, "goals": 0 },
+      { "team": "AUS", "from": 2020, "to": 2020, "caps": 9, "goals": 0 },
+      { "team": "AUS", "from": 2021, "to": 2021, "caps": 12, "goals": 0, "conceded": 8 },
+      { "team": "AUS", "from": 2023, "to": 2023, "caps": 1, "goals": 0 },
+      { "team": "AUS", "from": 2024, "to": 2024, "caps": 6, "goals": 0 },
+      { "team": "AUS", "from": 2025, "to": 2025, "caps": 11, "goals": 0 },
+      { "team": "AUS", "from": 2026, "to": 2026, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WEP" }
+  }
+}

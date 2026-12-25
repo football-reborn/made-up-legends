@@ -1,0 +1,17 @@
+{
+  "name": "Valeoara",
+  "shortName": "VAL",
+  "country": "ROU",
+  "founded": "1965",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" },
+      "away": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Marvaria Corvorum", "cloneShortName": "MAR" }
+  }
+}

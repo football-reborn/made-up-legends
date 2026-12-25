@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Lyuboslav Kolev", "given": "Lyuboslav", "family": "Kolev" },
+  "born": "1940",
+  "nationality": "BUL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1965,
+    "mainClub": "c0834-1980",
+    "categories": {
+      "technical": 42,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 80,
+        "crossing": 7,
+        "heading": 80,
+        "tackling": 7,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 156,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 80,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 156,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 118,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1960/61", "club": "c0843-1997" },
+      { "season": "1960/61", "clubName": "SpVgg Kirchfeld" },
+      { "season": "1961/62", "club": "c0843-1997" },
+      { "season": "1961/62", "clubName": "SpVgg Kirchfeld" },
+      { "season": "1962/63", "club": "c0843-1997" },
+      { "season": "1962/63", "clubName": "SpVgg Kirchfeld" },
+      { "season": "1963/64", "club": "c0843-1997" },
+      { "season": "1963/64", "clubName": "SpVgg Kirchfeld" },
+      { "season": "1964/65", "club": "c0834-1980" },
+      { "season": "1965/66", "club": "c0843-1997" },
+      { "season": "1966", "club": "c0843-1997" },
+      { "season": "1967", "club": "c0843-1997" },
+      { "season": "1967", "clubName": "Sporting Ningning" },
+      { "season": "1969/70", "clubName": "SC Tell Sabah" },
+      { "season": "1969/70", "clubName": "Bandu Albion" },
+      { "season": "1970/71", "clubName": "Chimia Slaova" },
+      { "season": "1971/72", "clubName": "SC Lanerre" },
+      { "season": "1972/73", "clubName": "Racing Benazal" },
+      { "season": "1972/73", "clubName": "Espérance Roscourt" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "squad": "U20", "from": 1960, "to": 1960 },
+      { "team": "BUL", "from": 1960, "to": 1960, "caps": 1, "goals": 0, "conceded": 1 },
+      { "team": "BUL", "from": 1961, "to": 1961, "caps": 2, "goals": 0, "conceded": 3 },
+      { "team": "BUL", "from": 1964, "to": 1964, "caps": 1, "goals": 0, "conceded": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SHY" }
+  }
+}

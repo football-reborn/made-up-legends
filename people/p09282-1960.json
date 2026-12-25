@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Antonee Sackor", "given": "Antonee", "family": "Sackor" },
+  "born": "1960",
+  "nationality": "USA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1986,
+    "mainClub": "c1015-1967",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 232,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1978", "club": "c1015-1967", "apps": 0, "goals": 0 },
+      { "season": "1979", "club": "c1015-1967", "apps": 0, "goals": 0 },
+      { "season": "1980", "club": "c1015-1967", "apps": 7, "goals": 0 },
+      { "season": "1981", "club": "c1015-1967", "apps": 8, "goals": 0 },
+      { "season": "1982", "club": "c1015-1967", "apps": 13, "goals": 1 },
+      { "season": "1983", "club": "c1015-1967", "apps": 30, "goals": 1 },
+      { "season": "1984", "club": "c1015-1967", "apps": 25, "goals": 1 },
+      { "season": "1985", "club": "c1015-1967", "apps": 24, "goals": 0 },
+      { "season": "1986", "club": "c1015-1967", "apps": 26, "goals": 3 },
+      { "season": "1987", "club": "c1015-1967", "apps": 28, "goals": 2 },
+      { "season": "1988", "club": "c1015-1967", "apps": 30, "goals": 3 },
+      { "season": "1989", "club": "c1015-1967", "apps": 31, "goals": 0 },
+      { "season": "1990", "club": "c1015-1967", "apps": 31, "goals": 2 },
+      { "season": "1991", "club": "c1015-1967", "apps": 29, "goals": 3 },
+      { "season": "1992", "club": "c1015-1967", "apps": 11, "goals": 0 },
+      { "season": "1993", "club": "c1015-1967", "apps": 12, "goals": 1 },
+      { "season": "1994", "club": "c1015-1967", "apps": 8, "goals": 0 },
+      { "season": "1995", "club": "c1015-1967", "apps": 3, "goals": 0 },
+      { "season": "1996", "club": "c1015-1967", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "USA", "squad": "U20", "from": 1980, "to": 1980 },
+      { "team": "USA", "from": 1983, "to": 1983, "caps": 1, "goals": 1 },
+      { "team": "USA", "from": 1984, "to": 1984, "caps": 1, "goals": 0 },
+      { "team": "USA", "from": 1985, "to": 1985, "caps": 1, "goals": 1 },
+      { "team": "USA", "from": 1986, "to": 1986, "caps": 0, "goals": 0 },
+      { "team": "USA", "from": 1987, "to": 1987, "caps": 5, "goals": 0 },
+      { "team": "USA", "from": 1988, "to": 1988, "caps": 2, "goals": 1 },
+      { "team": "USA", "from": 1989, "to": 1989, "caps": 4, "goals": 3 },
+      { "team": "USA", "from": 1990, "to": 1990, "caps": 7, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "COL" }
+  }
+}

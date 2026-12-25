@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Leroy van Kessel", "given": "Leroy", "family": "van Kessel" },
+  "born": "1944",
+  "nationality": "NED",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1970,
+    "mainClub": "c0632-2008",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1967/68", "club": "c1506-1881" },
+      { "season": "1968/69", "club": "c1506-1881" },
+      { "season": "1970/71", "club": "c0632-2008" },
+      { "season": "1971/72", "club": "c0632-2008" },
+      { "season": "1972/73", "club": "c0632-2008" },
+      { "season": "1973/74", "club": "c0632-2008" },
+      { "season": "1974/75", "club": "c0632-2008" },
+      { "season": "1975/76", "club": "c0632-2008" },
+      { "season": "1976/77", "club": "c0632-2008" },
+      { "season": "1977/78", "club": "c0632-2008" },
+      { "season": "1977/78", "clubName": "VV Rijnsloot" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1973, "to": 1973 },
+      { "team": "NED", "from": 1974, "to": 1974 },
+      { "team": "NED", "from": 1975, "to": 1975 },
+      { "team": "NED", "from": 1976, "to": 1976 },
+      { "team": "NED", "from": 1977, "to": 1977 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HEY" }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Gökhan Gündoğdu", "given": "Gökhan", "family": "Gündoğdu" },
+  "born": "2002",
+  "nationality": "TUR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2025,
+    "mainClub": "c1815-1882",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 194,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2021/22", "club": "c0436-1891", "apps": 7, "goals": 0 },
+      { "season": "2022/23", "club": "c0436-1891", "apps": 7, "goals": 1 },
+      { "season": "2023/24", "club": "c0436-1891", "apps": 3, "goals": 0 },
+      { "season": "2024/25", "club": "c0436-1891", "apps": 9, "goals": 0 },
+      { "season": "2024/25", "club": "c1815-1882", "apps": 14, "goals": 0 },
+      { "season": "2025/26", "club": "c1815-1882", "apps": 5, "goals": 1 },
+      { "season": "2026/27", "club": "c1815-1882", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 2022, "to": 2022, "caps": 3, "goals": 2 },
+      { "team": "TUR", "from": 2023, "to": 2023, "caps": 5, "goals": 1 },
+      { "team": "TUR", "from": 2024, "to": 2024, "caps": 7, "goals": 1 },
+      { "team": "TUR", "from": 2025, "to": 2025, "caps": 13, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HGS" }
+  }
+}

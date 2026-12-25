@@ -1,0 +1,17 @@
+{
+  "name": "Sloboda Zlatec",
+  "shortName": "ZLE",
+  "country": "CRO",
+  "founded": "1945",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "rota" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#1b1712", "socks": "#efe6d4" },
+      "away": { "shirt": "#1b1712", "shorts": "#efe6d4", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Marvia Stellarum", "cloneShortName": "BUP" }
+  }
+}

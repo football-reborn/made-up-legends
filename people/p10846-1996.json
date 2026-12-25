@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Ellyes Ouertani", "given": "Ellyes", "family": "Ouertani" },
+  "born": "1996",
+  "nationality": "TUN",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 3 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2022,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 250,
+        "finishing": 194,
+        "longShots": 232,
+        "shortPassing": 232,
+        "longPassing": 250,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 232,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 250,
+        "consistency": 213,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "c0178-1893", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "club": "c0178-1893", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "club": "c1171-1898", "apps": 15, "goals": 2 },
+      { "season": "2015/16", "club": "c1171-1898", "apps": 31, "goals": 6 },
+      { "season": "2015/16", "club": "c0173-1905", "apps": 4, "goals": 1 },
+      { "season": "2016/17", "club": "c0173-1905", "apps": 22, "goals": 0 },
+      { "season": "2017/18", "club": "c0173-1905", "apps": 31, "goals": 3 },
+      { "season": "2018/19", "club": "c0280-1902", "apps": 29, "goals": 2 },
+      { "season": "2019/20", "club": "c0280-1902", "apps": 37, "goals": 3 },
+      { "season": "2020/21", "club": "c0280-1902", "apps": 32, "goals": 3 },
+      { "season": "2021/22", "club": "c0280-1902", "apps": 33, "goals": 2 },
+      { "season": "2022/23", "club": "c0280-1902", "apps": 20, "goals": 2 },
+      { "season": "2023/24", "club": "c0280-1902", "apps": 26, "goals": 2 },
+      { "season": "2024/25", "club": "c0280-1902", "apps": 25, "goals": 1 },
+      { "season": "2025/26", "club": "c0280-1902", "apps": 1, "goals": 0 },
+      { "season": "2026/27", "club": "c0280-1902", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "TUN", "squad": "U19", "from": 2014, "to": 2014 },
+      { "team": "TUN", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "TUN", "squad": "U21", "from": 2016, "to": 2016 },
+      { "team": "TUN", "from": 2017, "to": 2017, "caps": 6, "goals": 0 },
+      { "team": "TUN", "from": 2018, "to": 2018, "caps": 9, "goals": 1 },
+      { "team": "TUN", "from": 2019, "to": 2019, "caps": 8, "goals": 0 },
+      { "team": "TUN", "from": 2020, "to": 2020, "caps": 16, "goals": 0 },
+      { "team": "TUN", "from": 2021, "to": 2021, "caps": 12, "goals": 2 },
+      { "team": "TUN", "from": 2022, "to": 2022, "caps": 4, "goals": 0 },
+      { "team": "TUN", "from": 2023, "to": 2023, "caps": 1, "goals": 0 },
+      { "team": "TUN", "from": 2024, "to": 2024, "caps": 8, "goals": 1 },
+      { "team": "TUN", "from": 2025, "to": 2025, "caps": 6, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WXQ" }
+  }
+}

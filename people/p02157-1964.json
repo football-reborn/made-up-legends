@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Fábio Brandão-Mota", "given": "Fábio", "family": "Brandão-Mota" },
+  "born": "1964",
+  "nationality": "POR",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1990,
+    "mainClub": "c0633-1897",
+    "categories": {
+      "technical": 23,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 232,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 80,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 194,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 232,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 175,
+        "leadership": 232,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 80,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 232,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 250,
+        "parrying": 250,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 250,
+        "distribution": 175,
+        "sweeping": 213,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1980", "clubName": "Sokel United" },
+      { "season": "1981", "clubName": "Sokel United" },
+      { "season": "1982", "clubName": "Sokel United" },
+      { "season": "1983", "clubName": "Sokel United" },
+      { "season": "1984", "clubName": "Sokel United" },
+      { "season": "1984", "club": "c0270-1925" },
+      { "season": "1985", "club": "c0270-1925" },
+      { "season": "1985", "club": "c0633-1897" },
+      { "season": "1986", "club": "c0633-1897" },
+      { "season": "1987", "club": "c0633-1897" },
+      { "season": "1988", "club": "c0633-1897" },
+      { "season": "1989", "club": "c0633-1897" },
+      { "season": "1990", "club": "c0633-1897" },
+      { "season": "1991", "club": "c0633-1897" },
+      { "season": "1992", "club": "c0633-1897" },
+      { "season": "1993", "club": "c0633-1897" },
+      { "season": "1994", "club": "c0633-1897" },
+      { "season": "1995", "club": "c0633-1897" },
+      { "season": "1996", "club": "c0633-1897" },
+      { "season": "1997", "club": "c0633-1897" },
+      { "season": "1998", "club": "c0633-1897" },
+      { "season": "1999", "club": "c0633-1897" },
+      { "season": "2000", "club": "c0633-1897" },
+      { "season": "2001", "club": "c0288-1918" }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 1987, "to": 1987 },
+      { "team": "POR", "from": 1988, "to": 1988 },
+      { "team": "POR", "from": 1989, "to": 1989 },
+      { "team": "POR", "from": 1990, "to": 1990 },
+      { "team": "POR", "from": 1991, "to": 1991 },
+      { "team": "POR", "from": 1992, "to": 1992 },
+      { "team": "POR", "from": 1993, "to": 1993 },
+      { "team": "POR", "from": 1994, "to": 1994 },
+      { "team": "POR", "from": 1995, "to": 1995 },
+      { "team": "POR", "from": 1996, "to": 1996 },
+      { "team": "POR", "from": 1997, "to": 1997 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RMS" }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Wojciech Szpak", "given": "Wojciech", "family": "Szpak" },
+  "born": "1982",
+  "nationality": "POL",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2008,
+    "mainClub": "c1563-1898",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 213,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 99,
+        "offTheBall": 61,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 250,
+        "distribution": 194,
+        "sweeping": 156,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 175,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2002", "club": "c1560-1883" },
+      { "season": "2003", "club": "c1560-1883" },
+      { "season": "2003", "club": "c1563-1898" },
+      { "season": "2004", "club": "c1563-1898" },
+      { "season": "2005", "club": "c1563-1898" },
+      { "season": "2006", "club": "c1563-1898" },
+      { "season": "2007", "club": "c1563-1898" },
+      { "season": "2008/09", "club": "c1563-1898" },
+      { "season": "2021/22", "club": "c1563-1898" }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 2005, "to": 2005 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FUN" }
+  }
+}

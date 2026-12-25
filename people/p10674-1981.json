@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Rainer Wörle", "given": "Rainer", "family": "Wörle" },
+  "born": "1981",
+  "nationality": "GER",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2012,
+    "mainClub": "c1479-1920",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 232,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2001", "club": "c1479-1920" },
+      { "season": "2002", "club": "c1479-1920" },
+      { "season": "2003", "club": "c1479-1920" },
+      { "season": "2004", "club": "c1479-1920" },
+      { "season": "2005", "club": "c1479-1920" },
+      { "season": "2006", "club": "c1479-1920" },
+      { "season": "2007", "club": "c1479-1920" },
+      { "season": "2008", "club": "c1479-1920" },
+      { "season": "2009", "club": "c1479-1920" },
+      { "season": "2010", "club": "c0335-1936" },
+      { "season": "2011", "club": "c1479-1920" },
+      { "season": "2012", "club": "c1479-1920" },
+      { "season": "2013", "club": "c1479-1920" },
+      { "season": "2014", "club": "c1479-1920" },
+      { "season": "2015", "club": "c1479-1920" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KRM" }
+  }
+}

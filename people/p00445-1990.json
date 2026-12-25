@@ -1,0 +1,135 @@
+{
+  "name": { "known": "William Johnson", "given": "William", "family": "Johnson" },
+  "born": "1990",
+  "nationality": "ENG",
+  "appearance": { "height": 203 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2016,
+    "mainClub": "c1355-2006",
+    "categories": {
+      "technical": 99,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 99,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 250,
+        "flexibility": 137,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 137,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 80,
+        "anticipation": 213,
+        "vision": 118,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 213,
+        "tacticalDiscipline": 137,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 194,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 156,
+        "sweeping": 175,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2012", "club": "c1355-2006" },
+      { "season": "2014", "clubName": "Körfalva FC", "apps": 11, "goals": 0, "conceded": 13 },
+      { "season": "2015", "clubName": "Körfalva FC", "apps": 19, "goals": 0, "conceded": 41 },
+      { "season": "2016", "club": "c1355-2006", "apps": 3, "goals": 0 },
+      { "season": "2016", "clubName": "Körfalva FC", "apps": 3, "conceded": 8 },
+      { "season": "2017", "clubName": "Mizumoto City", "apps": 31, "goals": 0, "conceded": 31 },
+      { "season": "2018", "club": "c0923-2008", "apps": 26, "goals": 0, "conceded": 46 },
+      { "season": "2019", "club": "c0923-2008", "apps": 4, "goals": 0, "conceded": 10 },
+      { "season": "2020", "club": "c0923-2008", "apps": 27, "goals": 0, "conceded": 34 },
+      { "season": "2021", "club": "c1594-2009", "apps": 33, "goals": 0, "conceded": 36 },
+      { "season": "2022", "club": "c1594-2009", "apps": 7, "goals": 0, "conceded": 7 },
+      { "season": "2023", "club": "c1812-2011", "apps": 20, "goals": 0, "conceded": 38 },
+      { "season": "2024", "club": "c1812-2011", "apps": 15, "goals": 0, "conceded": 22 },
+      { "season": "2024", "clubName": "FC Xizhou", "apps": 32, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U17", "from": 2010, "to": 2010 },
+      { "team": "ENG", "squad": "U20", "from": 2012, "to": 2012 },
+      { "team": "ENG", "squad": "Olympic", "from": 2014, "to": 2014 },
+      { "team": "ENG", "from": 2015, "to": 2015, "caps": 2, "goals": 0 },
+      { "team": "ENG", "from": 2016, "to": 2016, "caps": 2, "goals": 0 },
+      { "team": "ENG", "from": 2017, "to": 2017, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 2018, "to": 2018, "caps": 1, "goals": 0 },
+      { "team": "ENG", "from": 2019, "to": 2019, "caps": 4, "goals": 0 },
+      { "team": "ENG", "from": 2020, "to": 2020, "caps": 9, "goals": 0 },
+      { "team": "ENG", "from": 2021, "to": 2021, "caps": 1, "goals": 0 },
+      { "team": "ENG", "from": 2022, "to": 2022, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 2023, "to": 2023, "caps": 10, "goals": 0 },
+      { "team": "ENG", "from": 2024, "to": 2024, "caps": 4, "goals": 0 },
+      { "team": "ENG", "from": 2025, "to": 2025, "caps": 9, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PEI" }
+  }
+}

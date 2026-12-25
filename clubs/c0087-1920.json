@@ -1,0 +1,17 @@
+{
+  "name": "AS Veronne",
+  "shortName": "VEO",
+  "country": "FRA",
+  "founded": "1920",
+  "colours": { "primary": "#2e3d7a", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "serpens" },
+  "kits": [
+    {
+      "home": { "shirt": "#2e3d7a", "shorts": "#3a72c8", "socks": "#2e3d7a" },
+      "away": { "shirt": "#3a72c8", "shorts": "#2e3d7a", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Galvacum Gladiorum", "cloneShortName": "GAM" }
+  }
+}

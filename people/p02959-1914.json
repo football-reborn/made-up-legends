@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Christian Lauria", "given": "Christian", "family": "Lauria" },
+  "born": "1914",
+  "nationality": "ITA",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1939,
+    "mainClub": "c0494-1906",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 99,
+        "consistency": 156,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1932/33", "club": "c0494-1906", "apps": 13, "goals": 0 },
+      { "season": "1933/34", "club": "c0494-1906", "apps": 11, "goals": 0 },
+      { "season": "1934/35", "club": "c0494-1906", "apps": 32, "goals": 0 },
+      { "season": "1935/36", "club": "c0494-1906", "apps": 16, "goals": 0 },
+      { "season": "1936/37", "club": "c0494-1906", "apps": 31, "goals": 0 },
+      { "season": "1937/38", "club": "c0494-1906", "apps": 30, "goals": 2 },
+      { "season": "1938/39", "club": "c1692-1879", "apps": 35, "goals": 0 },
+      { "season": "1939/40", "club": "c1692-1879", "apps": 27, "goals": 0 },
+      { "season": "1940/41", "club": "c1692-1879", "apps": 25, "goals": 1 },
+      { "season": "1941/42", "club": "c1692-1879", "apps": 38, "goals": 2 },
+      { "season": "1942/43", "club": "c1692-1879", "apps": 36, "goals": 3 },
+      { "season": "1943/44", "club": "c1692-1879", "apps": 26, "goals": 2 },
+      { "season": "1944/45", "club": "c1692-1879", "apps": 33, "goals": 4 },
+      { "season": "1946/47", "club": "c0494-1906", "apps": 38, "goals": 1 },
+      { "season": "1947/48", "club": "c0494-1906", "apps": 36, "goals": 1 },
+      { "season": "1948/49", "club": "c0494-1906", "apps": 37, "goals": 1 },
+      { "season": "1949/50", "club": "c0494-1906", "apps": 14, "goals": 0 },
+      { "season": "1950/51", "club": "c0494-1906", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1936, "to": 1936 },
+      { "team": "ITA", "from": 1937, "to": 1937 },
+      { "team": "ITA", "from": 1938, "to": 1938 },
+      { "team": "ITA", "from": 1939, "to": 1939 },
+      { "team": "ITA", "from": 1940, "to": 1940 },
+      { "team": "ITA", "from": 1941, "to": 1941 },
+      { "team": "ITA", "from": 1942, "to": 1942 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MGN" }
+  }
+}

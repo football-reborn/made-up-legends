@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Jeffrey van der Veen", "given": "Jeffrey", "family": "van der Veen" },
+  "born": "2000",
+  "nationality": "NED",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2026,
+    "mainClub": "c1717-1930",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 250,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2016/17", "clubName": "Hake Swifts", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "clubName": "Hake Swifts", "apps": 5, "goals": 0 },
+      { "season": "2018/19", "clubName": "Hake Swifts", "apps": 15, "goals": 4 },
+      { "season": "2018/19", "club": "c1195-1948", "apps": 3, "goals": 0 },
+      { "season": "2019/20", "clubName": "Hake Swifts", "apps": 1, "goals": 0 },
+      { "season": "2019/20", "club": "c1195-1948", "apps": 32, "goals": 6 },
+      { "season": "2020/21", "club": "c1195-1948", "apps": 37, "goals": 7 },
+      { "season": "2021/22", "club": "c1195-1948", "apps": 25, "goals": 3 },
+      { "season": "2022/23", "club": "c1195-1948", "apps": 30, "goals": 7 },
+      { "season": "2023/24", "club": "c1195-1948", "apps": 36, "goals": 6 },
+      { "season": "2024/25", "club": "c1195-1948", "apps": 16, "goals": 1 },
+      { "season": "2025/26", "club": "c1717-1930", "apps": 16, "goals": 4 },
+      { "season": "2025/26", "club": "c0996-1930", "apps": 30, "goals": 12 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2022, "to": 2022, "caps": 2, "goals": 0 },
+      { "team": "NED", "from": 2025, "to": 2025, "caps": 5, "goals": 1 },
+      { "team": "NED", "from": 2026, "to": 2026, "caps": 10, "goals": 3 },
+      { "team": "NED", "from": 2025, "to": 2025, "caps": 4, "goals": 1 },
+      { "team": "NED", "from": 2026, "to": 2026, "caps": 10, "goals": 4 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JCB" }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Carlos Castellino", "given": "Carlos", "family": "Castellino" },
+  "born": "1938",
+  "nationality": "URU",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "RAM", "level": 1 },
+      { "position": "LAM", "level": 1 },
+      { "position": "CFW", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1964,
+    "mainClub": "c1015-1967",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 175,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1955", "club": "c1488-1974", "apps": 0, "goals": 0 },
+      { "season": "1956", "club": "c1488-1974", "apps": 0, "goals": 0 },
+      { "season": "1957", "club": "c1488-1974", "apps": 0, "goals": 0 },
+      { "season": "1958", "club": "c1488-1974", "apps": 6, "goals": 0 },
+      { "season": "1959", "club": "c1488-1974", "apps": 26, "goals": 9 },
+      { "season": "1960", "club": "c1488-1974", "apps": 32, "goals": 12 },
+      { "season": "1961", "club": "c1488-1974", "apps": 28, "goals": 7 },
+      { "season": "1962", "club": "c1488-1974", "apps": 30, "goals": 4 },
+      { "season": "1963", "club": "c1488-1974", "apps": 25, "goals": 4 },
+      { "season": "1964", "club": "c1015-1967", "apps": 26, "goals": 7 },
+      { "season": "1965", "club": "c1015-1967", "apps": 26, "goals": 5 },
+      { "season": "1966", "club": "c1015-1967", "apps": 25, "goals": 10 },
+      { "season": "1967", "club": "c1015-1967", "apps": 25, "goals": 1 },
+      { "season": "1968", "club": "c1015-1967", "apps": 15, "goals": 2 },
+      { "season": "1969", "club": "c0549-2001", "apps": 7, "goals": 1 },
+      { "season": "1970", "club": "c0549-2001", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "squad": "U20", "from": 1957, "to": 1957 },
+      { "team": "URU", "from": 1960, "to": 1960, "caps": 2, "goals": 0 },
+      { "team": "URU", "from": 1961, "to": 1961, "caps": 5, "goals": 0 },
+      { "team": "URU", "from": 1962, "to": 1962, "caps": 12, "goals": 2 },
+      { "team": "URU", "from": 1963, "to": 1963, "caps": 5, "goals": 0 },
+      { "team": "URU", "from": 1964, "to": 1964, "caps": 1, "goals": 0 },
+      { "team": "URU", "from": 1965, "to": 1965, "caps": 3, "goals": 0 },
+      { "team": "URU", "from": 1966, "to": 1966, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AJU" }
+  }
+}

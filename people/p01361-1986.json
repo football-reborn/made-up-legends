@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Marco Mastrangelo", "given": "Marco", "family": "Mastrangelo" },
+  "born": "1986",
+  "nationality": "ITA",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2012,
+    "mainClub": "c1688-1900",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c0632-2008", "apps": 23, "goals": 3 },
+      { "season": "2005/06", "club": "c0502-1909" },
+      { "season": "2007/08", "club": "c1688-1900" },
+      { "season": "2008/09", "club": "c1688-1900" },
+      { "season": "2009/10", "club": "c0264-1921", "apps": 13, "goals": 0 },
+      { "season": "2011/12", "club": "c1688-1900" },
+      { "season": "2012/13", "club": "c1688-1900" },
+      { "season": "2013/14", "club": "c1688-1900" },
+      { "season": "2014/15", "club": "c0606-1913" },
+      { "season": "2015/16", "club": "c0606-1913" },
+      { "season": "2016/17", "club": "c1762-1888" },
+      { "season": "2016/17", "club": "c0632-2008" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2007, "to": 2007, "caps": 2, "goals": 1 },
+      { "team": "ITA", "from": 2008, "to": 2008, "caps": 6, "goals": 1 },
+      { "team": "ITA", "from": 2009, "to": 2009, "caps": 8, "goals": 0 },
+      { "team": "ITA", "from": 2010, "to": 2010, "caps": 2, "goals": 0 },
+      { "team": "ITA", "from": 2011, "to": 2011 },
+      { "team": "ITA", "from": 2012, "to": 2012, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UIC" }
+  }
+}

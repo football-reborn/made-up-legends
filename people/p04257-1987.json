@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Manuel García", "given": "Manuel", "family": "García" },
+  "born": "1987",
+  "nationality": "ESP",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2013,
+    "mainClub": "c1579-1915",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c1579-1915" },
+      { "season": "2007/08", "club": "c1579-1915" },
+      { "season": "2008/09", "club": "c1579-1915" },
+      { "season": "2009/10", "club": "c1579-1915" },
+      { "season": "2010/11", "club": "c1579-1915" },
+      { "season": "2011/12", "club": "c1579-1915" },
+      { "season": "2012/13", "club": "c1579-1915" },
+      { "season": "2013/14", "club": "c1579-1915" },
+      { "season": "2014/15", "club": "c1579-1915" },
+      { "season": "2015/16", "club": "c1579-1915" },
+      { "season": "2016/17", "club": "c1579-1915" },
+      { "season": "2017/18", "club": "c1579-1915" },
+      { "season": "2018/19", "club": "c1579-1915" },
+      { "season": "2019/20", "club": "c1579-1915" },
+      { "season": "2020/21", "club": "c1579-1915" },
+      { "season": "2021/22", "club": "c1579-1915" },
+      { "season": "2022/23", "club": "c1579-1915" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2012, "to": 2012 },
+      { "team": "ESP", "from": 2013, "to": 2013 },
+      { "team": "ESP", "from": 2014, "to": 2014 },
+      { "team": "ESP", "from": 2015, "to": 2015 },
+      { "team": "ESP", "from": 2016, "to": 2016 },
+      { "team": "ESP", "from": 2017, "to": 2017 },
+      { "team": "ESP", "from": 2018, "to": 2018 },
+      { "team": "ESP", "from": 2019, "to": 2019 },
+      { "team": "ESP", "from": 2020, "to": 2020 },
+      { "team": "ESP", "from": 2021, "to": 2021 },
+      { "team": "ESP", "from": 2022, "to": 2022 },
+      { "team": "ESP", "from": 2023, "to": 2023 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CSZ" }
+  }
+}

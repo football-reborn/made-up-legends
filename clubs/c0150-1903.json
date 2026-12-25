@@ -1,0 +1,17 @@
+{
+  "name": "Audace Bessanone",
+  "shortName": "BSN",
+  "country": "ITA",
+  "founded": "1903",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "lilium" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#1b1712", "socks": "#ec7820" },
+      "away": { "shirt": "#1b1712", "shorts": "#ec7820", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Calvanum Coronarum", "cloneShortName": "SJP" }
+  }
+}

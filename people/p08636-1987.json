@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Noel Briceño", "given": "Noel", "family": "Briceño" },
+  "born": "1987",
+  "nationality": "VEN",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2015,
+    "mainClub": "c1101-1911",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2004", "club": "c0685-1912" },
+      { "season": "2005", "club": "c0685-1912" },
+      { "season": "2006", "club": "c0685-1912", "apps": 4, "goals": 0 },
+      { "season": "2007", "club": "c0685-1912", "apps": 22, "goals": 2 },
+      { "season": "2008", "club": "c0685-1912", "apps": 16, "goals": 1 },
+      { "season": "2009", "club": "c0552-1965", "apps": 14, "goals": 0 },
+      { "season": "2010", "club": "c0552-1965", "apps": 18, "goals": 0 },
+      { "season": "2011", "club": "c0690-1915", "apps": 21, "goals": 2 },
+      { "season": "2012", "club": "c0690-1915", "apps": 0, "goals": 0 },
+      { "season": "2012/13", "club": "c0106-1891", "apps": 5, "goals": 1 },
+      { "season": "2013", "club": "c1101-1911", "apps": 0, "goals": 0 },
+      { "season": "2014", "club": "c1101-1911", "apps": 0, "goals": 0 },
+      { "season": "2014/15", "club": "c1738-1907", "apps": 22, "goals": 2 },
+      { "season": "2015/16", "club": "c1738-1907", "apps": 28, "goals": 2 },
+      { "season": "2016/17", "club": "c1738-1907", "apps": 19, "goals": 1 },
+      { "season": "2017/18", "club": "c1738-1907", "apps": 10, "goals": 1 },
+      { "season": "2017/18", "club": "c0371-1915", "apps": 2, "goals": 0 },
+      { "season": "2018", "club": "c0071-1916", "apps": 10, "goals": 0 },
+      { "season": "2019", "club": "c1100-2000", "apps": 0, "goals": 0 },
+      { "season": "2020", "clubName": "Nufi City", "apps": 22, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "VEN", "squad": "U17", "from": 2004, "to": 2004 },
+      { "team": "VEN", "squad": "U20", "from": 2006, "to": 2006 },
+      { "team": "VEN", "from": 2008, "to": 2008, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BZN" }
+  }
+}

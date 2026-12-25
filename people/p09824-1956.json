@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Graeme Struthers", "given": "Graeme", "family": "Struthers" },
+  "born": "1956",
+  "nationality": "SCO",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1981,
+    "mainClub": "c0720-1879",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1973/74", "club": "c0717-1877" },
+      { "season": "1974/75", "club": "c0717-1877" },
+      { "season": "1975/76", "club": "c0717-1877", "apps": 0, "goals": 0 },
+      { "season": "1975/76", "club": "c1277-1930", "apps": 5, "goals": 0 },
+      { "season": "1976/77", "club": "c0717-1877", "apps": 0, "goals": 0 },
+      { "season": "1976/77", "club": "c0099-1891", "apps": 3, "goals": 0 },
+      { "season": "1977/78", "club": "c0717-1877", "apps": 0, "goals": 0 },
+      { "season": "1977/78", "club": "c0620-1903", "apps": 18, "goals": 2 },
+      { "season": "1977/78", "club": "c0704-1907", "apps": 21, "goals": 1 },
+      { "season": "1978/79", "club": "c0704-1907", "apps": 44, "goals": 2 },
+      { "season": "1979/80", "club": "c0704-1907", "apps": 44, "goals": 1 },
+      { "season": "1980/81", "club": "c0704-1907", "apps": 24, "goals": 1 },
+      { "season": "1981/82", "club": "c0704-1907", "apps": 23, "goals": 2 },
+      { "season": "1982/83", "club": "c0199-1874", "apps": 13, "goals": 0 },
+      { "season": "1983/84", "club": "c0720-1879", "apps": 45, "goals": 3 },
+      { "season": "1984/85", "club": "c0720-1879", "apps": 46, "goals": 4 },
+      { "season": "1985/86", "club": "c0720-1879", "apps": 28, "goals": 5 },
+      { "season": "1986/87", "club": "c0720-1879", "apps": 0, "goals": 0 },
+      { "season": "1986/87", "club": "c0837-1860", "apps": 16, "goals": 0 },
+      { "season": "1987/88", "club": "c0837-1860", "apps": 32, "goals": 0 },
+      { "season": "1988/89", "club": "c0837-1860", "apps": 17, "goals": 0 },
+      { "season": "1989/90", "club": "c0435-1886", "apps": 7, "goals": 0 },
+      { "season": "1990/91", "club": "c0433-1898", "apps": 38, "goals": 2 },
+      { "season": "1991/92", "clubName": "US Sidi Nur", "apps": 0, "goals": 0 },
+      { "season": "1992/93", "clubName": "US Sidi Nur", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1981, "to": 1981, "caps": 4, "goals": 1 },
+      { "team": "SCO", "from": 1982, "to": 1982, "caps": 3, "goals": 1 },
+      { "team": "SCO", "from": 1983, "to": 1983, "caps": 12, "goals": 0 },
+      { "team": "SCO", "from": 1984, "to": 1984, "caps": 8, "goals": 0 },
+      { "team": "SCO", "from": 1985, "to": 1985, "caps": 7, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZDW" }
+  }
+}

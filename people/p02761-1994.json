@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Ashkan Rezaei", "given": "Ashkan", "family": "Rezaei" },
+  "born": "1994",
+  "nationality": "IRN",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2020,
+    "mainClub": "c1646-2003",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c0544-1952", "apps": 23, "goals": 10 },
+      { "season": "2015/16", "club": "c1767-1931", "apps": 5, "goals": 0 },
+      { "season": "2016/17", "club": "c0544-1952", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c1767-1931", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c1646-2003", "apps": 4, "goals": 0 },
+      { "season": "2016/17", "club": "c1787-1923", "apps": 15, "goals": 3 },
+      { "season": "2017/18", "club": "c0544-1952", "apps": 7, "goals": 2 },
+      { "season": "2017/18", "club": "c1767-1931", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "club": "c1788-2004", "apps": 13, "goals": 5 },
+      { "season": "2018/19", "club": "c1638-1906", "apps": 31, "goals": 1 },
+      { "season": "2018/19", "club": "c1767-1931" },
+      { "season": "2019/20", "clubName": "Yangbong SC", "apps": 19, "goals": 0 },
+      { "season": "2020/21", "club": "c1709-1908", "apps": 15, "goals": 2 },
+      { "season": "2020/21", "clubName": "Yangbong SC" },
+      { "season": "2021/22", "club": "c1528-1907" },
+      { "season": "2022/23", "club": "c1528-1907" },
+      { "season": "2023/24", "club": "c1528-1907" },
+      { "season": "2024/25", "clubName": "Sporting Seonae" },
+      { "season": "2025/26", "clubName": "Sporting Seonae" }
+    ],
+    "nationalTeam": [
+      { "team": "IRN", "squad": "U20", "from": 2014, "to": 2014 },
+      { "team": "IRN", "squad": "U20", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BDM" }
+  }
+}

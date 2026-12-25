@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Mauro Trindade", "given": "Mauro", "family": "Trindade" },
+  "born": "1971",
+  "nationality": "BRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2003,
+    "mainClub": "c0630-1886",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 99,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1990/91", "club": "c0194-1948" },
+      { "season": "1991/92", "club": "c0194-1948" },
+      { "season": "1992/93", "club": "c0194-1948" },
+      { "season": "1993/94", "club": "c0002-1898" },
+      { "season": "1994/95", "club": "c0002-1898" },
+      { "season": "1995/96", "club": "c0002-1898" },
+      { "season": "1996/97", "club": "c0002-1898" },
+      { "season": "1997/98", "club": "c0630-1886" },
+      { "season": "1998/99", "club": "c0630-1886" },
+      { "season": "1999/00", "club": "c0630-1886" },
+      { "season": "2000/01", "club": "c0630-1886" },
+      { "season": "2001/02", "club": "c0630-1886" },
+      { "season": "2002/03", "clubName": "Stade Kego" },
+      { "season": "2003/04", "clubName": "Stade Kego" },
+      { "season": "2004/05", "clubName": "Stade Kego" },
+      { "season": "2005/06", "clubName": "Stade Kego" },
+      { "season": "2006/07", "clubName": "Stade Kego" },
+      { "season": "2007/08", "clubName": "Stade Kego" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U23", "from": 1992, "to": 1992 },
+      { "team": "BRA", "squad": "U23", "from": 1993, "to": 1993 },
+      { "team": "BRA", "from": 1994, "to": 1994 },
+      { "team": "BRA", "from": 1995, "to": 1995 },
+      { "team": "BRA", "from": 1996, "to": 1996 },
+      { "team": "BRA", "from": 1997, "to": 1997 },
+      { "team": "BRA", "from": 1998, "to": 1998 },
+      { "team": "BRA", "from": 1999, "to": 1999 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LHD" }
+  }
+}

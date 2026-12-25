@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Ivan Petrov", "given": "Ivan", "family": "Petrov" },
+  "born": "1958",
+  "nationality": "BUL",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1980,
+    "mainClub": "c1038-1892",
+    "categories": {
+      "technical": 213,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 232,
+        "shortPassing": 250,
+        "longPassing": 232,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 232,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 232,
+        "flair": 232,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 175,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1977", "club": "c0746-1916" },
+      { "season": "1978/79", "club": "c0746-1916" },
+      { "season": "1979/80", "club": "c1044-1894" },
+      { "season": "1980/81", "club": "c1044-1894" },
+      { "season": "1981/82", "club": "c1044-1894" },
+      { "season": "1982/83", "club": "c1038-1892", "apps": 11, "goals": 1 },
+      { "season": "1983/84", "club": "c1038-1892", "apps": 17, "goals": 2 },
+      { "season": "1984/85", "club": "c1038-1892", "apps": 31, "goals": 4 },
+      { "season": "1985/86", "club": "c1038-1892", "apps": 6, "goals": 0 },
+      { "season": "1986/87", "club": "c1038-1892", "apps": 17, "goals": 3 },
+      { "season": "1987/88", "club": "c1038-1892", "apps": 0, "goals": 0 },
+      { "season": "1988/89", "club": "c1038-1892", "apps": 3, "goals": 0 },
+      { "season": "1989/90", "club": "c0760-1962", "apps": 30, "goals": 9 },
+      { "season": "1990/91", "club": "c0760-1962", "apps": 21, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "squad": "U21", "from": 1977, "to": 1977 },
+      { "team": "BUL", "squad": "U21", "from": 1978, "to": 1978 },
+      { "team": "BUL", "from": 1981, "to": 1981, "caps": 1, "goals": 2 },
+      { "team": "BUL", "from": 1982, "to": 1982, "caps": 5, "goals": 0 },
+      { "team": "BUL", "from": 1983, "to": 1983 },
+      { "team": "BUL", "from": 1984, "to": 1984, "caps": 2, "goals": 0 },
+      { "team": "BUL", "from": 1985, "to": 1985, "caps": 8, "goals": 0 },
+      { "team": "BUL", "from": 1986, "to": 1986, "caps": 3, "goals": 0 },
+      { "team": "BUL", "from": 1987, "to": 1987 },
+      { "team": "BUL", "from": 1988, "to": 1988 },
+      { "team": "BUL", "from": 1989, "to": 1989, "caps": 0, "goals": 0 },
+      { "team": "BUL", "from": 1990, "to": 1990, "caps": 9, "goals": 0 },
+      { "team": "BUL", "from": 1991, "to": 1991, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AUF" }
+  }
+}

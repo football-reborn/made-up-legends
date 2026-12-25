@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Joachim Pirchl", "given": "Joachim", "family": "Pirchl" },
+  "born": "1910",
+  "nationality": "AUT",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1936,
+    "mainClub": "c0895-1889",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1931/32", "club": "c0895-1889" },
+      { "season": "1932/33", "club": "c0895-1889" },
+      { "season": "1933/34", "club": "c0895-1889" },
+      { "season": "1934/35", "club": "c0895-1889" },
+      { "season": "1935/36", "club": "c0895-1889" },
+      { "season": "1936/37", "club": "c0895-1889" },
+      { "season": "1937/38", "club": "c0895-1889" },
+      { "season": "1938/39", "club": "c0895-1889" },
+      { "season": "1939/40", "club": "c0895-1889" },
+      { "season": "1940/41", "club": "c0895-1889" },
+      { "season": "1941/42", "club": "c0895-1889" },
+      { "season": "1943/44", "clubName": "Changhai FC" },
+      { "season": "1944/45", "clubName": "Changhai FC" },
+      { "season": "1945/46", "clubName": "Changhai FC" }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 1932, "to": 1932 },
+      { "team": "AUT", "from": 1933, "to": 1933 },
+      { "team": "AUT", "from": 1934, "to": 1934 },
+      { "team": "AUT", "from": 1935, "to": 1935 },
+      { "team": "AUT", "from": 1936, "to": 1936 },
+      { "team": "AUT", "from": 1937, "to": 1937 },
+      { "team": "AUT", "from": 1938, "to": 1938 },
+      { "team": "AUT", "from": 1939, "to": 1939 },
+      { "team": "AUT", "from": 1940, "to": 1940 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KAA" }
+  }
+}

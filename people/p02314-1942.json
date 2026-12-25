@@ -1,0 +1,20 @@
+{
+  "name": { "known": "Dimas Varela", "given": "Dimas", "family": "Varela" },
+  "born": "1942",
+  "nationality": "POR",
+  "coach": {
+    "stature": 175,
+    "formation": "3-5-2",
+    "characteristics": { "mentality": 3, "discipline": 1, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "c0437-1888", "from": 1982, "to": 1987 },
+      { "team": "c0720-1879", "from": 1987, "to": 1991 },
+      { "team": "c0436-1891", "from": 1994, "to": 1999 },
+      { "team": "c1240-1880", "from": 2000, "to": 2002 },
+      { "team": "ENG", "from": 2002, "to": 2002, "caretaker": true }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VRE" }
+  }
+}

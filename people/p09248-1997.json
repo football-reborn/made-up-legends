@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Ferdinand N'Dour", "given": "Ferdinand", "family": "N'Dour" },
+  "born": "1997",
+  "nationality": "SEN",
+  "appearance": { "height": 198 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2023,
+    "mainClub": "c0446-1910",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2014", "clubName": "Velocitas Gorsloo", "apps": 4, "goals": 0 },
+      { "season": "2015", "clubName": "Velocitas Gorsloo", "apps": 4, "goals": 0 },
+      { "season": "2015/16", "club": "c0544-1952", "apps": 22, "goals": 0 },
+      { "season": "2016/17", "club": "c1767-1931", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c0544-1952", "apps": 18, "goals": 0 },
+      { "season": "2017/18", "club": "c0544-1952", "apps": 7, "goals": 0 },
+      { "season": "2017/18", "club": "c0192-1906", "apps": 15, "goals": 0 },
+      { "season": "2018/19", "club": "c1767-1931", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c1726-1999", "apps": 19, "goals": 0 },
+      { "season": "2019/20", "club": "c0303-1927", "apps": 22, "goals": 0 },
+      { "season": "2020/21", "club": "c1692-1879", "apps": 23, "goals": 0 },
+      { "season": "2021/22", "club": "c0446-1910", "apps": 26, "goals": 0 },
+      { "season": "2022/23", "club": "c0446-1910", "apps": 26, "goals": 0 },
+      { "season": "2023/24", "club": "c0446-1910", "apps": 29, "goals": 0 },
+      { "season": "2024/25", "club": "c0446-1910", "apps": 30, "goals": 0 },
+      { "season": "2025/26", "club": "c1782-1950", "apps": 3, "goals": 0 },
+      { "season": "2026/27", "club": "c1782-1950", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "from": 2018, "to": 2018, "caps": 1, "goals": 1 },
+      { "team": "SEN", "from": 2019, "to": 2019, "caps": 3, "goals": 0 },
+      { "team": "SEN", "from": 2020, "to": 2020, "caps": 1, "goals": 1 },
+      { "team": "SEN", "from": 2021, "to": 2021, "caps": 6, "goals": 0 },
+      { "team": "SEN", "from": 2022, "to": 2022, "caps": 8, "goals": 1 },
+      { "team": "SEN", "from": 2023, "to": 2023, "caps": 10, "goals": 1 },
+      { "team": "SEN", "from": 2024, "to": 2024, "caps": 10, "goals": 1 },
+      { "team": "SEN", "from": 2025, "to": 2025, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HQN" }
+  }
+}

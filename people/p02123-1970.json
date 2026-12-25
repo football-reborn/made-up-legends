@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Andy Gonzalez", "given": "Andy", "family": "Gonzalez" },
+  "born": "1970",
+  "nationality": "USA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "RAM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1996,
+    "mainClub": "c1194-1904",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 250,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 250,
+        "balance": 250,
+        "strength": 156,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 250,
+        "flexibility": 250,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 250,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 175,
+        "gameReading": 250,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1990", "club": "c1628-1900", "apps": 16, "goals": 6 },
+      { "season": "1991", "club": "c1628-1900", "apps": 22, "goals": 13 },
+      { "season": "1991/92", "club": "c1598-1915" },
+      { "season": "1992/93", "club": "c1598-1915" },
+      { "season": "1993/94", "club": "c0002-1898" },
+      { "season": "1994/95", "club": "c1194-1904" },
+      { "season": "1995/96", "club": "c1194-1904" },
+      { "season": "1997", "club": "c1628-1900" },
+      { "season": "1997/98", "club": "c0151-1915" },
+      { "season": "1998/99", "club": "c0806-1910", "apps": 7, "goals": 2 },
+      { "season": "1999/00", "club": "c0612-1955", "apps": 30, "goals": 7 },
+      { "season": "2000/01", "club": "c1512-1898", "apps": 16, "goals": 2 },
+      { "season": "2001/02", "club": "c1512-1898", "apps": 18, "goals": 5 },
+      { "season": "2002", "club": "c1628-1900", "apps": 8, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "USA", "from": 1991, "to": 1991, "caps": 8, "goals": 5 },
+      { "team": "USA", "from": 1992, "to": 1992, "caps": 7, "goals": 1 },
+      { "team": "USA", "from": 1993, "to": 1993, "caps": 4, "goals": 2 },
+      { "team": "USA", "from": 1994, "to": 1994, "caps": 7, "goals": 1 },
+      { "team": "USA", "from": 1995, "to": 1995, "caps": 7, "goals": 2 },
+      { "team": "USA", "from": 1996, "to": 1996, "caps": 1, "goals": 1 },
+      { "team": "USA", "from": 1997, "to": 1997, "caps": 9, "goals": 0 },
+      { "team": "USA", "from": 1998, "to": 1998, "caps": 4, "goals": 1 },
+      { "team": "USA", "from": 1999, "to": 1999, "caps": 1, "goals": 1 },
+      { "team": "USA", "from": 2000, "to": 2000, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DGS" }
+  }
+}

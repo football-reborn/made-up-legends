@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Michael Pristavu", "given": "Michael", "family": "Pristavu" },
+  "born": "1962",
+  "nationality": "ROU",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 1 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1988,
+    "mainClub": "c0464-1924",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 250,
+        "shortPassing": 250,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 232,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 232,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1982", "clubName": "AS Jebel Safi" },
+      { "season": "1983", "clubName": "AS Jebel Safi" },
+      { "season": "1984", "clubName": "AS Jebel Safi" },
+      { "season": "1984", "clubName": "Sporting Mokdong", "apps": 4, "goals": 0 },
+      { "season": "1985", "clubName": "AS Jebel Safi" },
+      { "season": "1985", "club": "c0221-1912", "apps": 16, "goals": 0 },
+      { "season": "1986", "club": "c0221-1912", "apps": 0, "goals": 0 },
+      { "season": "1987", "club": "c0221-1912", "apps": 0, "goals": 0 },
+      { "season": "1987", "club": "c1097-1908", "apps": 14, "goals": 1 },
+      { "season": "1988", "clubName": "SC Zandhout", "apps": 0, "goals": 0 },
+      { "season": "1988/89", "club": "c0464-1924", "apps": 16, "goals": 2 },
+      { "season": "1989/90", "club": "c0464-1924", "apps": 9, "goals": 0 },
+      { "season": "1990/91", "club": "c0464-1924", "apps": 29, "goals": 2 },
+      { "season": "1991/92", "club": "c0464-1924", "apps": 30, "goals": 3 },
+      { "season": "1992/93", "club": "c0464-1924", "apps": 33, "goals": 0 },
+      { "season": "1993/94", "club": "c0464-1924", "apps": 34, "goals": 4 },
+      { "season": "1994/95", "club": "c0464-1924", "apps": 27, "goals": 2 },
+      { "season": "1995/96", "club": "c0464-1924", "apps": 30, "goals": 1 },
+      { "season": "1996/97", "club": "c0464-1924", "apps": 20, "goals": 1 },
+      { "season": "1997/98", "club": "c0464-1924", "apps": 31, "goals": 5 },
+      { "season": "1998/99", "club": "c0464-1924", "apps": 33, "goals": 5 },
+      { "season": "1999", "clubName": "Jinseong City", "apps": 13, "goals": 5 },
+      { "season": "2000", "clubName": "Jinseong City", "apps": 20, "goals": 4 },
+      { "season": "2001", "clubName": "Jinseong City", "apps": 18, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1992, "to": 1992, "caps": 8, "goals": 1 },
+      { "team": "ROU", "from": 1993, "to": 1993, "caps": 1, "goals": 1 },
+      { "team": "ROU", "from": 1994, "to": 1994, "caps": 12, "goals": 2 },
+      { "team": "ROU", "from": 1995, "to": 1995, "caps": 7, "goals": 1 },
+      { "team": "ROU", "from": 1996, "to": 1996, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SJF" }
+  }
+}

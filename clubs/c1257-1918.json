@@ -1,0 +1,17 @@
+{
+  "name": "Real Monnueva",
+  "shortName": "MOU",
+  "country": "PAR",
+  "founded": "1918",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "porta" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" },
+      "away": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Orvium Pontium", "cloneShortName": "OIU" }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Miguel Fleitas", "given": "Miguel", "family": "Fleitas" },
+  "born": "1922",
+  "nationality": "PAR",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "CDF", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1953,
+    "mainClub": "c0489-1930",
+    "categories": {
+      "technical": 61,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 213,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 42,
+        "longShots": 23,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 7,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 232,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 250,
+        "flexibility": 232,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 175,
+        "leadership": 213,
+        "flair": 99,
+        "determination": 250,
+        "aggression": 156,
+        "bravery": 250,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 99,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 250,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 250,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 194,
+        "sweeping": 156,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 80,
+        "adaptability": 213,
+        "injuryResistance": 250,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1942/43", "clubName": "IK Linborg" },
+      { "season": "1942/43", "club": "c0457-1947" },
+      { "season": "1942/43", "clubName": "AJ Ras Fajr", "apps": 23, "goals": 0 },
+      { "season": "1943/44", "club": "c0457-1947" },
+      { "season": "1944/45", "club": "c0457-1947" },
+      { "season": "1945/46", "club": "c0457-1947" },
+      { "season": "1946/47", "club": "c0457-1947" },
+      { "season": "1947/48", "club": "c0457-1947" },
+      { "season": "1948/49", "club": "c0489-1930" },
+      { "season": "1949/50", "club": "c1704-1951", "apps": 38, "goals": 0 },
+      { "season": "1950/51", "club": "c0078-1908", "apps": 36, "goals": 1 },
+      { "season": "1951/52", "club": "c0553-1971" },
+      { "season": "1952/53", "club": "c0553-1971" },
+      { "season": "1953/54", "club": "c0553-1971" },
+      { "season": "1954/55", "club": "c0553-1971" },
+      { "season": "1955/56", "club": "c0553-1971" },
+      { "season": "1956/57", "club": "c0553-1971" },
+      { "season": "1956/57", "club": "c0212-1894", "apps": 12, "goals": 0 },
+      { "season": "1957/58", "club": "c0553-1971", "apps": 32, "goals": 0 },
+      { "season": "1958/59", "club": "c0553-1971", "apps": 33, "goals": 0 },
+      { "season": "1959/60", "club": "c0794-1905", "apps": 32, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1952, "to": 1952, "caps": 8, "goals": 0, "conceded": 6 },
+      { "team": "PAR", "from": 1953, "to": 1953, "caps": 8, "goals": 0, "conceded": 5 },
+      { "team": "PAR", "from": 1954, "to": 1954, "caps": 6, "goals": 0, "conceded": 2 },
+      { "team": "PAR", "from": 1955, "to": 1955, "caps": 12, "goals": 0, "conceded": 5 },
+      { "team": "PAR", "from": 1956, "to": 1956, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "PAR", "from": 1957, "to": 1957, "caps": 5, "goals": 0, "conceded": 7 },
+      { "team": "PAR", "from": 1958, "to": 1958, "caps": 1, "goals": 0, "conceded": 2 },
+      { "team": "PAR", "from": 1959, "to": 1959, "caps": 2, "goals": 0, "conceded": 4 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WRL" }
+  }
+}

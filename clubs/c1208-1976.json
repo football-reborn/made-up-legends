@@ -1,0 +1,17 @@
+{
+  "name": "Racing Rivemar",
+  "shortName": "RVM",
+  "country": "CRC",
+  "founded": "1976",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "ursus" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" },
+      "away": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Marvaria Liliorum", "cloneShortName": "MVR" }
+  }
+}

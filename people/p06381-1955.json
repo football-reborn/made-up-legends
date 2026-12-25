@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Mario Barrera", "given": "Mario", "family": "Barrera" },
+  "born": "1955",
+  "nationality": "CHI",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1986,
+    "mainClub": "c0347-1901",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1981", "club": "c0347-1901" },
+      { "season": "1982", "club": "c0347-1901" },
+      { "season": "1983", "club": "c0347-1901" },
+      { "season": "1984", "club": "c0347-1901" },
+      { "season": "1985", "club": "c0347-1901" },
+      { "season": "1986", "club": "c0347-1901" },
+      { "season": "1987", "club": "c0347-1901" },
+      { "season": "1988", "club": "c0347-1901" },
+      { "season": "1989", "club": "c0347-1901" },
+      { "season": "1990", "club": "c0347-1901" },
+      { "season": "1991", "club": "c0347-1901" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1979, "to": 1979 },
+      { "team": "CHI", "from": 1980, "to": 1980 },
+      { "team": "CHI", "from": 1981, "to": 1981 },
+      { "team": "CHI", "from": 1982, "to": 1982 },
+      { "team": "CHI", "from": 1983, "to": 1983 },
+      { "team": "CHI", "from": 1984, "to": 1984 },
+      { "team": "CHI", "from": 1985, "to": 1985 },
+      { "team": "CHI", "from": 1986, "to": 1986 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HHY" }
+  }
+}

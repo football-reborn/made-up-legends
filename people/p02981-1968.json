@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Basile Sfeir", "given": "Basile", "family": "Sfeir" },
+  "born": "1968",
+  "nationality": "FRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1994,
+    "mainClub": "c1265-1905",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 250,
+        "finishing": 232,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 250,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 156,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1986", "clubName": "Club Talarosa", "apps": 2, "goals": 0 },
+      { "season": "1986", "club": "c1145-1928", "apps": 17, "goals": 4 },
+      { "season": "1987", "club": "c1145-1928", "apps": 26, "goals": 2 },
+      { "season": "1988", "club": "c1145-1928", "apps": 26, "goals": 2 },
+      { "season": "1989", "club": "c1145-1928", "apps": 25, "goals": 11 },
+      { "season": "1990", "club": "c1145-1928", "apps": 19, "goals": 5 },
+      { "season": "1991", "club": "c1145-1928", "apps": 27, "goals": 18 },
+      { "season": "1991/92", "club": "c1127-1925", "apps": 15, "goals": 3 },
+      { "season": "1992/93", "club": "c1127-1925", "apps": 26, "goals": 5 },
+      { "season": "1993/94", "club": "c1127-1925", "apps": 25, "goals": 6 },
+      { "season": "1994/95", "club": "c1127-1925", "apps": 11, "goals": 4 },
+      { "season": "1995/96", "club": "c1127-1925", "apps": 29, "goals": 4 },
+      { "season": "1996/97", "club": "c1265-1905", "apps": 27, "goals": 11 },
+      { "season": "1997/98", "club": "c1265-1905", "apps": 31, "goals": 9 },
+      { "season": "1998/99", "club": "c1265-1905", "apps": 20, "goals": 6 },
+      { "season": "1999/00", "club": "c1265-1905", "apps": 8, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1989, "to": 1989, "caps": 0, "goals": 0 },
+      { "team": "FRA", "from": 1990, "to": 1990, "caps": 9, "goals": 1 },
+      { "team": "FRA", "from": 1991, "to": 1991, "caps": 11, "goals": 0 },
+      { "team": "FRA", "from": 1992, "to": 1992, "caps": 4, "goals": 1 },
+      { "team": "FRA", "from": 1992, "to": 1992, "caps": 1, "goals": 1 },
+      { "team": "FRA", "from": 1993, "to": 1993, "caps": 7, "goals": 1 },
+      { "team": "FRA", "from": 1994, "to": 1994, "caps": 2, "goals": 0 },
+      { "team": "FRA", "from": 1995, "to": 1995, "caps": 4, "goals": 3 },
+      { "team": "FRA", "from": 1996, "to": 1996, "caps": 13, "goals": 4 },
+      { "team": "FRA", "from": 1997, "to": 1997, "caps": 7, "goals": 0 },
+      { "team": "FRA", "from": 1998, "to": 1998, "caps": 4, "goals": 0 },
+      { "team": "FRA", "from": 1992, "to": 1992, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LIR" }
+  }
+}

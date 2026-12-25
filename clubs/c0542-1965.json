@@ -1,0 +1,17 @@
+{
+  "name": "FC Rosignac",
+  "shortName": "RSG",
+  "country": "BEL",
+  "founded": "1965",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "apis" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#efe6d4", "socks": "#1b1712" },
+      "away": { "shirt": "#efe6d4", "shorts": "#1b1712", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Galvanum Undarum", "cloneShortName": "GNM" }
+  }
+}

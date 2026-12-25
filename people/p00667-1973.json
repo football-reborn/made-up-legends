@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Andy Tibbs", "given": "Andy", "family": "Tibbs" },
+  "born": "1973",
+  "nationality": "ENG",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1999,
+    "mainClub": "c1697-1978",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 99,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1995/96", "clubName": "Shabab Qasr Jadid" },
+      { "season": "1996/97", "clubName": "Shabab Qasr Jadid" },
+      { "season": "1997/98", "clubName": "Shabab Qasr Jadid" },
+      { "season": "1999/00", "clubName": "AS Rocheange" },
+      { "season": "2000/01", "clubName": "AS Rocheange" },
+      { "season": "2001/02", "clubName": "AS Rocheange" },
+      { "season": "2002/03", "clubName": "AS Rocheange" },
+      { "season": "2007/08", "club": "c1697-1978" },
+      { "season": "2008/09", "club": "c1697-1978" },
+      { "season": "2009/10", "club": "c1697-1978" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1995, "to": 1995 },
+      { "team": "ENG", "from": 1996, "to": 1996 },
+      { "team": "ENG", "from": 1997, "to": 1997 },
+      { "team": "ENG", "from": 1998, "to": 1998 },
+      { "team": "ENG", "from": 1999, "to": 1999 },
+      { "team": "ENG", "from": 2000, "to": 2000 },
+      { "team": "ENG", "from": 2001, "to": 2001 },
+      { "team": "ENG", "from": 2002, "to": 2002 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BFO" }
+  }
+}

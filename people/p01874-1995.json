@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Tony Morris", "given": "Tony", "family": "Morris" },
+  "born": "1995",
+  "nationality": "IRL",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c0331-1920",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 99,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c0779-2003", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c0779-2003", "apps": 32, "goals": 4 },
+      { "season": "2018/19", "club": "c0779-2003", "apps": 8, "goals": 0 },
+      { "season": "2019/20", "clubName": "Sarıpınar İdman Yurdu", "apps": 25, "goals": 0 },
+      { "season": "2020/21", "clubName": "Sarıpınar İdman Yurdu", "apps": 28, "goals": 1 },
+      { "season": "2021/22", "clubName": "Sarıpınar İdman Yurdu", "apps": 27, "goals": 0 },
+      { "season": "2022/23", "clubName": "Atlético Itacema", "apps": 27, "goals": 1 },
+      { "season": "2023/24", "club": "c0779-2003", "apps": 30, "goals": 0 },
+      { "season": "2024/25", "club": "c0779-2003", "apps": 14, "goals": 0 },
+      { "season": "2025/26", "club": "c0779-2003", "apps": 14, "goals": 0 },
+      { "season": "2026/27", "club": "c0779-2003", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "IRL", "from": 2021, "to": 2021, "caps": 6, "goals": 0 },
+      { "team": "IRL", "from": 2022, "to": 2022, "caps": 3, "goals": 1 },
+      { "team": "IRL", "from": 2023, "to": 2023, "caps": 0, "goals": 0 },
+      { "team": "IRL", "from": 2024, "to": 2024, "caps": 1, "goals": 1 },
+      { "team": "IRL", "from": 2025, "to": 2025, "caps": 7, "goals": 1 },
+      { "team": "IRL", "from": 2026, "to": 2026, "caps": 13, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PNE" }
+  }
+}

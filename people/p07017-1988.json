@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Raïs Hamlaoui", "given": "Raïs", "family": "Hamlaoui" },
+  "born": "1988",
+  "nationality": "ALG",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2015,
+    "mainClub": "c1305-1901",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006", "club": "c0051-1897", "apps": 11, "goals": 0 },
+      { "season": "2007", "club": "c0586-1910", "apps": 19, "goals": 1 },
+      { "season": "2008", "club": "c0586-1910", "apps": 24, "goals": 4 },
+      { "season": "2009", "club": "c0586-1910", "apps": 27, "goals": 2 },
+      { "season": "2010", "club": "c0586-1910", "apps": 25, "goals": 0 },
+      { "season": "2011", "club": "c0586-1910", "apps": 15, "goals": 1 },
+      { "season": "2011/12", "club": "c1305-1901", "apps": 39, "goals": 2 },
+      { "season": "2012/13", "club": "c1305-1901", "apps": 38, "goals": 0 },
+      { "season": "2013/14", "club": "c1305-1901", "apps": 15, "goals": 0 },
+      { "season": "2014/15", "club": "c1809-1876", "apps": 31, "goals": 2 },
+      { "season": "2015/16", "club": "c1809-1876", "apps": 9, "goals": 1 },
+      { "season": "2016", "club": "c0182-1905", "apps": 25, "goals": 2 },
+      { "season": "2017", "club": "c0182-1905", "apps": 28, "goals": 1 },
+      { "season": "2018", "club": "c0182-1905", "apps": 27, "goals": 1 },
+      { "season": "2019", "club": "c0182-1905", "apps": 11, "goals": 0 },
+      { "season": "2020", "club": "c0182-1905", "apps": 4, "goals": 0 },
+      { "season": "2021", "club": "c0182-1905", "apps": 14, "goals": 0 },
+      { "season": "2022", "club": "c0182-1905", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ALG", "squad": "U17", "from": 2006, "to": 2006 },
+      { "team": "ALG", "squad": "U18", "from": 2006, "to": 2006 },
+      { "team": "ALG", "squad": "U19", "from": 2007, "to": 2007 },
+      { "team": "ALG", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "ALG", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "ALG", "squad": "U21", "from": 2010, "to": 2010 },
+      { "team": "ALG", "from": 2010, "to": 2010, "caps": 1, "goals": 1 },
+      { "team": "ALG", "from": 2011, "to": 2011, "caps": 6, "goals": 0 },
+      { "team": "ALG", "from": 2012, "to": 2012, "caps": 2, "goals": 0 },
+      { "team": "ALG", "from": 2013, "to": 2013, "caps": 2, "goals": 1 },
+      { "team": "ALG", "from": 2014, "to": 2014 },
+      { "team": "ALG", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MDY" }
+  }
+}

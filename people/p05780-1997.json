@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Vasile Radu", "given": "Vasile", "family": "Radu" },
+  "born": "1997",
+  "nationality": "ROU",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2023,
+    "mainClub": "c0841-2004",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c1561-1906", "apps": 9, "goals": 1 },
+      { "season": "2016/17", "club": "c1561-1906", "apps": 10, "goals": 0 },
+      { "season": "2017/18", "club": "c1561-1906", "apps": 32, "goals": 0 },
+      { "season": "2018/19", "club": "c1561-1906", "apps": 27, "goals": 2 },
+      { "season": "2019/20", "club": "c1561-1906", "apps": 26, "goals": 1 },
+      { "season": "2020/21", "club": "c1561-1906", "apps": 24, "goals": 5 },
+      { "season": "2021/22", "club": "c1561-1906", "apps": 30, "goals": 13 },
+      { "season": "2022", "club": "c0841-2004", "apps": 23, "goals": 4 },
+      { "season": "2023", "club": "c0841-2004", "apps": 34, "goals": 22 },
+      { "season": "2024", "club": "c0841-2004", "apps": 32, "goals": 14 },
+      { "season": "2025", "club": "c0841-2004", "apps": 30, "goals": 17 },
+      { "season": "2026", "club": "c0841-2004", "apps": 6, "goals": 2 },
+      { "season": "2026", "club": "c1032-1993", "apps": 26, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "squad": "U17", "from": 2013, "to": 2013 },
+      { "team": "ROU", "squad": "U17", "from": 2014, "to": 2014 },
+      { "team": "ROU", "squad": "U18", "from": 2014, "to": 2014 },
+      { "team": "ROU", "squad": "U18", "from": 2015, "to": 2015 },
+      { "team": "ROU", "squad": "U20", "from": 2016, "to": 2016 },
+      { "team": "ROU", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "ROU", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "ROU", "from": 2020, "to": 2020, "caps": 1, "goals": 0 },
+      { "team": "ROU", "from": 2021, "to": 2021, "caps": 4, "goals": 0 },
+      { "team": "ROU", "from": 2022, "to": 2022, "caps": 8, "goals": 2 },
+      { "team": "ROU", "from": 2023, "to": 2023, "caps": 6, "goals": 0 },
+      { "team": "ROU", "from": 2024, "to": 2024, "caps": 6, "goals": 0 },
+      { "team": "ROU", "from": 2025, "to": 2025, "caps": 5, "goals": 1 },
+      { "team": "ROU", "from": 2026, "to": 2026, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZEA" }
+  }
+}

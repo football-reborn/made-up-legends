@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Emile Rafferty", "given": "Emile", "family": "Rafferty" },
+  "born": "1917",
+  "nationality": "ENG",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1940,
+    "mainClub": "c0495-1913",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1933/34", "clubName": "Deportivo Fuenverde" },
+      { "season": "1935/36", "club": "c0495-1913" },
+      { "season": "1936/37", "club": "c0495-1913" },
+      { "season": "1937/38", "club": "c0495-1913" },
+      { "season": "1938/39", "club": "c0495-1913" },
+      { "season": "1939/40", "club": "c0495-1913" },
+      { "season": "1940/41", "club": "c0088-1902" },
+      { "season": "1941/42", "club": "c0088-1902" },
+      { "season": "1942/43", "club": "c0069-1965" },
+      { "season": "1944/45", "clubName": "Sporting Tsuruzawa" },
+      { "season": "1945/46", "clubName": "Sporting Tsuruzawa" },
+      { "season": "1945/46", "clubName": "Linby IK" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TYJ" }
+  }
+}

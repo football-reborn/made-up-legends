@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Jamal Diatta", "given": "Jamal", "family": "Diatta" },
+  "born": "1990",
+  "nationality": "SEN",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2020,
+    "mainClub": "c1377-1953",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 232,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 250,
+        "stamina": 250,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 156,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 250,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 250,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 213,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 250,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c0394-1925" },
+      { "season": "2009/10", "club": "c0394-1925" },
+      { "season": "2010/11", "club": "c0394-1925" },
+      { "season": "2011/12", "club": "c0394-1925" },
+      { "season": "2012/13", "club": "c0394-1925" },
+      { "season": "2013/14", "club": "c0394-1925" },
+      { "season": "2014/15", "club": "c0394-1925" },
+      { "season": "2015/16", "club": "c1377-1953", "apps": 23, "goals": 0 },
+      { "season": "2016/17", "club": "c1377-1953", "apps": 8, "goals": 0 },
+      { "season": "2017/18", "club": "c1377-1953", "apps": 7, "goals": 0 },
+      { "season": "2021", "club": "c1366-1919" },
+      { "season": "2022", "club": "c1366-1919" },
+      { "season": "2023", "club": "c1366-1919" }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "from": 2009, "to": 2009, "caps": 2, "goals": 0 },
+      { "team": "SEN", "from": 2010, "to": 2010, "caps": 8, "goals": 0 },
+      { "team": "SEN", "from": 2011, "to": 2011, "caps": 6, "goals": 1 },
+      { "team": "SEN", "from": 2012, "to": 2012, "caps": 2, "goals": 0 },
+      { "team": "SEN", "from": 2013, "to": 2013, "caps": 7, "goals": 0 },
+      { "team": "SEN", "from": 2014, "to": 2014, "caps": 8, "goals": 0 },
+      { "team": "SEN", "from": 2015, "to": 2015, "caps": 4, "goals": 0 },
+      { "team": "SEN", "from": 2016, "to": 2016, "caps": 7, "goals": 1 },
+      { "team": "SEN", "from": 2017, "to": 2017, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GBA" }
+  }
+}

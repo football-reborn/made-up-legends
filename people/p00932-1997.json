@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Marcos Ribeiro", "given": "Marcos", "family": "Ribeiro" },
+  "born": "1997",
+  "nationality": "BRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c1385-1945",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2018", "club": "c1577-1999", "apps": 0, "goals": 0 },
+      { "season": "2018", "club": "c1711-2003", "apps": 1, "goals": 0 },
+      { "season": "2019", "club": "c1711-2003", "apps": 14, "goals": 0 },
+      { "season": "2020", "club": "c1577-1999", "apps": 25, "goals": 0 },
+      { "season": "2020", "club": "c1711-2003", "apps": 24, "goals": 0 },
+      { "season": "2021", "club": "c1202-1922", "apps": 25, "goals": 0 },
+      { "season": "2022", "club": "c1202-1922", "apps": 13, "goals": 0 },
+      { "season": "2022", "club": "c0255-1916", "apps": 8, "goals": 1 },
+      { "season": "2023", "club": "c0255-1916", "apps": 23, "goals": 1 },
+      { "season": "2024", "club": "c0255-1916", "apps": 14, "goals": 0 },
+      { "season": "2024", "clubName": "Dinamo Starograd", "apps": 22, "goals": 1 },
+      { "season": "2024/25", "club": "c1385-1945", "apps": 15, "goals": 0 },
+      { "season": "2025/26", "club": "c1385-1945", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2024, "to": 2024, "caps": 1, "goals": 0 },
+      { "team": "BRA", "from": 2025, "to": 2025, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SDS" }
+  }
+}

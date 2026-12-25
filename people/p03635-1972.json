@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Jan Fousek", "given": "Jan", "family": "Fousek" },
+  "born": "1972",
+  "nationality": "CZE",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2000,
+    "mainClub": "c0132-1895",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 80,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1988/89", "club": "c0263-1985" },
+      { "season": "1989/90", "club": "c0263-1985" },
+      { "season": "1990/91", "club": "c0263-1985" },
+      { "season": "1991/92", "club": "c0263-1985" },
+      { "season": "1991/92", "club": "c0132-1895" },
+      { "season": "1992/93", "club": "c0263-1985" },
+      { "season": "1992/93", "club": "c0132-1895" },
+      { "season": "1993/94", "club": "c0132-1895" },
+      { "season": "1994/95", "club": "c0132-1895" },
+      { "season": "1995/96", "club": "c0132-1895" },
+      { "season": "1996/97", "club": "c0132-1895" },
+      { "season": "1997/98", "club": "c0132-1895" },
+      { "season": "1998/99", "club": "c0132-1895" },
+      { "season": "1999/00", "clubName": "Kawahara City" },
+      { "season": "2000/01", "club": "c0825-1958" },
+      { "season": "2001", "club": "c1869-1988" },
+      { "season": "2002", "club": "c1869-1988" },
+      { "season": "2003/04", "clubName": "Tunmabe FC", "apps": 8, "goals": 0 },
+      { "season": "2004/05", "clubName": "Figoke FC", "apps": 12, "goals": 1 },
+      { "season": "2005/06", "clubName": "Gimnasia Fuenalta" },
+      { "season": "2005/06", "clubName": "Union Tannburg", "apps": 28, "goals": 2 },
+      { "season": "2007/08", "clubName": "Sport Club Caxaópolis", "apps": 13, "goals": 0 },
+      { "season": "2007/08", "clubName": "Stade Nita", "apps": 13, "goals": 2 },
+      { "season": "2008/09", "clubName": "FC Nishimura", "apps": 21, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "squad": "U18", "from": 1991, "to": 1991 },
+      { "team": "CZE", "squad": "U20", "from": 1991, "to": 1991 },
+      { "team": "CZE", "squad": "U21", "from": 1992, "to": 1992 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BCS" }
+  }
+}

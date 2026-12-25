@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Peter Cunningham", "given": "Peter", "family": "Cunningham" },
+  "born": "1987",
+  "nationality": "ENG",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2013,
+    "mainClub": "c0471-1989",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2006", "clubName": "Unione Sportiva Lavignano" },
+      { "season": "2007", "clubName": "Unione Sportiva Lavignano" },
+      { "season": "2008", "clubName": "Unione Sportiva Lavignano" },
+      { "season": "2009", "clubName": "Unione Sportiva Lavignano" },
+      { "season": "2009", "clubName": "Huneia" },
+      { "season": "2010", "club": "c0471-1989" },
+      { "season": "2011", "club": "c0471-1989" },
+      { "season": "2012", "club": "c0471-1989" },
+      { "season": "2012", "club": "c1706-1910" },
+      { "season": "2013", "club": "c0333-1949", "apps": 13, "goals": 0 },
+      { "season": "2014", "club": "c0333-1949", "apps": 25, "goals": 4 },
+      { "season": "2015", "club": "c0333-1949", "apps": 16, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VSG" }
+  }
+}

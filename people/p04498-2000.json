@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Alfred Ofori", "given": "Alfred", "family": "Ofori" },
+  "born": "2000",
+  "nationality": "GHA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2026,
+    "mainClub": "c1790-1900",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 232,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2017/18", "clubName": "União Louais", "apps": 14, "goals": 2 },
+      { "season": "2018/19", "clubName": "Sporting Tunsa", "apps": 22, "goals": 2 },
+      { "season": "2019/20", "clubName": "Sporting Tunsa", "apps": 30, "goals": 1 },
+      { "season": "2020/21", "club": "c1790-1900", "apps": 9, "goals": 0 },
+      { "season": "2020/21", "clubName": "Sporting Tunsa", "apps": 4, "goals": 0 },
+      { "season": "2021/22", "club": "c1790-1900", "apps": 17, "goals": 0 },
+      { "season": "2021/22", "clubName": "Sporting Tunsa", "apps": 4, "goals": 2 },
+      { "season": "2022/23", "club": "c1790-1900", "apps": 28, "goals": 0 },
+      { "season": "2023/24", "club": "c1790-1900", "apps": 26, "goals": 0 },
+      { "season": "2024/25", "club": "c1790-1900", "apps": 28, "goals": 2 },
+      { "season": "2025/26", "club": "c1790-1900", "apps": 1, "goals": 0 },
+      { "season": "2025/26", "club": "c1265-1905", "apps": 30, "goals": 6 },
+      { "season": "2026/27", "club": "c1265-1905", "apps": 31, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "GHA", "from": 2022, "to": 2022, "caps": 4, "goals": 2 },
+      { "team": "GHA", "from": 2023, "to": 2023, "caps": 3, "goals": 0 },
+      { "team": "GHA", "from": 2024, "to": 2024, "caps": 6, "goals": 0 },
+      { "team": "GHA", "from": 2025, "to": 2025, "caps": 6, "goals": 1 },
+      { "team": "GHA", "from": 2026, "to": 2026, "caps": 9, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NKI" }
+  }
+}

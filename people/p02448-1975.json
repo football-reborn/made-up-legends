@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Arnold Oortwijn", "given": "Arnold", "family": "Oortwijn" },
+  "born": "1975",
+  "nationality": "NED",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2001,
+    "mainClub": "c1043-1908",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1995", "clubName": "Shabab Jebel Jadid" },
+      { "season": "1996", "clubName": "Shabab Jebel Jadid" },
+      { "season": "1996", "clubName": "FC Hwabong" },
+      { "season": "1997", "clubName": "FC Hwabong" },
+      { "season": "1998", "clubName": "FC Hwabong" },
+      { "season": "1998", "club": "c1365-1911" },
+      { "season": "1999", "clubName": "FC Hwabong" },
+      { "season": "1999", "club": "c1365-1911" },
+      { "season": "2000", "club": "c1043-1908", "apps": 23, "goals": 0 },
+      { "season": "2001", "club": "c1043-1908", "apps": 29, "goals": 2 },
+      { "season": "2002", "club": "c1043-1908", "apps": 21, "goals": 0 },
+      { "season": "2003", "club": "c1043-1908", "apps": 13, "goals": 0 },
+      { "season": "2004", "club": "c1043-1908", "apps": 26, "goals": 2 },
+      { "season": "2005", "club": "c1064-1927", "apps": 28, "goals": 0 },
+      { "season": "2006", "club": "c1064-1927", "apps": 24, "goals": 0 },
+      { "season": "2007", "club": "c1064-1927", "apps": 15, "goals": 0 },
+      { "season": "2007/08", "club": "c1571-1933", "apps": 1, "goals": 0 },
+      { "season": "2008", "club": "c1043-1908", "apps": 6, "goals": 0 },
+      { "season": "2008", "club": "c1064-1927", "apps": 0, "goals": 0 },
+      { "season": "2009", "club": "c1043-1908", "apps": 21, "goals": 0 },
+      { "season": "2010", "clubName": "FC Hwabong", "apps": 17, "goals": 0 },
+      { "season": "2011", "clubName": "FC Hwabong", "apps": 3, "goals": 0 },
+      { "season": "2012", "clubName": "Shabab Jebel Jadid" },
+      { "season": "2013", "clubName": "Shabab Jebel Jadid" },
+      { "season": "2014", "clubName": "Shabab Jebel Jadid" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2004, "to": 2004, "caps": 2, "goals": 1 },
+      { "team": "NED", "from": 2005, "to": 2005, "caps": 10, "goals": 0 },
+      { "team": "NED", "from": 2006, "to": 2006, "caps": 7, "goals": 0 },
+      { "team": "NED", "from": 2007, "to": 2007, "caps": 9, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HTW" }
+  }
+}

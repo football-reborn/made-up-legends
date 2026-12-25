@@ -1,0 +1,17 @@
+{
+  "name": "Halrup FF",
+  "shortName": "HLU",
+  "country": "SWE",
+  "founded": "1937",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "bordure", "charge": "serpens" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#dc3a2c", "socks": "#ecc42a" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#ecc42a", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Nervia Liliorum", "cloneShortName": "IQE" }
+  }
+}

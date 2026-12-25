@@ -1,0 +1,17 @@
+{
+  "name": "Tordal BK",
+  "shortName": "TOD",
+  "country": "SWE",
+  "founded": "1981",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "quercus" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" },
+      "away": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Quercium Luporum", "cloneShortName": "QUU" }
+  }
+}

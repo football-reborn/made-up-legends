@@ -1,0 +1,17 @@
+{
+  "name": "Bageópolis FC",
+  "shortName": "BAE",
+  "country": "BRA",
+  "founded": "1913",
+  "colours": { "primary": "#ec7820", "secondary": "#88282e" },
+  "crest": { "partition": "per-chevron", "charge": "gallus" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#88282e", "socks": "#ec7820" },
+      "away": { "shirt": "#88282e", "shorts": "#ec7820", "socks": "#88282e" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Lupacum Draconum", "cloneShortName": "IFO" }
+  }
+}

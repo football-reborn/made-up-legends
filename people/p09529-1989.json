@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Giampiero Rabitti", "given": "Giampiero", "family": "Rabitti" },
+  "born": "1989",
+  "nationality": "ITA",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2015,
+    "mainClub": "c0221-1912",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 213,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2006", "clubName": "Kisegyház TE" },
+      { "season": "2007", "clubName": "Kisegyház TE" },
+      { "season": "2008", "clubName": "Kisegyház TE" },
+      { "season": "2009", "clubName": "Kisegyház TE" },
+      { "season": "2010", "clubName": "Kisegyház TE" },
+      { "season": "2011", "club": "c0221-1912" },
+      { "season": "2012", "club": "c0221-1912" },
+      { "season": "2013", "club": "c0221-1912" },
+      { "season": "2014", "club": "c0221-1912" },
+      { "season": "2015", "club": "c0221-1912" },
+      { "season": "2016", "club": "c0221-1912" },
+      { "season": "2017", "club": "c0221-1912" },
+      { "season": "2018", "club": "c0221-1912" },
+      { "season": "2019", "club": "c0221-1912" },
+      { "season": "2020", "club": "c0221-1912" },
+      { "season": "2021", "club": "c0221-1912" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2017, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TER" }
+  }
+}

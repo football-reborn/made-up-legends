@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Lorenzo Ferrandino", "given": "Lorenzo", "family": "Ferrandino" },
+  "born": "1970",
+  "nationality": "ITA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1997,
+    "mainClub": "c0469-1911",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1991", "club": "c1258-1920" },
+      { "season": "1992", "club": "c1258-1920" },
+      { "season": "1993", "club": "c1258-1920" },
+      { "season": "1994", "club": "c0469-1911" },
+      { "season": "1995", "club": "c0469-1911" },
+      { "season": "1996", "club": "c0469-1911" },
+      { "season": "1997/98", "club": "c1454-1915", "apps": 30, "goals": 1 },
+      { "season": "1998", "club": "c0469-1911" },
+      { "season": "1998", "club": "c0685-1912" },
+      { "season": "1999", "club": "c0469-1911" },
+      { "season": "1999", "club": "c0685-1912", "apps": 11, "goals": 0 },
+      { "season": "2000", "club": "c0469-1911" },
+      { "season": "2001", "club": "c0469-1911" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1994, "to": 1994 },
+      { "team": "ITA", "from": 1995, "to": 1995 },
+      { "team": "ITA", "from": 1996, "to": 1996 },
+      { "team": "ITA", "from": 1997, "to": 1997 },
+      { "team": "ITA", "from": 1998, "to": 1998 },
+      { "team": "ITA", "from": 1999, "to": 1999 },
+      { "team": "ITA", "from": 2000, "to": 2000 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VCH" }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Dimitar Svilarski", "given": "Dimitar", "family": "Svilarski" },
+  "born": "1952",
+  "nationality": "BUL",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1978,
+    "mainClub": "c0604-1949",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1970/71", "club": "c0604-1949" },
+      { "season": "1971/72", "club": "c0604-1949" },
+      { "season": "1972/73", "club": "c0604-1949" },
+      { "season": "1973/74", "club": "c0604-1949" },
+      { "season": "1974/75", "club": "c0604-1949" },
+      { "season": "1975/76", "club": "c0604-1949" },
+      { "season": "1976/77", "club": "c0604-1949" },
+      { "season": "1977/78", "club": "c1124-1971" },
+      { "season": "1978/79", "club": "c1163-1925" },
+      { "season": "1979/80", "club": "c1163-1925" },
+      { "season": "1979/80", "club": "c1057-1949" },
+      { "season": "1980/81", "club": "c1057-1949" },
+      { "season": "1981/82", "club": "c1057-1949" },
+      { "season": "1982/83", "club": "c0604-1949" },
+      { "season": "1982/83", "club": "c1163-1925", "apps": 6, "goals": 0 },
+      { "season": "1983/84", "clubName": "Unione Sportiva Bessadora" },
+      { "season": "1984/85", "clubName": "Metalist Vesovac" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 1974, "to": 1974 },
+      { "team": "BUL", "from": 1975, "to": 1975 },
+      { "team": "BUL", "from": 1976, "to": 1976 },
+      { "team": "BUL", "from": 1977, "to": 1977 },
+      { "team": "BUL", "from": 1978, "to": 1978 },
+      { "team": "BUL", "from": 1979, "to": 1979 },
+      { "team": "BUL", "from": 1980, "to": 1980 },
+      { "team": "BUL", "from": 1981, "to": 1981 },
+      { "team": "BUL", "from": 1982, "to": 1982 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FUH" }
+  }
+}

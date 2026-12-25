@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Giuseppe Gherardini", "given": "Giuseppe", "family": "Gherardini" },
+  "born": "1887",
+  "nationality": "ITA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1910,
+    "mainClub": "c1651-1929",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "nationalTeam": [
+      { "team": "ITA", "from": 1905, "to": 1905, "caps": 2, "goals": 0 },
+      { "team": "ITA", "from": 1906, "to": 1906, "caps": 8, "goals": 0 },
+      { "team": "ITA", "from": 1907, "to": 1907, "caps": 5, "goals": 0 },
+      { "team": "ITA", "from": 1908, "to": 1908, "caps": 1, "goals": 1 },
+      { "team": "ITA", "from": 1909, "to": 1909, "caps": 0, "goals": 0 },
+      { "team": "ITA", "from": 1910, "to": 1910, "caps": 8, "goals": 1 },
+      { "team": "ITA", "from": 1911, "to": 1911, "caps": 3, "goals": 0 },
+      { "team": "ITA", "from": 1912, "to": 1912, "caps": 10, "goals": 0 },
+      { "team": "ITA", "from": 1913, "to": 1913, "caps": 8, "goals": 0 },
+      { "team": "ITA", "from": 1914, "to": 1914, "caps": 7, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CEX" }
+  }
+}

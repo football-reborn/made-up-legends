@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Janusz Pohlenz", "given": "Janusz", "family": "Pohlenz" },
+  "born": "2000",
+  "nationality": "POL",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "LDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2024,
+    "mainClub": "c0792-1908",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 118,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0792-1908" },
+      { "season": "2020/21", "club": "c0792-1908", "apps": 31, "goals": 1 },
+      { "season": "2021/22", "club": "c0792-1908", "apps": 29, "goals": 1 },
+      { "season": "2022/23", "club": "c0870-1906", "apps": 26, "goals": 0 },
+      { "season": "2023/24", "club": "c0870-1906", "apps": 36, "goals": 2 },
+      { "season": "2024/25", "club": "c0566-1878", "apps": 31, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 2023, "to": 2023, "caps": 8, "goals": 0 },
+      { "team": "POL", "from": 2024, "to": 2024, "caps": 5, "goals": 0 },
+      { "team": "POL", "from": 2025, "to": 2025, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RHE" }
+  }
+}

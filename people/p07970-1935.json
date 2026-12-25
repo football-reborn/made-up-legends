@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Cristian Ghirardi", "given": "Cristian", "family": "Ghirardi" },
+  "born": "1935",
+  "nationality": "ITA",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1959,
+    "mainClub": "c1372-1945",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1955/56", "club": "c1870-1917", "apps": 4, "goals": 1 },
+      { "season": "1955/56", "clubName": "AS Champeux", "apps": 16, "goals": 3 },
+      { "season": "1956/57", "club": "c1421-1916" },
+      { "season": "1957/58", "club": "c1372-1945" },
+      { "season": "1958/59", "club": "c1372-1945" },
+      { "season": "1959/60", "club": "c1372-1945" },
+      { "season": "1960/61", "club": "c0457-1947", "apps": 35, "goals": 7 },
+      { "season": "1961/62", "club": "c0457-1947", "apps": 30, "goals": 13 },
+      { "season": "1962/63", "club": "c0647-1905" },
+      { "season": "1963/64", "club": "c0647-1905" },
+      { "season": "1965/66", "club": "c1251-1930" },
+      { "season": "1965/66", "club": "c1198-1924", "apps": 10, "goals": 0 },
+      { "season": "1966/67", "club": "c1372-1945" },
+      { "season": "1966/67", "club": "c1251-1930" },
+      { "season": "1967/68", "club": "c1372-1945" },
+      { "season": "1968/69", "club": "c1027-1951", "apps": 2, "goals": 0 },
+      { "season": "1968/69", "club": "c0898-1928", "apps": 2, "goals": 0 },
+      { "season": "1969/70", "club": "c0898-1928", "apps": 8, "goals": 2 },
+      { "season": "1970/71", "club": "c0898-1928", "apps": 3, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1960, "to": 1960 },
+      { "team": "ITA", "from": 1961, "to": 1961 },
+      { "team": "ITA", "from": 1962, "to": 1962 },
+      { "team": "ITA", "from": 1963, "to": 1963 },
+      { "team": "ITA", "from": 1964, "to": 1964 },
+      { "team": "ITA", "from": 1965, "to": 1965 },
+      { "team": "ITA", "from": 1966, "to": 1966 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MDG" }
+  }
+}

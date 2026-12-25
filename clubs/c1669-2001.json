@@ -1,0 +1,17 @@
+{
+  "name": "Unión Benaalta",
+  "shortName": "BNT",
+  "country": "ARG",
+  "founded": "2001",
+  "colours": { "primary": "#7fbcdc", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "arbor" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#dc3a2c", "socks": "#7fbcdc" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#7fbcdc", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Fontina Luporum", "cloneShortName": "LJE" }
+  }
+}

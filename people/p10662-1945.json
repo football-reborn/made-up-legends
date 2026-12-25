@@ -1,0 +1,110 @@
+{
+  "name": { "known": "Alex Tosto", "given": "Alex", "family": "Tosto" },
+  "born": "1945",
+  "nationality": "ITA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1966,
+    "mainClub": "c0234",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1967/68", "club": "c0234" },
+      { "season": "1968/69", "club": "c0234" },
+      { "season": "1969/70", "club": "c0234" },
+      { "season": "1970/71", "club": "c0234" },
+      { "season": "1971/72", "club": "c0234" },
+      { "season": "1972/73", "club": "c0234" },
+      { "season": "1973/74", "club": "c0234" },
+      { "season": "1974/75", "club": "c0234" },
+      { "season": "1975/76", "club": "c0234" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LTI" }
+  }
+}

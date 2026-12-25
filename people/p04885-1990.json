@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Ondřej Kolínský", "given": "Ondřej", "family": "Kolínský" },
+  "born": "1990",
+  "nationality": "CZE",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2019,
+    "mainClub": "c0566-1878",
+    "categories": {
+      "technical": 23,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 194,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 156,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 137,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 42,
+        "adaptability": 99,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2007/08", "club": "c0566-1878", "apps": 0, "goals": 0 },
+      { "season": "2008/09", "club": "c0566-1878", "apps": 0, "goals": 0 },
+      { "season": "2009/10", "club": "c0566-1878", "apps": 0, "goals": 0 },
+      { "season": "2009/10", "clubName": "Estudiantes de Navalares", "apps": 1, "goals": 0 },
+      { "season": "2009/10", "clubName": "Spartak Radoovo", "apps": 2, "goals": 0 },
+      { "season": "2010/11", "club": "c0566-1878", "apps": 0, "goals": 0 },
+      { "season": "2011/12", "club": "c0566-1878", "apps": 40, "goals": 0 },
+      { "season": "2012/13", "club": "c0566-1878", "apps": 1, "goals": 0 },
+      { "season": "2013/14", "club": "c0566-1878", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "club": "c0566-1878", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "club": "c0317-1880", "apps": 2, "goals": 0 },
+      { "season": "2015/16", "club": "c0566-1878", "apps": 44, "goals": 0 },
+      { "season": "2016/17", "club": "c0566-1878" },
+      { "season": "2017/18", "club": "c0566-1878", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c0840-1926", "apps": 3, "goals": 0 },
+      { "season": "2018/19", "club": "c0566-1878" },
+      { "season": "2019/20", "club": "c0566-1878" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "squad": "U21", "from": 2012, "to": 2012 },
+      { "team": "CZE", "squad": "U21", "from": 2013, "to": 2013 },
+      { "team": "CZE", "squad": "U21", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MVE" }
+  }
+}

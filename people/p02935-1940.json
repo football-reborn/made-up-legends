@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Willy Kampman", "given": "Willy", "family": "Kampman" },
+  "born": "1940",
+  "nationality": "NED",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1966,
+    "mainClub": "c1677-1931",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 232,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1961", "club": "c1677-1931" },
+      { "season": "1962", "club": "c1677-1931" },
+      { "season": "1963", "club": "c1677-1931" },
+      { "season": "1964", "club": "c1677-1931" },
+      { "season": "1965", "club": "c1677-1931" },
+      { "season": "1965/66", "club": "c0762-1910", "apps": 37, "goals": 17 },
+      { "season": "1966", "club": "c1677-1931" },
+      { "season": "1967", "club": "c1677-1931" },
+      { "season": "1968", "club": "c1677-1931" },
+      { "season": "1969", "club": "c1677-1931" },
+      { "season": "1970", "club": "c1677-1931" },
+      { "season": "1971", "club": "c1677-1931" },
+      { "season": "1972", "club": "c1677-1931" },
+      { "season": "1974", "club": "c0622-1990", "apps": 8, "goals": 6 },
+      { "season": "1975", "club": "c0622-1990", "apps": 23, "goals": 9 },
+      { "season": "1975", "clubName": "Guaraquara FC" },
+      { "season": "1976", "clubName": "Guaraquara FC" },
+      { "season": "1977", "clubName": "Guaraquara FC" },
+      { "season": "1987", "club": "c1677-1931", "comeback": true }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1961, "to": 1961 },
+      { "team": "NED", "from": 1962, "to": 1962 },
+      { "team": "NED", "from": 1963, "to": 1963 },
+      { "team": "NED", "from": 1964, "to": 1964 },
+      { "team": "NED", "from": 1965, "to": 1965 },
+      { "team": "NED", "from": 1966, "to": 1966 },
+      { "team": "NED", "from": 1967, "to": 1967 },
+      { "team": "NED", "from": 1968, "to": 1968 },
+      { "team": "NED", "from": 1969, "to": 1969 },
+      { "team": "NED", "from": 1970, "to": 1970 },
+      { "team": "NED", "from": 1971, "to": 1971 },
+      { "team": "NED", "from": 1972, "to": 1972 },
+      { "team": "NED", "from": 1973, "to": 1973 },
+      { "team": "NED", "from": 1974, "to": 1974 },
+      { "team": "NED", "from": 1975, "to": 1975 },
+      { "team": "NED", "from": 1976, "to": 1976 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HUY" }
+  }
+}

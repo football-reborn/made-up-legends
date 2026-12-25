@@ -1,0 +1,17 @@
+{
+  "name": "Penfield United",
+  "shortName": "PEF",
+  "country": "SCO",
+  "founded": "1872",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#dc3a2c", "socks": "#3a72c8" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#3a72c8", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Lunetum Draconum", "cloneShortName": "LNT" }
+  }
+}

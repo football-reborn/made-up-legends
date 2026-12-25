@@ -1,0 +1,17 @@
+{
+  "name": "Gimnasia Loramonte",
+  "shortName": "LRM",
+  "country": "URU",
+  "founded": "1975",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend", "charge": "rosa" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" },
+      "away": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Sabetum Turrium", "cloneShortName": "VIL" }
+  }
+}

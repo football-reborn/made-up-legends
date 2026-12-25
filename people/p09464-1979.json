@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Lukáš Blažek", "given": "Lukáš", "family": "Blažek" },
+  "born": "1979",
+  "nationality": "CZE",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2005,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2001/02", "club": "c1280-1905", "apps": 12, "goals": 1 },
+      { "season": "2001/02", "club": "c0865-1887", "apps": 0, "goals": 0 },
+      { "season": "2001/02", "club": "c1240-1880", "apps": 44, "goals": 3 },
+      { "season": "2002/03", "club": "c0865-1887", "apps": 19, "goals": 0 },
+      { "season": "2003/04", "club": "c0865-1887", "apps": 20, "goals": 1 },
+      { "season": "2004/05", "club": "c0865-1887", "apps": 1, "goals": 0 },
+      { "season": "2004/05", "club": "c1455-1872", "apps": 13, "goals": 1 },
+      { "season": "2005/06", "club": "c1455-1872", "apps": 37, "goals": 1 },
+      { "season": "2006/07", "club": "c1455-1872", "apps": 37, "goals": 3 },
+      { "season": "2007/08", "club": "c1455-1872", "apps": 1, "goals": 0 },
+      { "season": "2007/08", "club": "c0720-1879", "apps": 30, "goals": 0 },
+      { "season": "2008/09", "club": "c0720-1879", "apps": 19, "goals": 0 },
+      { "season": "2009/10", "club": "c0720-1879", "apps": 35, "goals": 2 },
+      { "season": "2010/11", "club": "c0720-1879", "apps": 0, "goals": 0 },
+      { "season": "2010/11", "club": "c0558-1871", "apps": 15, "goals": 0 },
+      { "season": "2010/11", "club": "c1354-1914", "apps": 16, "goals": 1 },
+      { "season": "2011/12", "club": "c1354-1914", "apps": 27, "goals": 1 },
+      { "season": "2012/13", "club": "c1354-1914", "apps": 21, "goals": 1 },
+      { "season": "2012/13", "club": "c0435-1886", "apps": 7, "goals": 0 },
+      { "season": "2013/14", "club": "c0435-1886", "apps": 20, "goals": 0 },
+      { "season": "2013/14", "club": "c1571-1933", "apps": 11, "goals": 0 },
+      { "season": "2014/15", "club": "c1571-1933", "apps": 45, "goals": 0 },
+      { "season": "2014/15", "club": "c1280-1905", "apps": 13, "goals": 0 },
+      { "season": "2014/15", "clubName": "Shabab Dar Rimal", "apps": 14, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2006, "to": 2006, "caps": 2, "goals": 0 },
+      { "team": "CZE", "from": 2007, "to": 2007, "caps": 1, "goals": 0 },
+      { "team": "CZE", "from": 2008, "to": 2008, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NAO" }
+  }
+}

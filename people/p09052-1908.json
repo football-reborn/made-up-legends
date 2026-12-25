@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Marcos Lattanzio", "given": "Marcos", "family": "Lattanzio" },
+  "born": "1908",
+  "nationality": "ARG",
+  "appearance": { "height": 196 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "c1277-1930",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 137,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 118,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1924/25", "clubName": "Polisportiva Dornasano", "apps": 1, "goals": 0 },
+      { "season": "1925/26", "clubName": "Polisportiva Dornasano", "apps": 23, "goals": 8 },
+      { "season": "1926/27", "clubName": "Polisportiva Dornasano", "apps": 21, "goals": 11 },
+      { "season": "1927/28", "clubName": "Polisportiva Dornasano", "apps": 35, "goals": 35 },
+      { "season": "1928/29", "clubName": "Polisportiva Dornasano", "apps": 8, "goals": 11 },
+      { "season": "1928/29", "club": "c0431-1911", "apps": 15, "goals": 1 },
+      { "season": "1929/30", "club": "c0431-1911", "apps": 24, "goals": 4 },
+      { "season": "1929/30", "club": "c1277-1930", "apps": 17, "goals": 4 },
+      { "season": "1930/31", "club": "c1277-1930", "apps": 40, "goals": 13 },
+      { "season": "1931/32", "club": "c1277-1930", "apps": 25, "goals": 10 },
+      { "season": "1931/32", "club": "c0434-1878", "apps": 15, "goals": 0 },
+      { "season": "1932/33", "club": "c0434-1878", "apps": 40, "goals": 7 },
+      { "season": "1933/34", "club": "c0434-1878", "apps": 33, "goals": 6 },
+      { "season": "1934/35", "club": "c0434-1878", "apps": 4, "goals": 0 },
+      { "season": "1934/35", "club": "c0437-1888", "apps": 15, "goals": 0 },
+      { "season": "1935/36", "club": "c0961-1871", "apps": 15, "goals": 3 },
+      { "season": "1936/37", "club": "c0095-1906", "apps": 36, "goals": 11 },
+      { "season": "1937/38", "club": "c0095-1906", "apps": 35, "goals": 11 },
+      { "season": "1938/39", "club": "c1042-1923", "apps": 35, "goals": 5 },
+      { "season": "1939/40", "club": "c0435-1886", "apps": 19, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1932, "to": 1932, "caps": 10, "goals": 3 },
+      { "team": "ARG", "from": 1933, "to": 1933, "caps": 7, "goals": 0 },
+      { "team": "ARG", "from": 1934, "to": 1934, "caps": 3, "goals": 0 },
+      { "team": "ARG", "from": 1935, "to": 1935, "caps": 2, "goals": 0 },
+      { "team": "ARG", "from": 1936, "to": 1936, "caps": 7, "goals": 0 },
+      { "team": "ARG", "from": 1937, "to": 1937, "caps": 7, "goals": 2 },
+      { "team": "ARG", "from": 1939, "to": 1939, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OLU" }
+  }
+}

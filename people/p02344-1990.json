@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Gadji Akadjé", "given": "Gadji", "family": "Akadjé" },
+  "born": "1990",
+  "nationality": "CIV",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2016,
+    "mainClub": "c0256-1888",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2011", "club": "c0256-1888" },
+      { "season": "2012", "club": "c0256-1888" },
+      { "season": "2013", "club": "c0256-1888" },
+      { "season": "2014", "club": "c0256-1888" },
+      { "season": "2015", "club": "c0256-1888" },
+      { "season": "2016", "club": "c0256-1888" },
+      { "season": "2017", "club": "c0256-1888" },
+      { "season": "2018", "club": "c0256-1888" }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "from": 2012, "to": 2012 },
+      { "team": "CIV", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HJK" }
+  }
+}

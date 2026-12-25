@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Hans Pietrowski", "given": "Hans", "family": "Pietrowski" },
+  "born": "1979",
+  "nationality": "GER",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2009,
+    "mainClub": "c1251-1930",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1997/98", "clubName": "Tell Sabah Club" },
+      { "season": "1998/99", "clubName": "Tell Sabah Club" },
+      { "season": "1999/00", "clubName": "Tell Sabah Club" },
+      { "season": "1999/00", "club": "c0248-1927", "apps": 0, "goals": 0 },
+      { "season": "2000/01", "clubName": "Tell Sabah Club" },
+      { "season": "2000/01", "clubName": "FC Gorskerk", "apps": 15, "goals": 0 },
+      { "season": "2001/02", "clubName": "FC Gorskerk" },
+      { "season": "2002/03", "clubName": "FC Gorskerk" },
+      { "season": "2003/04", "clubName": "FC Gorskerk" },
+      { "season": "2004/05", "clubName": "FC Gorskerk" },
+      { "season": "2005/06", "clubName": "FC Gorskerk" },
+      { "season": "2006/07", "club": "c1251-1930" },
+      { "season": "2007/08", "club": "c1251-1930" },
+      { "season": "2008/09", "club": "c1251-1930" },
+      { "season": "2009/10", "club": "c1251-1930" },
+      { "season": "2010/11", "club": "c1251-1930" },
+      { "season": "2011/12", "club": "c1251-1930" },
+      { "season": "2012/13", "club": "c1251-1930" },
+      { "season": "2013/14", "club": "c1251-1930" },
+      { "season": "2014/15", "club": "c1251-1930" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "U21", "from": 1999, "to": 1999 },
+      { "team": "GER", "squad": "U21", "from": 2000, "to": 2000 },
+      { "team": "GER", "squad": "U20", "from": 1999, "to": 1999 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FVL" }
+  }
+}

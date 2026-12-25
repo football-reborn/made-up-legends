@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Joël Cissé", "given": "Joël", "family": "Cissé" },
+  "born": "1975",
+  "nationality": "CIV",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2001,
+    "mainClub": "c1385-1945",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1995/96", "club": "c0672-1916", "apps": 9, "goals": 0 },
+      { "season": "1996/97", "club": "c0672-1916", "apps": 23, "goals": 1 },
+      { "season": "1997/98", "club": "c0672-1916", "apps": 23, "goals": 1 },
+      { "season": "1997/98", "club": "c1385-1945", "apps": 9, "goals": 1 },
+      { "season": "1998/99", "club": "c1385-1945", "apps": 26, "goals": 0 },
+      { "season": "2000", "club": "c1385-1945", "apps": 18, "goals": 0 },
+      { "season": "2001/02", "club": "c1385-1945", "apps": 25, "goals": 0 },
+      { "season": "2002/03", "club": "c0344-1921", "apps": 27, "goals": 1 },
+      { "season": "2003/04", "club": "c0344-1921", "apps": 30, "goals": 1 },
+      { "season": "2004/05", "club": "c0344-1921", "apps": 38, "goals": 6 },
+      { "season": "2005/06", "club": "c0803-1922", "apps": 30, "goals": 0 },
+      { "season": "2006/07", "club": "c0803-1922", "apps": 18, "goals": 1 },
+      { "season": "2007/08", "club": "c0803-1922", "apps": 15, "goals": 0 },
+      { "season": "2007/08", "clubName": "FK Liposk", "apps": 29, "goals": 2 },
+      { "season": "2008/09", "clubName": "FK Liposk", "apps": 15, "goals": 2 },
+      { "season": "2009/10", "clubName": "FK Liposk", "apps": 14, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "squad": "U20", "from": 1995, "to": 1995 },
+      { "team": "CIV", "from": 2000, "to": 2000, "caps": 2, "goals": 0 },
+      { "team": "CIV", "from": 2001, "to": 2001, "caps": 1, "goals": 1 },
+      { "team": "CIV", "from": 2002, "to": 2002, "caps": 3, "goals": 1 },
+      { "team": "CIV", "from": 2003, "to": 2003, "caps": 4, "goals": 0 },
+      { "team": "CIV", "from": 2004, "to": 2004, "caps": 8, "goals": 1 },
+      { "team": "CIV", "from": 2005, "to": 2005, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DJN" }
+  }
+}

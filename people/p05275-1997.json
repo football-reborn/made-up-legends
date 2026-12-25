@@ -1,0 +1,112 @@
+{
+  "name": { "known": "Víctor Salazar", "given": "Víctor", "family": "Salazar" },
+  "born": "1997",
+  "nationality": "PER",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "c0781-1915",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 194,
+        "consistency": 137,
+        "ambition": 213,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2020/21", "clubName": "Kistelek SE", "apps": 6, "goals": 5 },
+      { "season": "2021/22", "clubName": "Kiskút AC", "apps": 29, "goals": 6 },
+      { "season": "2022/23", "clubName": "Magosa Wanderers", "apps": 27, "goals": 0 },
+      { "season": "2023/24", "clubName": "Magosa Wanderers", "apps": 32, "goals": 6 },
+      { "season": "2024", "clubName": "Magosa Wanderers", "apps": 2, "goals": 0 },
+      { "season": "2025/26", "club": "c0781-1915", "apps": 25, "goals": 3 },
+      { "season": "2025", "clubName": "Nagyegyház TE", "apps": 1, "goals": 0 },
+      { "season": "2026", "clubName": "Nagyegyház TE", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 2026, "to": 2026, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OPN" }
+  }
+}

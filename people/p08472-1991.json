@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Nelson Castellino", "given": "Nelson", "family": "Castellino" },
+  "born": "1991",
+  "nationality": "URU",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2017,
+    "mainClub": "c1838-1912",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2010", "clubName": "Kumdere Belediyespor", "apps": 16, "goals": 14 },
+      { "season": "2010", "club": "c1838-1912", "apps": 23, "goals": 0 },
+      { "season": "2011", "club": "c1838-1912", "apps": 36, "goals": 11 },
+      { "season": "2012", "club": "c1838-1912", "apps": 3, "goals": 1 },
+      { "season": "2012/13", "club": "c0216-1939", "apps": 18, "goals": 2 },
+      { "season": "2013/14", "club": "c0216-1939", "apps": 14, "goals": 0 },
+      { "season": "2014/15", "club": "c0216-1939", "apps": 21, "goals": 2 },
+      { "season": "2015/16", "club": "c0216-1939", "apps": 24, "goals": 4 },
+      { "season": "2016/17", "club": "c0216-1939", "apps": 19, "goals": 6 },
+      { "season": "2017/18", "club": "c1567-1883", "apps": 34, "goals": 1 },
+      { "season": "2018/19", "club": "c1567-1883", "apps": 27, "goals": 3 },
+      { "season": "2019/20", "club": "c1567-1883", "apps": 12, "goals": 1 },
+      { "season": "2020/21", "clubName": "Atletico Yape", "apps": 23, "goals": 4 },
+      { "season": "2021/22", "club": "c0109-1909", "apps": 31, "goals": 2 },
+      { "season": "2022/23", "club": "c0109-1909", "apps": 31, "goals": 10 },
+      { "season": "2023", "club": "c1838-1912", "apps": 16, "goals": 0 },
+      { "season": "2024", "club": "c1838-1912", "apps": 30, "goals": 1 },
+      { "season": "2025", "club": "c1838-1912", "apps": 7, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 2011, "to": 2011, "caps": 0, "goals": 0 },
+      { "team": "URU", "from": 2012, "to": 2012, "caps": 9, "goals": 1 },
+      { "team": "URU", "from": 2013, "to": 2013, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SYL" }
+  }
+}

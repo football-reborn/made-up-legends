@@ -1,0 +1,17 @@
+{
+  "name": "Kalofi Stars",
+  "shortName": "KAF",
+  "country": "LTU",
+  "founded": "2008",
+  "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "aquila" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#3a72c8", "socks": "#ec7820" },
+      "away": { "shirt": "#3a72c8", "shorts": "#ec7820", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Orvaria Turrium", "cloneShortName": "OAI" }
+  }
+}

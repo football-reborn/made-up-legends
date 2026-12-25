@@ -1,0 +1,114 @@
+{
+  "name": { "known": "Dario Matošević", "given": "Dario", "family": "Matošević" },
+  "born": "1995",
+  "nationality": "CRO",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "c0852-1928",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c1484-1909", "apps": 11, "goals": 0 },
+      { "season": "2017/18", "club": "c1484-1909", "apps": 4, "goals": 0 },
+      { "season": "2018/19", "club": "c1484-1909", "apps": 5, "goals": 0 },
+      { "season": "2020", "club": "c1484-1909", "apps": 20, "goals": 1 },
+      { "season": "2021", "club": "c1484-1909", "apps": 19, "goals": 1 },
+      { "season": "2022", "club": "c1484-1909", "apps": 25, "goals": 1 },
+      { "season": "2022/23", "club": "c0852-1928", "apps": 23, "goals": 0 },
+      { "season": "2023/24", "club": "c0852-1928", "apps": 24, "goals": 0 },
+      { "season": "2024/25", "club": "c0852-1928", "apps": 20, "goals": 1 },
+      { "season": "2025", "club": "c0467-1896", "apps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JSI" }
+  }
+}

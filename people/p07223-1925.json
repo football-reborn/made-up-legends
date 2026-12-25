@@ -1,0 +1,114 @@
+{
+  "name": { "known": "Loris Galley", "given": "Loris", "family": "Galley" },
+  "born": "1925",
+  "nationality": "SUI",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1950,
+    "mainClub": "c0720-1879",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 118,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1944/45", "club": "c1567-1883", "apps": 4, "goals": 0 },
+      { "season": "1945/46", "club": "c1567-1883", "apps": 20, "goals": 0 },
+      { "season": "1946/47", "club": "c1567-1883", "apps": 42, "goals": 3 },
+      { "season": "1947/48", "club": "c0720-1879" },
+      { "season": "1948/49", "club": "c0720-1879" },
+      { "season": "1949/50", "club": "c0720-1879" },
+      { "season": "1950/51", "club": "c0720-1879" },
+      { "season": "1951/52", "club": "c0720-1879" },
+      { "season": "1952/53", "club": "c0720-1879" },
+      { "season": "1953/54", "club": "c0199-1874", "apps": 42, "goals": 1 },
+      { "season": "1954/55", "club": "c0436-1891", "apps": 7, "goals": 0 },
+      { "season": "1955/56", "club": "c0437-1888", "apps": 18, "goals": 4 },
+      { "season": "1956/57", "club": "c0437-1888", "apps": 16, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AUO" }
+  }
+}

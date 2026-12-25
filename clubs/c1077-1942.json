@@ -1,0 +1,17 @@
+{
+  "name": "Olimpija Volnik",
+  "shortName": "VON",
+  "country": "SRB",
+  "founded": "1942",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "arbor" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#3a72c8", "socks": "#efe6d4" },
+      "away": { "shirt": "#3a72c8", "shorts": "#efe6d4", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Marvum Pontium", "cloneShortName": "MRU" }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "name": { "known": "José Ramalhete", "given": "José", "family": "Ramalhete" },
+  "born": "1962",
+  "nationality": "POR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1987,
+    "mainClub": "c0676-1901",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1983", "club": "c0686-1898", "apps": 18, "goals": 3 },
+      { "season": "1984", "club": "c0686-1898", "apps": 17, "goals": 0 },
+      { "season": "1985", "club": "c0686-1898", "apps": 19, "goals": 1 },
+      { "season": "1986", "club": "c0686-1898", "apps": 9, "goals": 1 },
+      { "season": "1986/87", "club": "c0676-1901", "apps": 29, "goals": 0 },
+      { "season": "1987/88", "club": "c0676-1901", "apps": 26, "goals": 0 },
+      { "season": "1988/89", "club": "c0676-1901", "apps": 30, "goals": 0 },
+      { "season": "1989/90", "club": "c0676-1901", "apps": 28, "goals": 0 },
+      { "season": "1990/91", "club": "c0676-1901", "apps": 25, "goals": 0 },
+      { "season": "1991/92", "club": "c0676-1901", "apps": 28, "goals": 0 },
+      { "season": "1992/93", "club": "c0676-1901", "apps": 15, "goals": 0 },
+      { "season": "1993/94", "club": "c0676-1901", "apps": 20, "goals": 0 },
+      { "season": "1994/95", "club": "c0676-1901", "apps": 20, "goals": 0 },
+      { "season": "1995", "club": "c0221-1912", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 1985, "to": 1985, "caps": 8, "goals": 4 },
+      { "team": "POR", "from": 1986, "to": 1986, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FRS" }
+  }
+}

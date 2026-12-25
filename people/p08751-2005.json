@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Carl Pedersen", "given": "Carl", "family": "Pedersen" },
+  "born": "2005",
+  "nationality": "DEN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2024,
+    "mainClub": "c1712-1908",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2021/22", "club": "c0572-1995", "apps": 7, "goals": 1 },
+      { "season": "2022/23", "club": "c0572-1995", "apps": 6, "goals": 3 },
+      { "season": "2023/24", "club": "c0572-1995", "apps": 29, "goals": 10 },
+      { "season": "2024/25", "club": "c0794-1905", "apps": 20, "goals": 4 },
+      { "season": "2025/26", "club": "c0794-1905", "apps": 14, "goals": 1 },
+      { "season": "2025/26", "club": "c0210-1888", "apps": 18, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 2023, "to": 2023, "caps": 2, "goals": 0 },
+      { "team": "DEN", "from": 2024, "to": 2024, "caps": 4, "goals": 0 },
+      { "team": "DEN", "from": 2025, "to": 2025, "caps": 7, "goals": 0 },
+      { "team": "DEN", "from": 2026, "to": 2026, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HNZ" }
+  }
+}

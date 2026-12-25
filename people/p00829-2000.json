@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Francisco Darko Agyei", "given": "Francisco", "family": "Darko Agyei" },
+  "born": "2000",
+  "nationality": "ESP",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2023,
+    "mainClub": "c0591-2000",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 250,
+        "longPassing": 232,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 232,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 232,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c0591-2000", "apps": 4, "goals": 2 },
+      { "season": "2019/20", "club": "c0591-2000", "apps": 11, "goals": 2 },
+      { "season": "2020/21", "club": "c0591-2000", "apps": 21, "goals": 4 },
+      { "season": "2021/22", "club": "c0591-2000", "apps": 32, "goals": 3 },
+      { "season": "2022/23", "club": "c0591-2000", "apps": 27, "goals": 3 },
+      { "season": "2023/24", "club": "c0311-1884", "apps": 20, "goals": 0 },
+      { "season": "2024/25", "club": "c0311-1884", "apps": 21, "goals": 0 },
+      { "season": "2025/26", "club": "c0311-1884", "apps": 26, "goals": 1 },
+      { "season": "2025/26", "club": "c1754-1902", "apps": 31, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2022, "to": 2022, "caps": 0, "goals": 0 },
+      { "team": "ESP", "from": 2023, "to": 2023, "caps": 2, "goals": 0 },
+      { "team": "ESP", "from": 2024, "to": 2024, "caps": 5, "goals": 0 },
+      { "team": "ESP", "from": 2025, "to": 2025, "caps": 6, "goals": 1 },
+      { "team": "ESP", "from": 2026, "to": 2026, "caps": 13, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TLM" }
+  }
+}

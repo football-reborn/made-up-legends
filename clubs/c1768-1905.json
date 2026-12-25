@@ -1,0 +1,17 @@
+{
+  "name": "VfL Altenau",
+  "shortName": "ALU",
+  "country": "GER",
+  "founded": "1905",
+  "colours": { "primary": "#ec729c", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "corona" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec729c", "shorts": "#2e3d7a", "socks": "#ec729c" },
+      "away": { "shirt": "#2e3d7a", "shorts": "#ec729c", "socks": "#2e3d7a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Valvacum Equorum", "cloneShortName": "VVA" }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Dušan Jovanović", "given": "Dušan", "family": "Jovanović" },
+  "born": "1977",
+  "nationality": "SRB",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2005,
+    "mainClub": "c0475-1926",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 213,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1996/97", "club": "c0475-1926" },
+      { "season": "1997/98", "club": "c0475-1926" },
+      { "season": "1998/99", "club": "c0475-1926" },
+      { "season": "1999/00", "club": "c0475-1926" },
+      { "season": "2000/01", "club": "c0475-1926" },
+      { "season": "2001/02", "club": "c0475-1926" },
+      { "season": "2002/03", "club": "c0475-1926" },
+      { "season": "2003/04", "club": "c0475-1926" },
+      { "season": "2004/05", "club": "c0475-1926" },
+      { "season": "2005/06", "club": "c0475-1926" },
+      { "season": "2006/07", "club": "c0475-1926" },
+      { "season": "2007/08", "club": "c0475-1926" },
+      { "season": "2008/09", "club": "c0475-1926" },
+      { "season": "2009/10", "club": "c0475-1926" },
+      { "season": "2010/11", "club": "c0475-1926" },
+      { "season": "2011/12", "club": "c0475-1926" },
+      { "season": "2012/13", "club": "c0475-1926" },
+      { "season": "2013/14", "club": "c0475-1926" }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "from": 1999, "to": 1999 },
+      { "team": "SRB", "from": 2000, "to": 2000 },
+      { "team": "SRB", "from": 2001, "to": 2001 },
+      { "team": "SRB", "from": 2002, "to": 2002 },
+      { "team": "SRB", "from": 2003, "to": 2003 },
+      { "team": "SRB", "from": 2004, "to": 2004 },
+      { "team": "SRB", "from": 2005, "to": 2005 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PUU" }
+  }
+}

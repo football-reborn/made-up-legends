@@ -1,0 +1,117 @@
+{
+  "name": { "known": "John Vanbuel", "given": "John", "family": "Vanbuel" },
+  "born": "1999",
+  "nationality": "BEL",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2025,
+    "mainClub": "c0457-1947",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 213,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c0457-1947" },
+      { "season": "2017/18", "club": "c0457-1947", "apps": 24, "goals": 2 },
+      { "season": "2018/19", "club": "c0457-1947", "apps": 16, "goals": 0 },
+      { "season": "2019/20", "club": "c0457-1947", "apps": 1, "goals": 0 },
+      { "season": "2019/20", "club": "c0109-1909", "apps": 13, "goals": 0 },
+      { "season": "2020/21", "club": "c0457-1947", "apps": 1, "goals": 0 },
+      { "season": "2020/21", "club": "c0536-1897", "apps": 10, "goals": 1 },
+      { "season": "2021/22", "club": "c0536-1897", "apps": 26, "goals": 0 },
+      { "season": "2022/23", "club": "c0536-1897", "apps": 30, "goals": 0 },
+      { "season": "2023/24", "club": "c0536-1897", "apps": 14, "goals": 0 },
+      { "season": "2023/24", "club": "c0870-1906", "apps": 11, "goals": 0 },
+      { "season": "2024/25", "club": "c0870-1906", "apps": 11, "goals": 0 },
+      { "season": "2025/26", "club": "c1831-1924" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 2024, "to": 2024, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ORG" }
+  }
+}

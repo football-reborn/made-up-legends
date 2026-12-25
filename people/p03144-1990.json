@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Sang-ho Kim", "given": "Sang-ho", "family": "Kim" },
+  "born": "1990",
+  "nationality": "KOR",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2016,
+    "mainClub": "c1195-1948",
+    "categories": {
+      "technical": 80,
+      "physical": 118,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 194,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 118,
+        "agility": 80,
+        "balance": 80,
+        "strength": 118,
+        "stamina": 80,
+        "elevation": 80,
+        "reactions": 250,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 118,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 99,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 232,
+        "communication": 232,
+        "gameReading": 213,
+        "tacticalDiscipline": 118,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 232,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 232,
+        "distribution": 194,
+        "sweeping": 175,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2011/12", "club": "c1186-1910", "apps": 7, "goals": 0 },
+      { "season": "2012/13", "club": "c1186-1910", "apps": 38, "goals": 0 },
+      { "season": "2013/14", "club": "c1526-1940" },
+      { "season": "2014/15", "club": "c1526-1940" },
+      { "season": "2015/16", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "2016/17", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "2017/18", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "2018/19", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "2019/20", "club": "c0791-1896", "apps": 38, "goals": 0 },
+      { "season": "2020/21", "club": "c0791-1896", "apps": 38, "goals": 0 },
+      { "season": "2021/22", "club": "c0791-1896", "apps": 8, "goals": 0 },
+      { "season": "2022/23", "club": "c1195-1948" },
+      { "season": "2023/24", "club": "c1195-1948" },
+      { "season": "2024/25", "club": "c1195-1948" },
+      { "season": "2025/26", "club": "c0132-1895" },
+      { "season": "2026/27", "club": "c0132-1895" },
+      { "season": "2026/27", "club": "c0793-1908" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IVB" }
+  }
+}

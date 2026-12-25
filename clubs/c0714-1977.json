@@ -1,0 +1,17 @@
+{
+  "name": "Hamryeong SC",
+  "shortName": "HMR",
+  "country": "KOR",
+  "founded": "1977",
+  "colours": { "primary": "#50b04a", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-saltire", "charge": "ancora" },
+  "kits": [
+    {
+      "home": { "shirt": "#50b04a", "shorts": "#ecc42a", "socks": "#50b04a" },
+      "away": { "shirt": "#ecc42a", "shorts": "#50b04a", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Lunona Corvorum", "cloneShortName": "LNO" }
+  }
+}

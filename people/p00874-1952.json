@@ -1,0 +1,24 @@
+{
+  "name": { "known": "Antonio Sossi", "given": "Antonio", "family": "Sossi" },
+  "born": "1952",
+  "nationality": "ITA",
+  "coach": {
+    "stature": 137,
+    "formation": "4-4-1-1",
+    "otherFormations": ["5-4-1", "3-5-2", "4-3-1-2"],
+    "characteristics": { "mentality": 3, "developing": 2, "motivating": 0 },
+    "spells": [
+      { "teamName": "US Nutu", "from": 1991, "to": 1991 },
+      { "team": "c1133-1909", "from": 1991, "to": 1994 },
+      { "team": "c1130-1915", "from": 1994, "to": 1996 },
+      { "teamName": "Atromitos Korona", "from": 1996, "to": 1996 },
+      { "teamName": "Olimpia Braani", "from": 1996, "to": 1999 },
+      { "team": "c0870-1906", "from": 1999, "to": 2007 },
+      { "team": "c1444-1898", "from": 2007, "to": 2008 },
+      { "team": "c1799-1910", "from": 2008, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EPC" }
+  }
+}

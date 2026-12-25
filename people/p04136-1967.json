@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Yasuhiro Kōzu", "given": "Yasuhiro", "family": "Kōzu" },
+  "born": "1967",
+  "nationality": "JPN",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1992,
+    "mainClub": "c0031-1920",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1985/86", "club": "c0403-1907", "apps": 17, "goals": 0 },
+      { "season": "1986/87", "club": "c0403-1907", "apps": 25, "goals": 3 },
+      { "season": "1987/88", "club": "c0403-1907", "apps": 28, "goals": 7 },
+      { "season": "1988/89", "club": "c0031-1920", "apps": 10, "goals": 1 },
+      { "season": "1989/90", "club": "c0031-1920", "apps": 15, "goals": 0 },
+      { "season": "1990/91", "club": "c0031-1920", "apps": 14, "goals": 0 },
+      { "season": "1991/92", "club": "c0031-1920", "apps": 15, "goals": 0 },
+      { "season": "1992/93", "club": "c0031-1920", "apps": 27, "goals": 2 },
+      { "season": "1993/94", "club": "c0031-1920", "apps": 19, "goals": 0 },
+      { "season": "1994/95", "club": "c0031-1920", "apps": 10, "goals": 0 },
+      { "season": "1994/95", "club": "c1079-1953", "apps": 10, "goals": 0 },
+      { "season": "1995/96", "club": "c1079-1953", "apps": 1, "goals": 0 },
+      { "season": "1996/97", "club": "c0932-1912", "apps": 29, "goals": 3 },
+      { "season": "1997/98", "club": "c0932-1912", "apps": 5, "goals": 0 },
+      { "season": "1998/99", "club": "c0932-1912", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "squad": "U21", "from": 1984, "to": 1984 },
+      { "team": "JPN", "squad": "U21", "from": 1985, "to": 1985 },
+      { "team": "JPN", "squad": "U21", "from": 1986, "to": 1986 },
+      { "team": "JPN", "squad": "U21", "from": 1987, "to": 1987 },
+      { "team": "JPN", "squad": "U21", "from": 1988, "to": 1988 },
+      { "team": "JPN", "squad": "Olympic", "from": 1986, "to": 1986 },
+      { "team": "JPN", "from": 1988, "to": 1988 },
+      { "team": "JPN", "from": 1989, "to": 1989 },
+      { "team": "JPN", "from": 1990, "to": 1990 },
+      { "team": "JPN", "from": 1991, "to": 1991 },
+      { "team": "JPN", "from": 1992, "to": 1992 },
+      { "team": "JPN", "from": 1993, "to": 1993 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MEJ" }
+  }
+}

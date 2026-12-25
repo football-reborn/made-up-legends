@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Hakan Akgün", "given": "Hakan", "family": "Akgün" },
+  "born": "1933",
+  "nationality": "TUR",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1960,
+    "mainClub": "c0378-1895",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1952/53", "clubName": "NK Liponik", "apps": 21, "goals": 4 },
+      { "season": "1953/54", "clubName": "NK Liponik" },
+      { "season": "1954/55", "club": "c1248-1950", "apps": 10, "goals": 1 },
+      { "season": "1955/56", "club": "c1248-1950", "apps": 36, "goals": 10 },
+      { "season": "1956/57", "club": "c1248-1950", "apps": 39, "goals": 15 },
+      { "season": "1957/58", "club": "c0378-1895", "apps": 29, "goals": 4 },
+      { "season": "1958/59", "club": "c0378-1895", "apps": 28, "goals": 6 },
+      { "season": "1959/60", "club": "c0378-1895", "apps": 28, "goals": 2 },
+      { "season": "1960/61", "club": "c0378-1895", "apps": 30, "goals": 6 },
+      { "season": "1961/62", "club": "c1248-1950", "apps": 9, "goals": 1 },
+      { "season": "1961/62", "club": "c1666-1899", "apps": 14, "goals": 1 },
+      { "season": "1962/63", "club": "c1666-1899", "apps": 20, "goals": 0 },
+      { "season": "1963/64", "club": "c1666-1899", "apps": 28, "goals": 3 },
+      { "season": "1964/65", "club": "c1666-1899", "apps": 10, "goals": 0 },
+      { "season": "1965/66", "club": "c0367-1979", "apps": 7, "goals": 0 },
+      { "season": "1966/67", "club": "c1248-1950", "apps": 5, "goals": 0 },
+      { "season": "1967/68", "club": "c1248-1950", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 1959, "to": 1959, "caps": 3, "goals": 0 },
+      { "team": "TUR", "from": 1960, "to": 1960, "caps": 7, "goals": 4 },
+      { "team": "TUR", "from": 1961, "to": 1961, "caps": 2, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KAE" }
+  }
+}

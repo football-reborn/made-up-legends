@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Mario Mbadinga", "given": "Mario", "family": "Mbadinga" },
+  "born": "1992",
+  "nationality": "GAB",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2018,
+    "mainClub": "c1379-1950",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c1562-1944", "apps": 0, "goals": 0 },
+      { "season": "2009/10", "club": "c1562-1944", "apps": 0, "goals": 0 },
+      { "season": "2010/11", "club": "c1562-1944", "apps": 0, "goals": 0 },
+      { "season": "2011/12", "club": "c1562-1944", "apps": 1, "goals": 0 },
+      { "season": "2012/13", "club": "c1562-1944", "apps": 13, "goals": 2 },
+      { "season": "2012/13", "clubName": "Jeunesse Saloju", "apps": 16, "goals": 4 },
+      { "season": "2013/14", "club": "c1562-1944", "apps": 26, "goals": 4 },
+      { "season": "2014/15", "club": "c1562-1944", "apps": 19, "goals": 3 },
+      { "season": "2015/16", "club": "c1562-1944", "apps": 26, "goals": 6 },
+      { "season": "2016/17", "club": "c1562-1944", "apps": 17, "goals": 7 },
+      { "season": "2016/17", "club": "c1379-1950", "apps": 14, "goals": 2 },
+      { "season": "2017/18", "club": "c1379-1950", "apps": 35, "goals": 5 },
+      { "season": "2018/19", "club": "c1379-1950", "apps": 18, "goals": 2 },
+      { "season": "2018/19", "club": "c1075-1908", "apps": 14, "goals": 6 },
+      { "season": "2019/20", "club": "c1075-1908", "apps": 31, "goals": 4 },
+      { "season": "2020/21", "club": "c1075-1908", "apps": 1, "goals": 0 },
+      { "season": "2020/21", "club": "c0158-2004", "apps": 29, "goals": 7 },
+      { "season": "2021/22", "club": "c1075-1908", "apps": 3, "goals": 2 },
+      { "season": "2022", "clubName": "Mokseong SC", "apps": 4, "goals": 1 },
+      { "season": "2023/24", "clubName": "Gimnasia Benallana", "apps": 18, "goals": 4 },
+      { "season": "2024/25", "clubName": "Gimnasia Benallana", "apps": 20, "goals": 1 },
+      { "season": "2025", "clubName": "Gimnasia Benallana", "apps": 0, "goals": 0 },
+      { "season": "2025/26", "club": "c1561-1906", "apps": 12, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "GAB", "squad": "U21", "from": 2012, "to": 2012 },
+      { "team": "GAB", "squad": "U21", "from": 2013, "to": 2013 },
+      { "team": "GAB", "from": 2013, "to": 2013, "caps": 6, "goals": 1 },
+      { "team": "GAB", "from": 2014, "to": 2014, "caps": 1, "goals": 1 },
+      { "team": "GAB", "from": 2015, "to": 2015, "caps": 6, "goals": 0 },
+      { "team": "GAB", "from": 2017, "to": 2017, "caps": 2, "goals": 3 },
+      { "team": "GAB", "from": 2018, "to": 2018, "caps": 2, "goals": 0 },
+      { "team": "GAB", "from": 2021, "to": 2021, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DOT" }
+  }
+}

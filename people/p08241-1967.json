@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Luis Restrepo", "given": "Luis", "family": "Restrepo" },
+  "born": "1967",
+  "nationality": "COL",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1991,
+    "mainClub": "c0964-1884",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 99,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 194,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1985/86", "club": "c0964-1884", "apps": 6, "goals": 0 },
+      { "season": "1986/87", "club": "c0964-1884", "apps": 0, "goals": 0 },
+      { "season": "1987/88", "club": "c0964-1884", "apps": 7, "goals": 1 },
+      { "season": "1988/89", "club": "c0964-1884", "apps": 41, "goals": 0 },
+      { "season": "1989/90", "club": "c0964-1884", "apps": 42, "goals": 1 },
+      { "season": "1990/91", "club": "c0964-1884", "apps": 39, "goals": 2 },
+      { "season": "1991/92", "club": "c0964-1884", "apps": 41, "goals": 1 },
+      { "season": "1992/93", "club": "c0964-1884", "apps": 32, "goals": 0 },
+      { "season": "1993/94", "club": "c0964-1884", "apps": 42, "goals": 1 },
+      { "season": "1994/95", "club": "c0964-1884", "apps": 42, "goals": 3 },
+      { "season": "1995/96", "club": "c0964-1884", "apps": 38, "goals": 2 },
+      { "season": "1996/97", "club": "c0964-1884", "apps": 39, "goals": 1 },
+      { "season": "1997/98", "club": "c0964-1884", "apps": 26, "goals": 0 },
+      { "season": "1998/99", "club": "c0316-1877", "apps": 25, "goals": 0 },
+      { "season": "1999/00", "club": "c0316-1877", "apps": 41, "goals": 0 },
+      { "season": "2000/01", "club": "c0316-1877", "apps": 40, "goals": 1 },
+      { "season": "2001/02", "club": "c0316-1877", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 1986, "to": 1986 },
+      { "team": "COL", "from": 1987, "to": 1987 },
+      { "team": "COL", "from": 1988, "to": 1988 },
+      { "team": "COL", "from": 1989, "to": 1989 },
+      { "team": "COL", "from": 1990, "to": 1990 },
+      { "team": "COL", "from": 1991, "to": 1991 },
+      { "team": "COL", "from": 1992, "to": 1992 },
+      { "team": "COL", "from": 1993, "to": 1993 },
+      { "team": "COL", "from": 1994, "to": 1994 },
+      { "team": "COL", "from": 1995, "to": 1995 },
+      { "team": "COL", "from": 1996, "to": 1996 },
+      { "team": "COL", "from": 1997, "to": 1997 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MTJ" }
+  }
+}

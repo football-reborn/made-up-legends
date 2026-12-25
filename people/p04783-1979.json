@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Garang Vujanic", "given": "Garang", "family": "Vujanic" },
+  "born": "1979",
+  "nationality": "AUS",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 3 },
+      { "position": "LAM", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2005,
+    "mainClub": "c1583-1968",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 232,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 80,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1998/99", "clubName": "Nahda Ain Sabah" },
+      { "season": "1999/00", "clubName": "Tunfi Town" },
+      { "season": "2000/01", "clubName": "Tunfi Town" },
+      { "season": "2001/02", "clubName": "Tunfi Town" },
+      { "season": "2002/03", "club": "c1583-1968", "apps": 20, "goals": 0 },
+      { "season": "2003/04", "club": "c1583-1968", "apps": 20, "goals": 1 },
+      { "season": "2004/05", "club": "c1583-1968", "apps": 23, "goals": 2 },
+      { "season": "2005/06", "club": "c1583-1968", "apps": 31, "goals": 11 },
+      { "season": "2006/07", "club": "c1586-1899", "apps": 30, "goals": 7 },
+      { "season": "2007/08", "club": "c1586-1899", "apps": 22, "goals": 3 },
+      { "season": "2008/09", "club": "c1586-1899", "apps": 31, "goals": 6 },
+      { "season": "2009/10", "club": "c1586-1899", "apps": 24, "goals": 9 },
+      { "season": "2010/11", "club": "c1586-1899", "apps": 25, "goals": 6 },
+      { "season": "2011/12", "club": "c0161-1906", "apps": 30, "goals": 4 },
+      { "season": "2012/13", "club": "c0161-1906", "apps": 6, "goals": 1 },
+      { "season": "2013/14", "club": "c0406-1967" },
+      { "season": "2014/15", "club": "c0406-1967" },
+      { "season": "2015/16", "club": "c0406-1967" },
+      { "season": "2016/17", "clubName": "Atletico Maka" },
+      { "season": "2016/17", "club": "c0033-2012", "apps": 6, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "AUS", "from": 2008, "to": 2008 },
+      { "team": "AUS", "from": 2009, "to": 2009 },
+      { "team": "AUS", "from": 2010, "to": 2010 },
+      { "team": "AUS", "from": 2011, "to": 2011 },
+      { "team": "AUS", "from": 2012, "to": 2012 },
+      { "team": "AUS", "from": 2013, "to": 2013 },
+      { "team": "AUS", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RGM" }
+  }
+}

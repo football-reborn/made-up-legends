@@ -1,0 +1,145 @@
+{
+  "name": { "known": "Peter Fewtrell", "given": "Peter", "family": "Fewtrell" },
+  "born": "1937",
+  "nationality": "ENG",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1968,
+    "mainClub": "c0467-1896",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 213,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 80,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 250,
+        "flexibility": 232,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 118,
+        "offTheBall": 80,
+        "anticipation": 250,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 250,
+        "oneOnOnes": 232,
+        "gkPositioning": 250,
+        "distribution": 156,
+        "sweeping": 175,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 80,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 250,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1957", "club": "c0467-1896" },
+      { "season": "1958", "club": "c0467-1896" },
+      { "season": "1959", "club": "c0467-1896" },
+      { "season": "1960", "club": "c0467-1896" },
+      { "season": "1961", "club": "c0467-1896" },
+      { "season": "1962", "club": "c0467-1896" },
+      { "season": "1963", "club": "c0467-1896" },
+      { "season": "1964", "club": "c0467-1896" },
+      { "season": "1965", "club": "c0467-1896" },
+      { "season": "1966", "club": "c0467-1896" },
+      { "season": "1967", "club": "c0467-1896" },
+      { "season": "1968", "club": "c0467-1896" },
+      { "season": "1969", "club": "c0467-1896" },
+      { "season": "1970", "club": "c0467-1896" },
+      { "season": "1971", "club": "c0467-1896" },
+      { "season": "1972", "club": "c0467-1896" },
+      { "season": "1973", "club": "c0467-1896" },
+      { "season": "1974", "club": "c0467-1896" },
+      { "season": "1975", "club": "c0467-1896" },
+      { "season": "1976", "club": "c0467-1896" },
+      { "season": "1977", "club": "c0467-1896" },
+      { "season": "1978", "club": "c0467-1896" },
+      { "season": "1979", "club": "c0467-1896" },
+      { "season": "1980", "club": "c1479-1920", "apps": 1, "goals": 0 },
+      { "season": "1980", "club": "c1441-1944" },
+      { "season": "1981", "club": "c1441-1944" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1965, "to": 1965 },
+      { "team": "ENG", "from": 1966, "to": 1966 },
+      { "team": "ENG", "from": 1967, "to": 1967 },
+      { "team": "ENG", "from": 1968, "to": 1968 },
+      { "team": "ENG", "from": 1969, "to": 1969 },
+      { "team": "ENG", "from": 1970, "to": 1970 },
+      { "team": "ENG", "from": 1971, "to": 1971 },
+      { "team": "ENG", "from": 1972, "to": 1972 },
+      { "team": "ENG", "from": 1973, "to": 1973 },
+      { "team": "ENG", "from": 1974, "to": 1974 },
+      { "team": "ENG", "from": 1975, "to": 1975 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FUE" }
+  }
+}

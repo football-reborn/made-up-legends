@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Germán Cuartas", "given": "Germán", "family": "Cuartas" },
+  "born": "1967",
+  "nationality": "COL",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1993,
+    "mainClub": "c0401-1931",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1992/93", "club": "c0401-1931" },
+      { "season": "1993/94", "club": "c0401-1931" },
+      { "season": "1994/95", "club": "c0401-1931" },
+      { "season": "1995/96", "club": "c0401-1931" },
+      { "season": "1996/97", "club": "c0401-1931" },
+      { "season": "1997", "club": "c0401-1931" },
+      { "season": "1998", "club": "c0401-1931" },
+      { "season": "1999", "clubName": "Lavirate FC", "apps": 5, "goals": 4 },
+      { "season": "2000", "clubName": "Ypiranga de Jurupoã" },
+      { "season": "2001", "clubName": "Monlares FC" },
+      { "season": "2001", "clubName": "Ypiranga de Jurupoã" },
+      { "season": "2001", "clubName": "Pebe FC" },
+      { "season": "2002", "clubName": "Jinseong City", "apps": 19, "goals": 6 },
+      { "season": "2003", "clubName": "Jinseong City", "apps": 8, "goals": 4 },
+      { "season": "2004", "clubName": "Jinseong City", "apps": 2, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 1991, "to": 1991 },
+      { "team": "COL", "from": 1992, "to": 1992 },
+      { "team": "COL", "from": 1993, "to": 1993 },
+      { "team": "COL", "from": 1994, "to": 1994 },
+      { "team": "COL", "from": 1995, "to": 1995 },
+      { "team": "COL", "from": 1996, "to": 1996 },
+      { "team": "COL", "from": 1997, "to": 1997 },
+      { "team": "COL", "from": 1998, "to": 1998 },
+      { "team": "COL", "from": 1999, "to": 1999 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NSN" }
+  }
+}

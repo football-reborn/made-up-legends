@@ -1,0 +1,17 @@
+{
+  "name": "Lokomotiv Zlatsk",
+  "shortName": "ZLK",
+  "country": "UKR",
+  "founded": "2005",
+  "colours": { "primary": "#efe6d4", "secondary": "#50b04a" },
+  "crest": { "partition": "per-chevron", "charge": "cervus" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#50b04a", "socks": "#efe6d4" },
+      "away": { "shirt": "#50b04a", "shorts": "#efe6d4", "socks": "#50b04a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Solanum Cervorum", "cloneShortName": "NGS" }
+  }
+}

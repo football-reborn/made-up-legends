@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Shlomo Amsalem", "given": "Shlomo", "family": "Amsalem" },
+  "born": "1974",
+  "nationality": "ISR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2000,
+    "mainClub": "c0221-1912",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 250,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1993", "club": "c0461-1918" },
+      { "season": "1994", "club": "c0461-1918" },
+      { "season": "1995", "club": "c0461-1918" },
+      { "season": "1995", "club": "c0221-1912" },
+      { "season": "1996", "club": "c0221-1912" },
+      { "season": "1997", "club": "c0221-1912" },
+      { "season": "1998", "club": "c0221-1912" },
+      { "season": "1999", "club": "c0221-1912" },
+      { "season": "2000", "club": "c0221-1912" },
+      { "season": "2001", "club": "c0221-1912" },
+      { "season": "2002", "club": "c0221-1912" },
+      { "season": "2003", "club": "c0221-1912" },
+      { "season": "2004", "club": "c0221-1912" },
+      { "season": "2005", "club": "c0221-1912" },
+      { "season": "2006", "club": "c0221-1912" },
+      { "season": "2007", "club": "c0221-1912" },
+      { "season": "2007", "clubName": "Sporting Baihai" }
+    ],
+    "nationalTeam": [
+      { "team": "ISR", "from": 1993, "to": 1993 },
+      { "team": "ISR", "from": 1994, "to": 1994 },
+      { "team": "ISR", "from": 1995, "to": 1995 },
+      { "team": "ISR", "from": 1996, "to": 1996 },
+      { "team": "ISR", "from": 1997, "to": 1997 },
+      { "team": "ISR", "from": 1998, "to": 1998 },
+      { "team": "ISR", "from": 1999, "to": 1999 },
+      { "team": "ISR", "from": 2000, "to": 2000 },
+      { "team": "ISR", "from": 2001, "to": 2001 },
+      { "team": "ISR", "from": 2002, "to": 2002 },
+      { "team": "ISR", "from": 2003, "to": 2003 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IIW" }
+  }
+}

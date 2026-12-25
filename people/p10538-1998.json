@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Juan Casademunt", "given": "Juan", "family": "Casademunt" },
+  "born": "1998",
+  "nationality": "ESP",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2024,
+    "mainClub": "c1717-1930",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 250,
+        "longPassing": 213,
+        "crossing": 232,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 232,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 232,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2019", "club": "c0633-1897", "apps": 1, "goals": 0 },
+      { "season": "2020", "club": "c0633-1897", "apps": 34, "goals": 5 },
+      { "season": "2021", "club": "c1101-1911", "apps": 23, "goals": 1 },
+      { "season": "2022/23", "club": "c1717-1930", "apps": 26, "goals": 0 },
+      { "season": "2022", "club": "c1101-1911", "apps": 4, "goals": 0 },
+      { "season": "2023/24", "club": "c1717-1930", "apps": 3, "goals": 0 },
+      { "season": "2023/24", "club": "c0312-1895", "apps": 12, "goals": 2 },
+      { "season": "2024/25", "club": "c1154-1917", "apps": 15, "goals": 0 },
+      { "season": "2025", "club": "c1432-1893", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2020, "to": 2020, "caps": 5, "goals": 1 },
+      { "team": "ESP", "from": 2021, "to": 2021, "caps": 3, "goals": 0 },
+      { "team": "ESP", "from": 2022, "to": 2022, "caps": 11, "goals": 0 },
+      { "team": "ESP", "from": 2023, "to": 2023, "caps": 7, "goals": 0 },
+      { "team": "ESP", "from": 2024, "to": 2024, "caps": 8, "goals": 1 },
+      { "team": "ESP", "from": 2025, "to": 2025, "caps": 5, "goals": 1 },
+      { "team": "ESP", "from": 2026, "to": 2026, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KOB" }
+  }
+}

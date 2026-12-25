@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Keisuke Kawabe", "given": "Keisuke", "family": "Kawabe" },
+  "born": "1980",
+  "nationality": "JPN",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2006,
+    "mainClub": "c1174-1956",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 99,
+        "anticipation": 213,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2000", "club": "c0232-1927" },
+      { "season": "2001", "club": "c0232-1927" },
+      { "season": "2002", "club": "c0232-1927" },
+      { "season": "2003", "club": "c0232-1927" },
+      { "season": "2005", "club": "c0335-1936" },
+      { "season": "2006", "club": "c1210-1928" },
+      { "season": "2007", "club": "c1174-1956" },
+      { "season": "2008", "club": "c1174-1956" },
+      { "season": "2009", "club": "c1174-1956" },
+      { "season": "2010", "club": "c1174-1956" },
+      { "season": "2011", "club": "c1174-1956" },
+      { "season": "2012", "club": "c1174-1956" },
+      { "season": "2013", "club": "c1174-1956" },
+      { "season": "2013", "club": "c0286-1921" }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 2004, "to": 2004 },
+      { "team": "JPN", "from": 2005, "to": 2005 },
+      { "team": "JPN", "from": 2006, "to": 2006 },
+      { "team": "JPN", "from": 2007, "to": 2007 },
+      { "team": "JPN", "from": 2008, "to": 2008 },
+      { "team": "JPN", "from": 2009, "to": 2009 },
+      { "team": "JPN", "from": 2010, "to": 2010 },
+      { "team": "JPN", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PCE" }
+  }
+}

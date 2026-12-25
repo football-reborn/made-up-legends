@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Becir Kalberer", "given": "Becir", "family": "Kalberer" },
+  "born": "1965",
+  "nationality": "SUI",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1991,
+    "mainClub": "c0633-1897",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 213,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1983", "club": "c0288-1918" },
+      { "season": "1984", "club": "c0288-1918" },
+      { "season": "1985", "club": "c0288-1918" },
+      { "season": "1986", "club": "c0288-1918" },
+      { "season": "1987", "club": "c0288-1918" },
+      { "season": "1987", "clubName": "União Espide" },
+      { "season": "1988", "clubName": "União Espide" },
+      { "season": "1989", "clubName": "União Espide" },
+      { "season": "1989", "club": "c0633-1897" },
+      { "season": "1990", "club": "c0633-1897" },
+      { "season": "1991", "club": "c0633-1897" },
+      { "season": "1992", "club": "c0633-1897" },
+      { "season": "1993", "club": "c0633-1897" },
+      { "season": "1994", "club": "c0633-1897" },
+      { "season": "1995", "club": "c0633-1897" },
+      { "season": "1996", "club": "c0633-1897" },
+      { "season": "1996", "club": "c0685-1912" },
+      { "season": "1997", "club": "c0287-1911" },
+      { "season": "1998", "club": "c0287-1911" },
+      { "season": "1999", "club": "c0287-1911" },
+      { "season": "2000", "club": "c0287-1911" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1989, "to": 1989 },
+      { "team": "SUI", "from": 1990, "to": 1990 },
+      { "team": "SUI", "from": 1991, "to": 1991 },
+      { "team": "SUI", "from": 1992, "to": 1992 },
+      { "team": "SUI", "from": 1993, "to": 1993 },
+      { "team": "SUI", "from": 1994, "to": 1994 },
+      { "team": "SUI", "from": 1995, "to": 1995 },
+      { "team": "SUI", "from": 1996, "to": 1996 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PAD" }
+  }
+}

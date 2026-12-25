@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Nándor Lázár", "given": "Nándor", "family": "Lázár" },
+  "born": "1982",
+  "nationality": "HUN",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2005,
+    "mainClub": "c0691-1900",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2003", "club": "c0691-1900" },
+      { "season": "2004", "club": "c0691-1900" },
+      { "season": "2005", "club": "c0691-1900" },
+      { "season": "2006", "club": "c0691-1900" },
+      { "season": "2007", "club": "c0691-1900" },
+      { "season": "2008", "club": "c0691-1900" },
+      { "season": "2009", "club": "c0691-1900" },
+      { "season": "2010", "club": "c0691-1900" },
+      { "season": "2011", "club": "c0691-1900" },
+      { "season": "2012", "club": "c0691-1900" },
+      { "season": "2013", "club": "c0691-1900" },
+      { "season": "2014", "club": "c1839-1925" },
+      { "season": "2015", "club": "c1839-1925" },
+      { "season": "2016", "club": "c1839-1925" },
+      { "season": "2017", "club": "c1839-1925" },
+      { "season": "2018", "club": "c1839-1925" },
+      { "season": "2019", "club": "c1839-1925" },
+      { "season": "2020", "club": "c0300-1923" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 2009, "to": 2009 },
+      { "team": "HUN", "from": 2010, "to": 2010 },
+      { "team": "HUN", "from": 2011, "to": 2011 },
+      { "team": "HUN", "from": 2012, "to": 2012 },
+      { "team": "HUN", "from": 2013, "to": 2013 },
+      { "team": "HUN", "from": 2014, "to": 2014 },
+      { "team": "HUN", "from": 2015, "to": 2015 },
+      { "team": "HUN", "from": 2016, "to": 2016 },
+      { "team": "HUN", "from": 2017, "to": 2017 },
+      { "team": "HUN", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KVR" }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "name": { "known": "César García Calvo", "given": "César", "family": "García Calvo" },
+  "born": "1995",
+  "nationality": "ESP",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 3 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2021,
+    "mainClub": "c0002-1898",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 232,
+        "heading": 156,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 232,
+        "strength": 250,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 232,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 232,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c0173-1905", "apps": 11, "goals": 2 },
+      { "season": "2016/17", "club": "c1171-1898", "apps": 17, "goals": 1 },
+      { "season": "2017/18", "club": "c0173-1905", "apps": 33, "goals": 3 },
+      { "season": "2018/19", "club": "c0173-1905", "apps": 33, "goals": 3 },
+      { "season": "2019/20", "club": "c0873-1900", "apps": 29, "goals": 4 },
+      { "season": "2020/21", "club": "c0873-1900", "apps": 27, "goals": 1 },
+      { "season": "2021/22", "club": "c0873-1900", "apps": 31, "goals": 3 },
+      { "season": "2022/23", "club": "c0002-1898", "apps": 31, "goals": 3 },
+      { "season": "2023/24", "club": "c0002-1898", "apps": 22, "goals": 2 },
+      { "season": "2024/25", "club": "c0717-1877", "apps": 29, "goals": 2 },
+      { "season": "2025/26", "club": "c0717-1877", "apps": 7, "goals": 1 },
+      { "season": "2026/27", "club": "c0717-1877", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2017, "to": 2017, "caps": 4, "goals": 1 },
+      { "team": "ESP", "from": 2018, "to": 2018, "caps": 9, "goals": 1 },
+      { "team": "ESP", "from": 2019, "to": 2019, "caps": 11, "goals": 3 },
+      { "team": "ESP", "from": 2021, "to": 2021, "caps": 11, "goals": 0 },
+      { "team": "ESP", "from": 2022, "to": 2022, "caps": 8, "goals": 0 },
+      { "team": "ESP", "from": 2023, "to": 2023, "caps": 2, "goals": 0 },
+      { "team": "ESP", "from": 2024, "to": 2024, "caps": 6, "goals": 0 },
+      { "team": "ESP", "from": 2025, "to": 2025, "caps": 4, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZFH" }
+  }
+}

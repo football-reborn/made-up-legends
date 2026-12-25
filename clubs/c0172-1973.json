@@ -1,0 +1,17 @@
+{
+  "name": "Be Quick Kathorst",
+  "shortName": "KTH",
+  "country": "NED",
+  "founded": "1973",
+  "colours": { "primary": "#1b1712", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-chevron", "charge": "equus" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" },
+      "away": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Clarona Delphinorum", "cloneShortName": "XVD" }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "name": { "known": "José Sousa", "given": "José", "family": "Sousa" },
+  "born": "1933",
+  "nationality": "POR",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1955,
+    "mainClub": "c1713-1908",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1952/53", "club": "c1713-1908" },
+      { "season": "1952/53", "clubName": "Estudiantes de Benalejo" },
+      { "season": "1953/54", "club": "c1713-1908" },
+      { "season": "1953/54", "clubName": "Estudiantes de Benalejo" },
+      { "season": "1954/55", "club": "c1713-1908" },
+      { "season": "1955/56", "club": "c1713-1908" },
+      { "season": "1956/57", "club": "c1713-1908" },
+      { "season": "1957/58", "club": "c1713-1908" },
+      { "season": "1958/59", "club": "c1713-1908" },
+      { "season": "1959/60", "club": "c1713-1908" },
+      { "season": "1960/61", "club": "c1265-1905" },
+      { "season": "1961/62", "club": "c1265-1905" },
+      { "season": "1962/63", "club": "c1265-1905" },
+      { "season": "1963/64", "club": "c1265-1905" },
+      { "season": "1964/65", "club": "c1265-1905" },
+      { "season": "1965/66", "club": "c0873-1900" },
+      { "season": "1966/67", "club": "c0873-1900" },
+      { "season": "1967/68", "club": "c1265-1905", "apps": 30, "goals": 1 },
+      { "season": "1968/69", "club": "c0151-1915", "apps": 18, "goals": 1 },
+      { "season": "1969/70", "club": "c0151-1915", "apps": 7, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WKN" }
+  }
+}

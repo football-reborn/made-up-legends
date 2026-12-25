@@ -1,0 +1,26 @@
+{
+  "name": { "known": "Steve Keogh", "given": "Steve", "family": "Keogh" },
+  "born": "1953",
+  "nationality": "IRL",
+  "coach": {
+    "stature": 99,
+    "formation": "4-3-2-1",
+    "otherFormations": ["4-1-2-1-2", "4-2-3-1", "4-5-1", "4-3-1-2", "3-5-2", "4-2-2-2", "5-3-2"],
+    "characteristics": { "mentality": 3, "developing": 2, "motivating": 1 },
+    "spells": [
+      { "teamName": "Bir Safi FC", "from": 1992, "to": 1992, "caretaker": true },
+      { "teamName": "Bir Safi FC", "from": 1992, "to": 1995 },
+      { "team": "c1385-1945", "from": 1995, "to": 1996 },
+      { "teamName": "Fjellby FF", "from": 1996, "to": 1996 },
+      { "teamName": "Real Zarallana", "from": 1996, "to": 1997 },
+      { "teamName": "Körpatak TE", "from": 1997, "to": 1999 },
+      { "team": "c1351-1955", "from": 1999, "to": 2000 },
+      { "team": "c0778-1971", "from": 2001, "to": 2005 },
+      { "team": "CRO", "from": 2005, "to": 2012 },
+      { "team": "UAE", "from": 2012, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KGH" }
+  }
+}

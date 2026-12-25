@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Alberto Insaurralde", "given": "Alberto", "family": "Insaurralde" },
+  "born": "1973",
+  "nationality": "PAR",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1999,
+    "mainClub": "c1801-1961",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1991", "club": "c0247-1939", "apps": 1, "goals": 0 },
+      { "season": "1992", "club": "c0247-1939", "apps": 1, "goals": 0 },
+      { "season": "1993", "club": "c0247-1939", "apps": 15, "goals": 2 },
+      { "season": "1994", "club": "c0247-1939", "apps": 31, "goals": 10 },
+      { "season": "1995", "club": "c0247-1939", "apps": 17, "goals": 7 },
+      { "season": "1995/96", "club": "c1801-1961", "apps": 27, "goals": 4 },
+      { "season": "1996/97", "club": "c1801-1961", "apps": 33, "goals": 3 },
+      { "season": "1997/98", "club": "c1801-1961", "apps": 5, "goals": 0 },
+      { "season": "1997/98", "clubName": "Shelby Athletic", "apps": 1, "goals": 0 },
+      { "season": "1998/99", "club": "c1801-1961", "apps": 29, "goals": 2 },
+      { "season": "1999/00", "club": "c0806-1910", "apps": 14, "goals": 1 },
+      { "season": "2000", "club": "c0685-1912", "apps": 16, "goals": 1 },
+      { "season": "2001", "club": "c0864-1998", "apps": 24, "goals": 7 },
+      { "season": "2002", "club": "c0864-1998", "apps": 32, "goals": 12 },
+      { "season": "2004", "club": "c0247-1939", "apps": 21, "goals": 3 },
+      { "season": "2005", "club": "c0238-1929", "apps": 14, "goals": 3 },
+      { "season": "2006", "club": "c0238-1929" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1993, "to": 1993, "caps": 2, "goals": 0 },
+      { "team": "PAR", "from": 1994, "to": 1994, "caps": 4, "goals": 0 },
+      { "team": "PAR", "from": 1995, "to": 1995, "caps": 4, "goals": 1 },
+      { "team": "PAR", "from": 1996, "to": 1996, "caps": 5, "goals": 1 },
+      { "team": "PAR", "from": 1997, "to": 1997, "caps": 8, "goals": 1 },
+      { "team": "PAR", "from": 1998, "to": 1998, "caps": 4, "goals": 1 },
+      { "team": "PAR", "from": 1999, "to": 1999, "caps": 7, "goals": 0 },
+      { "team": "PAR", "from": 2000, "to": 2000, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LUR" }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Lorenzo Brivio", "given": "Lorenzo", "family": "Brivio" },
+  "born": "1996",
+  "nationality": "ITA",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LMF", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2022,
+    "mainClub": "c1654-1906",
+    "categories": {
+      "technical": 194,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2014/15", "clubName": "Viktoria Steinbrück", "apps": 33, "goals": 0 },
+      { "season": "2015", "club": "c0593-1942", "apps": 0, "goals": 0 },
+      { "season": "2016", "club": "c0593-1942", "apps": 24, "goals": 1 },
+      { "season": "2017", "club": "c0593-1942", "apps": 18, "goals": 1 },
+      { "season": "2018", "club": "c0593-1942", "apps": 27, "goals": 0 },
+      { "season": "2019", "club": "c1654-1906", "apps": 27, "goals": 2 },
+      { "season": "2020", "club": "c1654-1906", "apps": 24, "goals": 0 },
+      { "season": "2021", "club": "c1654-1906", "apps": 29, "goals": 2 },
+      { "season": "2022", "club": "c1654-1906", "apps": 28, "goals": 0 },
+      { "season": "2023", "club": "c1654-1906", "apps": 27, "goals": 0 },
+      { "season": "2024", "club": "c1654-1906", "apps": 23, "goals": 0 },
+      { "season": "2025", "club": "c1654-1906", "apps": 11, "goals": 0 },
+      { "season": "2026", "club": "c1654-1906", "apps": 11, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U17", "from": 2011, "to": 2011 },
+      { "team": "ITA", "squad": "U17", "from": 2012, "to": 2012 },
+      { "team": "ITA", "squad": "U17", "from": 2013, "to": 2013 },
+      { "team": "ITA", "squad": "U17", "from": 2014, "to": 2014 },
+      { "team": "ITA", "squad": "U19", "from": 2014, "to": 2014 },
+      { "team": "ITA", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "ITA", "squad": "U19", "from": 2016, "to": 2016 },
+      { "team": "ITA", "squad": "U21", "from": 2015, "to": 2015 },
+      { "team": "ITA", "squad": "U21", "from": 2016, "to": 2016 },
+      { "team": "ITA", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "ITA", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "ITA", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "ITA", "from": 2018, "to": 2018, "caps": 1, "goals": 1 },
+      { "team": "ITA", "from": 2019, "to": 2019, "caps": 7, "goals": 1 },
+      { "team": "ITA", "from": 2020, "to": 2020, "caps": 4, "goals": 0 },
+      { "team": "ITA", "from": 2021, "to": 2021, "caps": 3, "goals": 1 },
+      { "team": "ITA", "from": 2022, "to": 2022, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CLD" }
+  }
+}

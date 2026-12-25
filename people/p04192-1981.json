@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Gunnar Wallgren", "given": "Gunnar", "family": "Wallgren" },
+  "born": "1981",
+  "nationality": "SWE",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2007,
+    "mainClub": "c0917-1900",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 232,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c0917-1900" },
+      { "season": "2007/08", "club": "c0917-1900" },
+      { "season": "2008/09", "club": "c0917-1900" },
+      { "season": "2009/10", "club": "c0917-1900" },
+      { "season": "2009/10", "club": "c1717-1930" },
+      { "season": "2010/11", "club": "c1717-1930" },
+      { "season": "2011/12", "club": "c1717-1930" },
+      { "season": "2014/15", "club": "c0683-1906" },
+      { "season": "2015/16", "club": "c0683-1906" },
+      { "season": "2016/17", "club": "c0683-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 2008, "to": 2008, "caps": 6, "goals": 1 },
+      { "team": "SWE", "from": 2009, "to": 2009, "caps": 7, "goals": 4 },
+      { "team": "SWE", "squad": "B", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BFV" }
+  }
+}

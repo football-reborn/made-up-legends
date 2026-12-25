@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Francisco Méndez", "given": "Francisco", "family": "Méndez" },
+  "born": "1997",
+  "nationality": "MEX",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c0792-1908",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 194,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c0786-1965" },
+      { "season": "2017/18", "club": "c0786-1965" },
+      { "season": "2018/19", "club": "c0080-1889" },
+      { "season": "2018/19", "club": "c0786-1965" },
+      { "season": "2019/20", "club": "c0080-1889" },
+      { "season": "2020/21", "club": "c0080-1889" },
+      { "season": "2020/21", "club": "c1704-1951" },
+      { "season": "2020/21", "club": "c0792-1908" },
+      { "season": "2021/22", "club": "c0080-1889" },
+      { "season": "2021/22", "club": "c0792-1908" },
+      { "season": "2022/23", "club": "c0792-1908" },
+      { "season": "2023/24", "club": "c1039-1884" },
+      { "season": "2024/25", "club": "c1039-1884" },
+      { "season": "2025/26", "club": "c0479-1929" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "THS" }
+  }
+}

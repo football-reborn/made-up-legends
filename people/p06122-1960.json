@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Michael Drake", "given": "Michael", "family": "Drake" },
+  "born": "1960",
+  "nationality": "ENG",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1988,
+    "mainClub": "c1709-1908",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 7,
+        "offTheBall": 61,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 175,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 232,
+        "distribution": 118,
+        "sweeping": 118,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 213,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1979/80", "clubName": "AJ Boisac" },
+      { "season": "1980/81", "clubName": "AJ Boisac" },
+      { "season": "1981/82", "clubName": "Bab Hadid FC" },
+      { "season": "1982/83", "clubName": "Bab Hadid FC" },
+      { "season": "1983/84", "clubName": "Bab Hadid FC" },
+      { "season": "1984/85", "clubName": "Bab Hadid FC" },
+      { "season": "1985/86", "clubName": "Bab Hadid FC" },
+      { "season": "1986/87", "club": "c1709-1908" },
+      { "season": "1987/88", "club": "c1709-1908" },
+      { "season": "1988/89", "club": "c1709-1908" },
+      { "season": "1989/90", "club": "c1709-1908" },
+      { "season": "1990/91", "club": "c1709-1908" },
+      { "season": "1991/92", "club": "c1709-1908" },
+      { "season": "1992/93", "club": "c1709-1908" },
+      { "season": "1993/94", "club": "c1709-1908" },
+      { "season": "1994/95", "club": "c1709-1908" },
+      { "season": "1995/96", "club": "c1555-1909" },
+      { "season": "1996/97", "club": "c1555-1909" },
+      { "season": "1997/98", "club": "c1555-1909" },
+      { "season": "1998/99", "club": "c1555-1909" },
+      { "season": "1999/00", "club": "c1555-1909" },
+      { "season": "2000/01", "club": "c1555-1909" },
+      { "season": "2001/02", "club": "c1709-1908" },
+      { "season": "2002/03", "club": "c1709-1908" },
+      { "season": "2003/04", "club": "c1635-1903" },
+      { "season": "2004/05", "club": "c1635-1903" },
+      { "season": "2005/06", "clubName": "Dorburg" },
+      { "season": "2006/07", "clubName": "Polisportiva Caldesano" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1990, "to": 1990 },
+      { "team": "ENG", "from": 1991, "to": 1991 },
+      { "team": "ENG", "from": 1992, "to": 1992 },
+      { "team": "ENG", "from": 1993, "to": 1993 },
+      { "team": "ENG", "from": 1994, "to": 1994 },
+      { "team": "ENG", "from": 1995, "to": 1995 },
+      { "team": "ENG", "from": 1996, "to": 1996 },
+      { "team": "ENG", "from": 1997, "to": 1997 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CLT" }
+  }
+}

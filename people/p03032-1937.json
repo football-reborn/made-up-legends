@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Álvaro San Román", "given": "Álvaro", "family": "San Román" },
+  "born": "1937",
+  "nationality": "ESP",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1965,
+    "mainClub": "c1438-1975",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 250,
+        "strength": 250,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 250,
+        "versatility": 194,
+        "adaptability": 250,
+        "injuryResistance": 250,
+        "sportsmanship": 232,
+        "roleLearning": 213,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1955", "club": "c1438-1975", "apps": 11, "goals": 0 },
+      { "season": "1956", "club": "c1438-1975", "apps": 13, "goals": 0 },
+      { "season": "1957", "club": "c1438-1975", "apps": 26, "goals": 1 },
+      { "season": "1958", "club": "c1438-1975", "apps": 32, "goals": 0 },
+      { "season": "1959", "club": "c1438-1975", "apps": 30, "goals": 0 },
+      { "season": "1960", "club": "c1438-1975", "apps": 29, "goals": 0 },
+      { "season": "1961", "club": "c1438-1975", "apps": 24, "goals": 0 },
+      { "season": "1962", "club": "c1438-1975", "apps": 20, "goals": 1 },
+      { "season": "1963", "club": "c1438-1975", "apps": 26, "goals": 1 },
+      { "season": "1964", "club": "c1438-1975", "apps": 24, "goals": 0 },
+      { "season": "1965", "club": "c1438-1975", "apps": 30, "goals": 3 },
+      { "season": "1966", "club": "c1438-1975", "apps": 30, "goals": 1 },
+      { "season": "1966/67", "club": "c1767-1931", "apps": 9, "goals": 0 },
+      { "season": "1967/68", "club": "c1767-1931", "apps": 12, "goals": 0 },
+      { "season": "1968/69", "club": "c1767-1931", "apps": 0, "goals": 0 },
+      { "season": "1969", "club": "c0089-1964", "apps": 32, "goals": 1 },
+      { "season": "1970", "club": "c0089-1964", "apps": 6, "goals": 0 },
+      { "season": "1971", "club": "c0089-1964", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U17", "from": 1953, "to": 1953 },
+      { "team": "ESP", "squad": "U20", "from": 1957, "to": 1957 },
+      { "team": "ESP", "squad": "U23", "from": 1960, "to": 1960 },
+      { "team": "ESP", "from": 1958, "to": 1958, "caps": 4, "goals": 1 },
+      { "team": "ESP", "from": 1960, "to": 1960, "caps": 1, "goals": 0 },
+      { "team": "ESP", "from": 1961, "to": 1961, "caps": 4, "goals": 0 },
+      { "team": "ESP", "from": 1962, "to": 1962, "caps": 12, "goals": 0 },
+      { "team": "ESP", "from": 1963, "to": 1963, "caps": 9, "goals": 0 },
+      { "team": "ESP", "from": 1964, "to": 1964, "caps": 19, "goals": 2 },
+      { "team": "ESP", "from": 1965, "to": 1965, "caps": 14, "goals": 2 },
+      { "team": "ESP", "from": 1966, "to": 1966, "caps": 12, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IQQ" }
+  }
+}

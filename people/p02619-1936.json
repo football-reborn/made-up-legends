@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Diego Cornejo", "given": "Diego", "family": "Cornejo" },
+  "born": "1936",
+  "nationality": "CHI",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CDF", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1960,
+    "mainClub": "c0113-1847",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 175,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 232,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1957", "club": "c0244-1914" },
+      { "season": "1957", "club": "c0229-1905" },
+      { "season": "1958", "club": "c0229-1905" },
+      { "season": "1959", "club": "c0229-1905" },
+      { "season": "1960", "clubName": "Espérance Umm Khadra" },
+      { "season": "1961", "club": "c0113-1847" },
+      { "season": "1962", "club": "c0113-1847" },
+      { "season": "1962", "clubName": "Kumtepegücü", "apps": 7, "goals": 1 },
+      { "season": "1962", "clubName": "Nagyvár FC", "apps": 35, "goals": 0 },
+      { "season": "1963", "club": "c1844-1928" },
+      { "season": "1964", "club": "c1844-1928" },
+      { "season": "1965", "club": "c1844-1928" },
+      { "season": "1965/66", "club": "c0637-1911" },
+      { "season": "1966", "club": "c1844-1928" },
+      { "season": "1966/67", "club": "c0637-1911" },
+      { "season": "1967", "club": "c1844-1928" },
+      { "season": "1967/68", "club": "c0049-1919", "apps": 13, "goals": 0 },
+      { "season": "1968", "club": "c1844-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1964, "to": 1964 },
+      { "team": "CHI", "from": 1965, "to": 1965 },
+      { "team": "CHI", "from": 1966, "to": 1966 },
+      { "team": "CHI", "from": 1967, "to": 1967 },
+      { "team": "CHI", "from": 1968, "to": 1968 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SYN" }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Pantelis Athanasiadis", "given": "Pantelis", "family": "Athanasiadis" },
+  "born": "1943",
+  "nationality": "GRE",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "LMF", "level": 1 },
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 1 },
+      { "position": "LAM", "level": 1 },
+      { "position": "CAM", "level": 2 },
+      { "position": "RAM", "level": 1 },
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1969,
+    "mainClub": "c0770-1907",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 175,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1963", "club": "c0770-1907" },
+      { "season": "1964", "club": "c0770-1907" },
+      { "season": "1965", "club": "c0770-1907" },
+      { "season": "1966", "club": "c0770-1907" },
+      { "season": "1967", "club": "c0770-1907" },
+      { "season": "1968", "club": "c0770-1907" },
+      { "season": "1969", "club": "c0770-1907" },
+      { "season": "1970", "club": "c0770-1907" },
+      { "season": "1971", "club": "c0770-1907" },
+      { "season": "1972", "club": "c0770-1907" },
+      { "season": "1973", "club": "c0770-1907" },
+      { "season": "1974", "club": "c0770-1907" },
+      { "season": "1975", "club": "c0770-1907" },
+      { "season": "1976", "club": "c0770-1907" },
+      { "season": "1977", "club": "c0770-1907" }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 1966, "to": 1966 },
+      { "team": "GRE", "from": 1967, "to": 1967 },
+      { "team": "GRE", "from": 1968, "to": 1968 },
+      { "team": "GRE", "from": 1969, "to": 1969 },
+      { "team": "GRE", "from": 1970, "to": 1970 },
+      { "team": "GRE", "from": 1971, "to": 1971 },
+      { "team": "GRE", "from": 1972, "to": 1972 },
+      { "team": "GRE", "from": 1973, "to": 1973 },
+      { "team": "GRE", "from": 1974, "to": 1974 },
+      { "team": "GRE", "from": 1975, "to": 1975 },
+      { "team": "GRE", "from": 1976, "to": 1976 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PLP" }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Sander Johnsen", "given": "Sander", "family": "Johnsen" },
+  "born": "1982",
+  "nationality": "NOR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2008,
+    "mainClub": "c1476-1906",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 99,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 80,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2002", "club": "c0382-1901" },
+      { "season": "2003", "club": "c0382-1901" },
+      { "season": "2004", "club": "c0382-1901" },
+      { "season": "2004", "clubName": "Thorngate" },
+      { "season": "2006", "club": "c1476-1906" },
+      { "season": "2007", "club": "c1476-1906" },
+      { "season": "2008", "club": "c1476-1906" },
+      { "season": "2009", "club": "c1476-1906" },
+      { "season": "2010", "club": "c1476-1906" },
+      { "season": "2011", "club": "c1476-1906" },
+      { "season": "2012", "club": "c0348-1908" },
+      { "season": "2013", "club": "c0348-1908" },
+      { "season": "2014", "club": "c0140-1904" },
+      { "season": "2015", "club": "c0140-1904" },
+      { "season": "2015", "club": "c0469-1911" },
+      { "season": "2016", "club": "c0469-1911" },
+      { "season": "2016", "clubName": "Apollon Chalpolis" },
+      { "season": "2017", "clubName": "Apollon Chalpolis" },
+      { "season": "2018", "clubName": "Apollon Chalpolis" },
+      { "season": "2019", "club": "c0346-1960" },
+      { "season": "2020", "club": "c0346-1960" },
+      { "season": "2021", "club": "c0346-1960" },
+      { "season": "2021", "clubName": "Mokri SC" }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "from": 2011, "to": 2011 },
+      { "team": "NOR", "from": 2012, "to": 2012 },
+      { "team": "NOR", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MJC" }
+  }
+}

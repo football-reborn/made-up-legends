@@ -1,0 +1,25 @@
+{
+  "name": { "known": "José Ruiz Bonetto", "given": "José", "family": "Ruiz Bonetto" },
+  "born": "1935",
+  "nationality": "ARG",
+  "coach": {
+    "stature": 137,
+    "formation": "4-3-1-2",
+    "otherFormations": ["3-3-1-3", "4-1-4-1", "4-3-2-1", "4-4-2", "1-2-5-2", "1-3-3-3", "4-1-2-1-2"],
+    "characteristics": { "mentality": 3, "discipline": 2, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "teamName": "Akpınarspor", "from": 1965, "to": 1966 },
+      { "teamName": "Hwaseong United", "from": 1966, "to": 1967, "caretaker": true },
+      { "team": "c0202-1880", "from": 1977, "to": 1984 },
+      { "teamName": "Sporting Torelo", "from": 1984, "to": 1986 },
+      { "team": "c0676-1901", "from": 1986, "to": 1988 },
+      { "teamName": "Göktepe FK", "from": 1988, "to": 1989 },
+      { "teamName": "US Bir Rimal", "from": 1992, "to": 1992 },
+      { "team": "c0199-1874", "from": 1992, "to": 1994 },
+      { "team": "c0319-1900", "from": 1996, "to": 1997, "caretaker": true }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WDH" }
+  }
+}

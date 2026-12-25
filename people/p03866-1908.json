@@ -1,0 +1,133 @@
+{
+  "name": { "known": "César Barrios", "given": "César", "family": "Barrios" },
+  "born": "1908",
+  "nationality": "PAR",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1931,
+    "mainClub": "c0382-1901",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1923/24", "club": "c1635-1903" },
+      { "season": "1924/25", "club": "c1635-1903" },
+      { "season": "1925/26", "club": "c1635-1903" },
+      { "season": "1926/27", "club": "c1635-1903" },
+      { "season": "1927/28", "club": "c1635-1903" },
+      { "season": "1928/29", "club": "c1635-1903" },
+      { "season": "1929/30", "club": "c1635-1903" },
+      { "season": "1930/31", "club": "c1635-1903" },
+      { "season": "1931/32", "club": "c0009-1905" },
+      { "season": "1932/33", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "1933/34", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "1934/35", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "1935/36", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "1936/37", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "1937/38", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "1938/39", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "1939/40", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "1940/41", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "1941/42", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "1942/43", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "1943/44", "clubName": "Jeunesse Umm Nakhil" },
+      { "season": "1946/47", "club": "c1751-1901", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1937, "to": 1937 },
+      { "team": "PAR", "from": 1938, "to": 1938 },
+      { "team": "PAR", "from": 1939, "to": 1939 },
+      { "team": "PAR", "from": 1940, "to": 1940 },
+      { "team": "PAR", "from": 1941, "to": 1941 },
+      { "team": "PAR", "from": 1942, "to": 1942 },
+      { "team": "PAR", "from": 1943, "to": 1943 },
+      { "team": "PAR", "from": 1944, "to": 1944 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GEJ" }
+  }
+}

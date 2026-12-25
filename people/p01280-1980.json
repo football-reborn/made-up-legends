@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Francisco de la Paz Rentería", "given": "Francisco", "family": "de la Paz Rentería" },
+  "born": "1980",
+  "nationality": "MEX",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "c0630-1886",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "c1294-1891", "apps": 5, "goals": 1 },
+      { "season": "1999/00", "club": "c1294-1891", "apps": 29, "goals": 17 },
+      { "season": "2000/01", "club": "c1294-1891", "apps": 38, "goals": 15 },
+      { "season": "2001/02", "club": "c1509-1887" },
+      { "season": "2003/04", "club": "c0630-1886" },
+      { "season": "2004/05", "club": "c0630-1886" },
+      { "season": "2005/06", "club": "c0630-1886" },
+      { "season": "2006/07", "club": "c0630-1886" },
+      { "season": "2007/08", "club": "c0630-1886" },
+      { "season": "2008/09", "club": "c0978-1924", "apps": 5, "goals": 2 },
+      { "season": "2010/11", "club": "c0630-1886" },
+      { "season": "2010/11", "clubName": "Polisportiva Gavisate" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "squad": "B", "from": 2001, "to": 2001 },
+      { "team": "MEX", "squad": "B", "from": 2002, "to": 2002 },
+      { "team": "MEX", "squad": "B", "from": 2003, "to": 2003 },
+      { "team": "MEX", "squad": "U21", "from": 2004, "to": 2004 },
+      { "team": "MEX", "from": 2004, "to": 2004 },
+      { "team": "MEX", "from": 2005, "to": 2005 },
+      { "team": "MEX", "from": 2006, "to": 2006 },
+      { "team": "MEX", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SQM" }
+  }
+}

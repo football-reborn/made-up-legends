@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Granit Cuendet", "given": "Granit", "family": "Cuendet" },
+  "born": "1938",
+  "nationality": "SUI",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1963,
+    "mainClub": "c1326-1901",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 23,
+        "crossing": 23,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 156,
+        "gkPositioning": 194,
+        "distribution": 137,
+        "sweeping": 99,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1956/57", "club": "c1326-1901" },
+      { "season": "1957/58", "club": "c1326-1901" },
+      { "season": "1958/59", "club": "c1326-1901" },
+      { "season": "1959/60", "clubName": "Polonia Krassk" },
+      { "season": "1960/61", "club": "c1326-1901", "apps": 23, "goals": 0 },
+      { "season": "1961/62", "club": "c1326-1901", "apps": 18, "goals": 0 },
+      { "season": "1962/63", "club": "c1326-1901", "apps": 26, "goals": 0 },
+      { "season": "1963/64", "club": "c1326-1901", "apps": 23, "goals": 0 },
+      { "season": "1964/65", "club": "c1326-1901", "apps": 32, "goals": 0 },
+      { "season": "1965/66", "club": "c1326-1901", "apps": 34, "goals": 0 },
+      { "season": "1966/67", "club": "c1326-1901", "apps": 36, "goals": 0 },
+      { "season": "1967/68", "club": "c1326-1901", "apps": 13, "goals": 0 },
+      { "season": "1968/69", "club": "c1326-1901", "apps": 22, "goals": 0 },
+      { "season": "1969/70", "club": "c1326-1901", "apps": 15, "goals": 0 },
+      { "season": "1970/71", "club": "c1326-1901", "apps": 12, "goals": 0 },
+      { "season": "1971/72", "clubName": "Ersuspor", "apps": 2, "goals": 0 },
+      { "season": "1972/73", "clubName": "Ersuspor", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1962, "to": 1962, "caps": 3, "goals": 0 },
+      { "team": "SUI", "from": 1963, "to": 1963, "caps": 2, "goals": 0 },
+      { "team": "SUI", "from": 1964, "to": 1964, "caps": 4, "goals": 0 },
+      { "team": "SUI", "from": 1965, "to": 1965, "caps": 5, "goals": 0 },
+      { "team": "SUI", "from": 1966, "to": 1966, "caps": 3, "goals": 0 },
+      { "team": "SUI", "from": 1967, "to": 1967, "caps": 1, "goals": 0 },
+      { "team": "SUI", "from": 1968, "to": 1968, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VLV" }
+  }
+}

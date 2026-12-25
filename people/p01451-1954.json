@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Nándor Krecz", "given": "Nándor", "family": "Krecz" },
+  "born": "1954",
+  "nationality": "HUN",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1978,
+    "mainClub": "c1839-1925",
+    "categories": {
+      "technical": 23,
+      "physical": 99,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 80,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 80,
+        "elevation": 99,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 194,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 175,
+        "distribution": 118,
+        "sweeping": 61,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1974", "club": "c1101-1911", "apps": 0, "goals": 0 },
+      { "season": "1974", "club": "c1098-1952", "apps": 0, "goals": 0 },
+      { "season": "1975", "club": "c1836-1916" },
+      { "season": "1976", "club": "c1101-1911", "apps": 15, "goals": 0 },
+      { "season": "1977", "club": "c1101-1911", "apps": 14, "goals": 0 },
+      { "season": "1978", "club": "c1101-1911", "apps": 0, "goals": 0 },
+      { "season": "1979", "club": "c1839-1925", "apps": 23, "goals": 0 },
+      { "season": "1980", "club": "c1839-1925", "apps": 23, "goals": 0 },
+      { "season": "1981", "club": "c1839-1925", "apps": 25, "goals": 0 },
+      { "season": "1982", "club": "c1839-1925", "apps": 19, "goals": 0 },
+      { "season": "1983", "club": "c1839-1925", "apps": 22, "goals": 0 },
+      { "season": "1984", "club": "c1839-1925", "apps": 20, "goals": 0 },
+      { "season": "1985", "club": "c1839-1925", "apps": 23, "goals": 0 },
+      { "season": "1986", "club": "c0690-1915", "apps": 23, "goals": 0 },
+      { "season": "1987", "club": "c0690-1915", "apps": 28, "goals": 0 },
+      { "season": "1988", "club": "c0690-1915", "apps": 21, "goals": 0 },
+      { "season": "1989", "club": "c0062-1903", "apps": 0, "goals": 0 },
+      { "season": "1989", "clubName": "Defensor Guacillo" },
+      { "season": "1989", "clubName": "Mokgol United", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1982, "to": 1982 },
+      { "team": "HUN", "from": 1983, "to": 1983 },
+      { "team": "HUN", "from": 1984, "to": 1984 },
+      { "team": "HUN", "from": 1985, "to": 1985 },
+      { "team": "HUN", "from": 1986, "to": 1986 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JCK" }
+  }
+}

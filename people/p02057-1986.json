@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Óscar Viveros", "given": "Óscar", "family": "Viveros" },
+  "born": "1986",
+  "nationality": "COL",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2014,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 232,
+        "versatility": 250,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 232,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2003/04", "club": "c1110-1872", "apps": 0, "goals": 0 },
+      { "season": "2004/05", "club": "c1110-1872", "apps": 1, "goals": 0 },
+      { "season": "2005/06", "club": "c1110-1872", "apps": 29, "goals": 0 },
+      { "season": "2006/07", "club": "c1110-1872", "apps": 21, "goals": 2 },
+      { "season": "2007/08", "club": "c1110-1872", "apps": 35, "goals": 4 },
+      { "season": "2008/09", "club": "c0865-1887", "apps": 18, "goals": 0 },
+      { "season": "2009/10", "club": "c0865-1887", "apps": 34, "goals": 1 },
+      { "season": "2010/11", "club": "c0865-1887", "apps": 38, "goals": 4 },
+      { "season": "2011/12", "club": "c0865-1887", "apps": 36, "goals": 1 },
+      { "season": "2012/13", "club": "c0865-1887", "apps": 35, "goals": 0 },
+      { "season": "2013/14", "club": "c0865-1887", "apps": 34, "goals": 0 },
+      { "season": "2014/15", "club": "c0865-1887", "apps": 42, "goals": 1 },
+      { "season": "2015/16", "club": "c0865-1887", "apps": 41, "goals": 0 },
+      { "season": "2016/17", "club": "c0865-1887", "apps": 41, "goals": 0 },
+      { "season": "2017/18", "club": "c0865-1887", "apps": 39, "goals": 0 },
+      { "season": "2018/19", "club": "c0865-1887", "apps": 39, "goals": 1 },
+      { "season": "2019/20", "club": "c0865-1887", "apps": 6, "goals": 0 },
+      { "season": "2020/21", "club": "c0865-1887", "apps": 31, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 2010, "to": 2010, "caps": 2, "goals": 0 },
+      { "team": "COL", "from": 2011, "to": 2011, "caps": 2, "goals": 1 },
+      { "team": "COL", "from": 2012, "to": 2012, "caps": 3, "goals": 0 },
+      { "team": "COL", "from": 2013, "to": 2013, "caps": 10, "goals": 1 },
+      { "team": "COL", "from": 2014, "to": 2014, "caps": 1, "goals": 0 },
+      { "team": "COL", "from": 2015, "to": 2015, "caps": 0, "goals": 0 },
+      { "team": "COL", "from": 2016, "to": 2016, "caps": 1, "goals": 1 },
+      { "team": "COL", "from": 2017, "to": 2017, "caps": 2, "goals": 0 },
+      { "team": "COL", "from": 2018, "to": 2018, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DPH" }
+  }
+}

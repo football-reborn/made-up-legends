@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Oleksiy Stetsenko", "given": "Oleksiy", "family": "Stetsenko" },
+  "born": "2000",
+  "nationality": "UKR",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2026,
+    "mainClub": "c0430-1860",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 232,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 156,
+        "vision": 232,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 194,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 213,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0024-1966", "apps": 15, "goals": 0 },
+      { "season": "2020/21", "club": "c0024-1966", "apps": 26, "goals": 4 },
+      { "season": "2021/22", "club": "c0024-1966", "apps": 5, "goals": 3 },
+      { "season": "2022/23", "club": "c0024-1966", "apps": 18, "goals": 0 },
+      { "season": "2023/24", "club": "c0024-1966", "apps": 1, "goals": 1 },
+      { "season": "2024/25", "club": "c0024-1966", "apps": 1, "goals": 0 },
+      { "season": "2024/25", "club": "c1512-1898", "apps": 11, "goals": 1 },
+      { "season": "2025/26", "club": "c1512-1898", "apps": 23, "goals": 2 },
+      { "season": "2026/27", "club": "c0870-1906", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "UKR", "from": 2021, "to": 2021, "caps": 2, "goals": 0 },
+      { "team": "UKR", "from": 2022, "to": 2022, "caps": 0, "goals": 0 },
+      { "team": "UKR", "from": 2023, "to": 2023, "caps": 3, "goals": 0 },
+      { "team": "UKR", "from": 2024, "to": 2024, "caps": 1, "goals": 0 },
+      { "team": "UKR", "from": 2025, "to": 2025, "caps": 10, "goals": 2 },
+      { "team": "UKR", "from": 2026, "to": 2026, "caps": 9, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KWS" }
+  }
+}

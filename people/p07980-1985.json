@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Márcio Sarmento", "given": "Márcio", "family": "Sarmento" },
+  "born": "1985",
+  "nationality": "QAT",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2011,
+    "mainClub": "c1762-1888",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 213,
+        "anticipation": 156,
+        "vision": 232,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2000/01", "club": "c0606-1913", "apps": 3, "goals": 0 },
+      { "season": "2001/02", "club": "c0606-1913", "apps": 4, "goals": 0 },
+      { "season": "2002/03", "club": "c0606-1913", "apps": 14, "goals": 1 },
+      { "season": "2003/04", "club": "c0606-1913", "apps": 23, "goals": 1 },
+      { "season": "2004/05", "club": "c0606-1913", "apps": 9, "goals": 1 },
+      { "season": "2005/06", "club": "c0606-1913", "apps": 27, "goals": 1 },
+      { "season": "2006/07", "club": "c0606-1913", "apps": 17, "goals": 0 },
+      { "season": "2007/08", "club": "c0606-1913", "apps": 32, "goals": 3 },
+      { "season": "2008/09", "club": "c0606-1913", "apps": 30, "goals": 2 },
+      { "season": "2009/10", "club": "c0606-1913", "apps": 31, "goals": 1 },
+      { "season": "2010/11", "club": "c0609-1896", "apps": 11, "goals": 0 },
+      { "season": "2011/12", "club": "c1762-1888" },
+      { "season": "2012/13", "club": "c1762-1888" },
+      { "season": "2013/14", "club": "c1762-1888" },
+      { "season": "2014/15", "club": "c1762-1888" },
+      { "season": "2015/16", "club": "c1762-1888" },
+      { "season": "2016/17", "club": "c1762-1888" }
+    ],
+    "nationalTeam": [
+      { "team": "QAT", "from": 2008, "to": 2008 },
+      { "team": "QAT", "from": 2009, "to": 2009 },
+      { "team": "QAT", "from": 2010, "to": 2010 },
+      { "team": "QAT", "from": 2011, "to": 2011 },
+      { "team": "QAT", "from": 2012, "to": 2012 },
+      { "team": "QAT", "from": 2013, "to": 2013 },
+      { "team": "QAT", "from": 2014, "to": 2014 },
+      { "team": "QAT", "from": 2015, "to": 2015 },
+      { "team": "QAT", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CKU" }
+  }
+}

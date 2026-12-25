@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Ángel Bevilacqua", "given": "Ángel", "family": "Bevilacqua" },
+  "born": "1980",
+  "nationality": "ARG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2006,
+    "mainClub": "c0873-1900",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 99,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "c1132-1911", "apps": 19, "goals": 0 },
+      { "season": "1999/00", "club": "c1132-1911", "apps": 17, "goals": 2 },
+      { "season": "2000/01", "club": "c0873-1900" },
+      { "season": "2001/02", "club": "c0873-1900" },
+      { "season": "2002/03", "club": "c0873-1900" },
+      { "season": "2003/04", "club": "c0873-1900" },
+      { "season": "2004/05", "club": "c0873-1900" },
+      { "season": "2005/06", "club": "c0873-1900" },
+      { "season": "2006/07", "club": "c0873-1900" },
+      { "season": "2007/08", "club": "c0873-1900" },
+      { "season": "2008/09", "club": "c0126-1908", "apps": 22, "goals": 0 },
+      { "season": "2008/09", "club": "c0019-1899" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U21", "from": 2002, "to": 2002 },
+      { "team": "ARG", "from": 2004, "to": 2004, "caps": 2, "goals": 0 },
+      { "team": "ARG", "from": 2005, "to": 2005 },
+      { "team": "ARG", "from": 2006, "to": 2006, "caps": 4, "goals": 0 },
+      { "team": "ARG", "from": 2007, "to": 2007, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AWE" }
+  }
+}

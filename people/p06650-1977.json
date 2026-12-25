@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Michael Gaunt", "given": "Michael", "family": "Gaunt" },
+  "born": "1977",
+  "nationality": "ENG",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2005,
+    "mainClub": "c0018-1943",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1996/97", "club": "c0003-1911", "apps": 8, "goals": 0 },
+      { "season": "1997", "clubName": "Clube Torelo", "apps": 10, "goals": 0 },
+      { "season": "1997/98", "club": "c1158-1903", "apps": 4, "goals": 1 },
+      { "season": "1999/00", "club": "c0138-1918", "apps": 33, "goals": 2 },
+      { "season": "2000/01", "club": "c0138-1918", "apps": 26, "goals": 1 },
+      { "season": "2001/02", "club": "c0138-1918", "apps": 24, "goals": 2 },
+      { "season": "2002/03", "club": "c0018-1943", "apps": 31, "goals": 1 },
+      { "season": "2003/04", "club": "c0018-1943", "apps": 20, "goals": 2 },
+      { "season": "2004/05", "club": "c0018-1943", "apps": 1, "goals": 0 },
+      { "season": "2005/06", "club": "c0018-1943", "apps": 13, "goals": 0 },
+      { "season": "2006/07", "club": "c1752-1900", "apps": 30, "goals": 0 },
+      { "season": "2007/08", "club": "c1752-1900", "apps": 21, "goals": 1 },
+      { "season": "2008/09", "club": "c0003-1911", "apps": 15, "goals": 0 },
+      { "season": "2009/10", "club": "c0003-1911", "apps": 19, "goals": 0 },
+      { "season": "2010/11", "club": "c0003-1911", "apps": 14, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U19", "from": 1997, "to": 1997 },
+      { "team": "ENG", "from": 2003, "to": 2003, "caps": 8, "goals": 0 },
+      { "team": "ENG", "from": 2004, "to": 2004, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LTE" }
+  }
+}

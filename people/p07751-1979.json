@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Wilfred Groot", "given": "Wilfred", "family": "Groot" },
+  "born": "1979",
+  "nationality": "NED",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2008,
+    "mainClub": "c1773-1888",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2000/01", "club": "c1773-1888" },
+      { "season": "2001/02", "club": "c1773-1888", "apps": 24, "goals": 20 },
+      { "season": "2002/03", "club": "c1773-1888", "apps": 24, "goals": 16 },
+      { "season": "2003/04", "club": "c1773-1888", "apps": 28, "goals": 18 },
+      { "season": "2004/05", "club": "c1773-1888", "apps": 29, "goals": 12 },
+      { "season": "2005/06", "club": "c1773-1888", "apps": 30, "goals": 14 },
+      { "season": "2006/07", "club": "c0628-1907", "apps": 25, "goals": 10 },
+      { "season": "2008/09", "club": "c1286-1914" },
+      { "season": "2009/10", "club": "c1286-1914" },
+      { "season": "2010/11", "club": "c1286-1914" },
+      { "season": "2011/12", "club": "c1286-1914" },
+      { "season": "2012/13", "club": "c1286-1914" },
+      { "season": "2013/14", "club": "c1286-1914" },
+      { "season": "2014/15", "club": "c1286-1914" },
+      { "season": "2015/16", "club": "c1286-1914" },
+      { "season": "2016/17", "club": "c1286-1914" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2010, "to": 2010 },
+      { "team": "NED", "from": 2011, "to": 2011 },
+      { "team": "NED", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TKU" }
+  }
+}

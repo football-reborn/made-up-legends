@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Fernand Cabello", "given": "Fernand", "family": "Cabello" },
+  "born": "1993",
+  "nationality": "SUI",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2019,
+    "mainClub": "c1563-1898",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 99,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2010", "club": "c1563-1898" },
+      { "season": "2011", "club": "c1563-1898" },
+      { "season": "2012", "club": "c1563-1898" },
+      { "season": "2013", "club": "c1563-1898" },
+      { "season": "2014", "club": "c1563-1898" },
+      { "season": "2015", "club": "c1563-1898" },
+      { "season": "2016/17", "club": "c1563-1898" },
+      { "season": "2017/18", "club": "c1563-1898" },
+      { "season": "2018/19", "club": "c1563-1898" },
+      { "season": "2019/20", "club": "c1563-1898" },
+      { "season": "2021/22", "clubName": "Dorkeka Swifts" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 2015, "to": 2015 },
+      { "team": "SUI", "from": 2016, "to": 2016 },
+      { "team": "SUI", "from": 2017, "to": 2017 },
+      { "team": "SUI", "from": 2018, "to": 2018 },
+      { "team": "SUI", "from": 2019, "to": 2019 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DQG" }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Gerardo Salinas", "given": "Gerardo", "family": "Salinas" },
+  "born": "1974",
+  "nationality": "PAR",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2000,
+    "mainClub": "c0309-1857",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1993", "club": "c0926-1969" },
+      { "season": "1994", "club": "c0926-1969" },
+      { "season": "1995", "clubName": "Sporting Mizuyama" },
+      { "season": "1995", "club": "c0926-1969" },
+      { "season": "1996", "clubName": "Sporting Mizuyama" },
+      { "season": "1997", "clubName": "Sporting Mizuyama" },
+      { "season": "1998", "clubName": "Sporting Mizuyama" },
+      { "season": "1998/99", "club": "c0514-1910", "apps": 18, "goals": 3 },
+      { "season": "1999/00", "club": "c0514-1910", "apps": 16, "goals": 1 },
+      { "season": "2000/01", "club": "c0514-1910", "apps": 13, "goals": 1 },
+      { "season": "2002/03", "clubName": "FK Novoov" },
+      { "season": "2003/04", "club": "c0309-1857", "apps": 7, "goals": 0 },
+      { "season": "2005", "club": "c1817-1992" },
+      { "season": "2006", "club": "c1817-1992" },
+      { "season": "2006/07", "club": "c0771-1938", "apps": 22, "goals": 1 },
+      { "season": "2007/08", "clubName": "Atromitos Limaki", "apps": 22, "goals": 0 },
+      { "season": "2008/09", "clubName": "Atromitos Limaki", "apps": 21, "goals": 0 },
+      { "season": "2009/10", "club": "c1109-1884" },
+      { "season": "2010/11", "club": "c1109-1884" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1994, "to": 1994 },
+      { "team": "PAR", "from": 1995, "to": 1995 },
+      { "team": "PAR", "from": 1996, "to": 1996 },
+      { "team": "PAR", "from": 1997, "to": 1997 },
+      { "team": "PAR", "from": 1998, "to": 1998 },
+      { "team": "PAR", "from": 1999, "to": 1999 },
+      { "team": "PAR", "from": 2000, "to": 2000 },
+      { "team": "PAR", "from": 2001, "to": 2001 },
+      { "team": "PAR", "from": 2002, "to": 2002 },
+      { "team": "PAR", "from": 2003, "to": 2003 },
+      { "team": "PAR", "from": 2004, "to": 2004 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MFV" }
+  }
+}

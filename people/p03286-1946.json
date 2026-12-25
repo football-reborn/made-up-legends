@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Géza Szabó", "given": "Géza", "family": "Szabó" },
+  "born": "1946",
+  "nationality": "HUN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1977,
+    "mainClub": "c0398-1906",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1964/65", "club": "c0398-1906" },
+      { "season": "1965/66", "club": "c0398-1906" },
+      { "season": "1966/67", "club": "c0398-1906" },
+      { "season": "1967/68", "club": "c0398-1906" },
+      { "season": "1968/69", "club": "c0398-1906" },
+      { "season": "1969/70", "club": "c0398-1906" },
+      { "season": "1970/71", "club": "c0398-1906" },
+      { "season": "1971/72", "club": "c0398-1906" },
+      { "season": "1972/73", "club": "c0398-1906" },
+      { "season": "1973/74", "club": "c0398-1906" },
+      { "season": "1974/75", "club": "c1785-1892", "apps": 15, "goals": 4 },
+      { "season": "1975/76", "club": "c1785-1892", "apps": 26, "goals": 9 },
+      { "season": "1976/77", "club": "c1785-1892", "apps": 29, "goals": 7 },
+      { "season": "1977/78", "club": "c1785-1892", "apps": 34, "goals": 5 },
+      { "season": "1978/79", "club": "c1785-1892", "apps": 22, "goals": 5 },
+      { "season": "1979/80", "club": "c1785-1892" },
+      { "season": "1979/80", "club": "c0398-1906", "apps": 1, "goals": 0 },
+      { "season": "1979/80", "clubName": "Namdong SC", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1971, "to": 1971 },
+      { "team": "HUN", "from": 1972, "to": 1972 },
+      { "team": "HUN", "from": 1973, "to": 1973 },
+      { "team": "HUN", "from": 1974, "to": 1974 },
+      { "team": "HUN", "from": 1975, "to": 1975 },
+      { "team": "HUN", "from": 1976, "to": 1976 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LML" }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Ernesto Colombini", "given": "Ernesto", "family": "Colombini" },
+  "born": "1953",
+  "nationality": "ARG",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1979,
+    "mainClub": "c0436-1891",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 99,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1970/71", "club": "c1814-1892", "apps": 9, "goals": 0 },
+      { "season": "1971/72", "club": "c1814-1892", "apps": 37, "goals": 1 },
+      { "season": "1972/73", "club": "c1814-1892", "apps": 46, "goals": 2 },
+      { "season": "1973/74", "club": "c1814-1892", "apps": 44, "goals": 1 },
+      { "season": "1974/75", "club": "c1814-1892", "apps": 43, "goals": 1 },
+      { "season": "1975/76", "club": "c1814-1892", "apps": 42, "goals": 1 },
+      { "season": "1976/77", "club": "c1814-1892", "apps": 39, "goals": 1 },
+      { "season": "1977/78", "club": "c1814-1892", "apps": 12, "goals": 0 },
+      { "season": "1977/78", "club": "c0436-1891", "apps": 24, "goals": 1 },
+      { "season": "1978/79", "club": "c0436-1891", "apps": 39, "goals": 0 },
+      { "season": "1979/80", "club": "c0436-1891", "apps": 38, "goals": 0 },
+      { "season": "1980/81", "club": "c0436-1891", "apps": 39, "goals": 1 },
+      { "season": "1981/82", "club": "c1038-1892", "apps": 22, "goals": 3 },
+      { "season": "1982/83", "club": "c1038-1892", "apps": 26, "goals": 5 },
+      { "season": "1983/84", "club": "c1195-1948", "apps": 10, "goals": 1 },
+      { "season": "1983/84", "club": "c0429-1889", "apps": 6, "goals": 0 },
+      { "season": "1984/85", "club": "c0429-1889", "apps": 12, "goals": 0 },
+      { "season": "1985/86", "club": "c0429-1889", "apps": 17, "goals": 2 },
+      { "season": "1986/87", "club": "c0429-1889", "apps": 3, "goals": 1 },
+      { "season": "1987/88", "club": "c0429-1889", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U23", "from": 1973, "to": 1973 },
+      { "team": "ARG", "from": 1978, "to": 1978 },
+      { "team": "ARG", "from": 1979, "to": 1979 },
+      { "team": "ARG", "from": 1980, "to": 1980 },
+      { "team": "ARG", "from": 1981, "to": 1981 },
+      { "team": "ARG", "from": 1982, "to": 1982 },
+      { "team": "ARG", "from": 1983, "to": 1983 },
+      { "team": "ARG", "from": 1984, "to": 1984 },
+      { "team": "ARG", "from": 1985, "to": 1985 },
+      { "team": "ARG", "from": 1986, "to": 1986 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HNQ" }
+  }
+}

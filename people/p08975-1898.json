@@ -1,0 +1,112 @@
+{
+  "name": { "known": "Luc Samaké", "given": "Luc", "family": "Samaké" },
+  "born": "1898",
+  "nationality": "BEL",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RFW", "level": 3 },
+      { "position": "LFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1924,
+    "mainClub": "c1476-1906",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 250,
+        "finishing": 213,
+        "longShots": 232,
+        "shortPassing": 250,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 232,
+        "determination": 250,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 156,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 250,
+        "bigGameTemperament": 194
+      }
+    },
+    "nationalTeam": [
+      { "team": "BEL", "from": 1919, "to": 1919 },
+      { "team": "BEL", "from": 1920, "to": 1920 },
+      { "team": "BEL", "from": 1921, "to": 1921 },
+      { "team": "BEL", "from": 1922, "to": 1922 },
+      { "team": "BEL", "from": 1923, "to": 1923 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BKW" }
+  }
+}

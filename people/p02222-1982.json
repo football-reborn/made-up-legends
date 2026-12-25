@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Sergei Korneev", "given": "Sergei", "family": "Korneev" },
+  "born": "1982",
+  "nationality": "RUS",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2006,
+    "mainClub": "c0895-1889",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 137,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "c0952-1902" },
+      { "season": "1999/00", "club": "c0952-1902" },
+      { "season": "2000/01", "club": "c0952-1902" },
+      { "season": "2001/02", "club": "c0952-1902" },
+      { "season": "2002/03", "club": "c0952-1902" },
+      { "season": "2003/04", "club": "c1394-1912" },
+      { "season": "2004/05", "club": "c0895-1889" },
+      { "season": "2005/06", "club": "c0895-1889" },
+      { "season": "2006/07", "club": "c0895-1889" },
+      { "season": "2007/08", "club": "c0895-1889" },
+      { "season": "2008/09", "club": "c0895-1889" },
+      { "season": "2009/10", "club": "c0895-1889" },
+      { "season": "2010/11", "clubName": "Ittihad Bab Safi" },
+      { "season": "2011/12", "clubName": "Mezőhely AC" },
+      { "season": "2012/13", "clubName": "Hamseong United" },
+      { "season": "2013/14", "club": "c0952-1902" },
+      { "season": "2014/15", "club": "c0952-1902" },
+      { "season": "2015/16", "club": "c0952-1902" }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "from": 2004, "to": 2004 },
+      { "team": "RUS", "from": 2005, "to": 2005 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VSI" }
+  }
+}

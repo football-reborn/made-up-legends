@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Hany Abdou", "given": "Hany", "family": "Abdou" },
+  "born": "1978",
+  "nationality": "EGY",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2004,
+    "mainClub": "c0975-1978",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 213,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1997", "clubName": "Bjørdal Boldklub" },
+      { "season": "1998", "clubName": "Bjørdal Boldklub" },
+      { "season": "1999", "club": "c0973-2017" },
+      { "season": "2000", "club": "c0973-2017" },
+      { "season": "2001", "club": "c0975-1978", "apps": 14, "goals": 3 },
+      { "season": "2002", "club": "c0975-1978", "apps": 17, "goals": 1 },
+      { "season": "2003", "club": "c0975-1978", "apps": 27, "goals": 5 },
+      { "season": "2004", "club": "c0975-1978", "apps": 26, "goals": 2 },
+      { "season": "2005/06", "club": "c1825-1972", "apps": 19, "goals": 0 },
+      { "season": "2005", "club": "c0975-1978", "apps": 6, "goals": 0 },
+      { "season": "2006", "club": "c1340-1984", "apps": 17, "goals": 0 },
+      { "season": "2007/08", "club": "c1825-1972", "apps": 26, "goals": 0 },
+      { "season": "2007", "club": "c1340-1984", "apps": 10, "goals": 0 },
+      { "season": "2008/09", "club": "c1825-1972", "apps": 29, "goals": 1 },
+      { "season": "2009", "club": "c1340-1984", "apps": 14, "goals": 0 },
+      { "season": "2010", "club": "c1340-1984", "apps": 22, "goals": 0 },
+      { "season": "2011", "club": "c1340-1984", "apps": 21, "goals": 0 },
+      { "season": "2012", "club": "c1819-2003", "apps": 22, "goals": 0 },
+      { "season": "2013", "club": "c1819-2003", "apps": 17, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "from": 2002, "to": 2002 },
+      { "team": "EGY", "from": 2003, "to": 2003 },
+      { "team": "EGY", "from": 2004, "to": 2004 },
+      { "team": "EGY", "from": 2005, "to": 2005 },
+      { "team": "EGY", "from": 2006, "to": 2006 },
+      { "team": "EGY", "from": 2007, "to": 2007 },
+      { "team": "EGY", "from": 2008, "to": 2008 },
+      { "team": "EGY", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RUH" }
+  }
+}

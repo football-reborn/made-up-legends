@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Nicolas Pirard", "given": "Nicolas", "family": "Pirard" },
+  "born": "1993",
+  "nationality": "BEL",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2019,
+    "mainClub": "c1350-1987",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 99,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 137,
+        "determination": 99,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 99,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 80,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c1350-1987" },
+      { "season": "2015/16", "club": "c1350-1987" },
+      { "season": "2016/17", "club": "c0994-1908" },
+      { "season": "2017/18", "club": "c0994-1908" },
+      { "season": "2018/19", "club": "c0994-1908" },
+      { "season": "2019/20", "club": "c0994-1908" },
+      { "season": "2019/20", "clubName": "Grupo Desportivo Espedo", "apps": 23, "goals": 7 },
+      { "season": "2020/21", "club": "c1001-1919" },
+      { "season": "2021/22", "clubName": "FC Nijdijk", "apps": 29, "goals": 9 },
+      { "season": "2022/23", "clubName": "FC Nijdijk", "apps": 7, "goals": 0 },
+      { "season": "2022/23", "club": "c1168-1975", "apps": 6, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 2013, "to": 2013, "caps": 1, "goals": 1 },
+      { "team": "BEL", "from": 2014, "to": 2014 },
+      { "team": "BEL", "from": 2015, "to": 2015 },
+      { "team": "BEL", "from": 2016, "to": 2016 },
+      { "team": "BEL", "from": 2017, "to": 2017 },
+      { "team": "BEL", "from": 2018, "to": 2018 },
+      { "team": "BEL", "from": 2019, "to": 2019 },
+      { "team": "BEL", "from": 2020, "to": 2020 },
+      { "team": "BEL", "from": 2021, "to": 2021, "caps": 5, "goals": 2 },
+      { "team": "BEL", "from": 2022, "to": 2022, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KUA" }
+  }
+}

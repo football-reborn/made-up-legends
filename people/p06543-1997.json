@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Holger Dornbusch", "given": "Holger", "family": "Dornbusch" },
+  "born": "1997",
+  "nationality": "GER",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "RDF", "level": 1 },
+      { "position": "LDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2023,
+    "mainClub": "c1754-1902",
+    "categories": {
+      "technical": 42,
+      "physical": 61,
+      "mental": 42,
+      "tactical": 61,
+      "goalkeeping": 213,
+      "intangibles": 99
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 61,
+        "agility": 23,
+        "balance": 61,
+        "strength": 61,
+        "stamina": 61,
+        "elevation": 61,
+        "reactions": 175,
+        "flexibility": 42,
+        "robustness": 42
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 42,
+        "leadership": 42,
+        "flair": 23,
+        "determination": 80,
+        "aggression": 7,
+        "bravery": 42,
+        "stability": 42,
+        "concentration": 80,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 42,
+        "offTheBall": 23,
+        "anticipation": 61,
+        "vision": 7,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 42,
+        "tacticalDiscipline": 61,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 175,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 194,
+        "sweeping": 194,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 99,
+        "ambition": 80,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c0946-1928", "apps": 23, "goals": 0 },
+      { "season": "2019/20", "club": "c0946-1928", "apps": 19, "goals": 0 },
+      { "season": "2020/21", "club": "c0946-1928", "apps": 26, "goals": 0 },
+      { "season": "2021/22", "club": "c1385-1945", "apps": 23, "goals": 0 },
+      { "season": "2022/23", "club": "c1385-1945", "apps": 36, "goals": 0 },
+      { "season": "2023/24", "club": "c1385-1945", "apps": 35, "goals": 0 },
+      { "season": "2024/25", "club": "c1754-1902", "apps": 15, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 2024, "to": 2024, "caps": 1, "goals": 0, "conceded": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EMX" }
+  }
+}

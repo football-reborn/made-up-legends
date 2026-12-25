@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Konrad Lederer", "given": "Konrad", "family": "Lederer" },
+  "born": "1914",
+  "nationality": "AUT",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1938,
+    "mainClub": "c0002-1898",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 118,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 99,
+        "stability": 80,
+        "concentration": 99,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 42,
+        "offTheBall": 156,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1933/34", "club": "c0002-1898" },
+      { "season": "1934/35", "club": "c0002-1898" },
+      { "season": "1935/36", "club": "c0002-1898" },
+      { "season": "1936/37", "club": "c0002-1898" },
+      { "season": "1937/38", "club": "c0002-1898" },
+      { "season": "1938/39", "club": "c0002-1898" },
+      { "season": "1939/40", "club": "c1770-1906" },
+      { "season": "1940/41", "club": "c1770-1906" },
+      { "season": "1941/42", "club": "c1770-1906" },
+      { "season": "1942/43", "club": "c1634-1929" },
+      { "season": "1943/44", "club": "c1634-1929" },
+      { "season": "1944/45", "club": "c1294-1891", "apps": 9, "goals": 0 },
+      { "season": "1945/46", "club": "c1294-1891", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "squad": "U18", "from": 1931, "to": 1931 },
+      { "team": "AUT", "squad": "U18", "from": 1932, "to": 1932 },
+      { "team": "AUT", "squad": "U21", "from": 1934, "to": 1934 },
+      { "team": "AUT", "squad": "U21", "from": 1935, "to": 1935 },
+      { "team": "AUT", "squad": "U21", "from": 1936, "to": 1936 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BOV" }
+  }
+}

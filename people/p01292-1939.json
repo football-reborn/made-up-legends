@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Hristo Pirgov", "given": "Hristo", "family": "Pirgov" },
+  "born": "1939",
+  "nationality": "BUL",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1964,
+    "mainClub": "c0808-1906",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1959/60", "club": "c0762-1910" },
+      { "season": "1960/61", "club": "c0762-1910" },
+      { "season": "1961/62", "club": "c0762-1910" },
+      { "season": "1962/63", "club": "c0808-1906" },
+      { "season": "1963/64", "club": "c0808-1906" },
+      { "season": "1964/65", "club": "c0808-1906" },
+      { "season": "1965/66", "club": "c0808-1906" },
+      { "season": "1966/67", "club": "c0467-1896", "apps": 37, "goals": 2 },
+      { "season": "1967/68", "club": "c0467-1896", "apps": 17, "goals": 1 },
+      { "season": "1968/69", "club": "c0467-1896", "apps": 29, "goals": 0 },
+      { "season": "1969/70", "club": "c0467-1896", "apps": 27, "goals": 1 },
+      { "season": "1970/71", "club": "c0467-1896", "apps": 13, "goals": 0 },
+      { "season": "1971/72", "club": "c0762-1910", "apps": 31, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 1965, "to": 1965 },
+      { "team": "BUL", "from": 1966, "to": 1966 },
+      { "team": "BUL", "from": 1967, "to": 1967 },
+      { "team": "BUL", "from": 1968, "to": 1968 },
+      { "team": "BUL", "from": 1969, "to": 1969 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LUV" }
+  }
+}

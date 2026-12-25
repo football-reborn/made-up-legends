@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Perica Stojak", "given": "Perica", "family": "Stojak" },
+  "born": "1971",
+  "nationality": "SRB",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1997,
+    "mainClub": "c0148-1929",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 118,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1989/90", "clubName": "Akayama FC", "apps": 34, "goals": 10 },
+      { "season": "1990/91", "club": "c0148-1929", "apps": 25, "goals": 0 },
+      { "season": "1991/92", "club": "c0148-1929", "apps": 30, "goals": 10 },
+      { "season": "1992/93", "club": "c0148-1929", "apps": 29, "goals": 16 },
+      { "season": "1993/94", "club": "c0148-1929", "apps": 24, "goals": 9 },
+      { "season": "1994/95", "club": "c0148-1929", "apps": 34, "goals": 18 },
+      { "season": "1995/96", "club": "c0148-1929", "apps": 32, "goals": 5 },
+      { "season": "1996/97", "club": "c0148-1929", "apps": 27, "goals": 7 },
+      { "season": "1997/98", "club": "c0148-1929", "apps": 18, "goals": 8 },
+      { "season": "1998/99", "club": "c0148-1929", "apps": 14, "goals": 5 },
+      { "season": "1999/00", "club": "c0852-1928", "apps": 15, "goals": 5 },
+      { "season": "1999/00", "club": "c0110-1906", "apps": 19, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "from": 1990, "to": 1990, "caps": 2, "goals": 0 },
+      { "team": "SRB", "from": 1991, "to": 1991 },
+      { "team": "SRB", "from": 1992, "to": 1992, "caps": 3, "goals": 0 },
+      { "team": "SRB", "from": 1993, "to": 1993, "caps": 8, "goals": 0 },
+      { "team": "SRB", "from": 1994, "to": 1994, "caps": 7, "goals": 1 },
+      { "team": "SRB", "from": 1995, "to": 1995, "caps": 8, "goals": 0 },
+      { "team": "SRB", "from": 1996, "to": 1996, "caps": 4, "goals": 0 },
+      { "team": "SRB", "from": 1997, "to": 1997, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EER" }
+  }
+}

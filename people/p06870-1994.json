@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Loris Demirkol", "given": "Loris", "family": "Demirkol" },
+  "born": "1994",
+  "nationality": "SUI",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2023,
+    "mainClub": "c1684-1940",
+    "categories": {
+      "technical": 194,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 156,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 194,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "c0911-1905" },
+      { "season": "2013/14", "club": "c0911-1905" },
+      { "season": "2018/19", "club": "c1684-1940" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "squad": "U20", "from": 2014, "to": 2014 },
+      { "team": "SUI", "squad": "U23", "from": 2014, "to": 2014 },
+      { "team": "SUI", "squad": "U23", "from": 2015, "to": 2015 },
+      { "team": "SUI", "from": 2014, "to": 2014, "caps": 4, "goals": 1 },
+      { "team": "SUI", "from": 2015, "to": 2015, "caps": 2, "goals": 1 },
+      { "team": "SUI", "from": 2016, "to": 2016, "caps": 4, "goals": 0 },
+      { "team": "SUI", "squad": "Olympic", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WDF" }
+  }
+}

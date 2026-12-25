@@ -1,0 +1,17 @@
+{
+  "name": "Atlético Espães",
+  "shortName": "ESS",
+  "country": "POR",
+  "founded": "1905",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "chief", "charge": "serpens" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#efe6d4", "socks": "#7fbcdc" },
+      "away": { "shirt": "#efe6d4", "shorts": "#7fbcdc", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Fontum Ursorum", "cloneShortName": "VMD" }
+  }
+}

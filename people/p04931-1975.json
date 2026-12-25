@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Lajos Csörgei", "given": "Lajos", "family": "Csörgei" },
+  "born": "1975",
+  "nationality": "HUN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CDM", "level": 3 },
+      { "position": "LDF", "level": 3 },
+      { "position": "CDF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2001,
+    "mainClub": "c0667-1930",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 232,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 232,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 250,
+        "adaptability": 250,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1992", "clubName": "Clube Atlético Camapoã" },
+      { "season": "1993", "clubName": "Clube Atlético Camapoã", "apps": 0 },
+      { "season": "1993", "club": "c1369-1951", "apps": 0 },
+      { "season": "1994", "club": "c0167-1924", "apps": 0, "goals": 0 },
+      { "season": "1995", "club": "c0167-1924", "apps": 4, "goals": 0 },
+      { "season": "1996", "club": "c0167-1924", "apps": 23, "goals": 0 },
+      { "season": "1997", "club": "c0167-1924", "apps": 24, "goals": 0 },
+      { "season": "1998", "club": "c0167-1924", "apps": 28, "goals": 0 },
+      { "season": "1999", "club": "c0667-1930", "apps": 20, "goals": 0 },
+      { "season": "2000", "club": "c0667-1930", "apps": 24, "goals": 1 },
+      { "season": "2001", "club": "c0667-1930", "apps": 9, "goals": 0 },
+      { "season": "2002", "club": "c1222-1985", "apps": 11, "goals": 0 },
+      { "season": "2003", "club": "c1438-1975", "apps": 18, "goals": 1 },
+      { "season": "2004", "club": "c1438-1975", "apps": 40, "goals": 1 },
+      { "season": "2005", "club": "c1438-1975", "apps": 17, "goals": 0 },
+      { "season": "2006", "club": "c0943-1920", "apps": 24, "goals": 0 },
+      { "season": "2007", "clubName": "Associação Torais" },
+      { "season": "2008", "clubName": "Khor Tawil SC", "apps": 20, "goals": 1 },
+      { "season": "2009", "clubName": "Khor Tawil SC", "apps": 24, "goals": 0 },
+      { "season": "2010", "club": "c1145-1928", "apps": 11, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1999, "to": 1999, "caps": 9, "goals": 2 },
+      { "team": "HUN", "from": 2000, "to": 2000, "caps": 10, "goals": 0 },
+      { "team": "HUN", "from": 2001, "to": 2001, "caps": 7, "goals": 0 },
+      { "team": "HUN", "from": 2001, "to": 2001, "caps": 2, "goals": 0 },
+      { "team": "HUN", "from": 2006, "to": 2006, "caps": 7, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SGG" }
+  }
+}

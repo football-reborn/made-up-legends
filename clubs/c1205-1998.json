@@ -1,0 +1,17 @@
+{
+  "name": "Racing Navador",
+  "shortName": "NVR",
+  "country": "MEX",
+  "founded": "1998",
+  "colours": { "primary": "#8054c0", "secondary": "#50b04a" },
+  "crest": { "partition": "bordure", "charge": "apis" },
+  "kits": [
+    {
+      "home": { "shirt": "#8054c0", "shorts": "#50b04a", "socks": "#8054c0" },
+      "away": { "shirt": "#50b04a", "shorts": "#8054c0", "socks": "#50b04a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Velanum Coronarum", "cloneShortName": "NHE" }
+  }
+}

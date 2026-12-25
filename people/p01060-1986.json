@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Pablo Lezama", "given": "Pablo", "family": "Lezama" },
+  "born": "1986",
+  "nationality": "URU",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2012,
+    "mainClub": "c0979-1927",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 232,
+        "tackling": 194,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2002/03", "clubName": "Lundvik BK" },
+      { "season": "2003/04", "club": "c0937-1927" },
+      { "season": "2004/05", "club": "c0937-1927" },
+      { "season": "2005/06", "club": "c0937-1927" },
+      { "season": "2006/07", "club": "c0937-1927" },
+      { "season": "2007/08", "club": "c0895-1889" },
+      { "season": "2008/09", "club": "c0895-1889" },
+      { "season": "2009/10", "club": "c0895-1889" },
+      { "season": "2010/11", "club": "c0979-1927", "apps": 31, "goals": 0 },
+      { "season": "2011/12", "club": "c0979-1927", "apps": 29, "goals": 0 },
+      { "season": "2012/13", "club": "c0979-1927", "apps": 28, "goals": 0 },
+      { "season": "2013/14", "club": "c0212-1894", "apps": 31, "goals": 0 },
+      { "season": "2014/15", "club": "c0212-1894", "apps": 32, "goals": 0 },
+      { "season": "2015/16", "club": "c0212-1894", "apps": 43, "goals": 1 },
+      { "season": "2016/17", "club": "c0212-1894", "apps": 42, "goals": 0 },
+      { "season": "2017/18", "club": "c0212-1894", "apps": 19, "goals": 0 },
+      { "season": "2018/19", "club": "c0895-1889" },
+      { "season": "2019/20", "club": "c0895-1889" },
+      { "season": "2020/21", "club": "c0895-1889" },
+      { "season": "2021/22", "club": "c0895-1889" },
+      { "season": "2022/23", "club": "c0895-1889" },
+      { "season": "2022/23", "club": "c0952-1902" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 2005, "to": 2005, "caps": 1, "goals": 0 },
+      { "team": "URU", "from": 2006, "to": 2006, "caps": 4, "goals": 1 },
+      { "team": "URU", "from": 2007, "to": 2007, "caps": 7, "goals": 0 },
+      { "team": "URU", "from": 2008, "to": 2008, "caps": 1, "goals": 0 },
+      { "team": "URU", "from": 2009, "to": 2009, "caps": 6, "goals": 0 },
+      { "team": "URU", "from": 2010, "to": 2010, "caps": 7, "goals": 0 },
+      { "team": "URU", "from": 2011, "to": 2011, "caps": 6, "goals": 1 },
+      { "team": "URU", "from": 2012, "to": 2012, "caps": 9, "goals": 0 },
+      { "team": "URU", "from": 2013, "to": 2013, "caps": 5, "goals": 1 },
+      { "team": "URU", "squad": "U21", "from": 2008, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MHV" }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Jerrel van Assendelft", "given": "Jerrel", "family": "van Assendelft" },
+  "born": "1980",
+  "nationality": "NED",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2006,
+    "mainClub": "c0360-1921",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "c1373-1943", "apps": 1, "goals": 0 },
+      { "season": "1998/99", "club": "c1151-1954", "apps": 25, "goals": 2 },
+      { "season": "1999/00", "club": "c1151-1954", "apps": 31, "goals": 1 },
+      { "season": "2000/01", "club": "c1151-1954", "apps": 27, "goals": 2 },
+      { "season": "2001/02", "club": "c1802-1917", "apps": 5, "goals": 1 },
+      { "season": "2002/03", "club": "c1802-1917", "apps": 4, "goals": 0 },
+      { "season": "2003/04", "club": "c1095-1963", "apps": 25, "goals": 2 },
+      { "season": "2004/05", "club": "c1802-1917", "apps": 0, "goals": 0 },
+      { "season": "2005/06", "club": "c1868-1916", "apps": 9, "goals": 0 },
+      { "season": "2005/06", "club": "c0360-1921", "apps": 7, "goals": 1 },
+      { "season": "2006/07", "club": "c0360-1921", "apps": 21, "goals": 0 },
+      { "season": "2007/08", "club": "c0360-1921", "apps": 32, "goals": 4 },
+      { "season": "2008/09", "club": "c0360-1921", "apps": 27, "goals": 4 },
+      { "season": "2009/10", "club": "c0870-1906", "apps": 15, "goals": 1 },
+      { "season": "2009/10", "club": "c0852-1928", "apps": 1, "goals": 0 },
+      { "season": "2010/11", "club": "c0852-1928", "apps": 18, "goals": 3 },
+      { "season": "2012", "clubName": "FC Wadi Hadid", "apps": 17, "goals": 1 },
+      { "season": "2013", "clubName": "FC Wadi Hadid", "apps": 6, "goals": 0 },
+      { "season": "2014", "clubName": "FC Wadi Hadid", "apps": 2, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U21", "from": 2000, "to": 2000 },
+      { "team": "NED", "squad": "U21", "from": 2001, "to": 2001 },
+      { "team": "NED", "squad": "U21", "from": 2002, "to": 2002 },
+      { "team": "NED", "from": 2001, "to": 2001, "caps": 2, "goals": 1 },
+      { "team": "NED", "from": 2008, "to": 2008, "caps": 2, "goals": 0 },
+      { "team": "NED", "from": 2009, "to": 2009, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SFT" }
+  }
+}

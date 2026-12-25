@@ -1,0 +1,112 @@
+{
+  "name": { "known": "Gehad Youssef", "given": "Gehad", "family": "Youssef" },
+  "born": "1995",
+  "nationality": "EGY",
+  "appearance": { "height": 197 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "c0999-1908",
+    "categories": {
+      "technical": 23,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 175,
+        "distribution": 118,
+        "sweeping": 99,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0999-1908", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2020/21", "club": "c0999-1908", "apps": 1, "goals": 0, "conceded": 1 },
+      { "season": "2021/22", "club": "c0999-1908", "apps": 5, "goals": 0, "conceded": 2 },
+      { "season": "2022/23", "clubName": "Sártelek FC", "apps": 3, "conceded": 0 },
+      { "season": "2023/24", "clubName": "Sártelek FC", "apps": 13, "conceded": 14 },
+      { "season": "2024/25", "clubName": "Sártelek FC", "apps": 6, "conceded": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "from": 2024, "to": 2024, "caps": 1, "goals": 0, "conceded": 2 },
+      { "team": "EGY", "from": 2025, "to": 2025, "caps": 4, "goals": 0, "conceded": 1 },
+      { "team": "EGY", "from": 2026, "to": 2026, "caps": 13, "goals": 0, "conceded": 8 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FTF" }
+  }
+}

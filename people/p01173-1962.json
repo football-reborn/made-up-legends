@@ -1,0 +1,144 @@
+{
+  "name": { "known": "George Kollie", "given": "George", "family": "Kollie" },
+  "born": "1962",
+  "nationality": "LBR",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1988,
+    "mainClub": "c0173-1905",
+    "categories": {
+      "technical": 42,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 232,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 80,
+        "tackling": 23,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 213,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 250,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 213,
+        "flair": 80,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 250,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 250,
+        "communication": 250,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 250,
+        "handling": 250,
+        "parrying": 213,
+        "aerialCommand": 232,
+        "oneOnOnes": 232,
+        "gkPositioning": 232,
+        "distribution": 156,
+        "sweeping": 194,
+        "penaltySaving": 232
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 61,
+        "adaptability": 213,
+        "injuryResistance": 232,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1982/83", "clubName": "Zorya Novoets" },
+      { "season": "1982/83", "club": "c0173-1905", "apps": 9, "goals": 0, "conceded": 1 },
+      { "season": "1983/84", "club": "c0173-1905", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "1984/85", "club": "c0173-1905", "apps": 19, "goals": 0, "conceded": 19 },
+      { "season": "1985/86", "club": "c0173-1905", "apps": 32, "goals": 0, "conceded": 22 },
+      { "season": "1986/87", "club": "c0173-1905", "apps": 33, "goals": 0, "conceded": 28 },
+      { "season": "1987/88", "club": "c0173-1905", "apps": 33, "goals": 0, "conceded": 24 },
+      { "season": "1988/89", "club": "c0173-1905", "apps": 33, "goals": 0, "conceded": 31 },
+      { "season": "1989/90", "club": "c0173-1905", "apps": 33, "goals": 1 },
+      { "season": "1990/91", "club": "c0173-1905", "apps": 34, "goals": 0, "conceded": 41 },
+      { "season": "1991/92", "club": "c0873-1900", "apps": 32, "goals": 0, "conceded": 19 },
+      { "season": "1992/93", "club": "c0873-1900", "apps": 34, "goals": 0, "conceded": 27 },
+      { "season": "1993/94", "club": "c1815-1882", "apps": 37, "goals": 0, "conceded": 42 },
+      { "season": "1994/95", "club": "c1815-1882", "apps": 19, "goals": 0, "conceded": 24 },
+      { "season": "1995/96", "club": "c1815-1882", "apps": 37, "goals": 0, "conceded": 44 },
+      { "season": "1996/97", "club": "c1815-1882", "apps": 34, "goals": 0, "conceded": 54 },
+      { "season": "1997/98", "club": "c0717-1877", "apps": 38, "goals": 0, "conceded": 33 },
+      { "season": "1998/99", "club": "c0717-1877", "apps": 32, "goals": 0, "conceded": 25 },
+      { "season": "1999/00", "club": "c0717-1877", "apps": 29, "goals": 0, "conceded": 18 },
+      { "season": "2000/01", "club": "c0717-1877", "apps": 33, "goals": 0, "conceded": 21 },
+      { "season": "2001/02", "club": "c0717-1877", "apps": 21, "goals": 0, "conceded": 13 },
+      { "season": "2002/03", "club": "c0717-1877", "apps": 33, "goals": 0, "conceded": 32 },
+      { "season": "2007/08", "clubName": "Zorya Novoets", "apps": 1, "goals": 0, "conceded": 1, "comeback": true }
+    ],
+    "nationalTeam": [
+      { "team": "LBR", "from": 1987, "to": 1987, "caps": 6, "goals": 0, "conceded": 2 },
+      { "team": "LBR", "from": 1988, "to": 1988, "caps": 11, "goals": 0, "conceded": 11 },
+      { "team": "LBR", "from": 1989, "to": 1989, "caps": 5, "goals": 0, "conceded": 3 },
+      { "team": "LBR", "from": 1990, "to": 1990, "caps": 15, "goals": 0, "conceded": 10 },
+      { "team": "LBR", "from": 1991, "to": 1991, "caps": 8, "goals": 0, "conceded": 13 },
+      { "team": "LBR", "from": 1992, "to": 1992, "caps": 11, "goals": 0, "conceded": 9 },
+      { "team": "LBR", "from": 1993, "to": 1993, "caps": 9, "goals": 0, "conceded": 5 },
+      { "team": "LBR", "from": 1994, "to": 1994, "caps": 7, "goals": 0, "conceded": 1 },
+      { "team": "LBR", "from": 1995, "to": 1995, "caps": 7, "goals": 0, "conceded": 8 },
+      { "team": "LBR", "from": 1996, "to": 1996, "caps": 18, "goals": 0, "conceded": 12 },
+      { "team": "LBR", "from": 1997, "to": 1997, "caps": 11, "goals": 0, "conceded": 4 },
+      { "team": "LBR", "from": 1998, "to": 1998, "caps": 12, "goals": 0, "conceded": 5 },
+      { "team": "LBR", "from": 1999, "to": 1999, "caps": 5, "goals": 0, "conceded": 1 },
+      { "team": "LBR", "from": 2000, "to": 2000, "caps": 7, "goals": 0, "conceded": 4 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WSM" }
+  }
+}

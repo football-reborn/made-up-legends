@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Henk Lips", "given": "Henk", "family": "Lips" },
+  "born": "1970",
+  "nationality": "NED",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1996,
+    "mainClub": "c1852-1925",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1986", "club": "c1852-1925" },
+      { "season": "1987", "club": "c1852-1925" },
+      { "season": "1988", "club": "c1852-1925" },
+      { "season": "1989", "club": "c1852-1925" },
+      { "season": "1990", "club": "c1852-1925" },
+      { "season": "1991", "club": "c1852-1925" },
+      { "season": "1992", "club": "c1852-1925" },
+      { "season": "1993", "club": "c1852-1925" },
+      { "season": "1994", "club": "c1852-1925" },
+      { "season": "1995", "club": "c1852-1925" },
+      { "season": "1996", "club": "c1852-1925" },
+      { "season": "2003", "club": "c1852-1925" },
+      { "season": "2004", "club": "c1852-1925" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1989, "to": 1989 },
+      { "team": "NED", "from": 1990, "to": 1990 },
+      { "team": "NED", "from": 1991, "to": 1991 },
+      { "team": "NED", "from": 1992, "to": 1992 },
+      { "team": "NED", "from": 1993, "to": 1993 },
+      { "team": "NED", "from": 1994, "to": 1994 },
+      { "team": "NED", "from": 1995, "to": 1995 },
+      { "team": "NED", "from": 1996, "to": 1996 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YPB" }
+  }
+}

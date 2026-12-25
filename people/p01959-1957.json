@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Glen Tranberg", "given": "Glen", "family": "Tranberg" },
+  "born": "1957",
+  "nationality": "DEN",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1987,
+    "mainClub": "c0808-1906",
+    "categories": {
+      "technical": 61,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 194,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 213,
+        "vision": 80,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 232,
+        "parrying": 232,
+        "aerialCommand": 232,
+        "oneOnOnes": 194,
+        "gkPositioning": 232,
+        "distribution": 99,
+        "sweeping": 80,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1976", "club": "c0366-1891" },
+      { "season": "1977", "club": "c0366-1891" },
+      { "season": "1978", "club": "c0366-1891" },
+      { "season": "1979", "club": "c1174-1956" },
+      { "season": "1980", "club": "c1174-1956" },
+      { "season": "1981", "club": "c1174-1956" },
+      { "season": "1982", "club": "c1174-1956" },
+      { "season": "1983", "club": "c1174-1956" },
+      { "season": "1983", "club": "c0808-1906" },
+      { "season": "1984", "club": "c1174-1956" },
+      { "season": "1985", "club": "c1174-1956" },
+      { "season": "1986", "club": "c1174-1956" },
+      { "season": "1987", "club": "c1174-1956" },
+      { "season": "1988", "club": "c1174-1956" },
+      { "season": "1989", "club": "c1174-1956" },
+      { "season": "1990", "clubName": "Guaraquara FC" },
+      { "season": "1991", "clubName": "Asteras Kalakastro" },
+      { "season": "1992", "club": "c1202-1922" },
+      { "season": "1993", "club": "c1202-1922" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 1984, "to": 1984 },
+      { "team": "DEN", "from": 1985, "to": 1985 },
+      { "team": "DEN", "from": 1986, "to": 1986 },
+      { "team": "DEN", "from": 1987, "to": 1987 },
+      { "team": "DEN", "from": 1988, "to": 1988 },
+      { "team": "DEN", "from": 1989, "to": 1989 },
+      { "team": "DEN", "from": 1990, "to": 1990 },
+      { "team": "DEN", "from": 1991, "to": 1991 },
+      { "team": "DEN", "from": 1992, "to": 1992 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "THL" }
+  }
+}

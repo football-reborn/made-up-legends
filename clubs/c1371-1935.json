@@ -1,0 +1,17 @@
+{
+  "name": "Sloboda Bregava",
+  "shortName": "BRG",
+  "country": "POL",
+  "founded": "1935",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "apis" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" },
+      "away": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Quercium Cervorum", "cloneShortName": "QEM" }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Luigi Ferrua", "given": "Luigi", "family": "Ferrua" },
+  "born": "1960",
+  "nationality": "ITA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1986,
+    "mainClub": "c0886-1910",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 156,
+        "balance": 194,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 137,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 118,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 232,
+        "communication": 232,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 250,
+        "versatility": 156,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1980/81", "club": "c0169-1939", "apps": 1, "goals": 0 },
+      { "season": "1981/82", "club": "c0169-1939", "apps": 31, "goals": 0 },
+      { "season": "1982/83", "club": "c0169-1939", "apps": 29, "goals": 4 },
+      { "season": "1983/84", "club": "c0169-1939", "apps": 3, "goals": 0 },
+      { "season": "1983/84", "club": "c0630-1886", "apps": 24, "goals": 1 },
+      { "season": "1984/85", "club": "c0630-1886", "apps": 28, "goals": 0 },
+      { "season": "1985/86", "club": "c0886-1910", "apps": 13, "goals": 0 },
+      { "season": "1986/87", "club": "c0378-1895", "apps": 6, "goals": 0 },
+      { "season": "1987/88", "club": "c0609-1896", "apps": 21, "goals": 0 },
+      { "season": "1988/89", "club": "c0609-1896", "apps": 6, "goals": 0 },
+      { "season": "1989/90", "club": "c0609-1896", "apps": 16, "goals": 0 },
+      { "season": "1990/91", "club": "c0609-1896", "apps": 21, "goals": 2 },
+      { "season": "1991/92", "club": "c0676-1901", "apps": 11, "goals": 0 },
+      { "season": "1992/93", "club": "c0760-1962", "apps": 13, "goals": 0 },
+      { "season": "1992/93", "club": "c1269-1909", "apps": 12, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U21", "from": 1981, "to": 1981 },
+      { "team": "ITA", "squad": "U21", "from": 1982, "to": 1982 },
+      { "team": "ITA", "from": 1983, "to": 1983, "caps": 4, "goals": 0 },
+      { "team": "ITA", "from": 1984, "to": 1984, "caps": 7, "goals": 1 },
+      { "team": "ITA", "from": 1985, "to": 1985, "caps": 8, "goals": 1 },
+      { "team": "ITA", "from": 1986, "to": 1986, "caps": 3, "goals": 0 },
+      { "team": "ITA", "from": 1987, "to": 1987, "caps": 5, "goals": 1 },
+      { "team": "ITA", "from": 1988, "to": 1988, "caps": 1, "goals": 1 },
+      { "team": "ITA", "from": 1989, "to": 1989, "caps": 2, "goals": 1 },
+      { "team": "ITA", "from": 1990, "to": 1990, "caps": 4, "goals": 0 },
+      { "team": "ITA", "from": 1991, "to": 1991, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NDL" }
+  }
+}

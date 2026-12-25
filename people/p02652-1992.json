@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Levin Meier", "given": "Levin", "family": "Meier" },
+  "born": "1992",
+  "nationality": "GER",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2018,
+    "mainClub": "c0109-1909",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c0109-1909" },
+      { "season": "2010/11", "club": "c0109-1909" },
+      { "season": "2011/12", "club": "c0109-1909" },
+      { "season": "2012/13", "club": "c0109-1909" },
+      { "season": "2013/14", "club": "c0109-1909" },
+      { "season": "2014/15", "club": "c0109-1909" },
+      { "season": "2015/16", "club": "c0109-1909" },
+      { "season": "2016/17", "club": "c0109-1909" },
+      { "season": "2017/18", "club": "c0109-1909" },
+      { "season": "2018/19", "club": "c0109-1909" },
+      { "season": "2019/20", "club": "c0109-1909" },
+      { "season": "2020/21", "club": "c0109-1909" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GGL" }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Luigi Cascone", "given": "Luigi", "family": "Cascone" },
+  "born": "1978",
+  "nationality": "ITA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "CDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2006,
+    "mainClub": "c0956-1908",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 213,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 250,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 250,
+        "flair": 118,
+        "determination": 250,
+        "aggression": 250,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 250,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 250,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1996", "club": "c0956-1908" },
+      { "season": "1997", "club": "c0956-1908" },
+      { "season": "1998", "club": "c0956-1908" },
+      { "season": "1999", "club": "c0956-1908" },
+      { "season": "2000", "club": "c0956-1908" },
+      { "season": "2001", "club": "c0956-1908" },
+      { "season": "2002", "club": "c0956-1908" },
+      { "season": "2003/04", "club": "c0956-1908" },
+      { "season": "2004/05", "club": "c0956-1908" },
+      { "season": "2005/06", "club": "c0956-1908" },
+      { "season": "2006/07", "club": "c0956-1908" },
+      { "season": "2007/08", "club": "c0956-1908" },
+      { "season": "2008/09", "club": "c0956-1908" },
+      { "season": "2009", "club": "c0956-1908" },
+      { "season": "2010", "club": "c0956-1908" },
+      { "season": "2011", "club": "c0956-1908" },
+      { "season": "2012", "club": "c0956-1908" },
+      { "season": "2013", "club": "c0956-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2002, "to": 2002 },
+      { "team": "ITA", "from": 2003, "to": 2003 },
+      { "team": "ITA", "from": 2004, "to": 2004 },
+      { "team": "ITA", "from": 2005, "to": 2005 },
+      { "team": "ITA", "from": 2006, "to": 2006 },
+      { "team": "ITA", "from": 2007, "to": 2007 },
+      { "team": "ITA", "from": 2008, "to": 2008 },
+      { "team": "ITA", "from": 2009, "to": 2009 },
+      { "team": "ITA", "from": 2010, "to": 2010 },
+      { "team": "ITA", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZSV" }
+  }
+}

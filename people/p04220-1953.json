@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Đorđe Gavrilović", "given": "Đorđe", "family": "Gavrilović" },
+  "born": "1953",
+  "nationality": "YUG",
+  "appearance": { "height": 167 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1979,
+    "mainClub": "c1638-1906",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 175,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1970/71", "club": "c0495-1913" },
+      { "season": "1971/72", "club": "c0495-1913" },
+      { "season": "1972/73", "club": "c0495-1913" },
+      { "season": "1972/73", "club": "c1802-1917" },
+      { "season": "1973/74", "club": "c0495-1913" },
+      { "season": "1973/74", "club": "c0720-1879" },
+      { "season": "1974/75", "club": "c1240-1880", "apps": 6, "goals": 0 },
+      { "season": "1975/76", "club": "c1515-1911" },
+      { "season": "1976/77", "club": "c0762-1910" },
+      { "season": "1976/77", "club": "c1308-1909" },
+      { "season": "1977/78", "club": "c0022-1967" },
+      { "season": "1978/79", "club": "c1638-1906" },
+      { "season": "1979/80", "club": "c1638-1906" },
+      { "season": "1980", "clubName": "Pirauna FC" },
+      { "season": "1981", "clubName": "Pirauna FC" },
+      { "season": "1982/83", "clubName": "Desportivo Valeeira" },
+      { "season": "1984", "club": "c0401-1931" },
+      { "season": "1985/86", "club": "c1822-1986" },
+      { "season": "1986/87", "club": "c1822-1986" },
+      { "season": "1987/88", "club": "c1822-1986" }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "squad": "U17", "from": 1970, "to": 1970 },
+      { "team": "YUG", "from": 1970, "to": 1970, "caps": 2, "goals": 0 },
+      { "team": "YUG", "from": 1971, "to": 1971, "caps": 4, "goals": 0 },
+      { "team": "YUG", "from": 1972, "to": 1972, "caps": 0, "goals": 0 },
+      { "team": "YUG", "from": 1973, "to": 1973, "caps": 8, "goals": 2 },
+      { "team": "YUG", "from": 1974, "to": 1974, "caps": 0, "goals": 0 },
+      { "team": "YUG", "from": 1975, "to": 1975, "caps": 2, "goals": 0 },
+      { "team": "YUG", "squad": "U20", "from": 1972, "to": 1972 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SVF" }
+  }
+}

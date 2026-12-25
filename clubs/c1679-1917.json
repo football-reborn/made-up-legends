@@ -1,0 +1,17 @@
+{
+  "name": "Union Falkental",
+  "shortName": "FAT",
+  "country": "AUT",
+  "founded": "1917",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "clavis" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#1b1712", "socks": "#ec7820" },
+      "away": { "shirt": "#1b1712", "shorts": "#ec7820", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Velina Draconum", "cloneShortName": "JJS" }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": { "known": "Eddie Ruane", "given": "Eddie", "family": "Ruane" },
+  "born": "1958",
+  "nationality": "IRL",
+  "coach": {
+    "stature": 232,
+    "formation": "4-2-3-1",
+    "otherFormations": ["4-3-1-2", "4-3-3", "4-1-2-1-2", "4-4-2", "3-4-1-2"],
+    "characteristics": {
+      "tempo": 5,
+      "pressing": 5,
+      "lineHeight": 5,
+      "mentality": 3,
+      "discipline": 0,
+      "reading": 2,
+      "developing": 0,
+      "motivating": 2
+    },
+    "spells": [
+      { "teamName": "Olympique Valbourg", "from": 1993, "to": 1994 },
+      { "team": "c1665-1909", "from": 1994, "to": 1995 },
+      { "team": "c0306-1916", "from": 1997, "to": 1999 },
+      { "team": "BUL", "from": 2002, "to": 2004 },
+      { "team": "c1372-1945", "from": 2004, "to": 2004 },
+      { "team": "c0818-1920", "from": 2004, "to": 2006 },
+      { "teamName": "Kitazawa City", "from": 2006, "to": 2007 },
+      { "teamName": "Nuli Albion", "from": 2007, "to": 2007 },
+      { "teamName": "Sporting Miranone", "from": 2008, "to": 2008 },
+      { "team": "c1372-1945", "from": 2008, "to": 2009 },
+      { "team": "c1349-1941", "from": 2009, "to": 2009 },
+      { "team": "c1350-1987", "from": 2009, "to": 2012 },
+      { "team": "c1372-1945", "from": 2013, "to": 2016 },
+      { "teamName": "IFK Halnäs", "from": 2016, "to": 2017 },
+      { "teamName": "Sloboda Lipoino", "from": 2018, "to": 2018 },
+      { "teamName": "Tiszavár Vasutas", "from": 2018, "to": 2022 },
+      { "team": "c1372-1945", "from": 2023, "to": 2024 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RNP" }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Alexis Bellandi", "given": "Alexis", "family": "Bellandi" },
+  "born": "2000",
+  "nationality": "ARG",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2022,
+    "mainClub": "c0964-1884",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2018", "clubName": "Alsu Belediyespor", "apps": 1, "goals": 0 },
+      { "season": "2019", "clubName": "Alsu Belediyespor", "apps": 2, "goals": 0 },
+      { "season": "2019", "club": "c1454-1915", "apps": 0, "goals": 0 },
+      { "season": "2020", "club": "c1454-1915", "apps": 14, "goals": 0 },
+      { "season": "2020/21", "club": "c0010-1909", "apps": 27, "goals": 1 },
+      { "season": "2021/22", "club": "c0010-1909", "apps": 30, "goals": 1 },
+      { "season": "2022/23", "club": "c0010-1909", "apps": 26, "goals": 1 },
+      { "season": "2023/24", "club": "c0010-1909", "apps": 32, "goals": 2 },
+      { "season": "2024/25", "club": "c0010-1909", "apps": 1, "goals": 0 },
+      { "season": "2024/25", "club": "c0964-1884", "apps": 25, "goals": 1 },
+      { "season": "2025/26", "club": "c0964-1884", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U17", "from": 2018, "to": 2018 },
+      { "team": "ARG", "from": 2020, "to": 2020, "caps": 13, "goals": 0 },
+      { "team": "ARG", "from": 2021, "to": 2021, "caps": 11, "goals": 0 },
+      { "team": "ARG", "from": 2022, "to": 2022, "caps": 7, "goals": 1 },
+      { "team": "ARG", "from": 2023, "to": 2023, "caps": 13, "goals": 3 },
+      { "team": "ARG", "from": 2024, "to": 2024, "caps": 8, "goals": 0 },
+      { "team": "ARG", "from": 2025, "to": 2025, "caps": 7, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NWW" }
+  }
+}

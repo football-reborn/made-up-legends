@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Muhammad Rahmat", "given": "Muhammad", "family": "Rahmat" },
+  "born": "1986",
+  "nationality": "SGP",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2011,
+    "mainClub": "c0667-1930",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 250,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2002", "clubName": "Yeniabad İdman Yurdu" },
+      { "season": "2003", "clubName": "Yeniabad İdman Yurdu" },
+      { "season": "2004", "clubName": "Yeniabad İdman Yurdu" },
+      { "season": "2005", "club": "c0216-1939", "apps": 1, "goals": 0 },
+      { "season": "2006", "club": "c0216-1939", "apps": 14, "goals": 1 },
+      { "season": "2007", "club": "c0216-1939", "apps": 27, "goals": 3 },
+      { "season": "2008", "club": "c0216-1939", "apps": 30, "goals": 2 },
+      { "season": "2009", "club": "c0216-1939", "apps": 31, "goals": 9 },
+      { "season": "2010", "club": "c0216-1939", "apps": 26, "goals": 5 },
+      { "season": "2011", "club": "c0216-1939", "apps": 12, "goals": 0 },
+      { "season": "2012", "club": "c0667-1930", "apps": 29, "goals": 1 },
+      { "season": "2013", "club": "c0667-1930", "apps": 17, "goals": 2 },
+      { "season": "2014", "club": "c0667-1930", "apps": 28, "goals": 2 },
+      { "season": "2015", "club": "c0667-1930", "apps": 30, "goals": 2 },
+      { "season": "2016", "club": "c0667-1930", "apps": 31, "goals": 2 },
+      { "season": "2017", "club": "c0667-1930", "apps": 27, "goals": 1 },
+      { "season": "2018", "club": "c0667-1930", "apps": 23, "goals": 0 },
+      { "season": "2019", "club": "c0667-1930", "apps": 8, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SGP", "from": 2008, "to": 2008, "caps": 4, "goals": 1 },
+      { "team": "SGP", "from": 2009, "to": 2009, "caps": 6, "goals": 2 },
+      { "team": "SGP", "from": 2010, "to": 2010, "caps": 3, "goals": 1 },
+      { "team": "SGP", "from": 2011, "to": 2011, "caps": 3, "goals": 0 },
+      { "team": "SGP", "from": 2012, "to": 2012, "caps": 6, "goals": 2 },
+      { "team": "SGP", "from": 2013, "to": 2013, "caps": 8, "goals": 0 },
+      { "team": "SGP", "from": 2014, "to": 2014, "caps": 10, "goals": 1 },
+      { "team": "SGP", "from": 2015, "to": 2015, "caps": 9, "goals": 1 },
+      { "team": "SGP", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DZK" }
+  }
+}

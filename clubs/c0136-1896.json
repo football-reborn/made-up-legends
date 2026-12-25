@@ -1,0 +1,17 @@
+{
+  "name": "Atlético Miraouro",
+  "shortName": "MRU",
+  "country": "POR",
+  "founded": "1896",
+  "colours": { "primary": "#8054c0", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-fess", "charge": "lupa" },
+  "kits": [
+    {
+      "home": { "shirt": "#8054c0", "shorts": "#ecc42a", "socks": "#8054c0" },
+      "away": { "shirt": "#ecc42a", "shorts": "#8054c0", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Verbona Cygnorum", "cloneShortName": "HTX" }
+  }
+}

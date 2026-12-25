@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Ladislav Kudrna", "given": "Ladislav", "family": "Kudrna" },
+  "born": "1982",
+  "nationality": "CZE",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2011,
+    "mainClub": "c0652-1928",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2008", "club": "c0652-1928" },
+      { "season": "2009", "club": "c0652-1928" },
+      { "season": "2010", "club": "c0652-1928" },
+      { "season": "2011", "club": "c0652-1928" },
+      { "season": "2012", "club": "c0652-1928" },
+      { "season": "2013", "club": "c0652-1928" },
+      { "season": "2014", "club": "c0652-1928" },
+      { "season": "2015", "club": "c0652-1928" },
+      { "season": "2016", "clubName": "Sloboda Lugec" },
+      { "season": "2017", "clubName": "Sloboda Lugec" },
+      { "season": "2018", "clubName": "Sloboda Lugec" },
+      { "season": "2019", "clubName": "Sloboda Lugec" },
+      { "season": "2020", "clubName": "Sloboda Lugec" },
+      { "season": "2021", "clubName": "Sloboda Lugec" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2003, "to": 2003 },
+      { "team": "CZE", "from": 2004, "to": 2004 },
+      { "team": "CZE", "from": 2005, "to": 2005 },
+      { "team": "CZE", "from": 2006, "to": 2006 },
+      { "team": "CZE", "from": 2007, "to": 2007 },
+      { "team": "CZE", "from": 2008, "to": 2008 },
+      { "team": "CZE", "from": 2009, "to": 2009 },
+      { "team": "CZE", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GYE" }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Georges De Nolf", "given": "Georges", "family": "De Nolf" },
+  "born": "1951",
+  "nationality": "BEL",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1980,
+    "mainClub": "c1868-1916",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 232,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1969/70", "club": "c1021-1915", "apps": 12, "goals": 1 },
+      { "season": "1970/71", "club": "c1021-1915", "apps": 13, "goals": 6 },
+      { "season": "1971/72", "club": "c1021-1915", "apps": 29, "goals": 8 },
+      { "season": "1972/73", "club": "c1021-1915", "apps": 30, "goals": 7 },
+      { "season": "1973/74", "club": "c1868-1916", "apps": 28, "goals": 7 },
+      { "season": "1974/75", "club": "c1868-1916", "apps": 27, "goals": 5 },
+      { "season": "1975/76", "club": "c1868-1916", "apps": 26, "goals": 4 },
+      { "season": "1976/77", "club": "c1868-1916", "apps": 31, "goals": 7 },
+      { "season": "1977/78", "club": "c1868-1916", "apps": 30, "goals": 8 },
+      { "season": "1978/79", "club": "c1868-1916", "apps": 14, "goals": 0 },
+      { "season": "1979/80", "club": "c1195-1948", "apps": 26, "goals": 2 },
+      { "season": "1980/81", "club": "c1195-1948", "apps": 29, "goals": 0 },
+      { "season": "1981/82", "club": "c0504-1974", "apps": 18, "goals": 10 },
+      { "season": "1982/83", "club": "c1868-1916", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1974, "to": 1974, "caps": 2, "goals": 0 },
+      { "team": "BEL", "from": 1975, "to": 1975, "caps": 1, "goals": 0 },
+      { "team": "BEL", "from": 1976, "to": 1976, "caps": 9, "goals": 0 },
+      { "team": "BEL", "from": 1977, "to": 1977, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HOK" }
+  }
+}

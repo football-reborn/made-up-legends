@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Mohamed Rezig", "given": "Mohamed", "family": "Rezig" },
+  "born": "1985",
+  "nationality": "ALG",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2013,
+    "mainClub": "c0645-1926",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 61,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2004/05", "clubName": "Doxa Anoos" },
+      { "season": "2005/06", "clubName": "Doxa Anoos" },
+      { "season": "2006/07", "clubName": "Doxa Anoos" },
+      { "season": "2007/08", "clubName": "Doxa Anoos" },
+      { "season": "2008/09", "club": "c0371-1915" },
+      { "season": "2009/10", "club": "c0645-1926", "apps": 33, "goals": 10 },
+      { "season": "2010/11", "club": "c0645-1926", "apps": 34, "goals": 5 },
+      { "season": "2011/12", "club": "c0645-1926", "apps": 33, "goals": 7 },
+      { "season": "2012/13", "club": "c0645-1926", "apps": 36, "goals": 9 },
+      { "season": "2013/14", "club": "c0280-1902", "apps": 14, "goals": 3 },
+      { "season": "2014/15", "club": "c0378-1895", "apps": 15, "goals": 0 },
+      { "season": "2015/16", "club": "c0378-1895", "apps": 11, "goals": 0 },
+      { "season": "2016/17", "club": "c0646-1926" },
+      { "season": "2017/18", "club": "c0272-1955", "apps": 26, "goals": 6 },
+      { "season": "2018/19", "club": "c0272-1955", "apps": 16, "goals": 1 },
+      { "season": "2019/20", "clubName": "Olympique Umm Tawil", "apps": 25, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ALG", "from": 2013, "to": 2013, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AUS" }
+  }
+}

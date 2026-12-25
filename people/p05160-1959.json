@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Leonidas Schelbert", "given": "Leonidas", "family": "Schelbert" },
+  "born": "1959",
+  "nationality": "SUI",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1985,
+    "mainClub": "c1195-1948",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1978/79", "club": "c1195-1948" },
+      { "season": "1979/80", "club": "c1195-1948" },
+      { "season": "1980/81", "club": "c1195-1948" },
+      { "season": "1981/82", "club": "c1195-1948" },
+      { "season": "1982/83", "club": "c1195-1948" },
+      { "season": "1983/84", "club": "c1195-1948" },
+      { "season": "1984/85", "club": "c1195-1948" },
+      { "season": "1985/86", "club": "c1195-1948" },
+      { "season": "1986/87", "club": "c1195-1948" },
+      { "season": "1987/88", "club": "c1195-1948" },
+      { "season": "1988/89", "club": "c1195-1948" },
+      { "season": "1988/89", "club": "c0558-1871" },
+      { "season": "1989/90", "club": "c0558-1871" },
+      { "season": "1990/91", "club": "c1240-1880" },
+      { "season": "1991/92", "club": "c1240-1880" },
+      { "season": "1991/92", "club": "c1186-1910" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AOQ" }
+  }
+}

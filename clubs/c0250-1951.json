@@ -1,0 +1,17 @@
+{
+  "name": "CD Zaramar",
+  "shortName": "ZRA",
+  "country": "CHI",
+  "founded": "1951",
+  "colours": { "primary": "#88282e", "secondary": "#ec7820" },
+  "crest": { "partition": "chief", "charge": "rosa" },
+  "kits": [
+    {
+      "home": { "shirt": "#88282e", "shorts": "#ec7820", "socks": "#88282e" },
+      "away": { "shirt": "#ec7820", "shorts": "#88282e", "socks": "#ec7820" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Siletum Fulminum", "cloneShortName": "SLM" }
+  }
+}

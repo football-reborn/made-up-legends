@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Achmad Anwar", "given": "Achmad", "family": "Anwar" },
+  "born": "1907",
+  "nationality": "IDN",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1932,
+    "mainClub": "c1198-1924",
+    "categories": {
+      "technical": 23,
+      "physical": 99,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 80,
+        "strength": 118,
+        "stamina": 80,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 23,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 156,
+        "oneOnOnes": 156,
+        "gkPositioning": 194,
+        "distribution": 80,
+        "sweeping": 80,
+        "penaltySaving": 118
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1925/26", "club": "c0553-1971" },
+      { "season": "1926/27", "club": "c0553-1971" },
+      { "season": "1927/28", "club": "c0553-1971" },
+      { "season": "1928/29", "club": "c1338-1908", "apps": 30, "goals": 0 },
+      { "season": "1929/30", "club": "c1338-1908", "apps": 38, "goals": 0 },
+      { "season": "1930/31", "club": "c0553-1971", "apps": 6, "goals": 0 },
+      { "season": "1931/32", "club": "c1198-1924", "apps": 36, "goals": 0 },
+      { "season": "1932/33", "club": "c1198-1924", "apps": 36, "goals": 0 },
+      { "season": "1933/34", "club": "c1198-1924", "apps": 37, "goals": 0 },
+      { "season": "1934/35", "club": "c1198-1924", "apps": 19, "goals": 0 },
+      { "season": "1935/36", "club": "c0280-1902" },
+      { "season": "1936/37", "club": "c0280-1902" },
+      { "season": "1937/38", "club": "c0177-1917", "apps": 33, "goals": 0 },
+      { "season": "1938/39", "club": "c0790-1904" }
+    ],
+    "nationalTeam": [
+      { "team": "IDN", "from": 1935, "to": 1935 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RSF" }
+  }
+}

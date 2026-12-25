@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Stefano Manzella", "given": "Stefano", "family": "Manzella" },
+  "born": "1987",
+  "nationality": "ITA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2013,
+    "mainClub": "c0457-1947",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 250,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 175,
+        "versatility": 232,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2007/08", "club": "c1717-1930", "apps": 0, "goals": 0 },
+      { "season": "2007/08", "club": "c0014-1913", "apps": 17, "goals": 3 },
+      { "season": "2008/09", "club": "c0493-1913", "apps": 23, "goals": 7 },
+      { "season": "2009/10", "club": "c1186-1910", "apps": 16, "goals": 4 },
+      { "season": "2010/11", "club": "c0457-1947", "apps": 23, "goals": 0 },
+      { "season": "2011/12", "club": "c0457-1947", "apps": 0, "goals": 0 },
+      { "season": "2012/13", "club": "c0303-1927", "apps": 14, "goals": 1 },
+      { "season": "2012", "clubName": "Progresul Huneaşi", "apps": 11, "goals": 1 },
+      { "season": "2013/14", "club": "c0303-1927", "apps": 3, "goals": 0 },
+      { "season": "2014", "clubName": "Balahely VSC", "apps": 6, "goals": 0 },
+      { "season": "2015/16", "club": "c1560-1883", "apps": 21, "goals": 6 },
+      { "season": "2016/17", "club": "c1560-1883", "apps": 9, "goals": 2 },
+      { "season": "2016/17", "club": "c1583-1968", "apps": 12, "goals": 1 },
+      { "season": "2017/18", "club": "c1560-1883", "apps": 11, "goals": 1 },
+      { "season": "2017/18", "club": "c0655-1999", "apps": 0, "goals": 0 },
+      { "season": "2019", "clubName": "Ethnikos Chalissa", "apps": 5, "goals": 1 },
+      { "season": "2019", "clubName": "AJ Dar Safi", "apps": 7, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U20", "from": 2005, "to": 2005 },
+      { "team": "ITA", "squad": "Olympic", "from": 2005, "to": 2005 },
+      { "team": "ITA", "from": 2009, "to": 2009, "caps": 1, "goals": 1 },
+      { "team": "ITA", "from": 2010, "to": 2010, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SBY" }
+  }
+}

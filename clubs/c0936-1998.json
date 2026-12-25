@@ -1,0 +1,17 @@
+{
+  "name": "Metalist Belask",
+  "shortName": "BES",
+  "country": "CZE",
+  "founded": "1998",
+  "colours": { "primary": "#88282e", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "gladius" },
+  "kits": [
+    {
+      "home": { "shirt": "#88282e", "shorts": "#ecc42a", "socks": "#88282e" },
+      "away": { "shirt": "#ecc42a", "shorts": "#88282e", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Nervum Equorum", "cloneShortName": "NVU" }
+  }
+}

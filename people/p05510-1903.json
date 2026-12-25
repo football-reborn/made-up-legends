@@ -1,0 +1,109 @@
+{
+  "name": { "known": "Anton Hârșan", "given": "Anton", "family": "Hârșan" },
+  "born": "1903",
+  "nationality": "ROU",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1931,
+    "mainClub": "c0895-1889",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "nationalTeam": [
+      { "team": "ROU", "from": 1922, "to": 1922 },
+      { "team": "ROU", "from": 1923, "to": 1923 },
+      { "team": "ROU", "from": 1924, "to": 1924 },
+      { "team": "ROU", "from": 1925, "to": 1925 },
+      { "team": "ROU", "from": 1926, "to": 1926 },
+      { "team": "ROU", "from": 1927, "to": 1927 },
+      { "team": "ROU", "from": 1928, "to": 1928 },
+      { "team": "ROU", "from": 1929, "to": 1929, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DMB" }
+  }
+}

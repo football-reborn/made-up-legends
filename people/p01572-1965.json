@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Erwin Adegoke", "given": "Erwin", "family": "Adegoke" },
+  "born": "1965",
+  "nationality": "SUI",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1990,
+    "mainClub": "c1211-1906",
+    "categories": {
+      "technical": 42,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 194,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 80,
+        "tackling": 7,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 42,
+        "agility": 118,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 61,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 99,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 61,
+        "anticipation": 175,
+        "vision": 80,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 118,
+        "sweeping": 80,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 175,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1982", "club": "c0238-1929" },
+      { "season": "1983", "club": "c0238-1929" },
+      { "season": "1984", "club": "c0238-1929" },
+      { "season": "1985", "club": "c0238-1929" },
+      { "season": "1986", "club": "c0238-1929" },
+      { "season": "1987", "club": "c0238-1929" },
+      { "season": "1988", "club": "c0238-1929" },
+      { "season": "1989", "club": "c0238-1929" },
+      { "season": "1990", "club": "c0221-1912" },
+      { "season": "1991", "club": "c0221-1912" },
+      { "season": "1991", "club": "c1211-1906", "apps": 36, "goals": 0 },
+      { "season": "1992", "club": "c1211-1906", "apps": 19, "goals": 0 },
+      { "season": "1992", "club": "c0353-1915" },
+      { "season": "1993", "club": "c0353-1915" },
+      { "season": "1994", "club": "c0353-1915" },
+      { "season": "1994", "club": "c0238-1929" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "squad": "U23", "from": 1984, "to": 1984 },
+      { "team": "SUI", "squad": "U20", "from": 1985, "to": 1985 },
+      { "team": "SUI", "from": 1986, "to": 1986 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RHM" }
+  }
+}

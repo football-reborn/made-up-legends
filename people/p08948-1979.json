@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Juan García Portillo", "given": "Juan", "family": "García Portillo" },
+  "born": "1979",
+  "nationality": "ESP",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2005,
+    "mainClub": "c1586-1899",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1997/98", "clubName": "Zojusa Rangers", "apps": 13, "goals": 0 },
+      { "season": "1998/99", "clubName": "Zojusa Rangers", "apps": 14, "goals": 3 },
+      { "season": "1999/00", "clubName": "Ras Rimal Club" },
+      { "season": "2000/01", "club": "c0359-1996" },
+      { "season": "2001/02", "clubName": "Ras Rimal Club" },
+      { "season": "2003/04", "clubName": "Ras Rimal Club", "apps": 18, "goals": 0 },
+      { "season": "2004/05", "club": "c1829-1972" },
+      { "season": "2005/06", "club": "c1586-1899", "apps": 33, "goals": 2 },
+      { "season": "2006/07", "club": "c1586-1899", "apps": 33, "goals": 2 },
+      { "season": "2007/08", "club": "c1586-1899", "apps": 25, "goals": 1 },
+      { "season": "2008/09", "club": "c1586-1899", "apps": 30, "goals": 0 },
+      { "season": "2009/10", "club": "c1586-1899", "apps": 23, "goals": 1 },
+      { "season": "2010/11", "club": "c1586-1899", "apps": 26, "goals": 2 },
+      { "season": "2011/12", "club": "c1586-1899", "apps": 29, "goals": 0 },
+      { "season": "2012/13", "club": "c1586-1899", "apps": 31, "goals": 0 },
+      { "season": "2013/14", "club": "c1586-1899", "apps": 27, "goals": 0 },
+      { "season": "2014/15", "club": "c1586-1899", "apps": 23, "goals": 0 },
+      { "season": "2015/16", "club": "c1586-1899", "apps": 12, "goals": 0 },
+      { "season": "2016/17", "club": "c1586-1899", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2008, "to": 2008, "caps": 15, "goals": 0 },
+      { "team": "ESP", "from": 2009, "to": 2009, "caps": 7, "goals": 0 },
+      { "team": "ESP", "from": 2010, "to": 2010, "caps": 0, "goals": 0 },
+      { "team": "ESP", "from": 2011, "to": 2011, "caps": 3, "goals": 0 },
+      { "team": "ESP", "from": 2012, "to": 2012, "caps": 8, "goals": 0 },
+      { "team": "ESP", "from": 2013, "to": 2013, "caps": 1, "goals": 0 },
+      { "team": "ESP", "from": 2014, "to": 2014, "caps": 5, "goals": 0 },
+      { "team": "ESP", "from": 2015, "to": 2015 },
+      { "team": "ESP", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BFE" }
+  }
+}

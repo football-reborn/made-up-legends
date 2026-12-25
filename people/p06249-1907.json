@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Adrián Solano", "given": "Adrián", "family": "Solano" },
+  "born": "1907",
+  "nationality": "PER",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1933,
+    "mainClub": "c1488-1974",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 250,
+        "flair": 118,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 250,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 232,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1931", "club": "c1488-1974", "apps": 16, "goals": 0 },
+      { "season": "1932", "club": "c1488-1974", "apps": 18, "goals": 1 },
+      { "season": "1933", "club": "c1488-1974", "apps": 18, "goals": 0 },
+      { "season": "1934/35", "club": "c1488-1974", "apps": 22, "goals": 0 },
+      { "season": "1935/36", "club": "c1488-1974", "apps": 17, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 1929, "to": 1929, "caps": 3, "goals": 1 },
+      { "team": "PER", "from": 1930, "to": 1930, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QPX" }
+  }
+}

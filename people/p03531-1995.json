@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Sebastiano Lopresti", "given": "Sebastiano", "family": "Lopresti" },
+  "born": "1995",
+  "nationality": "ITA",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2025,
+    "mainClub": "c1076-1956",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 232,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2015", "club": "c0533-2002", "apps": 35, "goals": 5 },
+      { "season": "2016", "club": "c0533-2002", "apps": 32, "goals": 4 },
+      { "season": "2017", "club": "c0533-2002", "apps": 7, "goals": 2 },
+      { "season": "2017", "club": "c0713-2022", "apps": 18, "goals": 1 },
+      { "season": "2018", "club": "c0923-2008", "apps": 34, "goals": 3 },
+      { "season": "2019", "club": "c0923-2008", "apps": 6, "goals": 0 },
+      { "season": "2019/20", "club": "c1076-1956", "apps": 18, "goals": 3 },
+      { "season": "2020/21", "club": "c1076-1956", "apps": 17, "goals": 2 },
+      { "season": "2021", "club": "c1340-1984", "apps": 9, "goals": 0 },
+      { "season": "2021/22", "club": "c0852-1928", "apps": 32, "goals": 3 },
+      { "season": "2022/23", "club": "c1373-1943", "apps": 27, "goals": 5 },
+      { "season": "2023/24", "club": "c1373-1943", "apps": 5, "goals": 0 },
+      { "season": "2023/24", "club": "c1269-1909", "apps": 21, "goals": 3 },
+      { "season": "2024/25", "club": "c1269-1909", "apps": 17, "goals": 1 },
+      { "season": "2025/26", "club": "c0106-1891", "apps": 8, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U17", "from": 2011, "to": 2011 },
+      { "team": "ITA", "squad": "U20", "from": 2013, "to": 2013 },
+      { "team": "ITA", "squad": "U23", "from": 2016, "to": 2016 },
+      { "team": "ITA", "squad": "U23", "from": 2017, "to": 2017 },
+      { "team": "ITA", "from": 2017, "to": 2017, "caps": 7, "goals": 1 },
+      { "team": "ITA", "from": 2018, "to": 2018, "caps": 16, "goals": 2 },
+      { "team": "ITA", "from": 2020, "to": 2020, "caps": 6, "goals": 2 },
+      { "team": "ITA", "from": 2021, "to": 2021, "caps": 11, "goals": 1 },
+      { "team": "ITA", "from": 2022, "to": 2022, "caps": 7, "goals": 2 },
+      { "team": "ITA", "from": 2023, "to": 2023, "caps": 16, "goals": 2 },
+      { "team": "ITA", "from": 2024, "to": 2024, "caps": 6, "goals": 0 },
+      { "team": "ITA", "from": 2025, "to": 2025, "caps": 6, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TOJ" }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "name": { "known": "Daniel Holmsted", "given": "Daniel", "family": "Holmsted" },
+  "born": "1978",
+  "nationality": "DEN",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2004,
+    "mainClub": "c0247-1939",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1995", "club": "c0247-1939" },
+      { "season": "1996", "club": "c0247-1939" },
+      { "season": "1997", "club": "c0247-1939" },
+      { "season": "1998", "club": "c0247-1939" },
+      { "season": "1999", "club": "c0247-1939" },
+      { "season": "2000", "club": "c0247-1939" },
+      { "season": "2001", "club": "c0247-1939" },
+      { "season": "2002", "club": "c0247-1939" },
+      { "season": "2003", "club": "c0247-1939" },
+      { "season": "2004", "club": "c0247-1939" },
+      { "season": "2005", "club": "c0247-1939" },
+      { "season": "2006", "club": "c0247-1939" },
+      { "season": "2007", "club": "c0247-1939" },
+      { "season": "2008", "club": "c0250-1951" },
+      { "season": "2009", "club": "c0250-1951" },
+      { "season": "2010", "club": "c0260-1896" },
+      { "season": "2010/11", "club": "c0457-1947" },
+      { "season": "2011/12", "club": "c0457-1947" },
+      { "season": "2013", "club": "c0247-1939" },
+      { "season": "2014", "club": "c0247-1939" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 1998, "to": 1998 },
+      { "team": "DEN", "from": 1999, "to": 1999 },
+      { "team": "DEN", "from": 2000, "to": 2000 },
+      { "team": "DEN", "from": 2001, "to": 2001 },
+      { "team": "DEN", "from": 2002, "to": 2002 },
+      { "team": "DEN", "from": 2003, "to": 2003 },
+      { "team": "DEN", "from": 2004, "to": 2004 },
+      { "team": "DEN", "from": 2005, "to": 2005 },
+      { "team": "DEN", "from": 2006, "to": 2006 },
+      { "team": "DEN", "from": 2007, "to": 2007 },
+      { "team": "DEN", "from": 2008, "to": 2008 },
+      { "team": "DEN", "from": 2009, "to": 2009 },
+      { "team": "DEN", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IIJ" }
+  }
+}

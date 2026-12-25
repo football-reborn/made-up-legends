@@ -1,0 +1,147 @@
+{
+  "name": { "known": "Olivier Ingold", "given": "Olivier", "family": "Ingold" },
+  "born": "1983",
+  "nationality": "SUI",
+  "appearance": { "height": 164 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2007,
+    "mainClub": "c0039-1888",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2001/02", "clubName": "Ekby IF" },
+      { "season": "2002/03", "clubName": "Ekby IF" },
+      { "season": "2003/04", "clubName": "Ekby IF" },
+      { "season": "2004/05", "clubName": "Ekby IF" },
+      { "season": "2005/06", "clubName": "Ekby IF" },
+      { "season": "2006/07", "clubName": "Ekby IF" },
+      { "season": "2007/08", "clubName": "Ekby IF" },
+      { "season": "2008/09", "clubName": "Ekby IF" },
+      { "season": "2009/10", "clubName": "Ekby IF" },
+      { "season": "2010/11", "clubName": "Ekby IF" },
+      { "season": "2011/12", "clubName": "Ekby IF" },
+      { "season": "2012/13", "club": "c1692-1879" },
+      { "season": "2013/14", "club": "c1692-1879" },
+      { "season": "2014/15", "club": "c1692-1879" },
+      { "season": "2015/16", "club": "c1692-1879" },
+      { "season": "2016/17", "club": "c1692-1879" },
+      { "season": "2017/18", "club": "c1170-1909" },
+      { "season": "2017/18", "clubName": "Grêmio Guaraópolis" },
+      { "season": "2018/19", "club": "c1170-1909" },
+      { "season": "2018/19", "clubName": "Grêmio Guaraópolis" },
+      { "season": "2019/20", "clubName": "Racing Club Bellemont" },
+      { "season": "2020/21", "clubName": "Racing Club Bellemont" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 2001, "to": 2001 },
+      { "team": "SUI", "from": 2002, "to": 2002 },
+      { "team": "SUI", "from": 2003, "to": 2003 },
+      { "team": "SUI", "from": 2004, "to": 2004 },
+      { "team": "SUI", "from": 2005, "to": 2005 },
+      { "team": "SUI", "from": 2006, "to": 2006 },
+      { "team": "SUI", "from": 2007, "to": 2007 },
+      { "team": "SUI", "from": 2008, "to": 2008 },
+      { "team": "SUI", "from": 2009, "to": 2009 },
+      { "team": "SUI", "from": 2010, "to": 2010 },
+      { "team": "SUI", "from": 2011, "to": 2011 },
+      { "team": "SUI", "from": 2012, "to": 2012 },
+      { "team": "SUI", "from": 2013, "to": 2013 },
+      { "team": "SUI", "from": 2014, "to": 2014 },
+      { "team": "SUI", "from": 2015, "to": 2015 },
+      { "team": "SUI", "from": 2016, "to": 2016 },
+      { "team": "SUI", "from": 2017, "to": 2017 },
+      { "team": "SUI", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HYG" }
+  }
+}

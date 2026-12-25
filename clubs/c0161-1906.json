@@ -1,0 +1,17 @@
+{
+  "name": "Balkalegücü",
+  "shortName": "BLK",
+  "country": "TUR",
+  "founded": "1906",
+  "colours": { "primary": "#a59c8c", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "taurus" },
+  "kits": [
+    {
+      "home": { "shirt": "#a59c8c", "shorts": "#dc3a2c", "socks": "#a59c8c" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#a59c8c", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Quercaria Cygnorum", "cloneShortName": "QCR" }
+  }
+}

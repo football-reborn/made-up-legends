@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Gennady Kolchin", "given": "Gennady", "family": "Kolchin" },
+  "born": "1943",
+  "nationality": "URS",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1967,
+    "mainClub": "c1458-1966",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 23,
+        "shortPassing": 137,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 232,
+        "stamina": 156,
+        "elevation": 232,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 23,
+        "determination": 213,
+        "aggression": 250,
+        "bravery": 232,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1967", "club": "c1458-1966" },
+      { "season": "1967", "club": "c0973-2017" },
+      { "season": "1968", "club": "c0973-2017" },
+      { "season": "1969", "club": "c1458-1966" },
+      { "season": "1970", "club": "c1812-2011", "apps": 25, "goals": 2 },
+      { "season": "1971", "club": "c1812-2011", "apps": 25, "goals": 1 },
+      { "season": "1971/72", "clubName": "Shimashiro FC", "apps": 39, "goals": 6 },
+      { "season": "1972", "clubName": "Shimashiro FC", "apps": 27, "goals": 1 },
+      { "season": "1973", "club": "c1340-1984", "apps": 28, "goals": 9 },
+      { "season": "1974", "club": "c1340-1984", "apps": 5, "goals": 1 },
+      { "season": "1975", "club": "c1340-1984", "apps": 10, "goals": 3 },
+      { "season": "1976", "club": "c1340-1984", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "URS", "from": 1964, "to": 1964, "caps": 20, "goals": 0 },
+      { "team": "URS", "from": 1965, "to": 1965, "caps": 8, "goals": 0 },
+      { "team": "URS", "from": 1966, "to": 1966, "caps": 25, "goals": 2 },
+      { "team": "URS", "from": 1967, "to": 1967, "caps": 13, "goals": 1 },
+      { "team": "URS", "from": 1968, "to": 1968, "caps": 5, "goals": 0 },
+      { "team": "URS", "from": 1969, "to": 1969, "caps": 18, "goals": 0 },
+      { "team": "URS", "from": 1970, "to": 1970, "caps": 5, "goals": 1 },
+      { "team": "URS", "from": 1971, "to": 1971 },
+      { "team": "URS", "from": 1972, "to": 1972 },
+      { "team": "URS", "from": 1973, "to": 1973, "caps": 6, "goals": 0 },
+      { "team": "URS", "from": 1974, "to": 1974, "caps": 9, "goals": 0 },
+      { "team": "URS", "from": 1975, "to": 1975, "caps": 8, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QUS" }
+  }
+}

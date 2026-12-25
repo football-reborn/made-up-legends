@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Boaz Prosser", "given": "Boaz", "family": "Prosser" },
+  "born": "1994",
+  "nationality": "WAL",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 },
+      { "position": "CDM", "level": 1 },
+      { "position": "CMF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2020,
+    "mainClub": "c0031-1920",
+    "categories": {
+      "technical": 99,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 42,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 80,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 213,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 156,
+        "oneOnOnes": 175,
+        "gkPositioning": 175,
+        "distribution": 156,
+        "sweeping": 194,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "c0407-1968", "apps": 1, "goals": 0, "conceded": 1 },
+      { "season": "2013/14", "club": "c0407-1968", "apps": 1, "goals": 0, "conceded": 1 },
+      { "season": "2014/15", "club": "c0407-1968", "apps": 8, "goals": 0, "conceded": 9 },
+      { "season": "2015/16", "club": "c0407-1968", "apps": 25, "goals": 0, "conceded": 29 },
+      { "season": "2016/17", "club": "c0407-1968", "apps": 24, "goals": 0, "conceded": 39 },
+      { "season": "2017/18", "club": "c0143-1932", "apps": 3, "goals": 0, "conceded": 6 },
+      { "season": "2018/19", "club": "c0143-1932", "apps": 30, "goals": 0, "conceded": 24 },
+      { "season": "2019/20", "club": "c0143-1932", "apps": 8, "goals": 0, "conceded": 8 },
+      { "season": "2020/21", "club": "c0031-1920", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2021/22", "club": "c0031-1920", "apps": 19, "goals": 0, "conceded": 27 },
+      { "season": "2022/23", "club": "c1722-2002", "apps": 17, "goals": 0, "conceded": 4 },
+      { "season": "2023/24", "club": "c0031-1920", "apps": 30, "goals": 0, "conceded": 13 },
+      { "season": "2024/25", "club": "c0031-1920", "apps": 13, "goals": 0 },
+      { "season": "2025/26", "clubName": "AJ Wadi Baida", "apps": 32, "goals": 0 },
+      { "season": "2026/27", "club": "c0068-1919", "apps": 19, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IKM" }
+  }
+}

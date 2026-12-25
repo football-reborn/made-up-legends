@@ -1,0 +1,17 @@
+{
+  "name": "Akpınar Gençlik",
+  "shortName": "AKP",
+  "country": "TUR",
+  "founded": "2003",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "taurus" },
+  "kits": [
+    {
+      "home": { "shirt": "#88282e", "shorts": "#efe6d4", "socks": "#88282e" },
+      "away": { "shirt": "#efe6d4", "shorts": "#88282e", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Nervia Fontium", "cloneShortName": "NIA" }
+  }
+}

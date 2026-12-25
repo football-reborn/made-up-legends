@@ -1,0 +1,25 @@
+{
+  "name": { "known": "Odilon Devries", "given": "Odilon", "family": "Devries" },
+  "born": "1919",
+  "nationality": "BEL",
+  "coach": {
+    "stature": 99,
+    "formation": "4-1-2-1-2",
+    "otherFormations": ["1-2-5-2"],
+    "characteristics": { "mentality": 3, "developing": 2, "motivating": 1 },
+    "spells": [
+      { "team": "c0088-1902", "from": 1951, "to": 1955 },
+      { "team": "c1522-1927", "from": 1955, "to": 1957 },
+      { "teamName": "Stade Mafi", "from": 1957, "to": 1961 },
+      { "teamName": "VV Hoogsloot", "from": 1961, "to": 1963 },
+      { "team": "c1091-1930", "from": 1963, "to": 1967 },
+      { "team": "c1181-1894", "from": 1967, "to": 1970 },
+      { "team": "c1700-1885", "from": 1970, "to": 1973 },
+      { "team": "BEL", "from": 1973, "to": 1985 },
+      { "team": "BEL", "from": 1988, "to": 1989 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IXP" }
+  }
+}

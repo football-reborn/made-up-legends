@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Jean-Pierre N'Dong Esso", "given": "Jean-Pierre", "family": "N'Dong Esso" },
+  "born": "1994",
+  "nationality": "CMR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2020,
+    "mainClub": "c0192-1906",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 213,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "c0852-1928", "apps": 4, "goals": 0 },
+      { "season": "2014/15", "club": "c0480-1963", "apps": 21, "goals": 0 },
+      { "season": "2015/16", "clubName": "Krasnik", "apps": 22, "goals": 1 },
+      { "season": "2016/17", "club": "c0192-1906", "apps": 20, "goals": 1 },
+      { "season": "2017/18", "club": "c0192-1906", "apps": 34, "goals": 3 },
+      { "season": "2018/19", "club": "c0192-1906", "apps": 17, "goals": 2 },
+      { "season": "2018/19", "club": "c1131-1917", "apps": 11, "goals": 0 },
+      { "season": "2019/20", "club": "c1131-1917", "apps": 11, "goals": 0 },
+      { "season": "2020/21", "club": "c1131-1917", "apps": 20, "goals": 0 },
+      { "season": "2021/22", "club": "c1131-1917", "apps": 31, "goals": 4 },
+      { "season": "2022/23", "club": "c1131-1917", "apps": 28, "goals": 1 },
+      { "season": "2023/24", "club": "c1265-1905", "apps": 21, "goals": 2 },
+      { "season": "2024/25", "club": "c1265-1905", "apps": 22, "goals": 2 },
+      { "season": "2025/26", "club": "c1265-1905", "apps": 17, "goals": 0 },
+      { "season": "2026/27", "club": "c1265-1905", "apps": 10, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "squad": "U17", "from": 2008, "to": 2008 },
+      { "team": "CMR", "squad": "U17", "from": 2009, "to": 2009 },
+      { "team": "CMR", "squad": "U17", "from": 2010, "to": 2010 },
+      { "team": "CMR", "squad": "U17", "from": 2011, "to": 2011 },
+      { "team": "CMR", "squad": "U19", "from": 2012, "to": 2012 },
+      { "team": "CMR", "squad": "U19", "from": 2013, "to": 2013 },
+      { "team": "CMR", "squad": "U20", "from": 2014, "to": 2014 },
+      { "team": "CMR", "squad": "U21", "from": 2014, "to": 2014 },
+      { "team": "CMR", "squad": "U21", "from": 2015, "to": 2015 },
+      { "team": "CMR", "from": 2018, "to": 2018, "caps": 1, "goals": 1 },
+      { "team": "CMR", "from": 2019, "to": 2019, "caps": 2, "goals": 0 },
+      { "team": "CMR", "from": 2021, "to": 2021, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MIP" }
+  }
+}

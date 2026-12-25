@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Ilie Dumitru", "given": "Ilie", "family": "Dumitru" },
+  "born": "1980",
+  "nationality": "ROU",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2006,
+    "mainClub": "c1018-1917",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 137,
+        "flair": 232,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 213,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1996/97", "club": "c1625-1939" },
+      { "season": "1997/98", "club": "c1625-1939" },
+      { "season": "1998/99", "club": "c1142-1945", "apps": 8, "goals": 5 },
+      { "season": "1998/99", "club": "c1018-1917" },
+      { "season": "1999/00", "club": "c1018-1917" },
+      { "season": "2000/01", "club": "c1018-1917" },
+      { "season": "2001/02", "club": "c1018-1917" },
+      { "season": "2002/03", "club": "c1018-1917" },
+      { "season": "2003/04", "club": "c1018-1917" },
+      { "season": "2004/05", "club": "c1018-1917" },
+      { "season": "2005/06", "club": "c1018-1917" },
+      { "season": "2006/07", "club": "c1018-1917" },
+      { "season": "2007/08", "club": "c1018-1917" },
+      { "season": "2008/09", "club": "c1018-1917" },
+      { "season": "2009/10", "club": "c1018-1917" },
+      { "season": "2010/11", "club": "c1018-1917" },
+      { "season": "2011/12", "club": "c0068-1919", "apps": 25, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 2001, "to": 2001 },
+      { "team": "ROU", "from": 2002, "to": 2002 },
+      { "team": "ROU", "from": 2003, "to": 2003 },
+      { "team": "ROU", "from": 2004, "to": 2004 },
+      { "team": "ROU", "from": 2005, "to": 2005 },
+      { "team": "ROU", "from": 2006, "to": 2006 },
+      { "team": "ROU", "from": 2007, "to": 2007 },
+      { "team": "ROU", "from": 2008, "to": 2008 },
+      { "team": "ROU", "from": 2009, "to": 2009 },
+      { "team": "ROU", "squad": "U21", "from": 2022, "to": 2022 },
+      { "team": "ROU", "squad": "U21", "from": 2023, "to": 2023 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MHK" }
+  }
+}

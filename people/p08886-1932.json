@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Diego Uriona", "given": "Diego", "family": "Uriona" },
+  "born": "1932",
+  "nationality": "ESP",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1960,
+    "mainClub": "c0080-1889",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1954/55", "club": "c0042-1920" },
+      { "season": "1955/56", "club": "c0042-1920" },
+      { "season": "1956/57", "club": "c0042-1920" },
+      { "season": "1957/58", "club": "c0042-1920" },
+      { "season": "1958/59", "club": "c0080-1889", "apps": 30, "goals": 3 },
+      { "season": "1959/60", "club": "c0080-1889", "apps": 37, "goals": 7 },
+      { "season": "1960/61", "club": "c0080-1889", "apps": 36, "goals": 5 },
+      { "season": "1961/62", "club": "c0080-1889", "apps": 32, "goals": 7 },
+      { "season": "1962/63", "club": "c0080-1889", "apps": 33, "goals": 6 },
+      { "season": "1963/64", "club": "c0080-1889", "apps": 33, "goals": 6 },
+      { "season": "1964/65", "club": "c0084-1900" },
+      { "season": "1964/65", "clubName": "Entente Walodor" },
+      { "season": "1965/66", "club": "c0084-1900" },
+      { "season": "1965/66", "clubName": "Entente Walodor" },
+      { "season": "1966/67", "clubName": "Eintracht Rautental" },
+      { "season": "1967/68", "clubName": "Eintracht Rautental" },
+      { "season": "1968/69", "clubName": "Eintracht Rautental" },
+      { "season": "1969/70", "club": "c1694-1928" },
+      { "season": "1970/71", "club": "c1694-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1959, "to": 1959 },
+      { "team": "ESP", "from": 1960, "to": 1960 },
+      { "team": "ESP", "from": 1961, "to": 1961 },
+      { "team": "ESP", "from": 1962, "to": 1962 },
+      { "team": "ESP", "from": 1963, "to": 1963 },
+      { "team": "ESP", "from": 1964, "to": 1964 },
+      { "team": "ESP", "from": 1965, "to": 1965 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RAT" }
+  }
+}

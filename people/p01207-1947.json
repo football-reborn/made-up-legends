@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Fabián Fornells", "given": "Fabián", "family": "Fornells" },
+  "born": "1947",
+  "nationality": "CHI",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1973,
+    "mainClub": "c1533-1918",
+    "categories": {
+      "technical": 23,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 213,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 194,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 213,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 42,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 232,
+        "aerialCommand": 232,
+        "oneOnOnes": 194,
+        "gkPositioning": 250,
+        "distribution": 175,
+        "sweeping": 194,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 61,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1963", "club": "c0300-1923" },
+      { "season": "1964", "club": "c0300-1923" },
+      { "season": "1965", "club": "c0300-1923" },
+      { "season": "1966", "club": "c0300-1923" },
+      { "season": "1967", "club": "c0300-1923", "apps": 0, "goals": 0 },
+      { "season": "1968", "club": "c0300-1923", "apps": 0, "goals": 0 },
+      { "season": "1969", "club": "c0300-1923", "apps": 18, "goals": 0 },
+      { "season": "1969", "club": "c1533-1918", "apps": 0, "goals": 0 },
+      { "season": "1970", "club": "c1533-1918", "apps": 0, "goals": 0 },
+      { "season": "1971", "club": "c1533-1918", "apps": 17, "goals": 0 },
+      { "season": "1972", "club": "c1533-1918", "apps": 30, "goals": 0 },
+      { "season": "1973/74", "club": "c1533-1918", "apps": 40, "goals": 0 },
+      { "season": "1974/75", "club": "c1533-1918", "apps": 11, "goals": 0 },
+      { "season": "1975/76", "club": "c1533-1918", "apps": 6, "goals": 0 },
+      { "season": "1976/77", "club": "c1533-1918", "apps": 19, "goals": 0 },
+      { "season": "1977/78", "club": "c1533-1918", "apps": 30, "goals": 0 },
+      { "season": "1978/79", "club": "c1533-1918", "apps": 29, "goals": 0 },
+      { "season": "1979/80", "club": "c1533-1918", "apps": 23, "goals": 0 },
+      { "season": "1980/81", "club": "c1533-1918", "apps": 30, "goals": 0 },
+      { "season": "1981/82", "club": "c1533-1918", "apps": 24, "goals": 0 },
+      { "season": "1982/83", "club": "c1533-1918", "apps": 25, "goals": 0 },
+      { "season": "1983/84", "club": "c1533-1918", "apps": 19, "goals": 0 },
+      { "season": "1984/85", "club": "c1533-1918", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1978, "to": 1978, "caps": 3, "goals": 0, "conceded": 3 },
+      { "team": "CHI", "from": 1980, "to": 1980, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "CHI", "from": 1981, "to": 1981, "caps": 10, "goals": 0, "conceded": 9 },
+      { "team": "CHI", "from": 1982, "to": 1982, "caps": 4, "goals": 0, "conceded": 8 },
+      { "team": "CHI", "from": 1983, "to": 1983, "caps": 2, "goals": 0, "conceded": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RQI" }
+  }
+}

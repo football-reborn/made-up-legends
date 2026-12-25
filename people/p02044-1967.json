@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Gianni Rossi", "given": "Gianni", "family": "Rossi" },
+  "born": "1967",
+  "nationality": "ITA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1993,
+    "mainClub": "c0273-1906",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1989", "club": "c0256-1888" },
+      { "season": "1990", "club": "c0256-1888" },
+      { "season": "1991", "club": "c0256-1888" },
+      { "season": "1992", "club": "c0256-1888" },
+      { "season": "1993", "club": "c0273-1906" },
+      { "season": "1994", "club": "c0770-1907" },
+      { "season": "1995", "club": "c0256-1888" },
+      { "season": "1996", "club": "c0802-1925" },
+      { "season": "1997", "club": "c0465-1927" },
+      { "season": "1999", "clubName": "SS Bredora" },
+      { "season": "2000", "clubName": "SS Bredora" },
+      { "season": "2001", "clubName": "SS Bredora" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1989, "to": 1989 },
+      { "team": "ITA", "from": 1990, "to": 1990 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TYL" }
+  }
+}

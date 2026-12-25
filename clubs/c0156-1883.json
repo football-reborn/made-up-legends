@@ -1,0 +1,17 @@
+{
+  "name": "Balafalva SC",
+  "shortName": "BAF",
+  "country": "HUN",
+  "founded": "1883",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "equus" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#3a72c8", "socks": "#dc3a2c" },
+      "away": { "shirt": "#3a72c8", "shorts": "#dc3a2c", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Solona Undarum", "cloneShortName": "FEC" }
+  }
+}

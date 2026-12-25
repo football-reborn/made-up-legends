@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Willi Tenhagen", "given": "Willi", "family": "Tenhagen" },
+  "born": "1962",
+  "nationality": "GER",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1992,
+    "mainClub": "c0476-1948",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1981/82", "club": "c0648-1970", "apps": 3, "goals": 0 },
+      { "season": "1982/83", "club": "c0648-1970", "apps": 3, "goals": 0 },
+      { "season": "1983/84", "club": "c0648-1970", "apps": 38, "goals": 6 },
+      { "season": "1984/85", "club": "c0648-1970", "apps": 34, "goals": 8 },
+      { "season": "1985/86", "club": "c0648-1970", "apps": 36, "goals": 7 },
+      { "season": "1986/87", "club": "c0648-1970", "apps": 16, "goals": 7 },
+      { "season": "1987/88", "club": "c0648-1970", "apps": 35, "goals": 4 },
+      { "season": "1988/89", "club": "c0648-1970", "apps": 32, "goals": 8 },
+      { "season": "1989/90", "club": "c0648-1970", "apps": 29, "goals": 6 },
+      { "season": "1990/91", "club": "c0254-1920" },
+      { "season": "1990/91", "club": "c0476-1948" },
+      { "season": "1991/92", "club": "c0254-1920" },
+      { "season": "1991/92", "club": "c0476-1948" },
+      { "season": "1995/96", "club": "c0648-1970", "apps": 19, "goals": 2 },
+      { "season": "1995/96", "club": "c0248-1927" },
+      { "season": "1996/97", "club": "c1440-1947" },
+      { "season": "1997/98", "club": "c1440-1947" },
+      { "season": "1998/99", "club": "c1440-1947" },
+      { "season": "1999/00", "club": "c1440-1947" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1984, "to": 1984 },
+      { "team": "GER", "from": 1985, "to": 1985 },
+      { "team": "GER", "from": 1986, "to": 1986 },
+      { "team": "GER", "from": 1987, "to": 1987 },
+      { "team": "GER", "from": 1988, "to": 1988 },
+      { "team": "GER", "from": 1989, "to": 1989 },
+      { "team": "GER", "from": 1990, "to": 1990 },
+      { "team": "GER", "from": 1991, "to": 1991 },
+      { "team": "GER", "from": 1992, "to": 1992 },
+      { "team": "GER", "from": 1993, "to": 1993 },
+      { "team": "GER", "from": 1994, "to": 1994 },
+      { "team": "GER", "from": 1995, "to": 1995 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AZK" }
+  }
+}

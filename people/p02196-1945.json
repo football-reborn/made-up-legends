@@ -1,0 +1,124 @@
+{
+  "name": { "known": "René Montaner", "given": "René", "family": "Montaner" },
+  "born": "1945",
+  "nationality": "FRA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1971,
+    "mainClub": "c1433-1950",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 42,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1967", "club": "c1433-1950" },
+      { "season": "1968", "club": "c1433-1950" },
+      { "season": "1969", "club": "c1433-1950" },
+      { "season": "1970", "club": "c1433-1950" },
+      { "season": "1971", "club": "c1433-1950" },
+      { "season": "1972", "club": "c1433-1950" },
+      { "season": "1973", "club": "c1433-1950" },
+      { "season": "1974", "club": "c1433-1950" },
+      { "season": "1975", "club": "c1433-1950" },
+      { "season": "1976", "club": "c1433-1950" },
+      { "season": "1977", "club": "c1433-1950" },
+      { "season": "1978", "club": "c1433-1950" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1973, "to": 1973 },
+      { "team": "FRA", "from": 1974, "to": 1974 },
+      { "team": "FRA", "from": 1975, "to": 1975 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TJN" }
+  }
+}

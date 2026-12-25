@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Jean-Philippe Doumbia", "given": "Jean-Philippe", "family": "Doumbia" },
+  "born": "2004",
+  "nationality": "CIV",
+  "appearance": { "height": 197 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "RDF", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2024,
+    "mainClub": "c0790-1904",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 250,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 250,
+        "stamina": 232,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 118,
+        "adaptability": 213,
+        "injuryResistance": 232,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 175,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2021/22", "club": "c1195-1948", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "clubName": "Hake Swifts", "apps": 18, "goals": 0 },
+      { "season": "2022/23", "club": "c1195-1948", "apps": 1, "goals": 0 },
+      { "season": "2022/23", "club": "c0929-1936", "apps": 10, "goals": 0 },
+      { "season": "2022/23", "clubName": "Hake Swifts", "apps": 4, "goals": 1 },
+      { "season": "2023/24", "club": "c0929-1936", "apps": 6, "goals": 0 },
+      { "season": "2023/24", "club": "c0790-1904", "apps": 27, "goals": 0 },
+      { "season": "2023/24", "club": "c0886-1910" },
+      { "season": "2024/25", "club": "c0790-1904", "apps": 15, "goals": 0 },
+      { "season": "2024/25", "club": "c0886-1910", "apps": 3, "goals": 0 },
+      { "season": "2025/26", "club": "c0251-1913", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "from": 2024, "to": 2024, "caps": 2, "goals": 0 },
+      { "team": "CIV", "from": 2025, "to": 2025, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NED" }
+  }
+}

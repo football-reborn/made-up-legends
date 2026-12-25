@@ -1,0 +1,17 @@
+{
+  "name": "Metalist Zlatov",
+  "shortName": "ZAV",
+  "country": "RUS",
+  "founded": "1949",
+  "colours": { "primary": "#efe6d4", "secondary": "#8054c0" },
+  "crest": { "partition": "chief", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#8054c0", "socks": "#efe6d4" },
+      "away": { "shirt": "#8054c0", "shorts": "#efe6d4", "socks": "#8054c0" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Aurium Falconum", "cloneShortName": "ECC" }
+  }
+}

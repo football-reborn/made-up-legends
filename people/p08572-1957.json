@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Abderrazak El Bouanani", "given": "Abderrazak", "family": "El Bouanani" },
+  "born": "1957",
+  "nationality": "MAR",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1983,
+    "mainClub": "c1560-1883",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 194,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 250,
+        "decisions": 232,
+        "communication": 232,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 250,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 232,
+        "consistency": 250,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1979/80", "club": "c1560-1883" },
+      { "season": "1980/81", "club": "c1560-1883" },
+      { "season": "1981/82", "club": "c1560-1883" },
+      { "season": "1982/83", "club": "c1560-1883" },
+      { "season": "1983/84", "club": "c1560-1883" },
+      { "season": "1984/85", "club": "c1560-1883" },
+      { "season": "1985/86", "club": "c1560-1883" },
+      { "season": "1986/87", "club": "c1560-1883" },
+      { "season": "1987/88", "club": "c1560-1883" },
+      { "season": "1988/89", "club": "c1560-1883" },
+      { "season": "1989/90", "club": "c1560-1883" },
+      { "season": "1990/91", "club": "c1560-1883" }
+    ],
+    "nationalTeam": [
+      { "team": "MAR", "from": 1982, "to": 1982 },
+      { "team": "MAR", "from": 1983, "to": 1983 },
+      { "team": "MAR", "from": 1984, "to": 1984 },
+      { "team": "MAR", "from": 1985, "to": 1985 }
+    ]
+  },
+  "coach": {
+    "stature": 118,
+    "formation": "3-4-3",
+    "otherFormations": ["3-5-2"],
+    "characteristics": { "mentality": 4, "developing": -1, "motivating": 1 },
+    "spells": [
+      { "teamName": "Racing Club Wadi Jadid", "from": 1988, "to": 1992 },
+      { "teamName": "Gloria Târova", "from": 1989, "to": 1992 },
+      { "teamName": "Longning City", "from": 1992, "to": 1992 },
+      { "team": "GDR", "from": 1992, "to": 1992 },
+      { "team": "c1509-1887", "from": 1991, "to": 1993 },
+      { "teamName": "FK Grådal", "from": 1993, "to": 1995 },
+      { "teamName": "Pro Castrovento", "from": 1993, "to": 1999 },
+      { "team": "FRG", "from": 2005, "to": 2021 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OSO" }
+  }
+}

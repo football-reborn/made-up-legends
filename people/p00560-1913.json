@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Wout van Haaften", "given": "Wout", "family": "van Haaften" },
+  "born": "1913",
+  "nationality": "NED",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1939,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1932/33", "clubName": "IFK Fjellfors", "apps": 1, "goals": 0 },
+      { "season": "1933/34", "clubName": "IFK Fjellfors", "apps": 34, "goals": 2 },
+      { "season": "1934/35", "club": "c0472-1967", "apps": 28, "goals": 0 },
+      { "season": "1935/36", "club": "c0280-1902", "apps": 3, "goals": 0 },
+      { "season": "1935/36", "club": "c0472-1967", "apps": 28, "goals": 2 },
+      { "season": "1936/37", "club": "c0280-1902", "apps": 18, "goals": 0 },
+      { "season": "1936/37", "club": "c0472-1967", "apps": 12, "goals": 0 },
+      { "season": "1937/38", "club": "c0280-1902", "apps": 36, "goals": 1 },
+      { "season": "1938/39", "club": "c0280-1902", "apps": 33, "goals": 0 },
+      { "season": "1939/40", "club": "c0280-1902", "apps": 25, "goals": 0 },
+      { "season": "1940/41", "club": "c0280-1902", "apps": 12, "goals": 0 },
+      { "season": "1941/42", "club": "c0173-1905", "apps": 27, "goals": 1 },
+      { "season": "1942/43", "club": "c0173-1905", "apps": 6, "goals": 0 },
+      { "season": "1943/44", "club": "c0173-1905", "apps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FZY" }
+  }
+}

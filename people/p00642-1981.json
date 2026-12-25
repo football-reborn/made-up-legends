@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Sergio Foglia", "given": "Sergio", "family": "Foglia" },
+  "born": "1981",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2007,
+    "mainClub": "c1667-1894",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2001/02", "club": "c0812-1900", "apps": 6, "goals": 1 },
+      { "season": "2002/03", "club": "c0812-1900", "apps": 4, "goals": 0 },
+      { "season": "2002/03", "club": "c0633-1897", "apps": 15, "goals": 3 },
+      { "season": "2003/04", "club": "c1667-1894", "apps": 35, "goals": 8 },
+      { "season": "2004/05", "club": "c1795-1897", "apps": 21, "goals": 0 },
+      { "season": "2005/06", "club": "c0248-1927", "apps": 36, "goals": 5 },
+      { "season": "2006/07", "club": "c1795-1897", "apps": 28, "goals": 3 },
+      { "season": "2007/08", "club": "c1795-1897", "apps": 7, "goals": 0 },
+      { "season": "2007/08", "club": "c0475-1926", "apps": 15, "goals": 2 },
+      { "season": "2008/09", "club": "c1667-1894", "apps": 0, "goals": 0 },
+      { "season": "2009", "club": "c1667-1894" },
+      { "season": "2010/11", "club": "c0467-1896", "apps": 7, "goals": 0 },
+      { "season": "2011/12", "club": "c1667-1894", "apps": 25, "goals": 7 },
+      { "season": "2012/13", "club": "c1667-1894", "apps": 15, "goals": 0 },
+      { "season": "2013/14", "club": "c1667-1894", "apps": 10, "goals": 2 },
+      { "season": "2014/15", "club": "c1667-1894", "apps": 13, "goals": 1 },
+      { "season": "2015/16", "club": "c1667-1894", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2006, "to": 2006, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PBZ" }
+  }
+}

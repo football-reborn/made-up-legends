@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Vincent Wojtasik", "given": "Vincent", "family": "Wojtasik" },
+  "born": "1927",
+  "nationality": "FRA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1953,
+    "mainClub": "c1323-1908",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 7,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 80,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 42,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 175,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1948/49", "club": "c1323-1908" },
+      { "season": "1949/50", "club": "c1323-1908" },
+      { "season": "1950/51", "club": "c1323-1908" },
+      { "season": "1951/52", "club": "c1323-1908" },
+      { "season": "1952/53", "club": "c1323-1908" },
+      { "season": "1953/54", "club": "c1323-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1948, "to": 1948 },
+      { "team": "FRA", "from": 1949, "to": 1949 },
+      { "team": "FRA", "from": 1950, "to": 1950 },
+      { "team": "FRA", "from": 1951, "to": 1951 },
+      { "team": "FRA", "from": 1952, "to": 1952 },
+      { "team": "FRA", "from": 1953, "to": 1953 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ALT" }
+  }
+}

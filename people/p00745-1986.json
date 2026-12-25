@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Douglas Felisberto", "given": "Douglas", "family": "Felisberto" },
+  "born": "1986",
+  "nationality": "BRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2012,
+    "mainClub": "c0652-1928",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2006", "club": "c0652-1928" },
+      { "season": "2007", "club": "c0652-1928" },
+      { "season": "2008", "club": "c0652-1928" },
+      { "season": "2009", "club": "c0652-1928" },
+      { "season": "2010", "club": "c0652-1928" },
+      { "season": "2011", "club": "c0652-1928" },
+      { "season": "2012", "club": "c0652-1928" },
+      { "season": "2013", "club": "c0652-1928" },
+      { "season": "2014", "club": "c0652-1928" },
+      { "season": "2015", "club": "c0652-1928" },
+      { "season": "2015/16", "club": "c0348-1908" },
+      { "season": "2016", "clubName": "Guaraquara FC" },
+      { "season": "2017/18", "club": "c0135-1965" },
+      { "season": "2018", "club": "c1683-1924" },
+      { "season": "2019", "club": "c0247-1939" },
+      { "season": "2020", "club": "c0247-1939" },
+      { "season": "2021", "club": "c0247-1939" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2008, "to": 2008, "caps": 2, "goals": 0 },
+      { "team": "BRA", "from": 2009, "to": 2009, "caps": 6, "goals": 0 },
+      { "team": "BRA", "from": 2010, "to": 2010, "caps": 10, "goals": 0 },
+      { "team": "BRA", "from": 2011, "to": 2011, "caps": 20, "goals": 2 },
+      { "team": "BRA", "from": 2012, "to": 2012, "caps": 1, "goals": 0 },
+      { "team": "BRA", "from": 2013, "to": 2013, "caps": 10, "goals": 0 },
+      { "team": "BRA", "from": 2014, "to": 2014 },
+      { "team": "BRA", "from": 2015, "to": 2015, "caps": 7, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KYN" }
+  }
+}

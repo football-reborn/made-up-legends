@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Junior De Muynck", "given": "Junior", "family": "De Muynck" },
+  "born": "1901",
+  "nationality": "BEL",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1927,
+    "mainClub": "c1038-1892",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1920/21", "club": "c1038-1892" },
+      { "season": "1921/22", "club": "c1038-1892" },
+      { "season": "1922/23", "club": "c1038-1892" },
+      { "season": "1923/24", "club": "c1038-1892" },
+      { "season": "1924/25", "club": "c1038-1892" },
+      { "season": "1925/26", "club": "c1038-1892" },
+      { "season": "1926/27", "club": "c1038-1892" },
+      { "season": "1927/28", "club": "c1038-1892" },
+      { "season": "1928/29", "club": "c1038-1892" },
+      { "season": "1929/30", "club": "c1038-1892" },
+      { "season": "1930/31", "club": "c1038-1892" },
+      { "season": "1931/32", "club": "c1038-1892" },
+      { "season": "1932/33", "club": "c1038-1892" },
+      { "season": "1933/34", "club": "c1038-1892" },
+      { "season": "1934/35", "club": "c1038-1892" },
+      { "season": "1935/36", "club": "c1038-1892" },
+      { "season": "1936/37", "club": "c1038-1892" },
+      { "season": "1936", "clubName": "Petrolul Cornţa", "apps": 30, "goals": 3 },
+      { "season": "1937/38", "club": "c1038-1892" },
+      { "season": "1938/39", "club": "c1038-1892" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1924, "to": 1924, "caps": 1, "goals": 0 },
+      { "team": "BEL", "from": 1925, "to": 1925, "caps": 3, "goals": 2 },
+      { "team": "BEL", "from": 1926, "to": 1926, "caps": 5, "goals": 0 },
+      { "team": "BEL", "from": 1927, "to": 1927, "caps": 1, "goals": 0 },
+      { "team": "BEL", "from": 1928, "to": 1928, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FNJ" }
+  }
+}

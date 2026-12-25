@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Osvaldo Ferreira Pinto", "given": "Osvaldo", "family": "Ferreira Pinto" },
+  "born": "1997",
+  "nationality": "BRA",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 },
+      { "position": "CDM", "level": 1 },
+      { "position": "CMF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2023,
+    "mainClub": "c0106-1891",
+    "categories": {
+      "technical": 61,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 213,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 7,
+        "shortPassing": 61,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 99,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 232,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 80,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 232,
+        "distribution": 156,
+        "sweeping": 194,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 80,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2017/18", "clubName": "Sporting Asagawa", "apps": 18, "goals": 0, "conceded": 24 },
+      { "season": "2017/18", "club": "c0692-1905", "apps": 8, "goals": 0 },
+      { "season": "2018/19", "clubName": "Sporting Asagawa", "apps": 38, "goals": 0, "conceded": 49 },
+      { "season": "2018/19", "club": "c0692-1905", "apps": 3, "goals": 0 },
+      { "season": "2019", "clubName": "Sporting Asagawa", "apps": 5, "conceded": 13 },
+      { "season": "2019/20", "club": "c0692-1905", "apps": 5, "goals": 0 },
+      { "season": "2019/20", "club": "c0568-1996", "apps": 16, "goals": 0, "conceded": 11 },
+      { "season": "2020/21", "club": "c0106-1891", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "club": "c0568-1996", "apps": 14, "conceded": 8 },
+      { "season": "2021/22", "club": "c0106-1891", "apps": 14, "goals": 0 },
+      { "season": "2022/23", "club": "c0852-1928", "apps": 21, "goals": 0, "conceded": 12 },
+      { "season": "2023/24", "club": "c0852-1928", "apps": 33, "goals": 0, "conceded": 9 },
+      { "season": "2024/25", "club": "c0852-1928", "apps": 29, "goals": 0, "conceded": 11 },
+      { "season": "2025/26", "club": "c0566-1878", "apps": 37, "goals": 0, "conceded": 40 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U20", "from": 2016, "to": 2016 },
+      { "team": "BRA", "squad": "U20", "from": 2017, "to": 2017 },
+      { "team": "BRA", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "BRA", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "BRA", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "BRA", "squad": "Olympic", "from": 2020, "to": 2020 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KJG" }
+  }
+}

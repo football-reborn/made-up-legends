@@ -1,0 +1,109 @@
+{
+  "name": { "known": "Zdzisław Grzyb", "given": "Zdzisław", "family": "Grzyb" },
+  "born": "1921",
+  "nationality": "POL",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1945,
+    "mainClub": "c0469-1911",
+    "categories": {
+      "technical": 137,
+      "physical": 194,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "nationalTeam": [
+      { "team": "POL", "from": 1942, "to": 1942 },
+      { "team": "POL", "from": 1943, "to": 1943 },
+      { "team": "POL", "from": 1944, "to": 1944 },
+      { "team": "POL", "from": 1945, "to": 1945 },
+      { "team": "POL", "from": 1946, "to": 1946 },
+      { "team": "POL", "from": 1947, "to": 1947 },
+      { "team": "POL", "from": 1948, "to": 1948 },
+      { "team": "POL", "from": 1949, "to": 1949 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BCM" }
+  }
+}

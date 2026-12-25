@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Daniele Lomonaco", "given": "Daniele", "family": "Lomonaco" },
+  "born": "1957",
+  "nationality": "ITA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1981,
+    "mainClub": "c1696-1946",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1976/77", "club": "c1373-1943", "apps": 1, "goals": 0 },
+      { "season": "1976/77", "club": "c1151-1954", "apps": 35, "goals": 16 },
+      { "season": "1977/78", "club": "c1373-1943", "apps": 7, "goals": 0 },
+      { "season": "1977/78", "club": "c1696-1946", "apps": 18, "goals": 7 },
+      { "season": "1978/79", "club": "c1696-1946", "apps": 19, "goals": 2 },
+      { "season": "1979/80", "club": "c1696-1946", "apps": 19, "goals": 2 },
+      { "season": "1980/81", "club": "c1696-1946", "apps": 36, "goals": 12 },
+      { "season": "1981/82", "club": "c1696-1946", "apps": 28, "goals": 6 },
+      { "season": "1982/83", "club": "c1696-1946", "apps": 34, "goals": 20 },
+      { "season": "1983/84", "club": "c1696-1946", "apps": 27, "goals": 10 },
+      { "season": "1984/85", "club": "c0019-1899", "apps": 24, "goals": 8 },
+      { "season": "1985/86", "club": "c0019-1899", "apps": 27, "goals": 3 },
+      { "season": "1986/87", "club": "c0019-1899", "apps": 17, "goals": 0 },
+      { "season": "1987/88", "club": "c0019-1899", "apps": 0, "goals": 0 },
+      { "season": "1988/89", "club": "c1128-1926", "apps": 13, "goals": 1 },
+      { "season": "1989/90", "club": "c1128-1926", "apps": 33, "goals": 10 },
+      { "season": "1990/91", "club": "c1128-1926", "apps": 27, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U21", "from": 1978, "to": 1978 },
+      { "team": "ITA", "squad": "U21", "from": 1979, "to": 1979 },
+      { "team": "ITA", "from": 1982, "to": 1982, "caps": 0, "goals": 0 },
+      { "team": "ITA", "from": 1983, "to": 1983, "caps": 8, "goals": 2 },
+      { "team": "ITA", "from": 1984, "to": 1984, "caps": 7, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ABZ" }
+  }
+}

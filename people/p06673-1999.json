@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Vladimir Lagoda", "given": "Vladimir", "family": "Lagoda" },
+  "born": "1999",
+  "nationality": "RUS",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2025,
+    "mainClub": "c0622-1990",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c1689-1927", "apps": 5, "goals": 1 },
+      { "season": "2019/20", "club": "c0084-1900", "apps": 29, "goals": 13 },
+      { "season": "2020/21", "club": "c1689-1927", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c0787-1907", "apps": 18, "goals": 3 },
+      { "season": "2021/22", "club": "c1181-1894", "apps": 24, "goals": 19 },
+      { "season": "2022/23", "club": "c1181-1894", "apps": 35, "goals": 14 },
+      { "season": "2023/24", "club": "c1181-1894", "apps": 20, "goals": 10 },
+      { "season": "2024", "club": "c0622-1990", "apps": 19, "goals": 2 },
+      { "season": "2025", "club": "c0622-1990", "apps": 32, "goals": 4 },
+      { "season": "2025/26", "club": "c0542-1965", "apps": 17, "goals": 5 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UZB" }
+  }
+}

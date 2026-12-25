@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Dennis Kelly", "given": "Dennis", "family": "Kelly" },
+  "born": "1943",
+  "nationality": "ENG",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1971,
+    "mainClub": "c1419-1929",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 118,
+        "balance": 156,
+        "strength": 250,
+        "stamina": 175,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1960/61", "club": "c1753-1937" },
+      { "season": "1961/62", "club": "c1753-1937" },
+      { "season": "1962/63", "club": "c1753-1937" },
+      { "season": "1963/64", "club": "c1753-1937" },
+      { "season": "1964/65", "club": "c1753-1937" },
+      { "season": "1965/66", "club": "c1396-1937" },
+      { "season": "1966/67", "club": "c1396-1937" },
+      { "season": "1966/67", "club": "c1866-1957" },
+      { "season": "1968/69", "club": "c1419-1929" },
+      { "season": "1969/70", "club": "c1419-1929" },
+      { "season": "1970/71", "club": "c1419-1929" },
+      { "season": "1971/72", "club": "c1860-1921" },
+      { "season": "1972/73", "club": "c1860-1921" },
+      { "season": "1974/75", "club": "c1411-1913" },
+      { "season": "1974/75", "club": "c1377-1953" },
+      { "season": "1975/76", "club": "c1377-1953" },
+      { "season": "1976/77", "club": "c1377-1953" },
+      { "season": "1977/78", "clubName": "Kistelek AC" },
+      { "season": "1978/79", "clubName": "Kistelek AC" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1968, "to": 1968, "caps": 4, "goals": 0 },
+      { "team": "ENG", "from": 1969, "to": 1969 },
+      { "team": "ENG", "from": 1970, "to": 1970 },
+      { "team": "ENG", "from": 1971, "to": 1971, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BII" }
+  }
+}

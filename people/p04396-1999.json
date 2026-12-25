@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Tomáš Krpec", "given": "Tomáš", "family": "Krpec" },
+  "born": "1999",
+  "nationality": "CZE",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "c1202-1922",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2018", "club": "c1202-1922" },
+      { "season": "2019", "club": "c1202-1922" },
+      { "season": "2020", "club": "c1202-1922" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2020, "to": 2020 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HUT" }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Paweł Kamiński", "given": "Paweł", "family": "Kamiński" },
+  "born": "1972",
+  "nationality": "POL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1996,
+    "mainClub": "c1133-1909",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1990/91", "clubName": "Gosaju" },
+      { "season": "1991/92", "clubName": "Gosaju" },
+      { "season": "1992/93", "clubName": "Gosaju" },
+      { "season": "1993/94", "club": "c1133-1909", "apps": 28, "goals": 0 },
+      { "season": "1994/95", "club": "c1133-1909", "apps": 35, "goals": 0 },
+      { "season": "1995/96", "club": "c1133-1909", "apps": 33, "goals": 2 },
+      { "season": "1996/97", "club": "c0868-1897", "apps": 25, "goals": 1 },
+      { "season": "1997/98", "club": "c0868-1897", "apps": 32, "goals": 1 },
+      { "season": "1998/99", "club": "c0868-1897", "apps": 25, "goals": 0 },
+      { "season": "1999/00", "club": "c0868-1897", "apps": 22, "goals": 1 },
+      { "season": "2000/01", "club": "c0868-1897", "apps": 28, "goals": 0 },
+      { "season": "2001/02", "club": "c0018-1943", "apps": 26, "goals": 0 },
+      { "season": "2002/03", "club": "c0018-1943", "apps": 30, "goals": 0 },
+      { "season": "2003/04", "club": "c0018-1943", "apps": 28, "goals": 0 },
+      { "season": "2004/05", "club": "c0018-1943", "apps": 34, "goals": 0 },
+      { "season": "2005/06", "club": "c0018-1943", "apps": 30, "goals": 1 },
+      { "season": "2006/07", "club": "c0018-1943", "apps": 16, "goals": 0 },
+      { "season": "2007/08", "clubName": "Gosaju", "apps": 12, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 1997, "to": 1997, "caps": 1, "goals": 1 },
+      { "team": "POL", "from": 1998, "to": 1998, "caps": 2, "goals": 1 },
+      { "team": "POL", "from": 1999, "to": 1999 },
+      { "team": "POL", "from": 2000, "to": 2000 },
+      { "team": "POL", "from": 2001, "to": 2001, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KMZ" }
+  }
+}

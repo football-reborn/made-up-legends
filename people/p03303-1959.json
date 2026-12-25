@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Paolo García", "given": "Paolo", "family": "García" },
+  "born": "1959",
+  "nationality": "PER",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1984,
+    "mainClub": "c1762-1888",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 23,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 42,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 156,
+        "gkPositioning": 213,
+        "distribution": 80,
+        "sweeping": 42,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1979/80", "club": "c0606-1913", "apps": 1, "goals": 0 },
+      { "season": "1980/81", "club": "c0606-1913", "apps": 13, "goals": 0 },
+      { "season": "1981/82", "club": "c0606-1913", "apps": 3, "goals": 1 },
+      { "season": "1982/83", "club": "c0502-1909", "apps": 18, "goals": 0 },
+      { "season": "1983/84", "club": "c0502-1909", "apps": 34, "goals": 0 },
+      { "season": "1984/85", "club": "c1762-1888", "apps": 35, "goals": 0 },
+      { "season": "1985/86", "club": "c1762-1888", "apps": 36, "goals": 0 },
+      { "season": "1986/87", "club": "c1762-1888", "apps": 35, "goals": 0 },
+      { "season": "1987/88", "club": "c1762-1888", "apps": 35, "goals": 0 },
+      { "season": "1988/89", "club": "c1762-1888", "apps": 35, "goals": 0 },
+      { "season": "1989/90", "club": "c1131-1917", "apps": 14, "goals": 0 },
+      { "season": "1990/91", "club": "c0430-1860", "apps": 5, "goals": 0 },
+      { "season": "1991/92", "club": "c1688-1900", "apps": 12, "goals": 0 },
+      { "season": "1992/93", "club": "c1688-1900", "apps": 34, "goals": 0 },
+      { "season": "1993/94", "club": "c1688-1900", "apps": 34, "goals": 0 },
+      { "season": "1994/95", "club": "c1688-1900", "apps": 35, "goals": 0 },
+      { "season": "1994/95", "club": "c1762-1888", "apps": 27, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 1985, "to": 1985, "caps": 6, "goals": 0, "conceded": 4 },
+      { "team": "PER", "from": 1986, "to": 1986, "caps": 8, "goals": 0, "conceded": 4 },
+      { "team": "PER", "from": 1987, "to": 1987, "caps": 12, "goals": 0, "conceded": 12 },
+      { "team": "PER", "from": 1988, "to": 1988, "caps": 8, "goals": 0, "conceded": 9 },
+      { "team": "PER", "from": 1989, "to": 1989, "caps": 9, "goals": 0, "conceded": 13 },
+      { "team": "PER", "from": 1990, "to": 1990 },
+      { "team": "PER", "from": 1991, "to": 1991, "caps": 2, "goals": 0, "conceded": 0 },
+      { "team": "PER", "from": 1992, "to": 1992, "caps": 0, "goals": 0, "conceded": 0 },
+      { "team": "PER", "from": 1993, "to": 1993, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "PER", "from": 1994, "to": 1994, "caps": 7, "goals": 0, "conceded": 10 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QUE" }
+  }
+}

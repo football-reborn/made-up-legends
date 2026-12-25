@@ -1,0 +1,17 @@
+{
+  "name": "Entente Rive",
+  "shortName": "RVE",
+  "country": "COD",
+  "founded": "1935",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "gladius" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Orvia Delphinorum", "cloneShortName": "OIA" }
+  }
+}

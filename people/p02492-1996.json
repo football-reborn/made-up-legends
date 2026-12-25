@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Radu Gerstner", "given": "Radu", "family": "Gerstner" },
+  "born": "1996",
+  "nationality": "ROU",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2019,
+    "mainClub": "c0886-1910",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 232,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c0467-1896", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c0467-1896", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c1685-1936", "apps": 4, "goals": 0 },
+      { "season": "2020", "club": "c0467-1896", "apps": 20, "goals": 2 },
+      { "season": "2020", "club": "c1685-1936", "apps": 10, "goals": 0 },
+      { "season": "2021", "club": "c0467-1896", "apps": 20, "goals": 8 },
+      { "season": "2021/22", "club": "c1738-1907", "apps": 17, "goals": 1 },
+      { "season": "2021/22", "club": "c0886-1910", "apps": 18, "goals": 0 },
+      { "season": "2022/23", "club": "c0886-1910", "apps": 28, "goals": 3 },
+      { "season": "2023/24", "club": "c0886-1910", "apps": 36, "goals": 6 },
+      { "season": "2024/25", "club": "c0886-1910", "apps": 36, "goals": 10 },
+      { "season": "2024/25", "club": "c0436-1891", "apps": 7, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 2021, "to": 2021, "caps": 10, "goals": 2 },
+      { "team": "ROU", "from": 2022, "to": 2022, "caps": 9, "goals": 1 },
+      { "team": "ROU", "from": 2023, "to": 2023, "caps": 14, "goals": 0 },
+      { "team": "ROU", "from": 2024, "to": 2024, "caps": 3, "goals": 2 },
+      { "team": "ROU", "from": 2025, "to": 2025, "caps": 13, "goals": 4 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RFD" }
+  }
+}

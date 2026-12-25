@@ -1,0 +1,17 @@
+{
+  "name": "Denizsugücü",
+  "shortName": "DES",
+  "country": "TUR",
+  "founded": "1972",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "lupa" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" },
+      "away": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Solaria Ursorum", "cloneShortName": "XJP" }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Sven Brännström", "given": "Sven", "family": "Brännström" },
+  "born": "1988",
+  "nationality": "SWE",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2014,
+    "mainClub": "c1477-1921",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 213,
+        "strength": 250,
+        "stamina": 213,
+        "elevation": 250,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 232,
+        "bravery": 232,
+        "stability": 250,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 175,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 232,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c0978-1924", "apps": 6, "goals": 0 },
+      { "season": "2007/08", "club": "c0978-1924", "apps": 6, "goals": 0 },
+      { "season": "2008/09", "club": "c0978-1924", "apps": 32, "goals": 0 },
+      { "season": "2009/10", "club": "c0978-1924", "apps": 26, "goals": 0 },
+      { "season": "2010/11", "club": "c0978-1924", "apps": 17, "goals": 1 },
+      { "season": "2010/11", "club": "c1477-1921", "apps": 15, "goals": 0 },
+      { "season": "2011/12", "club": "c1477-1921", "apps": 21, "goals": 0 },
+      { "season": "2012/13", "club": "c1477-1921", "apps": 34, "goals": 0 },
+      { "season": "2013/14", "club": "c1477-1921", "apps": 29, "goals": 0 },
+      { "season": "2014/15", "club": "c1477-1921", "apps": 11, "goals": 2 },
+      { "season": "2015/16", "club": "c1477-1921", "apps": 16, "goals": 1 },
+      { "season": "2016/17", "club": "c1477-1921", "apps": 9, "goals": 0 },
+      { "season": "2017/18", "club": "c1477-1921", "apps": 11, "goals": 0 },
+      { "season": "2018/19", "club": "c1477-1921", "apps": 14, "goals": 0 },
+      { "season": "2019/20", "club": "c0781-1915", "apps": 7, "goals": 0 },
+      { "season": "2019/20", "club": "c0454-1963", "apps": 21, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "SWE", "from": 2010, "to": 2010, "caps": 5, "goals": 0 },
+      { "team": "SWE", "from": 2011, "to": 2011, "caps": 9, "goals": 0 },
+      { "team": "SWE", "from": 2012, "to": 2012, "caps": 12, "goals": 4 },
+      { "team": "SWE", "from": 2013, "to": 2013, "caps": 7, "goals": 0 },
+      { "team": "SWE", "from": 2014, "to": 2014, "caps": 8, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LPS" }
+  }
+}

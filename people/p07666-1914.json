@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Karl Wagerer", "given": "Karl", "family": "Wagerer" },
+  "born": "1914",
+  "nationality": "AUT",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1940,
+    "mainClub": "c1161",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1933/34", "club": "c1161" },
+      { "season": "1934/35", "club": "c1161" },
+      { "season": "1935/36", "club": "c1161" },
+      { "season": "1936/37", "club": "c1161" },
+      { "season": "1937/38", "club": "c1161" },
+      { "season": "1938/39", "club": "c0521-1931" }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 1936, "to": 1936 },
+      { "team": "AUT", "from": 1937, "to": 1937 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SQQ" }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": { "known": "Mike Lykkegaard", "given": "Mike", "family": "Lykkegaard" },
+  "born": "1900",
+  "nationality": "DEN",
+  "coach": {
+    "stature": 99,
+    "formation": "2-3-2-3",
+    "otherFormations": ["2-3-5", "3-2-2-3"],
+    "characteristics": { "mentality": 4, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "team": "c0257-1911", "from": 1939, "to": 1940 },
+      { "teamName": "Bemar Stars", "from": 1942, "to": 1942 },
+      { "teamName": "Eintracht Marienfeld", "from": 1942, "to": 1943 },
+      { "team": "c0696-1930", "from": 1946, "to": 1947 },
+      { "team": "c0382-1901", "from": 1947, "to": 1947 },
+      { "teamName": "Lokomotiv Radoava", "from": 1947, "to": 1948 },
+      { "team": "c0382-1901", "from": 1948, "to": 1953 },
+      { "team": "c0812-1900", "from": 1957, "to": 1957 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BGG" }
+  }
+}

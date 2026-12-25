@@ -1,0 +1,17 @@
+{
+  "name": "Be Quick Dordijk",
+  "shortName": "DOD",
+  "country": "NED",
+  "founded": "1959",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "luna" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" },
+      "away": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Sabina Ursorum", "cloneShortName": "VVD" }
+  }
+}

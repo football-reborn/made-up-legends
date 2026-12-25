@@ -1,0 +1,17 @@
+{
+  "name": "NK Gorov",
+  "shortName": "RPF",
+  "country": "SRB",
+  "founded": "1907",
+  "colours": { "primary": "#ec7820", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "clavis" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#efe6d4", "socks": "#ec7820" },
+      "away": { "shirt": "#efe6d4", "shorts": "#ec7820", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Clararia Gladiorum", "cloneShortName": "CWL" }
+  }
+}

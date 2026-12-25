@@ -1,0 +1,162 @@
+{
+  "name": { "known": "Mostafa El-Sayed", "given": "Mostafa", "family": "El-Sayed" },
+  "born": "1943",
+  "nationality": "EGY",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "CDM", "level": 1 },
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1969,
+    "mainClub": "c0609-1896",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 232,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 118,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 250,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 232,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1959/60", "club": "c1288-1904" },
+      { "season": "1959/60", "club": "c0002-1898" },
+      { "season": "1960/61", "club": "c0002-1898" },
+      { "season": "1961/62", "clubName": "Espérance Ain Tawil" },
+      { "season": "1962/63", "clubName": "Espérance Ain Tawil" },
+      { "season": "1963/64", "club": "c0609-1896", "apps": 29, "goals": 4 },
+      { "season": "1964/65", "club": "c0609-1896", "apps": 34, "goals": 7 },
+      { "season": "1965/66", "club": "c0609-1896", "apps": 34, "goals": 2 },
+      { "season": "1966/67", "club": "c0609-1896", "apps": 34, "goals": 2 },
+      { "season": "1967/68", "club": "c0609-1896", "apps": 31, "goals": 2 },
+      { "season": "1968/69", "club": "c0609-1896", "apps": 31, "goals": 2 },
+      { "season": "1969/70", "club": "c0609-1896", "apps": 28, "goals": 1 },
+      { "season": "1970/71", "club": "c0609-1896", "apps": 1, "goals": 0 },
+      { "season": "1971/72", "club": "c0609-1896", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "squad": "Olympic", "from": 1959, "to": 1959 },
+      { "team": "EGY", "squad": "amateur", "from": 1959, "to": 1959 },
+      { "team": "EGY", "squad": "B", "from": 1964, "to": 1964 },
+      { "team": "EGY", "squad": "B", "from": 1965, "to": 1965 },
+      { "team": "EGY", "squad": "B", "from": 1966, "to": 1966 },
+      { "team": "EGY", "from": 1964, "to": 1964 },
+      { "team": "EGY", "from": 1965, "to": 1965 },
+      { "team": "EGY", "from": 1966, "to": 1966 },
+      { "team": "EGY", "from": 1967, "to": 1967 },
+      { "team": "EGY", "from": 1968, "to": 1968 },
+      { "team": "EGY", "from": 1969, "to": 1969 }
+    ]
+  },
+  "coach": {
+    "stature": 194,
+    "formation": "4-4-2",
+    "otherFormations": ["4-5-1"],
+    "characteristics": {
+      "width": 4,
+      "pressing": 5,
+      "mentality": 3,
+      "discipline": -1,
+      "reading": 1,
+      "developing": 1,
+      "motivating": 1
+    },
+    "spells": [
+      { "team": "c1712-1908", "from": 1975, "to": 1980 },
+      { "team": "c1134-1909", "from": 1983, "to": 1985 },
+      { "team": "c0870-1906", "from": 1985, "to": 1986 },
+      { "team": "c1515-1911", "from": 1986, "to": 1987 },
+      { "team": "c1156-1909", "from": 1987, "to": 1989 },
+      { "team": "c1717-1930", "from": 1989, "to": 1989 },
+      { "team": "c0979-1927", "from": 1990, "to": 1995 },
+      { "team": "ITA", "from": 1995, "to": 2000 },
+      { "team": "c1827-1901", "from": 2000, "to": 2001 },
+      { "team": "c0254-1920", "from": 2003, "to": 2003 },
+      { "teamName": "União Torar", "from": 2003, "to": 2003 },
+      { "team": "c1444-1898", "from": 2003, "to": 2004 },
+      { "team": "c0979-1927", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TJH" }
+  }
+}

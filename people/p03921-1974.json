@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Andy Jones", "given": "Andy", "family": "Jones" },
+  "born": "1974",
+  "nationality": "ENG",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LFW", "level": 3 },
+      { "position": "CAM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1999,
+    "mainClub": "c0364-1900",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1997", "club": "c0364-1900" },
+      { "season": "1998", "club": "c0364-1900" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1998, "to": 1998 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PED" }
+  }
+}

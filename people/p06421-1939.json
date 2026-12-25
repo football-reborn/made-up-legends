@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Michael McSorley", "given": "Michael", "family": "McSorley" },
+  "born": "1939",
+  "nationality": "NIR",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1969,
+    "mainClub": "c0691-1900",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 232,
+        "heading": 194,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 250,
+        "balance": 250,
+        "strength": 156,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 250,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1954", "clubName": "Defensor Guacillo" },
+      { "season": "1955", "clubName": "Defensor Guacillo" },
+      { "season": "1956", "club": "c0691-1900" },
+      { "season": "1957", "club": "c0691-1900" },
+      { "season": "1958", "club": "c0691-1900" },
+      { "season": "1959", "club": "c0691-1900" },
+      { "season": "1960", "club": "c0691-1900" },
+      { "season": "1961", "club": "c0691-1900" },
+      { "season": "1962", "club": "c0691-1900" },
+      { "season": "1963/64", "club": "c1666-1899", "apps": 27, "goals": 16 },
+      { "season": "1964/65", "club": "c1666-1899", "apps": 29, "goals": 10 },
+      { "season": "1965/66", "club": "c1666-1899", "apps": 15, "goals": 5 },
+      { "season": "1966", "club": "c1101-1911" },
+      { "season": "1967", "club": "c1101-1911" },
+      { "season": "1968", "club": "c1101-1911" },
+      { "season": "1969/70", "club": "c0637-1911" },
+      { "season": "1970/71", "club": "c0637-1911" },
+      { "season": "1971/72", "club": "c0637-1911" },
+      { "season": "1972/73", "club": "c1203-1995" },
+      { "season": "1973", "clubName": "Shabab Qasr Fajr", "apps": 28, "goals": 5 },
+      { "season": "1974", "club": "c0461-1918" }
+    ],
+    "nationalTeam": [
+      { "team": "NIR", "from": 1960, "to": 1960 },
+      { "team": "NIR", "from": 1961, "to": 1961 },
+      { "team": "NIR", "from": 1962, "to": 1962 },
+      { "team": "NIR", "from": 1963, "to": 1963 },
+      { "team": "NIR", "from": 1964, "to": 1964 },
+      { "team": "NIR", "from": 1965, "to": 1965 },
+      { "team": "NIR", "from": 1966, "to": 1966 },
+      { "team": "NIR", "from": 1967, "to": 1967 },
+      { "team": "NIR", "from": 1968, "to": 1968 },
+      { "team": "NIR", "from": 1969, "to": 1969 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TVT" }
+  }
+}

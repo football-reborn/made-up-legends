@@ -1,0 +1,127 @@
+{
+  "name": { "known": "José Fuentes", "given": "José", "family": "Fuentes" },
+  "born": "1944",
+  "nationality": "CHI",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1970,
+    "mainClub": "c1842-1912",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 175,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1959", "club": "c0102-1905" },
+      { "season": "1960", "club": "c0102-1905" },
+      { "season": "1961", "club": "c0102-1905" },
+      { "season": "1962", "club": "c0102-1905" },
+      { "season": "1963", "club": "c0102-1905" },
+      { "season": "1963", "club": "c1101-1911", "goals": 22 },
+      { "season": "1964", "club": "c1101-1911", "goals": 36 },
+      { "season": "1965", "club": "c1101-1911" },
+      { "season": "1966", "club": "c1101-1911" },
+      { "season": "1966/67", "club": "c0019-1899", "apps": 19, "goals": 9 },
+      { "season": "1967/68", "club": "c0019-1899", "apps": 25, "goals": 7 },
+      { "season": "1968/69", "club": "c0019-1899", "apps": 33, "goals": 14 },
+      { "season": "1969/70", "club": "c0019-1899", "apps": 15, "goals": 2 },
+      { "season": "1970", "club": "c1101-1911" },
+      { "season": "1971", "club": "c1101-1911" },
+      { "season": "1972", "club": "c0062-1903", "apps": 8, "goals": 3 },
+      { "season": "1973", "club": "c0461-1918" },
+      { "season": "1974", "club": "c0461-1918" },
+      { "season": "1975", "club": "c0461-1918" },
+      { "season": "1976", "club": "c1842-1912" },
+      { "season": "1977", "club": "c1842-1912" },
+      { "season": "1978", "club": "c1842-1912" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1964, "to": 1964 },
+      { "team": "CHI", "from": 1965, "to": 1965 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SRF" }
+  }
+}

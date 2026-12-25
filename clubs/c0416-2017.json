@@ -1,0 +1,17 @@
+{
+  "name": "Dunwick Harriers",
+  "shortName": "DUW",
+  "country": "USA",
+  "founded": "2017",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-fess", "charge": "rosa" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Verbacum Corvorum", "cloneShortName": "VRC" }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Zion Ichikawa", "given": "Zion", "family": "Ichikawa" },
+  "born": "1983",
+  "nationality": "JPN",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2009,
+    "mainClub": "c0132-1895",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2003", "club": "c0054-1920" },
+      { "season": "2004", "club": "c0054-1920" },
+      { "season": "2005", "club": "c0054-1920" },
+      { "season": "2006", "club": "c0054-1920" },
+      { "season": "2006/07", "club": "c0132-1895", "apps": 30, "goals": 2 },
+      { "season": "2007/08", "club": "c0132-1895", "apps": 32, "goals": 1 },
+      { "season": "2008/09", "club": "c0132-1895", "apps": 30, "goals": 5 },
+      { "season": "2009/10", "club": "c0132-1895", "apps": 32, "goals": 7 },
+      { "season": "2010/11", "club": "c0132-1895", "apps": 41, "goals": 5 },
+      { "season": "2011/12", "club": "c0132-1895", "apps": 33, "goals": 4 },
+      { "season": "2012/13", "club": "c0283-1908" },
+      { "season": "2012/13", "club": "c0295-1909" },
+      { "season": "2013/14", "club": "c0283-1908" },
+      { "season": "2013/14", "club": "c0295-1909" },
+      { "season": "2014", "club": "c0054-1920" },
+      { "season": "2015/16", "club": "c0054-1920" }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 2005, "to": 2005 },
+      { "team": "JPN", "from": 2006, "to": 2006 },
+      { "team": "JPN", "from": 2007, "to": 2007 },
+      { "team": "JPN", "from": 2008, "to": 2008 },
+      { "team": "JPN", "from": 2009, "to": 2009 },
+      { "team": "JPN", "from": 2010, "to": 2010 },
+      { "team": "JPN", "from": 2011, "to": 2011 },
+      { "team": "JPN", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UCP" }
+  }
+}

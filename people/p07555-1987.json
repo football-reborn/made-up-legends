@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Nemanja Damjanov", "given": "Nemanja", "family": "Damjanov" },
+  "born": "1987",
+  "nationality": "SRB",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2013,
+    "mainClub": "c1866-1957",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2006/07", "clubName": "Entente Qasr Baida" },
+      { "season": "2007/08", "clubName": "Entente Qasr Baida" },
+      { "season": "2008/09", "clubName": "Real Ralita" },
+      { "season": "2009/10", "clubName": "Sazowa Town" },
+      { "season": "2010/11", "club": "c0578-1934" },
+      { "season": "2011/12", "club": "c0578-1934" },
+      { "season": "2012", "club": "c1459-1999" },
+      { "season": "2012/13", "club": "c1107-1939" },
+      { "season": "2013/14", "club": "c0578-1934" },
+      { "season": "2013", "club": "c1474-1951" },
+      { "season": "2014/15", "club": "c1866-1957" },
+      { "season": "2015/16", "club": "c1416-1941" },
+      { "season": "2016/17", "club": "c0897-1916" },
+      { "season": "2016", "clubName": "Pievegnano FC" },
+      { "season": "2017", "club": "c0131-1983" },
+      { "season": "2018", "club": "c0131-1983" }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "SRB", "from": 2009, "to": 2009 },
+      { "team": "SRB", "from": 2010, "to": 2010 },
+      { "team": "SRB", "from": 2011, "to": 2011 },
+      { "team": "SRB", "from": 2012, "to": 2012 },
+      { "team": "SRB", "from": 2013, "to": 2013 },
+      { "team": "SRB", "from": 2014, "to": 2014 },
+      { "team": "SRB", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JVS" }
+  }
+}

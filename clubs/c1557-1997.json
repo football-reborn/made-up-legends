@@ -1,0 +1,17 @@
+{
+  "name": "SV Rosenwald",
+  "shortName": "RON",
+  "country": "GER",
+  "founded": "1997",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "gallus" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#1b1712", "socks": "#efe6d4" },
+      "away": { "shirt": "#1b1712", "shorts": "#efe6d4", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Nerventum Falconum", "cloneShortName": "NET" }
+  }
+}

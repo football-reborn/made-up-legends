@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Néstor D'Ascenzo", "given": "Néstor", "family": "D'Ascenzo" },
+  "born": "1977",
+  "nationality": "ARG",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2003,
+    "mainClub": "c0251-1913",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 156,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1996", "club": "c0592-1918", "apps": 0, "goals": 0 },
+      { "season": "1997", "clubName": "Ashgate", "apps": 30, "goals": 2 },
+      { "season": "1998", "clubName": "FC Hwabong", "apps": 27, "goals": 0 },
+      { "season": "1999", "club": "c0883-1916", "apps": 25, "goals": 1 },
+      { "season": "2000", "club": "c0883-1916", "apps": 28, "goals": 3 },
+      { "season": "2001", "club": "c0883-1916", "apps": 26, "goals": 0 },
+      { "season": "2001/02", "club": "c0251-1913", "apps": 13, "goals": 0 },
+      { "season": "2002/03", "club": "c0251-1913", "apps": 23, "goals": 0 },
+      { "season": "2003/04", "club": "c1512-1898", "apps": 5, "goals": 0 },
+      { "season": "2003/04", "club": "c1198-1924", "apps": 12, "goals": 0 },
+      { "season": "2004/05", "club": "c1228-1993", "apps": 0, "goals": 0 },
+      { "season": "2005", "club": "c0744-1913", "apps": 5, "goals": 0 },
+      { "season": "2006", "club": "c0744-1913", "apps": 25, "goals": 1 },
+      { "season": "2007", "club": "c0744-1913", "apps": 26, "goals": 1 },
+      { "season": "2008", "clubName": "US Nudor", "apps": 3, "goals": 0 },
+      { "season": "2009", "club": "c0729-1999", "apps": 25, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U21", "from": 1997, "to": 1997 },
+      { "team": "ARG", "squad": "U21", "from": 1998, "to": 1998 },
+      { "team": "ARG", "squad": "U21", "from": 1999, "to": 1999 },
+      { "team": "ARG", "from": 1999, "to": 1999, "caps": 1, "goals": 0 },
+      { "team": "ARG", "from": 2000, "to": 2000 },
+      { "team": "ARG", "from": 2001, "to": 2001, "caps": 6, "goals": 0 },
+      { "team": "ARG", "from": 2002, "to": 2002, "caps": 7, "goals": 1 },
+      { "team": "ARG", "from": 2003, "to": 2003, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KJI" }
+  }
+}

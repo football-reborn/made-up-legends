@@ -1,0 +1,114 @@
+{
+  "name": { "known": "Milan Muratović", "given": "Milan", "family": "Muratović" },
+  "born": "1994",
+  "nationality": "SRB",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "c0606-1913",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0606-1913", "apps": 23, "goals": 3 },
+      { "season": "2019/20", "clubName": "AS Roserre", "apps": 25, "goals": 7 },
+      { "season": "2020/21", "clubName": "AS Roserre", "apps": 37, "goals": 8 },
+      { "season": "2021", "club": "c1037-2016", "apps": 13, "goals": 1 },
+      { "season": "2022", "club": "c1037-2016", "apps": 17, "goals": 4 },
+      { "season": "2022/23", "club": "c0493-1913", "apps": 6, "goals": 0 },
+      { "season": "2022/23", "clubName": "Miralia FC", "apps": 31, "goals": 13 },
+      { "season": "2023", "club": "c1037-2016", "apps": 0, "goals": 0 },
+      { "season": "2023/24", "clubName": "Miralia FC" },
+      { "season": "2024", "club": "c1037-2016", "apps": 0, "goals": 0 },
+      { "season": "2024/25", "club": "c1831-1924" },
+      { "season": "2024/25", "clubName": "Rakelnu Stars" },
+      { "season": "2024/25", "clubName": "AS Roserre" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VON" }
+  }
+}

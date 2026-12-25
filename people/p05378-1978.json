@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Massimiliano Sciacca", "given": "Massimiliano", "family": "Sciacca" },
+  "born": "1978",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 3 },
+      { "position": "CAM", "level": 4 },
+      { "position": "LAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2004,
+    "mainClub": "c0467-1896",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 232,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 250,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 232,
+        "reactions": 250,
+        "flexibility": 232,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 250,
+        "determination": 250,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 194,
+        "decisions": 250,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 118,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1997", "club": "c0467-1896" },
+      { "season": "1998", "club": "c0467-1896" },
+      { "season": "1999", "club": "c0467-1896" },
+      { "season": "2000", "club": "c0467-1896" },
+      { "season": "2001", "club": "c0467-1896" },
+      { "season": "2002", "club": "c0467-1896" },
+      { "season": "2003", "club": "c0467-1896" },
+      { "season": "2004", "club": "c0467-1896" },
+      { "season": "2005", "club": "c0467-1896" },
+      { "season": "2005/06", "club": "c0376-1907", "apps": 27, "goals": 11 },
+      { "season": "2006", "club": "c0467-1896" },
+      { "season": "2007", "club": "c0467-1896" },
+      { "season": "2008", "club": "c0467-1896" },
+      { "season": "2009", "club": "c0467-1896" },
+      { "season": "2009", "club": "c1677-1931", "apps": 31, "goals": 18 },
+      { "season": "2010", "club": "c1677-1931", "apps": 35, "goals": 18 },
+      { "season": "2011", "club": "c0473-1891" },
+      { "season": "2012", "club": "c0473-1891" },
+      { "season": "2012", "clubName": "Dinamo Gorov" },
+      { "season": "2013", "clubName": "Dinamo Gorov" },
+      { "season": "2013", "clubName": "Torpedo Slavec" },
+      { "season": "2014", "clubName": "Torpedo Slavec" },
+      { "season": "2014", "clubName": "Ypiranga de Camalândia" },
+      { "season": "2015", "clubName": "Ypiranga de Camalândia" },
+      { "season": "2015", "clubName": "Metalist Zlatsk" },
+      { "season": "2016", "clubName": "Metalist Zlatsk" },
+      { "season": "2018/19", "clubName": "Thorngate" },
+      { "season": "2019/20", "clubName": "Ningshan SC" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1997, "to": 1997 },
+      { "team": "ITA", "from": 1998, "to": 1998 },
+      { "team": "ITA", "from": 1999, "to": 1999 },
+      { "team": "ITA", "from": 2000, "to": 2000 },
+      { "team": "ITA", "from": 2001, "to": 2001 },
+      { "team": "ITA", "from": 2002, "to": 2002 },
+      { "team": "ITA", "from": 2003, "to": 2003 },
+      { "team": "ITA", "from": 2004, "to": 2004 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PRJ" }
+  }
+}

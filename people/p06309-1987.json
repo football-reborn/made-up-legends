@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Robert Hrvatin", "given": "Robert", "family": "Hrvatin" },
+  "born": "1987",
+  "nationality": "CRO",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2013,
+    "mainClub": "c0053-1905",
+    "categories": {
+      "technical": 42,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 61,
+        "longPassing": 80,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 61,
+        "agility": 175,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 23,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 175,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 213,
+        "gkPositioning": 213,
+        "distribution": 156,
+        "sweeping": 118,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2002", "club": "c0053-1905" },
+      { "season": "2003", "club": "c0053-1905" },
+      { "season": "2004", "club": "c0053-1905" },
+      { "season": "2005", "club": "c0053-1905" },
+      { "season": "2006", "club": "c0053-1905" },
+      { "season": "2007", "club": "c0053-1905" },
+      { "season": "2008", "club": "c0053-1905" },
+      { "season": "2009", "club": "c0053-1905" },
+      { "season": "2010", "club": "c0053-1905" },
+      { "season": "2011", "club": "c0053-1905" },
+      { "season": "2012", "club": "c0053-1905" },
+      { "season": "2013", "club": "c0053-1905" },
+      { "season": "2014", "club": "c0053-1905" },
+      { "season": "2015/16", "club": "c0597-1997" },
+      { "season": "2016/17", "club": "c0597-1997" },
+      { "season": "2017/18", "club": "c0597-1997" },
+      { "season": "2018/19", "club": "c0597-1997" },
+      { "season": "2019/20", "club": "c0597-1997" },
+      { "season": "2020/21", "club": "c0597-1997" },
+      { "season": "2021", "club": "c1654-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "squad": "U16", "from": 2003, "to": 2003 },
+      { "team": "CRO", "squad": "U18", "from": 2004, "to": 2004 },
+      { "team": "CRO", "squad": "U18", "from": 2005, "to": 2005 },
+      { "team": "CRO", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "CRO", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "CRO", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "CRO", "squad": "U21", "from": 2010, "to": 2010 },
+      { "team": "CRO", "from": 2013, "to": 2013, "caps": 3, "goals": 0, "conceded": 2 },
+      { "team": "CRO", "from": 2014, "to": 2014, "caps": 2, "goals": 0, "conceded": 0 },
+      { "team": "CRO", "from": 2015, "to": 2015, "caps": 0, "goals": 0 },
+      { "team": "CRO", "from": 2016, "to": 2016, "caps": 3, "goals": 0, "conceded": 0 },
+      { "team": "CRO", "from": 2017, "to": 2017, "caps": 1, "goals": 0, "conceded": 3 },
+      { "team": "CRO", "from": 2018, "to": 2018, "caps": 1, "goals": 0, "conceded": 1 },
+      { "team": "CRO", "from": 2019, "to": 2019, "caps": 1, "goals": 0, "conceded": 6 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IMM" }
+  }
+}

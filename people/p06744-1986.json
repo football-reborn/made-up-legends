@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Daniel Mejía", "given": "Daniel", "family": "Mejía" },
+  "born": "1986",
+  "nationality": "COL",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2012,
+    "mainClub": "c1505-1895",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2005/06", "club": "c1553-1901", "apps": 9, "goals": 0 },
+      { "season": "2006/07", "club": "c1553-1901", "apps": 23, "goals": 2 },
+      { "season": "2007/08", "club": "c1553-1901", "apps": 25, "goals": 5 },
+      { "season": "2008/09", "club": "c0194-1948", "apps": 31, "goals": 8 },
+      { "season": "2009/10", "club": "c0194-1948", "apps": 22, "goals": 8 },
+      { "season": "2010/11", "club": "c1294-1891", "apps": 31, "goals": 10 },
+      { "season": "2011/12", "club": "c1294-1891", "apps": 25, "goals": 4 },
+      { "season": "2012/13", "club": "c1294-1891", "apps": 18, "goals": 2 },
+      { "season": "2013/14", "club": "c1294-1891", "apps": 7, "goals": 3 },
+      { "season": "2013/14", "club": "c1505-1895", "apps": 14, "goals": 1 },
+      { "season": "2014/15", "club": "c1505-1895", "apps": 31, "goals": 8 },
+      { "season": "2015/16", "club": "c1505-1895", "apps": 32, "goals": 4 },
+      { "season": "2016/17", "club": "c0423-1903", "apps": 15, "goals": 2 },
+      { "season": "2017", "clubName": "SV Hoogveld", "apps": 12, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "squad": "U18", "from": 2003, "to": 2003 },
+      { "team": "COL", "squad": "U18", "from": 2004, "to": 2004 },
+      { "team": "COL", "squad": "U19", "from": 2004, "to": 2004 },
+      { "team": "COL", "squad": "U19", "from": 2005, "to": 2005 },
+      { "team": "COL", "squad": "U20", "from": 2005, "to": 2005 },
+      { "team": "COL", "squad": "U20", "from": 2006, "to": 2006 },
+      { "team": "COL", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "COL", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "COL", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "COL", "squad": "B", "from": 2007, "to": 2007 },
+      { "team": "COL", "from": 2008, "to": 2008, "caps": 7, "goals": 0 },
+      { "team": "COL", "from": 2009, "to": 2009, "caps": 4, "goals": 0 },
+      { "team": "COL", "from": 2010, "to": 2010, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KFK" }
+  }
+}

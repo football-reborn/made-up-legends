@@ -1,0 +1,150 @@
+{
+  "name": { "known": "József Halmai", "given": "József", "family": "Halmai" },
+  "born": "1923",
+  "nationality": "HUN",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1952,
+    "mainClub": "c0818-1920",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 156,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1941/42", "club": "c0818-1920", "apps": 9, "goals": 5 },
+      { "season": "1942/43", "club": "c0818-1920", "apps": 19, "goals": 1 },
+      { "season": "1943/44", "club": "c0818-1920", "apps": 25, "goals": 10 },
+      { "season": "1944/45", "club": "c0818-1920", "apps": 22, "goals": 3 },
+      { "season": "1945/46", "club": "c0818-1920", "apps": 18, "goals": 6 },
+      { "season": "1946/47", "club": "c0818-1920", "apps": 3, "goals": 0 },
+      { "season": "1946/47", "club": "c1829-1972", "apps": 28, "goals": 2 },
+      { "season": "1947/48", "club": "c1829-1972", "apps": 32, "goals": 4 },
+      { "season": "1948/49", "club": "c1854-1930", "apps": 23, "goals": 9 },
+      { "season": "1949/50", "club": "c1854-1930", "apps": 29, "goals": 6 },
+      { "season": "1950/51", "club": "c1854-1930", "apps": 27, "goals": 4 },
+      { "season": "1951/52", "club": "c0393-1920", "apps": 29, "goals": 4 },
+      { "season": "1952/53", "club": "c0393-1920", "apps": 22, "goals": 2 },
+      { "season": "1953/54", "club": "c0393-1920", "apps": 13, "goals": 0 },
+      { "season": "1953/54", "club": "c1076-1956", "apps": 9, "goals": 4 },
+      { "season": "1954/55", "club": "c0393-1920", "apps": 13, "goals": 0 },
+      { "season": "1954/55", "club": "c1857-1933", "apps": 12, "goals": 1 },
+      { "season": "1955/56", "club": "c1857-1933", "apps": 25, "goals": 5 },
+      { "season": "1956/57", "club": "c1857-1933", "apps": 2, "goals": 0 },
+      { "season": "1956/57", "clubName": "Sportul Târţa", "apps": 1, "goals": 0 },
+      { "season": "1957/58", "clubName": "Sportul Târţa", "apps": 21, "goals": 5 },
+      { "season": "1958/59", "club": "c1018-1917", "apps": 27, "goals": 5 },
+      { "season": "1959/60", "club": "c1018-1917", "apps": 4, "goals": 0 },
+      { "season": "1959/60", "club": "c0665-1916", "apps": 24, "goals": 6 },
+      { "season": "1960/61", "club": "c0665-1916", "apps": 33, "goals": 6 },
+      { "season": "1961/62", "club": "c0665-1916", "apps": 5, "goals": 0 },
+      { "season": "1961/62", "clubName": "Slovan Zlatsk", "apps": 5, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "squad": "U21", "from": 1942, "to": 1942 },
+      { "team": "HUN", "squad": "U21", "from": 1943, "to": 1943 },
+      { "team": "HUN", "squad": "U21", "from": 1944, "to": 1944 },
+      { "team": "HUN", "from": 1943, "to": 1943, "caps": 4, "goals": 0 },
+      { "team": "HUN", "from": 1944, "to": 1944, "caps": 5, "goals": 0 },
+      { "team": "HUN", "from": 1945, "to": 1945, "caps": 5, "goals": 3 },
+      { "team": "HUN", "from": 1946, "to": 1946, "caps": 8, "goals": 2 },
+      { "team": "HUN", "from": 1947, "to": 1947, "caps": 8, "goals": 4 },
+      { "team": "HUN", "from": 1948, "to": 1948, "caps": 10, "goals": 2 },
+      { "team": "HUN", "from": 1949, "to": 1949, "caps": 10, "goals": 1 },
+      { "team": "HUN", "from": 1950, "to": 1950, "caps": 4, "goals": 1 },
+      { "team": "HUN", "from": 1951, "to": 1951, "caps": 6, "goals": 2 },
+      { "team": "HUN", "from": 1952, "to": 1952, "caps": 9, "goals": 1 },
+      { "team": "HUN", "from": 1953, "to": 1953, "caps": 6, "goals": 2 },
+      { "team": "HUN", "from": 1954, "to": 1954, "caps": 7, "goals": 0 },
+      { "team": "HUN", "from": 1955, "to": 1955, "caps": 11, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GXZ" }
+  }
+}

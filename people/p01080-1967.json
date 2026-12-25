@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Mathieu Técher", "given": "Mathieu", "family": "Técher" },
+  "born": "1967",
+  "nationality": "FRA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1996,
+    "mainClub": "c1354-1914",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1986/87", "club": "c1354-1914", "apps": 4, "goals": 0 },
+      { "season": "1987/88", "club": "c1354-1914", "apps": 6, "goals": 0 },
+      { "season": "1988/89", "club": "c1354-1914", "apps": 13, "goals": 1 },
+      { "season": "1989/90", "club": "c1354-1914", "apps": 28, "goals": 2 },
+      { "season": "1990/91", "club": "c1354-1914", "apps": 36, "goals": 7 },
+      { "season": "1991/92", "club": "c1354-1914", "apps": 31, "goals": 3 },
+      { "season": "1992/93", "club": "c1354-1914", "apps": 39, "goals": 0 },
+      { "season": "1993/94", "club": "c1354-1914", "apps": 41, "goals": 5 },
+      { "season": "1994/95", "club": "c1354-1914", "apps": 42, "goals": 2 },
+      { "season": "1995/96", "club": "c1354-1914", "apps": 34, "goals": 0 },
+      { "season": "1996/97", "club": "c1354-1914", "apps": 39, "goals": 2 },
+      { "season": "1997/98", "club": "c1354-1914", "apps": 38, "goals": 1 },
+      { "season": "1998/99", "club": "c1354-1914", "apps": 39, "goals": 1 },
+      { "season": "1999/00", "club": "c1354-1914", "apps": 38, "goals": 0 },
+      { "season": "2000/01", "club": "c1354-1914", "apps": 38, "goals": 0 },
+      { "season": "2001/02", "club": "c1354-1914", "apps": 39, "goals": 1 },
+      { "season": "2002/03", "club": "c1354-1914", "apps": 25, "goals": 0 },
+      { "season": "2003/04", "club": "c1354-1914", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1994, "to": 1994, "caps": 5, "goals": 0 },
+      { "team": "FRA", "from": 1995, "to": 1995, "caps": 5, "goals": 0 },
+      { "team": "FRA", "from": 1996, "to": 1996, "caps": 8, "goals": 0 },
+      { "team": "FRA", "from": 1997, "to": 1997, "caps": 3, "goals": 1 },
+      { "team": "FRA", "from": 1998, "to": 1998, "caps": 4, "goals": 1 },
+      { "team": "FRA", "from": 1999, "to": 1999, "caps": 1, "goals": 0 },
+      { "team": "FRA", "from": 2000, "to": 2000, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UAK" }
+  }
+}

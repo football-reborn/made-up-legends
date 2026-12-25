@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Shola Balogun", "given": "Shola", "family": "Balogun" },
+  "born": "1971",
+  "nationality": "NGA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1997,
+    "mainClub": "c1841-1914",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 175,
+        "crossing": 61,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 118,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 99,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 250,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1993", "club": "c0071-1916" },
+      { "season": "1993", "club": "c1841-1914" },
+      { "season": "1994", "club": "c1841-1914" },
+      { "season": "1995", "club": "c1841-1914" },
+      { "season": "1996", "club": "c1101-1911", "apps": 4, "goals": 0 },
+      { "season": "1997", "club": "c1101-1911", "apps": 29, "goals": 0 },
+      { "season": "1998", "club": "c1101-1911", "apps": 35, "goals": 0 },
+      { "season": "1999", "club": "c1101-1911" },
+      { "season": "2000", "club": "c1101-1911", "apps": 24, "goals": 1 },
+      { "season": "2001", "club": "c1096-1904" },
+      { "season": "2002", "club": "c0690-1915" },
+      { "season": "2003", "club": "c1101-1911" },
+      { "season": "2003", "club": "c0690-1915" },
+      { "season": "2004", "club": "c1101-1911" },
+      { "season": "2005", "club": "c1101-1911" },
+      { "season": "2009", "clubName": "Bir Nur Club" },
+      { "season": "2010", "clubName": "Bir Nur Club" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KOF" }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Dennis Van Damme", "given": "Dennis", "family": "Van Damme" },
+  "born": "1988",
+  "nationality": "BEL",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RFW", "level": 3 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2014,
+    "mainClub": "c0109-1909",
+    "categories": {
+      "technical": 175,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 250,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 232,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 156,
+        "flair": 250,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 137,
+        "gameReading": 213,
+        "tacticalDiscipline": 137,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c0111-1965" },
+      { "season": "2007/08", "club": "c0111-1965" },
+      { "season": "2008/09", "club": "c0111-1965" },
+      { "season": "2008/09", "clubName": "Bewa FC" },
+      { "season": "2009/10", "club": "c0111-1965" },
+      { "season": "2009/10", "clubName": "Bewa FC" },
+      { "season": "2010/11", "club": "c0109-1909" },
+      { "season": "2011/12", "club": "c0109-1909" },
+      { "season": "2012/13", "club": "c0109-1909" },
+      { "season": "2013/14", "club": "c0109-1909" },
+      { "season": "2014/15", "club": "c0109-1909" },
+      { "season": "2015/16", "club": "c0109-1909" },
+      { "season": "2016/17", "club": "c0109-1909" },
+      { "season": "2017/18", "club": "c0109-1909" },
+      { "season": "2018/19", "club": "c0109-1909" },
+      { "season": "2019/20", "club": "c0109-1909" },
+      { "season": "2020/21", "club": "c0852-1928" },
+      { "season": "2021/22", "club": "c0070-1921" },
+      { "season": "2022/23", "club": "c0109-1909" },
+      { "season": "2023/24", "club": "c0109-1909" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 2012, "to": 2012 },
+      { "team": "BEL", "from": 2013, "to": 2013 },
+      { "team": "BEL", "from": 2014, "to": 2014 },
+      { "team": "BEL", "from": 2015, "to": 2015 },
+      { "team": "BEL", "from": 2016, "to": 2016 },
+      { "team": "BEL", "from": 2017, "to": 2017 },
+      { "team": "BEL", "from": 2018, "to": 2018 },
+      { "team": "BEL", "from": 2019, "to": 2019 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NSS" }
+  }
+}

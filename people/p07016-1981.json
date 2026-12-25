@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Hamed Doffou", "given": "Hamed", "family": "Doffou" },
+  "born": "1981",
+  "nationality": "CIV",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "c0961-1871",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 232,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1999/00", "clubName": "Brackport", "apps": 50, "goals": 23 },
+      { "season": "2000/01", "clubName": "FC Tannstedt" },
+      { "season": "2001/02", "clubName": "FC Tannstedt" },
+      { "season": "2002/03", "club": "c0961-1871" },
+      { "season": "2003/04", "club": "c0961-1871" },
+      { "season": "2004/05", "club": "c0961-1871" },
+      { "season": "2005/06", "club": "c0961-1871" },
+      { "season": "2006/07", "club": "c0961-1871" },
+      { "season": "2007/08", "club": "c1038-1892" },
+      { "season": "2008/09", "club": "c1038-1892" },
+      { "season": "2009/10", "club": "c1038-1892" },
+      { "season": "2010/11", "club": "c1038-1892" },
+      { "season": "2011/12", "club": "c1038-1892" },
+      { "season": "2012/13", "club": "c1305-1901" },
+      { "season": "2013/14", "clubName": "Itamirim FC", "apps": 26, "goals": 6 },
+      { "season": "2014/15", "clubName": "Itamirim FC", "apps": 32, "goals": 3 },
+      { "season": "2015/16", "clubName": "Itamirim FC", "apps": 26, "goals": 12 },
+      { "season": "2016", "clubName": "FC Ras Fajr" },
+      { "season": "2017", "clubName": "FC Ras Fajr" },
+      { "season": "2018/19", "club": "c1110-1872" },
+      { "season": "2018/19", "clubName": "Espérance Khor Baida" },
+      { "season": "2019/20", "clubName": "Espérance Khor Baida" }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "from": 2005, "to": 2005, "caps": 0, "goals": 0 },
+      { "team": "CIV", "from": 2006, "to": 2006 },
+      { "team": "CIV", "from": 2007, "to": 2007, "caps": 3, "goals": 0 },
+      { "team": "CIV", "from": 2008, "to": 2008, "caps": 3, "goals": 0 },
+      { "team": "CIV", "from": 2009, "to": 2009 },
+      { "team": "CIV", "from": 2010, "to": 2010, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LFZ" }
+  }
+}

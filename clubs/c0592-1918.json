@@ -1,0 +1,17 @@
+{
+  "name": "FK Sandvang",
+  "shortName": "SND",
+  "country": "NOR",
+  "founded": "1918",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "taurus" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" },
+      "away": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Belona Fulminum", "cloneShortName": "QFT" }
+  }
+}

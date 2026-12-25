@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Mario Colnaghi", "given": "Mario", "family": "Colnaghi" },
+  "born": "1967",
+  "nationality": "ITA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1993,
+    "mainClub": "c1064-1927",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1985", "club": "c0673-1990", "apps": 26, "goals": 2 },
+      { "season": "1986", "clubName": "AE Chalissa", "apps": 27, "goals": 3 },
+      { "season": "1987", "club": "c1145-1928", "apps": 1, "goals": 0 },
+      { "season": "1988", "club": "c0938-1997", "apps": 36, "goals": 7 },
+      { "season": "1989/90", "club": "c1145-1928", "apps": 26, "goals": 1 },
+      { "season": "1990/91", "club": "c1145-1928", "apps": 25, "goals": 2 },
+      { "season": "1991/92", "club": "c1145-1928", "apps": 24, "goals": 2 },
+      { "season": "1992/93", "club": "c1145-1928", "apps": 21, "goals": 1 },
+      { "season": "1993/94", "club": "c1064-1927", "apps": 23, "goals": 0 },
+      { "season": "1994/95", "club": "c1064-1927", "apps": 17, "goals": 1 },
+      { "season": "1995/96", "club": "c1857-1933", "apps": 16, "goals": 1 },
+      { "season": "1996/97", "club": "c1145-1928", "apps": 12, "goals": 1 },
+      { "season": "1996/97", "club": "c1857-1933", "apps": 13, "goals": 0 },
+      { "season": "1997/98", "club": "c1145-1928", "apps": 21, "goals": 1 },
+      { "season": "1998/99", "clubName": "Sportul Târţa", "apps": 23, "goals": 7 },
+      { "season": "1999/00", "clubName": "Sportul Târţa", "apps": 26, "goals": 8 },
+      { "season": "2000/01", "clubName": "Sportul Târţa", "apps": 26, "goals": 3 },
+      { "season": "2001/02", "clubName": "Sportul Târţa", "apps": 23, "goals": 1 },
+      { "season": "2001/02", "club": "c0938-1997", "apps": 0, "goals": 0 },
+      { "season": "2001/02", "club": "c0603-1931", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U21", "from": 1987, "to": 1987 },
+      { "team": "ITA", "from": 1993, "to": 1993, "caps": 1, "goals": 0 },
+      { "team": "ITA", "from": 1994, "to": 1994, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZEN" }
+  }
+}

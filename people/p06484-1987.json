@@ -1,0 +1,123 @@
+{
+  "name": { "known": "José Colombini", "given": "José", "family": "Colombini" },
+  "born": "1987",
+  "nationality": "ARG",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2013,
+    "mainClub": "c0179-1974",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 250,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 250,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 232,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 232,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 232,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2007", "club": "c0826-1965", "apps": 19, "goals": 0 },
+      { "season": "2008", "club": "c0826-1965", "apps": 30, "goals": 0 },
+      { "season": "2009", "club": "c0826-1965", "apps": 27, "goals": 0 },
+      { "season": "2010", "club": "c0826-1965", "apps": 30, "goals": 0 },
+      { "season": "2011", "club": "c0614-1943", "apps": 9, "goals": 0 },
+      { "season": "2011/12", "clubName": "Torpedo Starava", "apps": 21, "goals": 4 },
+      { "season": "2012/13", "clubName": "Torpedo Starava", "apps": 26, "goals": 4 },
+      { "season": "2013/14", "club": "c0179-1974" },
+      { "season": "2013", "club": "c1819-2003" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U17", "from": 2004, "to": 2004 },
+      { "team": "ARG", "squad": "U23", "from": 2008, "to": 2008 },
+      { "team": "ARG", "squad": "U23", "from": 2009, "to": 2009 },
+      { "team": "ARG", "from": 2010, "to": 2010 },
+      { "team": "ARG", "from": 2011, "to": 2011 },
+      { "team": "ARG", "from": 2012, "to": 2012 },
+      { "team": "ARG", "from": 2013, "to": 2013 },
+      { "team": "ARG", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TVS" }
+  }
+}

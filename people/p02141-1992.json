@@ -1,0 +1,116 @@
+{
+  "name": { "known": "François Sakwé", "given": "François", "family": "Sakwé" },
+  "born": "1992",
+  "nationality": "CMR",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2018,
+    "mainClub": "c0650-1929",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 250,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 232,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 137,
+        "flair": 232,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2013", "clubName": "Polonia Volino", "apps": 3, "goals": 0 },
+      { "season": "2014", "club": "c1250-2010", "apps": 35, "goals": 10 },
+      { "season": "2015", "club": "c0650-1929", "apps": 26, "goals": 4 },
+      { "season": "2016", "clubName": "Huneia", "apps": 22, "goals": 3 },
+      { "season": "2016/17", "club": "c0383-1955", "apps": 14, "goals": 2 },
+      { "season": "2017/18", "club": "c0135-1965", "apps": 19, "goals": 1 },
+      { "season": "2018/19", "clubName": "Fibeka Albion", "apps": 5, "goals": 1 },
+      { "season": "2018/19", "clubName": "América de Tupaópolis", "apps": 7, "goals": 4 },
+      { "season": "2019/20", "clubName": "América de Tupaópolis", "apps": 6, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 2018, "to": 2018, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZVO" }
+  }
+}

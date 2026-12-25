@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Klaus Christensen", "given": "Klaus", "family": "Christensen" },
+  "born": "1980",
+  "nationality": "DEN",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2010,
+    "mainClub": "c0536-1897",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 213,
+        "heading": 156,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 156,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 250,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 250,
+        "versatility": 250,
+        "adaptability": 250,
+        "injuryResistance": 232,
+        "sportsmanship": 194,
+        "roleLearning": 250,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2000/01", "club": "c1781-1903" },
+      { "season": "2001/02", "club": "c0536-1897" },
+      { "season": "2002/03", "club": "c0536-1897" },
+      { "season": "2003/04", "club": "c0536-1897" },
+      { "season": "2004/05", "club": "c0536-1897" },
+      { "season": "2005/06", "club": "c0536-1897" },
+      { "season": "2006/07", "club": "c0536-1897" },
+      { "season": "2007/08", "club": "c0632-2008" },
+      { "season": "2008/09", "club": "c0632-2008" },
+      { "season": "2009/10", "club": "c0632-2008" },
+      { "season": "2010/11", "club": "c0632-2008" },
+      { "season": "2011/12", "club": "c0632-2008" },
+      { "season": "2012/13", "club": "c1781-1903" },
+      { "season": "2013/14", "club": "c1781-1903" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 2002, "to": 2002 },
+      { "team": "DEN", "from": 2003, "to": 2003 },
+      { "team": "DEN", "from": 2004, "to": 2004 },
+      { "team": "DEN", "from": 2005, "to": 2005 },
+      { "team": "DEN", "from": 2006, "to": 2006 },
+      { "team": "DEN", "from": 2007, "to": 2007 },
+      { "team": "DEN", "from": 2008, "to": 2008 },
+      { "team": "DEN", "from": 2009, "to": 2009 },
+      { "team": "DEN", "from": 2010, "to": 2010 },
+      { "team": "DEN", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SAL" }
+  }
+}

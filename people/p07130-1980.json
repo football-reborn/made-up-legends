@@ -1,0 +1,146 @@
+{
+  "name": { "known": "Simon Bensmaïl", "given": "Simon", "family": "Bensmaïl" },
+  "born": "1980",
+  "nationality": "FRA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "CAM", "level": 3 },
+      { "position": "CDM", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2006,
+    "mainClub": "c0019-1899",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1996/97", "club": "c1075-1908", "apps": 2, "goals": 0 },
+      { "season": "1997/98", "club": "c1075-1908", "apps": 4, "goals": 0 },
+      { "season": "1998/99", "club": "c1075-1908", "apps": 11, "goals": 0 },
+      { "season": "1999/00", "club": "c1075-1908", "apps": 16, "goals": 0 },
+      { "season": "2000/01", "club": "c0870-1906", "apps": 10, "goals": 0 },
+      { "season": "2001/02", "club": "c0870-1906", "apps": 12, "goals": 1 },
+      { "season": "2002/03", "club": "c0870-1906", "apps": 25, "goals": 0 },
+      { "season": "2003/04", "club": "c0870-1906", "apps": 0, "goals": 0 },
+      { "season": "2003/04", "club": "c0126-1908", "apps": 30, "goals": 1 },
+      { "season": "2004/05", "club": "c1156-1909", "apps": 17, "goals": 0 },
+      { "season": "2005/06", "club": "c0870-1906", "apps": 0, "goals": 0 },
+      { "season": "2005/06", "club": "c0019-1899", "apps": 17, "goals": 0 },
+      { "season": "2006/07", "club": "c0109-1909", "apps": 21, "goals": 1 },
+      { "season": "2007/08", "club": "c0109-1909", "apps": 17, "goals": 0 },
+      { "season": "2008/09", "club": "c0109-1909", "apps": 12, "goals": 0 },
+      { "season": "2009/10", "club": "c1586-1899", "apps": 3, "goals": 0 },
+      { "season": "2009/10", "club": "c1075-1908", "apps": 11, "goals": 0 },
+      { "season": "2011/12", "clubName": "Ras Rimal Club", "apps": 32, "goals": 1 },
+      { "season": "2012/13", "clubName": "Ras Rimal Club", "apps": 28, "goals": 0 },
+      { "season": "2013/14", "clubName": "Ras Rimal Club", "apps": 26, "goals": 0 },
+      { "season": "2013/14", "club": "c1665-1909", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "U21", "from": 1999, "to": 1999 },
+      { "team": "FRA", "squad": "U21", "from": 2000, "to": 2000 },
+      { "team": "FRA", "squad": "U21", "from": 2001, "to": 2001 },
+      { "team": "FRA", "squad": "U21", "from": 2002, "to": 2002 },
+      { "team": "FRA", "from": 1999, "to": 1999, "caps": 2, "goals": 1 },
+      { "team": "FRA", "from": 2000, "to": 2000, "caps": 4, "goals": 1 },
+      { "team": "FRA", "from": 2001, "to": 2001 },
+      { "team": "FRA", "from": 2002, "to": 2002 },
+      { "team": "FRA", "from": 2003, "to": 2003, "caps": 3, "goals": 1 },
+      { "team": "FRA", "from": 2004, "to": 2004, "caps": 4, "goals": 1 },
+      { "team": "FRA", "from": 2005, "to": 2005 },
+      { "team": "FRA", "from": 2006, "to": 2006, "caps": 2, "goals": 0 },
+      { "team": "FRA", "from": 2007, "to": 2007, "caps": 2, "goals": 1 },
+      { "team": "FRA", "squad": "U20", "from": 2000, "to": 2000 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GUO" }
+  }
+}

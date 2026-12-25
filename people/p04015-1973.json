@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Jovane Duarte", "given": "Jovane", "family": "Duarte" },
+  "born": "1973",
+  "nationality": "CPV",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1999,
+    "mainClub": "c1811-1904",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1991/92", "clubName": "Aranema FC", "apps": 19, "goals": 2 },
+      { "season": "1992/93", "clubName": "Aranema FC", "apps": 21, "goals": 4 },
+      { "season": "1993/94", "clubName": "Aranema FC", "apps": 41, "goals": 4 },
+      { "season": "1994/95", "clubName": "Aranema FC", "apps": 45, "goals": 6 },
+      { "season": "1995/96", "clubName": "Aranema FC", "apps": 39, "goals": 7 },
+      { "season": "1996/97", "clubName": "Aranema FC", "apps": 40, "goals": 6 },
+      { "season": "1997/98", "club": "c1811-1904", "apps": 39, "goals": 1 },
+      { "season": "1998/99", "club": "c1811-1904", "apps": 42, "goals": 8 },
+      { "season": "1999/00", "club": "c1811-1904", "apps": 41, "goals": 3 },
+      { "season": "2000/01", "club": "c1811-1904", "apps": 19, "goals": 2 },
+      { "season": "2000/01", "club": "c0717-1877", "apps": 21, "goals": 2 },
+      { "season": "2001/02", "club": "c0717-1877", "apps": 38, "goals": 2 },
+      { "season": "2002/03", "club": "c0717-1877", "apps": 34, "goals": 3 },
+      { "season": "2003/04", "club": "c0717-1877", "apps": 31, "goals": 13 },
+      { "season": "2004/05", "club": "c0717-1877", "apps": 37, "goals": 5 },
+      { "season": "2005/06", "club": "c0717-1877", "apps": 42, "goals": 5 },
+      { "season": "2006/07", "club": "c0717-1877", "apps": 41, "goals": 3 },
+      { "season": "2007/08", "club": "c0717-1877", "apps": 35, "goals": 2 },
+      { "season": "2008/09", "club": "c0717-1877", "apps": 30, "goals": 1 },
+      { "season": "2009/10", "club": "c0204-1878", "apps": 32, "goals": 0 },
+      { "season": "2010/11", "club": "c0204-1878", "apps": 40, "goals": 2 },
+      { "season": "2011/12", "club": "c0437-1888", "apps": 8, "goals": 0 },
+      { "season": "2012/13", "club": "c0437-1888", "apps": 2, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CPV", "squad": "U18", "from": 1992, "to": 1992 },
+      { "team": "CPV", "squad": "U18", "from": 1993, "to": 1993 },
+      { "team": "CPV", "squad": "B", "from": 2000, "to": 2000 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ELH" }
+  }
+}

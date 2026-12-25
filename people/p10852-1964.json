@@ -1,0 +1,39 @@
+{
+  "name": { "known": "Zdeněk Pazderský", "given": "Zdeněk", "family": "Pazderský" },
+  "born": "1964",
+  "nationality": "CZE",
+  "coach": {
+    "stature": 213,
+    "formation": "4-3-3",
+    "otherFormations": ["4-2-3-1"],
+    "characteristics": {
+      "tempo": 5,
+      "pressing": 5,
+      "lineHeight": 5,
+      "mentality": 4,
+      "discipline": -2,
+      "reading": 1,
+      "developing": 1,
+      "motivating": 2
+    },
+    "spells": [
+      { "teamName": "CF Miralares", "from": 1994, "to": 1994 },
+      { "teamName": "Gråby BK", "from": 1994, "to": 2000 },
+      { "teamName": "VfB Dornwald", "from": 2000, "to": 2005 },
+      { "teamName": "Doxa Kalaaki", "from": 2005, "to": 2006 },
+      { "teamName": "Espérance Nive", "from": 2006, "to": 2008 },
+      { "teamName": "Gökovaspor", "from": 2008, "to": 2008 },
+      { "teamName": "Xihe SC", "from": 2008, "to": 2010 },
+      { "team": "c0925-2006", "from": 2010, "to": 2011 },
+      { "team": "AUS", "from": 2011, "to": 2015 },
+      { "team": "c1015-1967", "from": 2015, "to": 2020 },
+      { "team": "c1038-1892", "from": 2020, "to": 2021 },
+      { "team": "c0202-1880", "from": 2021, "to": 2023 },
+      { "team": "c0430-1860", "from": 2023, "to": 2024 },
+      { "team": "c0989-1959", "from": 2025, "to": 2026 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LPF" }
+  }
+}

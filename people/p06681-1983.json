@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Harry Muller", "given": "Harry", "family": "Muller" },
+  "born": "1983",
+  "nationality": "NED",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2010,
+    "mainClub": "c1799-1910",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2001/02", "club": "c0868-1897" },
+      { "season": "2002/03", "club": "c0868-1897" },
+      { "season": "2002/03", "club": "c1717-1930" },
+      { "season": "2003/04", "club": "c0868-1897" },
+      { "season": "2004/05", "club": "c0868-1897" },
+      { "season": "2005/06", "club": "c1752-1900" },
+      { "season": "2006/07", "club": "c1752-1900" },
+      { "season": "2007/08", "club": "c0979-1927" },
+      { "season": "2008/09", "club": "c0979-1927" },
+      { "season": "2009/10", "club": "c1799-1910" },
+      { "season": "2010/11", "club": "c1799-1910" },
+      { "season": "2011/12", "club": "c0868-1897", "apps": 23, "goals": 0 },
+      { "season": "2012/13", "club": "c1127-1925" },
+      { "season": "2013/14", "club": "c1127-1925" },
+      { "season": "2014/15", "club": "c1127-1925" },
+      { "season": "2015/16", "club": "c1155-1909" },
+      { "season": "2016/17", "clubName": "FK Linfors" },
+      { "season": "2017/18", "clubName": "FK Linfors" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U21", "from": 2005, "to": 2005 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HCE" }
+  }
+}

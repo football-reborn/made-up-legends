@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Francisco Folgueira", "given": "Francisco", "family": "Folgueira" },
+  "born": "1963",
+  "nationality": "ESP",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1989,
+    "mainClub": "c1067-1922",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1984/85", "club": "c1067-1922" },
+      { "season": "1985/86", "club": "c1067-1922" },
+      { "season": "1986/87", "club": "c1067-1922" },
+      { "season": "1987/88", "club": "c1067-1922" },
+      { "season": "1988/89", "club": "c1067-1922" },
+      { "season": "1989/90", "club": "c1067-1922" },
+      { "season": "1993/94", "club": "c1018-1917" },
+      { "season": "1994/95", "club": "c1018-1917" },
+      { "season": "1995/96", "club": "c1018-1917" },
+      { "season": "1996", "club": "c1018-1917" },
+      { "season": "1997", "club": "c1018-1917" },
+      { "season": "1998", "club": "c1018-1917" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1982, "to": 1982 },
+      { "team": "ESP", "from": 1983, "to": 1983 },
+      { "team": "ESP", "from": 1984, "to": 1984 },
+      { "team": "ESP", "from": 1985, "to": 1985 },
+      { "team": "ESP", "from": 1986, "to": 1986 },
+      { "team": "ESP", "from": 1987, "to": 1987 },
+      { "team": "ESP", "from": 1988, "to": 1988 },
+      { "team": "ESP", "from": 1989, "to": 1989 },
+      { "team": "ESP", "from": 1990, "to": 1990 },
+      { "team": "ESP", "from": 1991, "to": 1991 },
+      { "team": "ESP", "from": 1992, "to": 1992 },
+      { "team": "ESP", "from": 1993, "to": 1993 },
+      { "team": "ESP", "from": 1994, "to": 1994 },
+      { "team": "ESP", "from": 1995, "to": 1995 },
+      { "team": "ESP", "from": 1996, "to": 1996 },
+      { "team": "ESP", "from": 1997, "to": 1997 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JAO" }
+  }
+}

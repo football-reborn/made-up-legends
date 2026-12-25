@@ -1,0 +1,142 @@
+{
+  "name": { "known": "Michael Wagerer", "given": "Michael", "family": "Wagerer" },
+  "born": "1992",
+  "nationality": "AUT",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2018,
+    "mainClub": "c0553-1971",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 232,
+        "heading": 156,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 250,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 232,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 250,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 213,
+        "adaptability": 250,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2010", "club": "c0221-1912" },
+      { "season": "2011", "club": "c0221-1912", "apps": 6, "goals": 0 },
+      { "season": "2011/12", "club": "c1717-1930", "apps": 26, "goals": 0 },
+      { "season": "2012/13", "club": "c0553-1971", "apps": 21, "goals": 2 },
+      { "season": "2013/14", "club": "c0553-1971", "apps": 25, "goals": 2 },
+      { "season": "2014/15", "club": "c0553-1971", "apps": 29, "goals": 1 },
+      { "season": "2015/16", "club": "c0553-1971", "apps": 29, "goals": 3 },
+      { "season": "2016/17", "club": "c0553-1971", "apps": 26, "goals": 0 },
+      { "season": "2017/18", "club": "c0553-1971", "apps": 30, "goals": 3 },
+      { "season": "2018/19", "club": "c0553-1971", "apps": 19, "goals": 3 },
+      { "season": "2019/20", "club": "c0553-1971", "apps": 25, "goals": 3 },
+      { "season": "2020/21", "club": "c0553-1971", "apps": 32, "goals": 5 },
+      { "season": "2021/22", "club": "c0553-1971", "apps": 33, "goals": 2 },
+      { "season": "2022/23", "club": "c0553-1971", "apps": 21, "goals": 0 },
+      { "season": "2023/24", "club": "c0553-1971", "apps": 22, "goals": 2 },
+      { "season": "2024/25", "club": "c0553-1971", "apps": 14, "goals": 0 },
+      { "season": "2025/26", "club": "c0553-1971", "apps": 5, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "squad": "U17", "from": 2009, "to": 2009 },
+      { "team": "AUT", "squad": "U17", "from": 2010, "to": 2010 },
+      { "team": "AUT", "from": 2012, "to": 2012, "caps": 1, "goals": 0 },
+      { "team": "AUT", "from": 2013, "to": 2013, "caps": 2, "goals": 0 },
+      { "team": "AUT", "from": 2014, "to": 2014, "caps": 6, "goals": 0 },
+      { "team": "AUT", "from": 2015, "to": 2015, "caps": 9, "goals": 1 },
+      { "team": "AUT", "from": 2016, "to": 2016, "caps": 8, "goals": 1 },
+      { "team": "AUT", "from": 2017, "to": 2017, "caps": 8, "goals": 0 },
+      { "team": "AUT", "from": 2018, "to": 2018, "caps": 15, "goals": 0 },
+      { "team": "AUT", "from": 2019, "to": 2019, "caps": 3, "goals": 1 },
+      { "team": "AUT", "from": 2020, "to": 2020, "caps": 13, "goals": 1 },
+      { "team": "AUT", "from": 2021, "to": 2021, "caps": 12, "goals": 1 },
+      { "team": "AUT", "from": 2022, "to": 2022, "caps": 8, "goals": 3 },
+      { "team": "AUT", "from": 2023, "to": 2023, "caps": 10, "goals": 0 },
+      { "team": "AUT", "from": 2024, "to": 2024, "caps": 9, "goals": 0 },
+      { "team": "AUT", "from": 2025, "to": 2025, "caps": 9, "goals": 0 },
+      { "team": "AUT", "squad": "U20", "from": 2013, "to": 2013 },
+      { "team": "AUT", "squad": "U23", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LDE" }
+  }
+}

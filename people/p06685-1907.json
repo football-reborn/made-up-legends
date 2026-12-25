@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Vlad Hoffner", "given": "Vlad", "family": "Hoffner" },
+  "born": "1907",
+  "nationality": "ROU",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1932,
+    "mainClub": "c1441-1944",
+    "categories": {
+      "technical": 118,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1924", "clubName": "Unione Sportiva Lavignano", "apps": 5, "goals": 0 },
+      { "season": "1925", "clubName": "Unione Sportiva Lavignano", "apps": 4, "goals": 0 },
+      { "season": "1925", "club": "c0474-1917", "apps": 8, "goals": 0 },
+      { "season": "1926", "club": "c0474-1917", "apps": 2, "goals": 0 },
+      { "season": "1926", "club": "c0471-1989", "apps": 17, "goals": 1 },
+      { "season": "1927", "club": "c0474-1917", "apps": 17, "goals": 3 },
+      { "season": "1927", "club": "c0471-1989", "apps": 22, "goals": 13 },
+      { "season": "1928", "club": "c0474-1917", "apps": 38, "goals": 19 },
+      { "season": "1929", "club": "c1590-2012", "apps": 27, "goals": 12 },
+      { "season": "1930", "club": "c1590-2012", "apps": 29, "goals": 10 },
+      { "season": "1931", "club": "c1590-2012", "apps": 30, "goals": 12 },
+      { "season": "1932", "clubName": "Real Torremar", "apps": 33, "goals": 13 },
+      { "season": "1933", "club": "c1441-1944", "apps": 22, "goals": 8 },
+      { "season": "1933/34", "club": "c0676-1901", "apps": 29, "goals": 13 },
+      { "season": "1934/35", "club": "c0676-1901", "apps": 26, "goals": 11 },
+      { "season": "1935/36", "club": "c0676-1901", "apps": 12, "goals": 3 },
+      { "season": "1936", "club": "c0507-1997", "apps": 29, "goals": 9 },
+      { "season": "1937", "club": "c0923-2008", "apps": 33, "goals": 13 },
+      { "season": "1937/38", "club": "c0676-1901", "apps": 11, "goals": 1 },
+      { "season": "1938/39", "club": "c0676-1901", "apps": 9, "goals": 2 },
+      { "season": "1939", "club": "c0923-2008", "apps": 32, "goals": 8 },
+      { "season": "1940", "club": "c0923-2008", "apps": 16, "goals": 5 },
+      { "season": "1940", "club": "c1590-2012", "apps": 16, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1927, "to": 1927, "caps": 1, "goals": 0 },
+      { "team": "ROU", "from": 1928, "to": 1928, "caps": 1, "goals": 1 },
+      { "team": "ROU", "from": 1929, "to": 1929, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KCI" }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Andrey Tsekov", "given": "Andrey", "family": "Tsekov" },
+  "born": "1917",
+  "nationality": "BUL",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1940,
+    "mainClub": "c1821-1975",
+    "categories": {
+      "technical": 7,
+      "physical": 118,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 156,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 7,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 137,
+        "balance": 99,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 175,
+        "parrying": 194,
+        "aerialCommand": 156,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 99,
+        "sweeping": 42,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 175,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1935", "clubName": "Alballana FC" },
+      { "season": "1936/37", "clubName": "Alballana FC" },
+      { "season": "1937/38", "club": "c0819-1973" },
+      { "season": "1938/39", "club": "c0819-1973" },
+      { "season": "1939/40", "club": "c0819-1973" },
+      { "season": "1940/41", "club": "c1821-1975" },
+      { "season": "1941", "club": "c1821-1975" },
+      { "season": "1942", "club": "c1821-1975" },
+      { "season": "1942", "club": "c0815-1994" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "squad": "U20", "from": 1936, "to": 1936 },
+      { "team": "BUL", "squad": "U23", "from": 1937, "to": 1937 },
+      { "team": "BUL", "from": 1944, "to": 1944, "caps": 4, "goals": 0 },
+      { "team": "BUL", "from": 1945, "to": 1945, "caps": 2, "goals": 0 },
+      { "team": "BUL", "from": 1946, "to": 1946, "caps": 5, "goals": 0 },
+      { "team": "BUL", "from": 1947, "to": 1947, "caps": 8, "goals": 0 },
+      { "team": "BUL", "from": 1948, "to": 1948, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CVN" }
+  }
+}

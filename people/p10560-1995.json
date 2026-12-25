@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Emre Steinleitner", "given": "Emre", "family": "Steinleitner" },
+  "born": "1995",
+  "nationality": "GER",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2021,
+    "mainClub": "c0062-1903",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2015", "clubName": "Polonia Volino", "apps": 0, "goals": 0 },
+      { "season": "2016", "clubName": "Polonia Volino", "apps": 0, "goals": 0 },
+      { "season": "2017", "club": "c0639-2009", "apps": 31, "goals": 5 },
+      { "season": "2018", "clubName": "Polonia Volino", "apps": 36, "goals": 4 },
+      { "season": "2019", "club": "c1677-1931", "apps": 21, "goals": 1 },
+      { "season": "2020", "clubName": "Huneia", "apps": 22, "goals": 3 },
+      { "season": "2020", "club": "c0062-1903", "apps": 19, "goals": 1 },
+      { "season": "2021", "club": "c0062-1903", "apps": 33, "goals": 7 },
+      { "season": "2022", "club": "c0062-1903", "apps": 29, "goals": 7 },
+      { "season": "2023", "club": "c0062-1903", "apps": 27, "goals": 7 },
+      { "season": "2024", "club": "c0062-1903", "apps": 12, "goals": 1 },
+      { "season": "2024/25", "club": "c0566-1878", "apps": 23, "goals": 1 },
+      { "season": "2025", "club": "c1101-1911", "apps": 24, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 2021, "to": 2021, "caps": 2, "goals": 1 },
+      { "team": "GER", "from": 2022, "to": 2022, "caps": 9, "goals": 0 },
+      { "team": "GER", "from": 2023, "to": 2023, "caps": 15, "goals": 3 },
+      { "team": "GER", "from": 2024, "to": 2024, "caps": 7, "goals": 0 },
+      { "team": "GER", "from": 2025, "to": 2025, "caps": 13, "goals": 5 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OZH" }
+  }
+}

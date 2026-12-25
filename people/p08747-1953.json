@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Adam Wrzesiński", "given": "Adam", "family": "Wrzesiński" },
+  "born": "1953",
+  "nationality": "POL",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 4 },
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1975,
+    "mainClub": "c0341-1902",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1972", "club": "c0812-1900", "apps": 30, "goals": 2 },
+      { "season": "1973", "club": "c0812-1900", "apps": 42, "goals": 4 },
+      { "season": "1974", "club": "c0812-1900", "apps": 21, "goals": 2 },
+      { "season": "1975", "club": "c0812-1900", "apps": 36, "goals": 0 },
+      { "season": "1976", "club": "c0812-1900", "apps": 39, "goals": 1 },
+      { "season": "1977", "club": "c0812-1900", "apps": 35, "goals": 6 },
+      { "season": "1978", "club": "c0812-1900", "apps": 27, "goals": 5 },
+      { "season": "1979", "club": "c0812-1900", "apps": 10, "goals": 0 },
+      { "season": "1980", "club": "c0812-1900", "apps": 11, "goals": 0 },
+      { "season": "1981", "club": "c0812-1900", "apps": 48, "goals": 0 },
+      { "season": "1982", "club": "c0812-1900", "apps": 45, "goals": 1 },
+      { "season": "1983", "club": "c0812-1900", "apps": 36, "goals": 0 },
+      { "season": "1984", "club": "c0812-1900", "apps": 16, "goals": 0 },
+      { "season": "1985", "clubName": "Karaova İdman Yurdu" },
+      { "season": "1985/86", "clubName": "Junira Rangers" },
+      { "season": "1985/86", "club": "c0341-1902" }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 1974, "to": 1974 },
+      { "team": "POL", "from": 1975, "to": 1975 },
+      { "team": "POL", "from": 1976, "to": 1976 },
+      { "team": "POL", "from": 1977, "to": 1977 },
+      { "team": "POL", "from": 1978, "to": 1978 },
+      { "team": "POL", "from": 1979, "to": 1979 },
+      { "team": "POL", "from": 1980, "to": 1980 },
+      { "team": "POL", "from": 1981, "to": 1981 },
+      { "team": "POL", "from": 1982, "to": 1982 },
+      { "team": "POL", "from": 1983, "to": 1983 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OEP" }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Enes Pârvulescu", "given": "Enes", "family": "Pârvulescu" },
+  "born": "1902",
+  "nationality": "ROU",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1928,
+    "mainClub": "c0911-1905",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1918/19", "club": "c0365-1999" },
+      { "season": "1919/20", "club": "c0365-1999" },
+      { "season": "1920/21", "club": "c0365-1999" },
+      { "season": "1921/22", "club": "c0641-1920" },
+      { "season": "1922/23", "club": "c0641-1920" },
+      { "season": "1923/24", "club": "c0641-1920" },
+      { "season": "1924/25", "club": "c0641-1920" },
+      { "season": "1925/26", "club": "c0641-1920" },
+      { "season": "1925/26", "club": "c0049-1919" },
+      { "season": "1927/28", "club": "c0911-1905" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "squad": "U23", "from": 1923, "to": 1923 },
+      { "team": "ROU", "squad": "U23", "from": 1924, "to": 1924 },
+      { "team": "ROU", "from": 1925, "to": 1925, "caps": 3, "goals": 1 },
+      { "team": "ROU", "from": 1926, "to": 1926, "caps": 3, "goals": 0 },
+      { "team": "ROU", "from": 1928, "to": 1928, "caps": 1, "goals": 0 },
+      { "team": "ROU", "from": 1930, "to": 1930, "caps": 4, "goals": 1 },
+      { "team": "ROU", "from": 1931, "to": 1931, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KRC" }
+  }
+}

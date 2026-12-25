@@ -1,0 +1,17 @@
+{
+  "name": "Racing Almerosa",
+  "shortName": "ALR",
+  "country": "PER",
+  "founded": "1956",
+  "colours": { "primary": "#ecc42a", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-fess", "charge": "porta" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#7fbcdc", "socks": "#ecc42a" },
+      "away": { "shirt": "#7fbcdc", "shorts": "#ecc42a", "socks": "#7fbcdc" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Lupina Turrium", "cloneShortName": "BCR" }
+  }
+}

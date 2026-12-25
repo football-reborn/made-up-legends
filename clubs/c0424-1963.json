@@ -1,0 +1,17 @@
+{
+  "name": "Eintracht Roseningen",
+  "shortName": "RSE",
+  "country": "GER",
+  "founded": "1963",
+  "colours": { "primary": "#ecc42a", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-fess", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#2e3d7a", "socks": "#ecc42a" },
+      "away": { "shirt": "#2e3d7a", "shorts": "#ecc42a", "socks": "#2e3d7a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Palium Taurorum", "cloneShortName": "PIU" }
+  }
+}

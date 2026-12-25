@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Stefano Spina", "given": "Stefano", "family": "Spina" },
+  "born": "1914",
+  "nationality": "ITA",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1939,
+    "mainClub": "c0794-1905",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 156,
+      "intangibles": 99
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 42,
+        "agility": 99,
+        "balance": 80,
+        "strength": 156,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 7,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 137,
+        "vision": 42,
+        "decisions": 80,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 194,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 175,
+        "distribution": 80,
+        "sweeping": 61,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 118,
+        "versatility": 42,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 80,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1933/34", "club": "c1147-1907", "apps": 13, "goals": 0 },
+      { "season": "1934/35", "club": "c1147-1907", "apps": 20, "goals": 0 },
+      { "season": "1935/36", "club": "c1147-1907", "apps": 13, "goals": 0 },
+      { "season": "1936/37", "club": "c1147-1907", "apps": 26, "goals": 0 },
+      { "season": "1937/38", "club": "c1393-1956", "apps": 25, "goals": 0 },
+      { "season": "1938/39", "club": "c0895-1889", "apps": 23, "goals": 0 },
+      { "season": "1939/40", "club": "c0895-1889", "apps": 4, "goals": 0 },
+      { "season": "1939/40", "club": "c0794-1905", "apps": 34, "goals": 0 },
+      { "season": "1940/41", "club": "c0794-1905", "apps": 33, "goals": 0 },
+      { "season": "1941/42", "club": "c0794-1905", "apps": 0, "goals": 0 },
+      { "season": "1941/42", "club": "c1754-1902", "apps": 24, "goals": 0 },
+      { "season": "1942/43", "club": "c1754-1902", "apps": 0, "goals": 0 },
+      { "season": "1943/44", "club": "c1754-1902", "apps": 0, "goals": 0 },
+      { "season": "1944/45", "club": "c1754-1902", "apps": 11, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U19", "from": 1932, "to": 1932 },
+      { "team": "ITA", "squad": "U19", "from": 1933, "to": 1933 },
+      { "team": "ITA", "squad": "U19", "from": 1934, "to": 1934 },
+      { "team": "ITA", "squad": "U21", "from": 1934, "to": 1934 },
+      { "team": "ITA", "squad": "U21", "from": 1935, "to": 1935 },
+      { "team": "ITA", "squad": "U21", "from": 1936, "to": 1936 },
+      { "team": "ITA", "squad": "U21", "from": 1937, "to": 1937 },
+      { "team": "ITA", "from": 1938, "to": 1938, "caps": 5, "goals": 0, "conceded": 1 },
+      { "team": "ITA", "from": 1939, "to": 1939, "caps": 1, "goals": 0, "conceded": 0 },
+      { "team": "ITA", "from": 1940, "to": 1940, "caps": 2, "goals": 0, "conceded": 8 },
+      { "team": "ITA", "from": 1942, "to": 1942, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "ITA", "from": 1944, "to": 1944, "caps": 2, "goals": 0, "conceded": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FIA" }
+  }
+}

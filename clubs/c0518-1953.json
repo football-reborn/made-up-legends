@@ -1,0 +1,17 @@
+{
+  "name": "FC Hanashiro",
+  "shortName": "HNA",
+  "country": "JPN",
+  "founded": "1953",
+  "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "spica" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#3a72c8", "socks": "#ec7820" },
+      "away": { "shirt": "#3a72c8", "shorts": "#ec7820", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Clarina Stellarum", "cloneShortName": "UVX" }
+  }
+}

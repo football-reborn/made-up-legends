@@ -1,0 +1,17 @@
+{
+  "name": "Atlético Gououro",
+  "shortName": "GOU",
+  "country": "CPV",
+  "founded": "1979",
+  "colours": { "primary": "#7fbcdc", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "luna" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#ecc42a", "socks": "#7fbcdc" },
+      "away": { "shirt": "#ecc42a", "shorts": "#7fbcdc", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Marvona Taurorum", "cloneShortName": "MAO" }
+  }
+}

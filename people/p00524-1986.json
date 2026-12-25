@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Alberto Cebrián", "given": "Alberto", "family": "Cebrián" },
+  "born": "1986",
+  "nationality": "ARG",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RFW", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2012,
+    "mainClub": "c0109-1909",
+    "categories": {
+      "technical": 194,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 213,
+        "heading": 194,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 80,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2004", "clubName": "Atlético Caxababa" },
+      { "season": "2004", "club": "c0053-1905" },
+      { "season": "2005", "club": "c0053-1905" },
+      { "season": "2006", "club": "c0053-1905" },
+      { "season": "2007", "club": "c0053-1905" },
+      { "season": "2008", "club": "c0053-1905" },
+      { "season": "2008/09", "club": "c1801-1961" },
+      { "season": "2009/10", "club": "c1801-1961" },
+      { "season": "2010/11", "club": "c1801-1961" },
+      { "season": "2010/11", "club": "c0509-1919", "apps": 10, "goals": 1 },
+      { "season": "2011/12", "club": "c0509-1919" },
+      { "season": "2011/12", "club": "c0109-1909", "apps": 8, "goals": 0 },
+      { "season": "2012/13", "club": "c0109-1909", "apps": 4, "goals": 0 },
+      { "season": "2013", "club": "c0053-1905" },
+      { "season": "2014", "club": "c0053-1905", "apps": 17, "goals": 1 },
+      { "season": "2015", "club": "c0053-1905", "apps": 21, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U19", "from": 2004, "to": 2004 },
+      { "team": "ARG", "squad": "U19", "from": 2005, "to": 2005 },
+      { "team": "ARG", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "ARG", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "ARG", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "ARG", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "ARG", "from": 2008, "to": 2008, "caps": 4, "goals": 2 },
+      { "team": "ARG", "from": 2009, "to": 2009, "caps": 7, "goals": 1 },
+      { "team": "ARG", "from": 2010, "to": 2010, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DSP" }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "name": { "known": "James Jones", "given": "James", "family": "Jones" },
+  "born": "1987",
+  "nationality": "ENG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2013,
+    "mainClub": "c0446-1910",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c1093-1953" },
+      { "season": "2005/06", "club": "c1093-1953" },
+      { "season": "2006/07", "club": "c1269-1909", "apps": 12, "goals": 3 },
+      { "season": "2007/08", "club": "c1269-1909", "apps": 28, "goals": 3 },
+      { "season": "2008/09", "club": "c1269-1909", "apps": 29, "goals": 7 },
+      { "season": "2009/10", "club": "c1269-1909", "apps": 25, "goals": 10 },
+      { "season": "2010/11", "club": "c1269-1909", "apps": 24, "goals": 2 },
+      { "season": "2011/12", "club": "c1269-1909", "apps": 31, "goals": 10 },
+      { "season": "2012/13", "club": "c0446-1910", "apps": 32, "goals": 10 },
+      { "season": "2013/14", "club": "c0446-1910", "apps": 31, "goals": 9 },
+      { "season": "2014/15", "club": "c0553-1971", "apps": 28, "goals": 9 },
+      { "season": "2015/16", "club": "c0553-1971", "apps": 27, "goals": 2 },
+      { "season": "2016/17", "club": "c0078-1908", "apps": 4, "goals": 0 },
+      { "season": "2016/17", "club": "c1002-1976", "apps": 1, "goals": 1 },
+      { "season": "2017/18", "club": "c0026-1915", "apps": 19, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 2007, "to": 2007 },
+      { "team": "ENG", "from": 2008, "to": 2008 },
+      { "team": "ENG", "from": 2009, "to": 2009 },
+      { "team": "ENG", "from": 2010, "to": 2010 },
+      { "team": "ENG", "from": 2011, "to": 2011 },
+      { "team": "ENG", "from": 2012, "to": 2012 },
+      { "team": "ENG", "from": 2013, "to": 2013 },
+      { "team": "ENG", "from": 2014, "to": 2014 },
+      { "team": "ENG", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IES" }
+  }
+}

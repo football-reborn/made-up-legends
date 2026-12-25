@@ -1,0 +1,20 @@
+{
+  "name": { "known": "George O'Neill", "given": "George", "family": "O'Neill" },
+  "born": "1954",
+  "nationality": "NIR",
+  "coach": {
+    "stature": 99,
+    "formation": "1-2-5-2",
+    "otherFormations": ["4-1-2-1-2"],
+    "characteristics": { "mentality": 2, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "teamName": "Vasszeg SE", "from": 1992, "to": 1999 },
+      { "team": "c1804-2007", "from": 1999, "to": 2000 },
+      { "teamName": "Espérance Rosières", "from": 2000, "to": 2001 },
+      { "team": "MAR", "from": 2001, "to": 2006 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OIL" }
+  }
+}

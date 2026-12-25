@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Winston Kalf", "given": "Winston", "family": "Kalf" },
+  "born": "1950",
+  "nationality": "NED",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1975,
+    "mainClub": "c1265-1905",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1970/71", "club": "c1799-1910", "apps": 19, "goals": 0 },
+      { "season": "1971/72", "club": "c1799-1910", "apps": 20, "goals": 0 },
+      { "season": "1972/73", "club": "c1799-1910", "apps": 21, "goals": 0 },
+      { "season": "1973/74", "club": "c1799-1910", "apps": 16, "goals": 0 },
+      { "season": "1974/75", "club": "c1265-1905", "apps": 23, "goals": 0 },
+      { "season": "1975/76", "club": "c1265-1905", "apps": 25, "goals": 0 },
+      { "season": "1976/77", "club": "c1265-1905", "apps": 2, "goals": 0 },
+      { "season": "1977/78", "club": "c1265-1905", "apps": 25, "goals": 0 },
+      { "season": "1978/79", "club": "c1265-1905", "apps": 16, "goals": 0 },
+      { "season": "1979/80", "club": "c1477-1921", "apps": 26, "goals": 0 },
+      { "season": "1980/81", "club": "c1735-1922", "apps": 12, "goals": 0 },
+      { "season": "1981/82", "club": "c1735-1922", "apps": 8, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U21", "from": 1971, "to": 1971 },
+      { "team": "NED", "from": 1972, "to": 1972, "caps": 3, "goals": 0 },
+      { "team": "NED", "from": 1973, "to": 1973, "caps": 5, "goals": 0 },
+      { "team": "NED", "from": 1974, "to": 1974 },
+      { "team": "NED", "from": 1975, "to": 1975, "caps": 7, "goals": 0 },
+      { "team": "NED", "from": 1976, "to": 1976, "caps": 4, "goals": 0 },
+      { "team": "NED", "from": 1977, "to": 1977 },
+      { "team": "NED", "from": 1978, "to": 1978, "caps": 11, "goals": 0 },
+      { "team": "NED", "from": 1979, "to": 1979, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UMI" }
+  }
+}

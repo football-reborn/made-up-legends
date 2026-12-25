@@ -1,0 +1,30 @@
+{
+  "name": { "known": "Rune Ekdahl", "given": "Rune", "family": "Ekdahl" },
+  "born": "1924",
+  "nationality": "SWE",
+  "coach": {
+    "stature": 175,
+    "formation": "4-4-1-1",
+    "otherFormations": ["4-2-3-1"],
+    "characteristics": { "mentality": 3, "discipline": 1, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "teamName": "Olympique Valbourg", "from": 1957, "to": 1965 },
+      { "teamName": "Huazhou United", "from": 1965, "to": 1968 },
+      { "team": "c0106-1891", "from": 1968, "to": 1972 },
+      { "team": "c0031-1920", "from": 1972, "to": 1973 },
+      { "team": "c0109-1909", "from": 1973, "to": 1973 },
+      { "team": "c0676-1901", "from": 1974, "to": 1974 },
+      { "team": "c0031-1920", "from": 1974, "to": 1977 },
+      { "team": "c1738-1907", "from": 1977, "to": 1978 },
+      { "team": "c0148-1929", "from": 1978, "to": 1980 },
+      { "team": "GRE", "from": 1980, "to": 1985 },
+      { "team": "POR", "from": 1985, "to": 1992 },
+      { "team": "POL", "from": 1992, "to": 1993 },
+      { "team": "c1586-1899", "from": 1994, "to": 1995 },
+      { "team": "AZE", "from": 1995, "to": 1995 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KID" }
+  }
+}

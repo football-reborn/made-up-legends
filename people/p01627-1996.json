@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Boubacar Diakhaté", "given": "Boubacar", "family": "Diakhaté" },
+  "born": "1996",
+  "nationality": "SEN",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "LMF", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2021,
+    "mainClub": "c0964-1884",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 137,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 232,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2017", "clubName": "Atromitos Katokastro", "apps": 3, "goals": 0 },
+      { "season": "2018", "clubName": "Atromitos Katokastro", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c0964-1884", "apps": 14, "goals": 3 },
+      { "season": "2019/20", "club": "c0964-1884", "apps": 14, "goals": 2 },
+      { "season": "2020/21", "club": "c0964-1884", "apps": 29, "goals": 6 },
+      { "season": "2021/22", "club": "c0964-1884", "apps": 36, "goals": 15 },
+      { "season": "2022/23", "club": "c0964-1884", "apps": 35, "goals": 6 },
+      { "season": "2023/24", "club": "c0964-1884", "apps": 33, "goals": 8 },
+      { "season": "2024/25", "club": "c0964-1884", "apps": 30, "goals": 1 },
+      { "season": "2025/26", "club": "c1351-1955", "apps": 6, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "squad": "U23", "from": 2018, "to": 2018 },
+      { "team": "SEN", "squad": "U23", "from": 2019, "to": 2019 },
+      { "team": "SEN", "from": 2021, "to": 2021, "caps": 5, "goals": 0 },
+      { "team": "SEN", "from": 2022, "to": 2022, "caps": 4, "goals": 1 },
+      { "team": "SEN", "from": 2023, "to": 2023, "caps": 7, "goals": 2 },
+      { "team": "SEN", "from": 2024, "to": 2024, "caps": 4, "goals": 1 },
+      { "team": "SEN", "from": 2025, "to": 2025, "caps": 7, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NKA" }
+  }
+}

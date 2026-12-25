@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Serge Kouassi", "given": "Serge", "family": "Kouassi" },
+  "born": "1997",
+  "nationality": "CIV",
+  "appearance": { "height": 196 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "CDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2023,
+    "mainClub": "c0385-1941",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 175,
+        "longPassing": 232,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 213,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c0385-1941", "apps": 4, "goals": 0 },
+      { "season": "2016/17", "club": "c0385-1941", "apps": 3, "goals": 0 },
+      { "season": "2017/18", "club": "c0021-1936", "apps": 9, "goals": 0 },
+      { "season": "2018/19", "club": "c0385-1941", "apps": 6, "goals": 0 },
+      { "season": "2018/19", "club": "c1436-1934", "apps": 6, "goals": 0 },
+      { "season": "2019/20", "club": "c0385-1941", "apps": 19, "goals": 1 },
+      { "season": "2020/21", "club": "c0385-1941", "apps": 24, "goals": 2 },
+      { "season": "2021/22", "club": "c0385-1941", "apps": 24, "goals": 2 },
+      { "season": "2022/23", "club": "c0489-1930", "apps": 33, "goals": 1 },
+      { "season": "2023/24", "club": "c0489-1930", "apps": 13, "goals": 0 },
+      { "season": "2024/25", "club": "c0489-1930", "apps": 29, "goals": 0 },
+      { "season": "2025/26", "club": "c0489-1930", "apps": 13, "goals": 2 },
+      { "season": "2026/27", "club": "c0489-1930", "apps": 14, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SAH" }
+  }
+}

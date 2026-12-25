@@ -1,0 +1,17 @@
+{
+  "name": "Bramworth Borough",
+  "shortName": "BMW",
+  "country": "ENG",
+  "founded": "1895",
+  "colours": { "primary": "#1b1712", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "stella" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#3a72c8", "socks": "#1b1712" },
+      "away": { "shirt": "#3a72c8", "shorts": "#1b1712", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Lupia Navium", "cloneShortName": "XCC" }
+  }
+}

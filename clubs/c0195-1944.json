@@ -1,0 +1,17 @@
+{
+  "name": "Borussia Tannau",
+  "shortName": "TNN",
+  "country": "AUT",
+  "founded": "1944",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "ursus" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#1b1712", "socks": "#dc3a2c" },
+      "away": { "shirt": "#1b1712", "shorts": "#dc3a2c", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Falacum Draconum", "cloneShortName": "FCU" }
+  }
+}

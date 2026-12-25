@@ -1,0 +1,23 @@
+{
+  "name": { "known": "Stefan Wójcik", "given": "Stefan", "family": "Wójcik" },
+  "born": "1915",
+  "nationality": "POL",
+  "coach": {
+    "stature": 137,
+    "formation": "4-1-4-1",
+    "otherFormations": ["4-4-1-1", "4-3-1-2"],
+    "characteristics": { "mentality": 2, "developing": 0, "motivating": 0 },
+    "spells": [
+      { "teamName": "Union Lindenburg", "from": 1948, "to": 1949 },
+      { "team": "c1291-1901", "from": 1949, "to": 1954 },
+      { "team": "c1506-1881", "from": 1954, "to": 1956 },
+      { "team": "c1286-1914", "from": 1956, "to": 1962 },
+      { "team": "c0002-1898", "from": 1965, "to": 1971 },
+      { "team": "c0002-1898", "from": 1974, "to": 1975 },
+      { "team": "SUI", "from": 1975, "to": 1980 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WJI" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Margota Harriers",
+  "shortName": "MRG",
+  "country": "NGA",
+  "founded": "1969",
+  "colours": { "primary": "#88282e", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": { "shirt": "#88282e", "shorts": "#3a72c8", "socks": "#88282e" },
+      "away": { "shirt": "#3a72c8", "shorts": "#88282e", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Auria Liliorum", "cloneShortName": "YEB" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Florin Ștefănescu", "given": "Florin", "family": "Ștefănescu" },
+  "born": "1936",
+  "nationality": "ROU",
+  "appearance": { "height": 164 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1961,
+    "mainClub": "c0467-1896",
+    "categories": {
+      "technical": 99,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 80,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 42,
+        "offTheBall": 194,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 99,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1954", "club": "c1179-1928" },
+      { "season": "1955", "club": "c1179-1928" },
+      { "season": "1956", "club": "c1179-1928" },
+      { "season": "1957", "club": "c1179-1928" },
+      { "season": "1958", "club": "c1179-1928" },
+      { "season": "1959", "club": "c1179-1928" },
+      { "season": "1959", "club": "c0467-1896" },
+      { "season": "1960", "club": "c0467-1896" },
+      { "season": "1961", "club": "c1667-1894" },
+      { "season": "1962", "club": "c1667-1894" },
+      { "season": "1963", "club": "c1667-1894" },
+      { "season": "1964", "club": "c1667-1894" },
+      { "season": "1965", "club": "c1667-1894" },
+      { "season": "1965", "clubName": "Thorngate" },
+      { "season": "1966", "clubName": "Sokel United" },
+      { "season": "1967", "club": "c0335-1936" },
+      { "season": "1968", "club": "c1202-1922" },
+      { "season": "1969", "club": "c1202-1922" },
+      { "season": "1970", "club": "c1202-1922" },
+      { "season": "1971", "club": "c1202-1922" },
+      { "season": "1972", "club": "c1179-1928" },
+      { "season": "1973", "club": "c1179-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1955, "to": 1955, "caps": 2, "goals": 0 },
+      { "team": "ROU", "from": 1956, "to": 1956, "caps": 1, "goals": 1 },
+      { "team": "ROU", "from": 1957, "to": 1957, "caps": 4, "goals": 1 },
+      { "team": "ROU", "from": 1958, "to": 1958 },
+      { "team": "ROU", "from": 1959, "to": 1959, "caps": 3, "goals": 6 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VEC" }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Thiago Campos", "given": "Thiago", "family": "Campos" },
+  "born": "1997",
+  "nationality": "BRA",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "c0852-1928",
+    "categories": {
+      "technical": 42,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 137,
+      "goalkeeping": 213,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 118,
+        "crossing": 61,
+        "heading": 61,
+        "tackling": 61,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 213,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 232,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 232,
+        "gkPositioning": 232,
+        "distribution": 194,
+        "sweeping": 175,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c0852-1928", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2018/19", "club": "c0852-1928", "apps": 1, "goals": 0, "conceded": 1 },
+      { "season": "2019/20", "club": "c0852-1928", "apps": 5, "goals": 0, "conceded": 3 },
+      { "season": "2020/21", "club": "c0852-1928", "apps": 3, "goals": 0, "conceded": 13 },
+      { "season": "2021/22", "club": "c0852-1928", "apps": 7, "goals": 0, "conceded": 3 },
+      { "season": "2022/23", "club": "c0852-1928", "apps": 10, "goals": 0, "conceded": 10 },
+      { "season": "2023/24", "club": "c0852-1928", "apps": 31, "goals": 0, "conceded": 20 },
+      { "season": "2024/25", "club": "c0852-1928", "apps": 32, "goals": 0 },
+      { "season": "2025/26", "club": "c0704-1907", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2023, "to": 2023, "caps": 2, "goals": 0, "conceded": 0 },
+      { "team": "BRA", "from": 2024, "to": 2024, "caps": 6, "goals": 0, "conceded": 7 },
+      { "team": "BRA", "from": 2025, "to": 2025, "caps": 6, "goals": 0, "conceded": 6 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MNX" }
+  }
+}

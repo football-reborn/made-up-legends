@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Yaya Bley", "given": "Yaya", "family": "Bley" },
+  "born": "1983",
+  "nationality": "CIV",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2009,
+    "mainClub": "c1477-1921",
+    "categories": {
+      "technical": 61,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 213,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 23,
+        "finishing": 42,
+        "longShots": 23,
+        "shortPassing": 80,
+        "longPassing": 99,
+        "crossing": 23,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 213,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 42,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 80,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 232,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 232,
+        "distribution": 175,
+        "sweeping": 156,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 42,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2001/02", "club": "c1477-1921", "apps": 0, "conceded": 0 },
+      { "season": "2002/03", "club": "c1795-1897", "apps": 34, "conceded": 19 },
+      { "season": "2003/04", "club": "c1729-1910", "apps": 38, "conceded": 35 },
+      { "season": "2004/05", "club": "c1477-1921", "apps": 3, "conceded": 4 },
+      { "season": "2005/06", "club": "c1795-1897", "apps": 38, "conceded": 43 },
+      { "season": "2006/07", "club": "c0014-1913", "apps": 30, "conceded": 34 },
+      { "season": "2007/08", "club": "c1477-1921", "apps": 29, "conceded": 27 },
+      { "season": "2008/09", "club": "c1477-1921", "apps": 33, "conceded": 43 },
+      { "season": "2009/10", "club": "c1477-1921", "apps": 34, "conceded": 41 },
+      { "season": "2010/11", "club": "c1477-1921", "apps": 34, "conceded": 45 },
+      { "season": "2011/12", "club": "c1477-1921", "apps": 28, "conceded": 55 },
+      { "season": "2012/13", "club": "c1477-1921", "apps": 16, "conceded": 16 },
+      { "season": "2013/14", "club": "c0979-1927", "apps": 0, "conceded": 0 },
+      { "season": "2014/15", "club": "c0979-1927", "apps": 3, "conceded": 4 },
+      { "season": "2015/16", "club": "c0979-1927", "apps": 9, "conceded": 20 },
+      { "season": "2016/17", "club": "c0215-1900", "apps": 1, "conceded": 1 },
+      { "season": "2018/19", "club": "c1157-1934", "apps": 1, "conceded": 3 },
+      { "season": "2018/19", "club": "c1729-1910", "apps": 5, "conceded": 11 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZDK" }
+  }
+}

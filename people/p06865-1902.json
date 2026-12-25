@@ -1,0 +1,123 @@
+{
+  "name": { "known": "József Balyi", "given": "József", "family": "Balyi" },
+  "born": "1902",
+  "nationality": "HUN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1929,
+    "mainClub": "c1476-1906",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1924", "club": "c1476-1906" },
+      { "season": "1925", "club": "c1476-1906" },
+      { "season": "1926", "club": "c1476-1906" },
+      { "season": "1927", "club": "c1476-1906" },
+      { "season": "1928", "club": "c1476-1906" },
+      { "season": "1929", "club": "c1476-1906" },
+      { "season": "1930", "club": "c1476-1906" },
+      { "season": "1931", "club": "c1476-1906" },
+      { "season": "1932", "club": "c1476-1906" },
+      { "season": "1933", "club": "c1476-1906" },
+      { "season": "1934", "club": "c1476-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1926, "to": 1926 },
+      { "team": "HUN", "from": 1927, "to": 1927 },
+      { "team": "HUN", "from": 1928, "to": 1928 },
+      { "team": "HUN", "from": 1929, "to": 1929 },
+      { "team": "HUN", "from": 1930, "to": 1930 },
+      { "team": "HUN", "from": 1931, "to": 1931 },
+      { "team": "HUN", "from": 1932, "to": 1932 },
+      { "team": "HUN", "from": 1933, "to": 1933 },
+      { "team": "HUN", "from": 1934, "to": 1934 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HUM" }
+  }
+}

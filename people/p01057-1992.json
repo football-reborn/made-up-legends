@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Demy van de Pol", "given": "Demy", "family": "van de Pol" },
+  "born": "1992",
+  "nationality": "NED",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2017,
+    "mainClub": "c1774-1898",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c1774-1898", "apps": 1, "goals": 0 },
+      { "season": "2010/11", "club": "c1774-1898", "apps": 4, "goals": 1 },
+      { "season": "2011/12", "club": "c1774-1898", "apps": 20, "goals": 3 },
+      { "season": "2012/13", "club": "c1774-1898", "apps": 29, "goals": 6 },
+      { "season": "2013/14", "club": "c1774-1898", "apps": 29, "goals": 7 },
+      { "season": "2014/15", "club": "c1774-1898", "apps": 28, "goals": 11 },
+      { "season": "2015/16", "club": "c1774-1898", "apps": 21, "goals": 11 },
+      { "season": "2016/17", "club": "c1774-1898", "apps": 27, "goals": 8 },
+      { "season": "2017/18", "club": "c1774-1898", "apps": 29, "goals": 13 },
+      { "season": "2018/19", "club": "c1774-1898", "apps": 28, "goals": 5 },
+      { "season": "2019/20", "club": "c0630-1886", "apps": 30, "goals": 7 },
+      { "season": "2020/21", "club": "c0630-1886", "apps": 17, "goals": 2 },
+      { "season": "2021/22", "club": "c1678-1943", "apps": 33, "goals": 4 },
+      { "season": "2022/23", "club": "c1678-1943", "apps": 30, "goals": 5 },
+      { "season": "2023/24", "club": "c1678-1943", "apps": 28, "goals": 2 },
+      { "season": "2024/25", "club": "c1678-1943", "apps": 11, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U23", "from": 2013, "to": 2013 },
+      { "team": "NED", "from": 2015, "to": 2015 },
+      { "team": "NED", "from": 2016, "to": 2016 },
+      { "team": "NED", "from": 2017, "to": 2017 },
+      { "team": "NED", "from": 2018, "to": 2018 },
+      { "team": "NED", "from": 2019, "to": 2019 },
+      { "team": "NED", "squad": "B", "from": 2017, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VLW" }
+  }
+}

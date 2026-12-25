@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Ola Haugom", "given": "Ola", "family": "Haugom" },
+  "born": "1974",
+  "nationality": "NOR",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 },
+      { "position": "CDM", "level": 1 },
+      { "position": "CMF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2000,
+    "mainClub": "c0964-1884",
+    "categories": {
+      "technical": 99,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 194,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 118,
+        "crossing": 42,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 213,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 232,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 250,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 118,
+        "offTheBall": 99,
+        "anticipation": 232,
+        "vision": 118,
+        "decisions": 194,
+        "communication": 250,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 194,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 250,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1994/95", "club": "c0964-1884" },
+      { "season": "1995/96", "club": "c0964-1884", "apps": 4, "goals": 0 },
+      { "season": "1996/97", "club": "c0964-1884", "apps": 4, "goals": 0 },
+      { "season": "1997/98", "club": "c0964-1884", "apps": 25, "goals": 0 },
+      { "season": "1998/99", "club": "c0964-1884", "apps": 39, "goals": 0 },
+      { "season": "1999/00", "club": "c0964-1884", "apps": 38, "goals": 0 },
+      { "season": "2000/01", "club": "c0964-1884", "apps": 32, "goals": 0 },
+      { "season": "2001/02", "club": "c0964-1884", "apps": 30, "goals": 0 },
+      { "season": "2002/03", "club": "c0964-1884", "apps": 38, "goals": 0 },
+      { "season": "2003/04", "club": "c0964-1884", "apps": 27, "goals": 0 },
+      { "season": "2004/05", "club": "c0964-1884", "apps": 22, "goals": 0 },
+      { "season": "2005/06", "club": "c0964-1884", "apps": 37, "goals": 0 },
+      { "season": "2006/07", "club": "c0964-1884", "apps": 35, "goals": 0 },
+      { "season": "2007/08", "club": "c0964-1884" }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "from": 1999, "to": 1999 },
+      { "team": "NOR", "from": 2000, "to": 2000 },
+      { "team": "NOR", "from": 2001, "to": 2001 },
+      { "team": "NOR", "from": 2002, "to": 2002 },
+      { "team": "NOR", "from": 2003, "to": 2003 },
+      { "team": "NOR", "from": 2004, "to": 2004 },
+      { "team": "NOR", "from": 2005, "to": 2005 },
+      { "team": "NOR", "from": 2006, "to": 2006 },
+      { "team": "NOR", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ALD" }
+  }
+}

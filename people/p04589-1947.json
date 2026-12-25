@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Marko Pauser", "given": "Marko", "family": "Pauser" },
+  "born": "1947",
+  "nationality": "AUT",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1972,
+    "mainClub": "c1064-1927",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1967", "club": "c1064-1927", "apps": 0, "goals": 0 },
+      { "season": "1968", "club": "c1064-1927", "apps": 0, "goals": 0 },
+      { "season": "1969", "club": "c1064-1927", "apps": 36, "goals": 14 },
+      { "season": "1970", "club": "c1064-1927", "apps": 27, "goals": 5 },
+      { "season": "1971", "club": "c1064-1927", "apps": 13, "goals": 5 },
+      { "season": "1972", "club": "c1064-1927", "apps": 19, "goals": 4 },
+      { "season": "1973", "club": "c1064-1927", "apps": 24, "goals": 4 },
+      { "season": "1974", "club": "c1064-1927", "apps": 17, "goals": 3 },
+      { "season": "1975", "club": "c1064-1927", "apps": 17, "goals": 4 },
+      { "season": "1976", "club": "c1064-1927", "apps": 22, "goals": 3 },
+      { "season": "1977", "club": "c1064-1927", "apps": 15, "goals": 2 },
+      { "season": "1978", "club": "c1064-1927", "apps": 21, "goals": 2 },
+      { "season": "1979", "club": "c1064-1927", "apps": 9, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 1977, "to": 1977 },
+      { "team": "AUT", "from": 1978, "to": 1978 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FMP" }
+  }
+}

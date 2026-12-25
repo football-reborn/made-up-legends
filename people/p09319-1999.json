@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Frederik Wiinholt", "given": "Frederik", "family": "Wiinholt" },
+  "born": "1999",
+  "nationality": "DEN",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c1156-1909",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 80,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2018", "clubName": "Manuha Borough", "apps": 9, "goals": 1 },
+      { "season": "2019", "clubName": "Manuha Borough", "apps": 12, "goals": 0 },
+      { "season": "2020/21", "club": "c1156-1909", "apps": 6, "goals": 0 },
+      { "season": "2021/22", "club": "c1156-1909", "apps": 15, "goals": 0 },
+      { "season": "2022/23", "club": "c1156-1909", "apps": 29, "goals": 1 },
+      { "season": "2023/24", "club": "c1156-1909", "apps": 6, "goals": 0 },
+      { "season": "2024/25", "club": "c1156-1909", "apps": 31, "goals": 1 },
+      { "season": "2025/26", "club": "c1156-1909" },
+      { "season": "2025/26", "club": "c1738-1907", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 2022, "to": 2022, "caps": 1, "goals": 1 },
+      { "team": "DEN", "from": 2023, "to": 2023, "caps": 3, "goals": 0 },
+      { "team": "DEN", "from": 2024, "to": 2024, "caps": 4, "goals": 0 },
+      { "team": "DEN", "from": 2025, "to": 2025, "caps": 10, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FNA" }
+  }
+}

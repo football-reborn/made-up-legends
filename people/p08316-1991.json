@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Kanga Diaby", "given": "Kanga", "family": "Diaby" },
+  "born": "1991",
+  "nationality": "CIV",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2025,
+    "mainClub": "c0109-1909",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 137,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c0031-1920", "apps": 0, "goals": 0 },
+      { "season": "2010/11", "club": "c0031-1920", "apps": 1, "goals": 0 },
+      { "season": "2011/12", "club": "c0031-1920", "apps": 19, "goals": 4 },
+      { "season": "2012/13", "club": "c0457-1947", "apps": 3, "goals": 0 },
+      { "season": "2012/13", "club": "c0858-2011", "apps": 7, "goals": 2 },
+      { "season": "2013/14", "club": "c0109-1909", "apps": 32, "goals": 9 },
+      { "season": "2014/15", "club": "c0109-1909", "apps": 29, "goals": 3 },
+      { "season": "2015/16", "club": "c0109-1909", "apps": 13, "goals": 2 },
+      { "season": "2016/17", "club": "c0109-1909", "apps": 16, "goals": 4 },
+      { "season": "2016/17", "club": "c0078-1908", "apps": 10, "goals": 1 },
+      { "season": "2017/18", "club": "c0031-1920", "apps": 12, "goals": 1 },
+      { "season": "2018/19", "club": "c0031-1920", "apps": 22, "goals": 2 },
+      { "season": "2019/20", "club": "c0031-1920", "apps": 7, "goals": 2 },
+      { "season": "2020/21", "club": "c0485-1923", "apps": 32, "goals": 6 },
+      { "season": "2021/22", "club": "c0070-1921", "apps": 19, "goals": 2 },
+      { "season": "2022/23", "club": "c0070-1921", "apps": 25, "goals": 1 },
+      { "season": "2023/24", "clubName": "Sador United", "apps": 11, "goals": 1 },
+      { "season": "2023/24", "clubName": "Kalakastro FC", "apps": 12, "goals": 0 },
+      { "season": "2024/25", "club": "c0144-1963", "apps": 4, "goals": 0 },
+      { "season": "2024", "clubName": "Ain Tawil SC", "apps": 3, "goals": 0 },
+      { "season": "2025", "clubName": "Ain Tawil SC", "apps": 2, "goals": 0 },
+      { "season": "2026", "clubName": "Ain Tawil SC", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "squad": "U21", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KZN" }
+  }
+}

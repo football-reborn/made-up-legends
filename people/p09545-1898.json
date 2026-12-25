@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Josh Ybarra", "given": "Josh", "family": "Ybarra" },
+  "born": "1898",
+  "nationality": "USA",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1924,
+    "mainClub": "c1005-1985",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1920", "club": "c0538-1995", "apps": 5, "goals": 0 },
+      { "season": "1921", "club": "c0538-1995", "apps": 15, "goals": 3 },
+      { "season": "1922", "club": "c0538-1995", "apps": 13, "goals": 4 },
+      { "season": "1922", "club": "c1005-1985", "apps": 3, "goals": 1 },
+      { "season": "1923", "club": "c1005-1985", "apps": 16, "goals": 4 },
+      { "season": "1924", "club": "c1005-1985", "apps": 16, "goals": 2 },
+      { "season": "1925", "club": "c0735-1997", "apps": 17, "goals": 0 },
+      { "season": "1926", "club": "c0735-1997", "apps": 29, "goals": 9 },
+      { "season": "1927", "club": "c0713-2022" },
+      { "season": "1928", "club": "c0735-1997", "apps": 9, "goals": 1 },
+      { "season": "1928", "club": "c0713-2022", "apps": 21, "goals": 7 },
+      { "season": "1929", "club": "c0735-1997", "apps": 35, "goals": 4 },
+      { "season": "1930", "club": "c0735-1997", "apps": 35, "goals": 8 },
+      { "season": "1931", "club": "c0735-1997", "apps": 34, "goals": 4 },
+      { "season": "1932", "club": "c0735-1997", "apps": 38, "goals": 6 },
+      { "season": "1933", "club": "c0735-1997", "apps": 34, "goals": 6 },
+      { "season": "1934", "club": "c0735-1997", "apps": 26, "goals": 6 },
+      { "season": "1935", "club": "c0735-1997", "apps": 25, "goals": 3 },
+      { "season": "1936", "club": "c0735-1997", "apps": 27, "goals": 1 },
+      { "season": "1937", "club": "c0735-1997", "apps": 19, "goals": 0 },
+      { "season": "1938", "club": "c0735-1997", "apps": 3, "goals": 0 },
+      { "season": "1939", "club": "c0735-1997", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "USA", "from": 1921, "to": 1921 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SID" }
+  }
+}

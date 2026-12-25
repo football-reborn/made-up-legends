@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Diego Sosa", "given": "Diego", "family": "Sosa" },
+  "born": "1973",
+  "nationality": "URU",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 1998,
+    "mainClub": "c1445-1910",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1991/92", "clubName": "RKSV Gorshoven", "apps": 18, "goals": 2 },
+      { "season": "1992/93", "club": "c1265-1905", "apps": 0, "goals": 0 },
+      { "season": "1993/94", "clubName": "Cranbridge Rovers", "apps": 12, "goals": 1 },
+      { "season": "1993/94", "clubName": "Marstead Swifts", "apps": 12, "goals": 3 },
+      { "season": "1994/95", "clubName": "AE Megaona", "apps": 26, "goals": 8 },
+      { "season": "1995/96", "clubName": "AE Megaona", "apps": 19, "goals": 4 },
+      { "season": "1995/96", "club": "c1797-1917", "apps": 3, "goals": 0 },
+      { "season": "1996/97", "clubName": "Zerbadora FC", "apps": 9, "goals": 1 },
+      { "season": "1996/97", "clubName": "Shabab Umm Safi", "apps": 15, "goals": 1 },
+      { "season": "1997/98", "clubName": "FK Krasino", "apps": 24, "goals": 12 },
+      { "season": "1998/99", "club": "c1729-1910", "apps": 39, "goals": 15 },
+      { "season": "1999/00", "club": "c1797-1917", "apps": 29, "goals": 6 },
+      { "season": "2000/01", "club": "c1445-1910", "apps": 39, "goals": 13 },
+      { "season": "2001/02", "club": "c1445-1910", "apps": 34, "goals": 12 },
+      { "season": "2002/03", "club": "c1444-1898", "apps": 20, "goals": 3 },
+      { "season": "2003/04", "club": "c1737-1909", "apps": 26, "goals": 6 },
+      { "season": "2004/05", "club": "c1737-1909", "apps": 19, "goals": 7 },
+      { "season": "2005/06", "club": "c1737-1909", "apps": 12, "goals": 3 },
+      { "season": "2006/07", "club": "c0119-1909", "apps": 31, "goals": 9 },
+      { "season": "2007/08", "club": "c0119-1909", "apps": 5, "goals": 0 },
+      { "season": "2008/09", "clubName": "AE Megaona", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1999, "to": 1999, "caps": 5, "goals": 3 },
+      { "team": "URU", "from": 2000, "to": 2000 },
+      { "team": "URU", "from": 2001, "to": 2001 },
+      { "team": "URU", "from": 2002, "to": 2002, "caps": 5, "goals": 0 },
+      { "team": "URU", "from": 2003, "to": 2003 },
+      { "team": "URU", "from": 2004, "to": 2004 },
+      { "team": "URU", "from": 2005, "to": 2005 },
+      { "team": "URU", "from": 2006, "to": 2006, "caps": 4, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ACU" }
+  }
+}

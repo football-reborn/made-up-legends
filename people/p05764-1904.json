@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Delio Díaz", "given": "Delio", "family": "Díaz" },
+  "born": "1904",
+  "nationality": "PAR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1930,
+    "mainClub": "c0211-1908",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 61,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 80,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 80,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1920/21", "club": "c0413-1907" },
+      { "season": "1921/22", "club": "c0413-1907" },
+      { "season": "1922/23", "club": "c0413-1907" },
+      { "season": "1923/24", "club": "c0413-1907" },
+      { "season": "1924/25", "club": "c0413-1907" },
+      { "season": "1925/26", "club": "c0413-1907" },
+      { "season": "1926/27", "club": "c0413-1907" },
+      { "season": "1927/28", "club": "c0413-1907" },
+      { "season": "1928/29", "club": "c0202-1880" },
+      { "season": "1929/30", "club": "c0202-1880" },
+      { "season": "1930/31", "club": "c0202-1880" },
+      { "season": "1931/32", "club": "c0202-1880" },
+      { "season": "1932/33", "club": "c0202-1880" },
+      { "season": "1933/34", "club": "c0202-1880" },
+      { "season": "1934/35", "club": "c0202-1880" },
+      { "season": "1935/36", "club": "c0202-1880" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1925, "to": 1925 },
+      { "team": "PAR", "from": 1926, "to": 1926 },
+      { "team": "PAR", "from": 1927, "to": 1927 },
+      { "team": "PAR", "from": 1928, "to": 1928 },
+      { "team": "PAR", "from": 1929, "to": 1929 },
+      { "team": "PAR", "from": 1930, "to": 1930 },
+      { "team": "PAR", "from": 1931, "to": 1931 },
+      { "team": "PAR", "from": 1932, "to": 1932 },
+      { "team": "PAR", "from": 1933, "to": 1933 },
+      { "team": "PAR", "from": 1934, "to": 1934 },
+      { "team": "PAR", "from": 1935, "to": 1935 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ADP" }
+  }
+}

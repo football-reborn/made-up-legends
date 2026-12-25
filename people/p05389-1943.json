@@ -1,0 +1,123 @@
+{
+  "name": { "known": "David Ivanov", "given": "David", "family": "Ivanov" },
+  "born": "1943",
+  "nationality": "URS",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1967,
+    "mainClub": "c1587-1889",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1962/63", "club": "c1354-1914", "apps": 4, "goals": 0 },
+      { "season": "1963/64", "club": "c0312-1895" },
+      { "season": "1964/65", "club": "c0312-1895" },
+      { "season": "1965/66", "club": "c1587-1889" },
+      { "season": "1966/67", "club": "c1587-1889" },
+      { "season": "1967/68", "club": "c1587-1889" },
+      { "season": "1968/69", "club": "c1587-1889" },
+      { "season": "1969/70", "club": "c1587-1889" },
+      { "season": "1970/71", "club": "c1587-1889" },
+      { "season": "1971/72", "club": "c0965-1902", "apps": 24, "goals": 1 },
+      { "season": "1972/73", "club": "c0214-1895" },
+      { "season": "1973/74", "club": "c0214-1895" },
+      { "season": "1974/75", "club": "c0214-1895" },
+      { "season": "1975/76", "club": "c0214-1895" },
+      { "season": "1980/81", "clubName": "Halberg IF" },
+      { "season": "1981/82", "clubName": "Halberg IF" }
+    ],
+    "nationalTeam": [
+      { "team": "URS", "from": 1968, "to": 1968 },
+      { "team": "URS", "from": 1969, "to": 1969 },
+      { "team": "URS", "from": 1970, "to": 1970 },
+      { "team": "URS", "from": 1971, "to": 1971 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "REU" }
+  }
+}

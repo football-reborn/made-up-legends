@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Patxi González Valiño", "given": "Patxi", "family": "González Valiño" },
+  "born": "1983",
+  "nationality": "ESP",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2009,
+    "mainClub": "c1777-1882",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 194,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 213,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 250,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 99,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 99,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 175,
+        "sweeping": 137,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 42,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2000/01", "club": "c1634-1929" },
+      { "season": "2001/02", "club": "c1634-1929" },
+      { "season": "2002/03", "club": "c1634-1929" },
+      { "season": "2003/04", "club": "c1634-1929" },
+      { "season": "2004/05", "club": "c1634-1929" },
+      { "season": "2005/06", "club": "c1777-1882", "apps": 33, "goals": 0 },
+      { "season": "2006/07", "club": "c1777-1882", "apps": 36, "goals": 0 },
+      { "season": "2007/08", "club": "c1777-1882", "apps": 36, "goals": 0 },
+      { "season": "2008/09", "club": "c1203-1995" },
+      { "season": "2009/10", "club": "c1688-1900", "apps": 33, "goals": 0 },
+      { "season": "2010/11", "club": "c1688-1900", "apps": 36, "goals": 0 },
+      { "season": "2011/12", "club": "c1777-1882" },
+      { "season": "2012/13", "club": "c1777-1882" },
+      { "season": "2013/14", "club": "c1777-1882" },
+      { "season": "2014/15", "club": "c1777-1882" },
+      { "season": "2015/16", "club": "c1777-1882" },
+      { "season": "2016/17", "club": "c1505-1895" },
+      { "season": "2017/18", "club": "c1505-1895" },
+      { "season": "2018/19", "club": "c1505-1895" },
+      { "season": "2019/20", "club": "c1505-1895" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2015, "to": 2015, "caps": 0, "goals": 0, "conceded": 0 },
+      { "team": "ESP", "from": 2016, "to": 2016, "caps": 4, "goals": 0, "conceded": 7 },
+      { "team": "ESP", "from": 2017, "to": 2017, "caps": 4, "goals": 0, "conceded": 6 },
+      { "team": "ESP", "from": 2018, "to": 2018, "caps": 5, "goals": 0, "conceded": 8 },
+      { "team": "ESP", "from": 2019, "to": 2019, "caps": 8, "goals": 0, "conceded": 10 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NQH" }
+  }
+}

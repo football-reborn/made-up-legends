@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Luís Neto", "given": "Luís", "family": "Neto" },
+  "born": "1957",
+  "nationality": "POR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1983,
+    "mainClub": "c0002-1898",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1973/74", "club": "c1551-1865" },
+      { "season": "1974/75", "club": "c1551-1865" },
+      { "season": "1975/76", "club": "c0002-1898", "apps": 27, "goals": 1 },
+      { "season": "1976/77", "club": "c0002-1898", "apps": 22, "goals": 0 },
+      { "season": "1977/78", "club": "c0002-1898", "apps": 21, "goals": 2 },
+      { "season": "1978/79", "club": "c0002-1898", "apps": 22, "goals": 1 },
+      { "season": "1979/80", "club": "c0002-1898", "apps": 32, "goals": 0 },
+      { "season": "1980/81", "club": "c0002-1898", "apps": 25, "goals": 4 },
+      { "season": "1981/82", "club": "c0609-1896" },
+      { "season": "1982/83", "club": "c0609-1896" },
+      { "season": "1983/84", "club": "c0609-1896" },
+      { "season": "1984/85", "club": "c0609-1896" },
+      { "season": "1985/86", "club": "c0609-1896" },
+      { "season": "1986/87", "club": "c0609-1896" },
+      { "season": "1987/88", "club": "c1647-1906" },
+      { "season": "1988/89", "club": "c1647-1906" },
+      { "season": "1989/90", "club": "c1647-1906" },
+      { "season": "1990/91", "clubName": "Real Benuma", "apps": 16, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "squad": "U18", "from": 1975, "to": 1975 },
+      { "team": "POR", "squad": "U21", "from": 1975, "to": 1975 },
+      { "team": "POR", "squad": "U21", "from": 1976, "to": 1976 },
+      { "team": "POR", "squad": "U21", "from": 1977, "to": 1977 },
+      { "team": "POR", "squad": "U21", "from": 1978, "to": 1978 },
+      { "team": "POR", "from": 1976, "to": 1976 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YCQ" }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Danijel Ilić", "given": "Danijel", "family": "Ilić" },
+  "born": "1999",
+  "nationality": "SRB",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "RFW", "level": 3 },
+      { "position": "RDF", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2023,
+    "mainClub": "c0251-1913",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 213,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0544-1952", "apps": 11, "goals": 2 },
+      { "season": "2019/20", "club": "c1767-1931", "apps": 17, "goals": 1 },
+      { "season": "2020/21", "club": "c1767-1931", "apps": 28, "goals": 8 },
+      { "season": "2021/22", "club": "c1767-1931", "apps": 15, "goals": 0 },
+      { "season": "2022/23", "club": "c1767-1931", "apps": 22, "goals": 3 },
+      { "season": "2023/24", "club": "c0251-1913", "apps": 29, "goals": 1 },
+      { "season": "2024/25", "club": "c0251-1913", "apps": 22, "goals": 3 },
+      { "season": "2025/26", "club": "c0251-1913", "apps": 10, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "from": 2020, "to": 2020, "caps": 2, "goals": 0 },
+      { "team": "SRB", "from": 2021, "to": 2021, "caps": 4, "goals": 0 },
+      { "team": "SRB", "from": 2022, "to": 2022, "caps": 2, "goals": 1 },
+      { "team": "SRB", "from": 2023, "to": 2023, "caps": 10, "goals": 0 },
+      { "team": "SRB", "from": 2024, "to": 2024, "caps": 3, "goals": 1 },
+      { "team": "SRB", "from": 2025, "to": 2025, "caps": 4, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MEN" }
+  }
+}

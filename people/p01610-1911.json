@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Daniel Hunt", "given": "Daniel", "family": "Hunt" },
+  "born": "1911",
+  "nationality": "ENG",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1936,
+    "mainClub": "c0393-1920",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 99,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1929/30", "club": "c1801-1961", "apps": 1, "goals": 0 },
+      { "season": "1930/31", "club": "c1801-1961", "apps": 2, "goals": 0 },
+      { "season": "1931/32", "club": "c1406-1898", "apps": 32, "goals": 13 },
+      { "season": "1931/32", "club": "c1801-1961", "apps": 0, "goals": 0 },
+      { "season": "1932/33", "club": "c1801-1961", "apps": 31, "goals": 11 },
+      { "season": "1933/34", "club": "c0393-1920", "apps": 28, "goals": 13 },
+      { "season": "1934/35", "club": "c0393-1920", "apps": 30, "goals": 18 },
+      { "season": "1935/36", "club": "c0393-1920", "apps": 26, "goals": 12 },
+      { "season": "1936/37", "club": "c0393-1920", "apps": 26, "goals": 15 },
+      { "season": "1937/38", "club": "c0393-1920", "apps": 5, "goals": 1 },
+      { "season": "1937/38", "club": "c0378-1895", "apps": 33, "goals": 2 },
+      { "season": "1938/39", "club": "c0173-1905", "apps": 20, "goals": 12 },
+      { "season": "1939/40", "club": "c0393-1920", "apps": 11, "goals": 3 },
+      { "season": "1939/40", "club": "c0173-1905", "apps": 19, "goals": 6 },
+      { "season": "1940/41", "club": "c0393-1920", "apps": 22, "goals": 6 },
+      { "season": "1941/42", "club": "c0393-1920", "apps": 27, "goals": 20 },
+      { "season": "1942/43", "club": "c0393-1920", "apps": 17, "goals": 6 },
+      { "season": "1942/43", "clubName": "América de Pirauna", "apps": 20, "goals": 19 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U19", "from": 1930, "to": 1930 },
+      { "team": "ENG", "squad": "U21", "from": 1932, "to": 1932 },
+      { "team": "ENG", "squad": "U21", "from": 1933, "to": 1933 },
+      { "team": "ENG", "from": 1933, "to": 1933, "caps": 3, "goals": 1 },
+      { "team": "ENG", "from": 1934, "to": 1934, "caps": 5, "goals": 0 },
+      { "team": "ENG", "from": 1935, "to": 1935, "caps": 8, "goals": 3 },
+      { "team": "ENG", "from": 1936, "to": 1936, "caps": 9, "goals": 3 },
+      { "team": "ENG", "from": 1937, "to": 1937, "caps": 10, "goals": 3 },
+      { "team": "ENG", "from": 1938, "to": 1938, "caps": 8, "goals": 1 },
+      { "team": "ENG", "from": 1939, "to": 1939, "caps": 6, "goals": 1 },
+      { "team": "ENG", "from": 1940, "to": 1940, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZBG" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Roberto Lazzerini", "given": "Roberto", "family": "Lazzerini" },
+  "born": "1963",
+  "nationality": "ITA",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1994,
+    "mainClub": "c0829-1987",
+    "categories": {
+      "technical": 23,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 232,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 232,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 156,
+        "offTheBall": 61,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 250,
+        "handling": 250,
+        "parrying": 250,
+        "aerialCommand": 232,
+        "oneOnOnes": 232,
+        "gkPositioning": 250,
+        "distribution": 175,
+        "sweeping": 156,
+        "penaltySaving": 232
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 42,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 232,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1981/82", "club": "c0829-1987", "apps": 0, "goals": 0 },
+      { "season": "1981/82", "clubName": "Dar Jadid FC", "apps": 0, "goals": 0 },
+      { "season": "1982/83", "club": "c0829-1987", "apps": 0, "goals": 0 },
+      { "season": "1982/83", "clubName": "Dar Jadid FC", "apps": 0, "goals": 0 },
+      { "season": "1983/84", "clubName": "Dar Jadid FC", "apps": 2, "goals": 0 },
+      { "season": "1984/85", "clubName": "Dar Jadid FC", "apps": 30, "goals": 0 },
+      { "season": "1985/86", "clubName": "Dar Jadid FC", "apps": 30, "goals": 0 },
+      { "season": "1986/87", "clubName": "Dar Jadid FC", "apps": 20, "goals": 0 },
+      { "season": "1987", "club": "c0829-1987" },
+      { "season": "1988", "club": "c0829-1987", "apps": 15, "goals": 0 },
+      { "season": "1989", "club": "c0829-1987", "apps": 27, "goals": 0 },
+      { "season": "1990", "club": "c0829-1987", "apps": 37, "goals": 0 },
+      { "season": "1991", "club": "c0829-1987", "apps": 25, "goals": 0 },
+      { "season": "1992", "club": "c0829-1987", "apps": 24, "goals": 0 },
+      { "season": "1993", "club": "c0829-1987", "apps": 0, "goals": 0 },
+      { "season": "1994", "club": "c0829-1987", "apps": 0, "goals": 0 },
+      { "season": "1995", "club": "c1576-1995", "apps": 37, "goals": 0 },
+      { "season": "1996", "club": "c1576-1995", "apps": 38, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1987, "to": 1987, "caps": 3, "goals": 0, "conceded": 1 },
+      { "team": "ITA", "from": 1988, "to": 1988, "caps": 1, "goals": 0, "conceded": 3 },
+      { "team": "ITA", "from": 1989, "to": 1989, "caps": 1, "goals": 0, "conceded": 4 },
+      { "team": "ITA", "from": 1990, "to": 1990, "caps": 4, "goals": 0, "conceded": 4 },
+      { "team": "ITA", "from": 1991, "to": 1991, "caps": 6, "goals": 0, "conceded": 7 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HEB" }
+  }
+}

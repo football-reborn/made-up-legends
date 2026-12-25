@@ -1,0 +1,121 @@
+{
+  "name": { "known": "İbrahim Yazıcı", "given": "İbrahim", "family": "Yazıcı" },
+  "born": "1998",
+  "nationality": "TUR",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2024,
+    "mainClub": "c0467-1896",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c0467-1896", "apps": 6, "goals": 0 },
+      { "season": "2018/19", "club": "c0467-1896", "apps": 13, "goals": 1 },
+      { "season": "2019/20", "club": "c0467-1896", "apps": 9, "goals": 0 },
+      { "season": "2020/21", "club": "c0467-1896", "apps": 17, "goals": 1 },
+      { "season": "2021/22", "club": "c0467-1896", "apps": 19, "goals": 0 },
+      { "season": "2022/23", "club": "c0979-1927", "apps": 21, "goals": 1 },
+      { "season": "2023/24", "club": "c0979-1927", "apps": 20, "goals": 1 },
+      { "season": "2024/25", "club": "c0979-1927", "apps": 27, "goals": 1 },
+      { "season": "2025/26", "club": "c0979-1927", "apps": 29, "goals": 5 }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 2021, "to": 2021, "caps": 2, "goals": 1 },
+      { "team": "TUR", "from": 2022, "to": 2022, "caps": 3, "goals": 1 },
+      { "team": "TUR", "from": 2023, "to": 2023, "caps": 3, "goals": 0 },
+      { "team": "TUR", "from": 2024, "to": 2024, "caps": 1, "goals": 0 },
+      { "team": "TUR", "from": 2025, "to": 2025, "caps": 1, "goals": 0 },
+      { "team": "TUR", "from": 2026, "to": 2026, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IVU" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Sloboda Kamograd",
+  "shortName": "KAG",
+  "country": "CZE",
+  "founded": "1922",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "luna" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#1b1712", "socks": "#3a72c8" },
+      "away": { "shirt": "#1b1712", "shorts": "#3a72c8", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Quercanum Navium", "cloneShortName": "QRA" }
+  }
+}

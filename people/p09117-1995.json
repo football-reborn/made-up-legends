@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Henryk Krupiński", "given": "Henryk", "family": "Krupiński" },
+  "born": "1995",
+  "nationality": "POL",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CDM", "level": 4 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2021,
+    "mainClub": "c1872-1923",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c0900-1935", "apps": 13, "goals": 1 },
+      { "season": "2017/18", "club": "c0900-1935", "apps": 32, "goals": 2 },
+      { "season": "2018/19", "club": "c1872-1923", "apps": 27, "goals": 4 },
+      { "season": "2019/20", "club": "c1872-1923", "apps": 33, "goals": 3 },
+      { "season": "2020/21", "club": "c1872-1923", "apps": 33, "goals": 5 },
+      { "season": "2021/22", "club": "c1872-1923", "apps": 33, "goals": 5 },
+      { "season": "2022/23", "club": "c1872-1923", "apps": 33, "goals": 1 },
+      { "season": "2023/24", "club": "c1872-1923", "apps": 35, "goals": 3 },
+      { "season": "2024/25", "club": "c1872-1923", "apps": 25, "goals": 2 },
+      { "season": "2025/26", "club": "c1872-1923", "apps": 30, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 2022, "to": 2022, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PBN" }
+  }
+}

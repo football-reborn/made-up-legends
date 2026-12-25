@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Marc Di Stasio", "given": "Marc", "family": "Di Stasio" },
+  "born": "1991",
+  "nationality": "FRA",
+  "appearance": { "height": 196 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "c1449-1961",
+    "categories": {
+      "technical": 61,
+      "physical": 156,
+      "mental": 194,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 23,
+        "shortPassing": 99,
+        "longPassing": 118,
+        "crossing": 61,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 23,
+        "offTheBall": 61,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 232,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 213,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 175,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2012/13", "clubName": "Sporting Hanagawa", "apps": 2, "conceded": 3 },
+      { "season": "2012/13", "clubName": "Khor Qamar FC", "apps": 13, "goals": 0, "conceded": 21 },
+      { "season": "2013/14", "clubName": "Khor Qamar FC", "apps": 9, "goals": 0, "conceded": 16 },
+      { "season": "2014/15", "clubName": "Khor Qamar FC", "apps": 8, "goals": 0, "conceded": 7 },
+      { "season": "2015/16", "club": "c1449-1961", "apps": 17, "goals": 0, "conceded": 13 },
+      { "season": "2017/18", "club": "c1420-1928", "apps": 6, "goals": 0, "conceded": 11 },
+      { "season": "2018/19", "clubName": "Real Halomar", "apps": 11, "goals": 1 },
+      { "season": "2019/20", "club": "c0632-2008", "apps": 5, "goals": 0, "conceded": 4 },
+      { "season": "2020/21", "club": "c0632-2008", "apps": 34, "goals": 0, "conceded": 50 },
+      { "season": "2021/22", "club": "c0632-2008", "apps": 27, "goals": 0, "conceded": 55 },
+      { "season": "2022/23", "club": "c1092-1985", "apps": 37, "goals": 0, "conceded": 27 },
+      { "season": "2023/24", "club": "c1092-1985", "apps": 30, "goals": 0 },
+      { "season": "2024/25", "clubName": "Defensor Benaalta", "apps": 11, "goals": 0 },
+      { "season": "2024/25", "club": "c1183-1888", "apps": 30, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 2023, "to": 2023, "caps": 2, "goals": 0, "conceded": 2 },
+      { "team": "FRA", "from": 2024, "to": 2024, "caps": 3, "goals": 0, "conceded": 1 },
+      { "team": "FRA", "from": 2025, "to": 2025, "caps": 0, "goals": 0, "conceded": 0 },
+      { "team": "FRA", "from": 2026, "to": 2026, "caps": 6, "goals": 0, "conceded": 6 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TNW" }
+  }
+}

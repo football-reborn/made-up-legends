@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Johan Zaugg", "given": "Johan", "family": "Zaugg" },
+  "born": "1973",
+  "nationality": "SUI",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1999,
+    "mainClub": "c0080-1889",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1992/93", "club": "c0449-1934" },
+      { "season": "1993/94", "club": "c0449-1934" },
+      { "season": "1994/95", "club": "c0449-1934" },
+      { "season": "1995/96", "club": "c0449-1934" },
+      { "season": "1996/97", "club": "c0448-1924" },
+      { "season": "1997/98", "club": "c0448-1924" },
+      { "season": "1998/99", "club": "c0448-1924" },
+      { "season": "1999/00", "club": "c0080-1889" },
+      { "season": "2000/01", "club": "c0080-1889" },
+      { "season": "2001/02", "club": "c0080-1889" },
+      { "season": "2002/03", "club": "c0080-1889" },
+      { "season": "2003/04", "club": "c0080-1889" },
+      { "season": "2004/05", "club": "c0080-1889" },
+      { "season": "2005/06", "club": "c0080-1889" },
+      { "season": "2006/07", "club": "c0080-1889" },
+      { "season": "2007/08", "club": "c0080-1889" },
+      { "season": "2008/09", "club": "c0080-1889" },
+      { "season": "2009/10", "club": "c0080-1889" },
+      { "season": "2010/11", "club": "c0542-1965" },
+      { "season": "2011/12", "club": "c0542-1965" },
+      { "season": "2012/13", "club": "c0088-1902" },
+      { "season": "2013/14", "club": "c0088-1902" },
+      { "season": "2014/15", "club": "c0088-1902" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1999, "to": 1999 },
+      { "team": "SUI", "from": 2000, "to": 2000 },
+      { "team": "SUI", "from": 2001, "to": 2001 },
+      { "team": "SUI", "from": 2002, "to": 2002 },
+      { "team": "SUI", "from": 2003, "to": 2003 },
+      { "team": "SUI", "from": 2004, "to": 2004 },
+      { "team": "SUI", "from": 2005, "to": 2005 },
+      { "team": "SUI", "from": 2006, "to": 2006 },
+      { "team": "SUI", "from": 2007, "to": 2007 },
+      { "team": "SUI", "from": 2008, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BAQ" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Germán Galvis", "given": "Germán", "family": "Galvis" },
+  "born": "1988",
+  "nationality": "COL",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 23,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 175,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 250,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 42,
+        "offTheBall": 23,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 175,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 137,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2008/09", "clubName": "Velocitas Zandburg" },
+      { "season": "2009/10", "clubName": "Velocitas Zandburg" },
+      { "season": "2010/11", "clubName": "Shimamoto SC", "apps": 18, "goals": 0, "conceded": 24 },
+      { "season": "2011/12", "clubName": "Shimamoto SC", "apps": 6, "goals": 0 },
+      { "season": "2011/12", "club": "c1776-1910", "apps": 1, "goals": 0 },
+      { "season": "2012/13", "clubName": "Shimamoto SC", "apps": 3, "goals": 0 },
+      { "season": "2012/13", "club": "c1776-1910", "apps": 23, "goals": 0 },
+      { "season": "2013/14", "club": "c1776-1910", "apps": 33, "goals": 0, "conceded": 41 },
+      { "season": "2014/15", "club": "c1776-1910", "apps": 34, "goals": 0, "conceded": 42 },
+      { "season": "2015/16", "club": "c0865-1887", "apps": 10, "goals": 0, "conceded": 12 },
+      { "season": "2016/17", "club": "c0865-1887", "apps": 19, "goals": 0, "conceded": 14 },
+      { "season": "2017/18", "club": "c1586-1899", "apps": 30, "goals": 0, "conceded": 39 },
+      { "season": "2018/19", "club": "c1586-1899", "apps": 25, "goals": 0, "conceded": 29 },
+      { "season": "2019/20", "club": "c1705-1964", "apps": 4, "goals": 0, "conceded": 1 },
+      { "season": "2020/21", "club": "c0865-1887", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2021/22", "club": "c1587-1889", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2022/23", "club": "c1587-1889", "apps": 1, "goals": 0, "conceded": 4 },
+      { "season": "2023/24", "club": "c1553-1901", "apps": 4, "goals": 0 },
+      { "season": "2024/25", "club": "c1553-1901", "apps": 30, "goals": 0, "conceded": 5 },
+      { "season": "2025/26", "club": "c1553-1901", "apps": 8, "goals": 0, "conceded": 9 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "squad": "U16", "from": 2007, "to": 2007 },
+      { "team": "COL", "squad": "U16", "from": 2008, "to": 2008 },
+      { "team": "COL", "squad": "U17", "from": 2008, "to": 2008 },
+      { "team": "COL", "squad": "U19", "from": 2010, "to": 2010 },
+      { "team": "COL", "squad": "U18", "from": 2010, "to": 2010 },
+      { "team": "COL", "squad": "U20", "from": 2011, "to": 2011 },
+      { "team": "COL", "squad": "U21", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SCW" }
+  }
+}

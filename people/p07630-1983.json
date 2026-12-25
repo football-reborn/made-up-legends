@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Go Otake", "given": "Go", "family": "Otake" },
+  "born": "1983",
+  "nationality": "JPN",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2009,
+    "mainClub": "c0062-1903",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2002", "clubName": "Virtus Dornatino" },
+      { "season": "2003", "clubName": "Virtus Dornatino" },
+      { "season": "2004", "clubName": "Virtus Dornatino" },
+      { "season": "2004", "club": "c1839-1925" },
+      { "season": "2004", "club": "c0062-1903" },
+      { "season": "2005", "club": "c0062-1903" },
+      { "season": "2006", "club": "c0062-1903" },
+      { "season": "2007", "club": "c0062-1903" },
+      { "season": "2008", "club": "c0062-1903" },
+      { "season": "2009", "club": "c0062-1903" },
+      { "season": "2010", "club": "c0062-1903" },
+      { "season": "2011", "club": "c0062-1903" },
+      { "season": "2012", "club": "c0062-1903" },
+      { "season": "2013", "club": "c0221-1912" },
+      { "season": "2014", "club": "c0221-1912" },
+      { "season": "2015", "club": "c0221-1912" },
+      { "season": "2016", "club": "c0221-1912" },
+      { "season": "2017", "club": "c0221-1912" },
+      { "season": "2018", "club": "c0221-1912" },
+      { "season": "2019", "club": "c0221-1912" }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 2009, "to": 2009 },
+      { "team": "JPN", "from": 2010, "to": 2010 },
+      { "team": "JPN", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FUX" }
+  }
+}

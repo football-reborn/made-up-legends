@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Roberto Lombi", "given": "Roberto", "family": "Lombi" },
+  "born": "1933",
+  "nationality": "ARG",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1960,
+    "mainClub": "c1373-1943",
+    "categories": {
+      "technical": 80,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 99,
+        "agility": 61,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 118,
+        "vision": 80,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1952/53", "clubName": "SC Dorveri" },
+      { "season": "1953/54", "club": "c0901-1915" },
+      { "season": "1954/55", "club": "c0901-1915" },
+      { "season": "1955/56", "club": "c0901-1915" },
+      { "season": "1956/57", "club": "c0901-1915" },
+      { "season": "1958/59", "club": "c1373-1943" },
+      { "season": "1959/60", "club": "c1373-1943" },
+      { "season": "1960/61", "club": "c1373-1943" },
+      { "season": "1961/62", "club": "c1373-1943" },
+      { "season": "1962", "club": "c1373-1943" },
+      { "season": "1963", "club": "c1373-1943" },
+      { "season": "1964/65", "club": "c1373-1943" },
+      { "season": "1965/66", "club": "c1373-1943" },
+      { "season": "1966/67", "club": "c1373-1943" },
+      { "season": "1967/68", "club": "c1373-1943" },
+      { "season": "1968/69", "club": "c1373-1943" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1958, "to": 1958 },
+      { "team": "ARG", "from": 1959, "to": 1959 },
+      { "team": "ARG", "from": 1960, "to": 1960 },
+      { "team": "ARG", "from": 1961, "to": 1961 },
+      { "team": "ARG", "from": 1962, "to": 1962 },
+      { "team": "ARG", "from": 1963, "to": 1963 },
+      { "team": "ARG", "from": 1964, "to": 1964 },
+      { "team": "ARG", "from": 1965, "to": 1965 },
+      { "team": "ARG", "from": 1966, "to": 1966 },
+      { "team": "ARG", "from": 1967, "to": 1967 },
+      { "team": "ARG", "from": 1968, "to": 1968 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BPR" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Lokomotiv Belaec",
+  "shortName": "BLC",
+  "country": "BLR",
+  "founded": "1971",
+  "colours": { "primary": "#7fbcdc", "secondary": "#88282e" },
+  "crest": { "partition": "plain", "charge": "rosa" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#88282e", "socks": "#7fbcdc" },
+      "away": { "shirt": "#88282e", "shorts": "#7fbcdc", "socks": "#88282e" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Viracum Draconum", "cloneShortName": "VKR" }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Carlos Ramos Olivera", "given": "Carlos", "family": "Ramos Olivera" },
+  "born": "1992",
+  "nationality": "PER",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "LMF", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2019,
+    "mainClub": "c0504-1974",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 194,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c0446-1910", "apps": 17, "goals": 9 },
+      { "season": "2010/11", "club": "c0446-1910", "apps": 8, "goals": 3 },
+      { "season": "2011/12", "club": "c0446-1910", "apps": 3, "goals": 3 },
+      { "season": "2012/13", "club": "c0446-1910", "apps": 3, "goals": 0 },
+      { "season": "2013/14", "club": "c0964-1884", "apps": 8, "goals": 0 },
+      { "season": "2014/15", "club": "c0964-1884", "apps": 3, "goals": 0 },
+      { "season": "2014/15", "club": "c1305-1901", "apps": 10, "goals": 0 },
+      { "season": "2015/16", "club": "c0173-1905", "apps": 3, "goals": 0 },
+      { "season": "2015/16", "club": "c0095-1906", "apps": 8, "goals": 3 },
+      { "season": "2016/17", "club": "c0964-1884", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "clubName": "Seodong SC", "apps": 27, "goals": 6 },
+      { "season": "2018/19", "clubName": "Seodong SC", "apps": 21, "goals": 3 },
+      { "season": "2019/20", "clubName": "Seodong SC", "apps": 15, "goals": 3 },
+      { "season": "2020/21", "club": "c1536-1912", "apps": 8, "goals": 0 },
+      { "season": "2023", "clubName": "Juventud Benamar", "apps": 15, "goals": 6 },
+      { "season": "2024", "clubName": "Étoile Tell Jadid", "apps": 19, "goals": 6 },
+      { "season": "2024", "club": "c0301-2018" }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "squad": "U16", "from": 2008, "to": 2008 },
+      { "team": "PER", "squad": "U16", "from": 2009, "to": 2009 },
+      { "team": "PER", "squad": "U17", "from": 2009, "to": 2009 },
+      { "team": "PER", "squad": "U17", "from": 2010, "to": 2010 },
+      { "team": "PER", "squad": "U19", "from": 2010, "to": 2010 },
+      { "team": "PER", "squad": "U19", "from": 2011, "to": 2011 },
+      { "team": "PER", "squad": "U21", "from": 2011, "to": 2011 },
+      { "team": "PER", "squad": "U21", "from": 2012, "to": 2012 },
+      { "team": "PER", "squad": "U21", "from": 2013, "to": 2013 },
+      { "team": "PER", "squad": "U21", "from": 2014, "to": 2014 },
+      { "team": "PER", "squad": "U20", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EKD" }
+  }
+}

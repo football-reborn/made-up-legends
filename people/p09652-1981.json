@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Andriy Kotsyuba", "given": "Andriy", "family": "Kotsyuba" },
+  "born": "1981",
+  "nationality": "UKR",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 4 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CDF", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2007,
+    "mainClub": "c0633-1897",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 250,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 213,
+        "strength": 250,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 213,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 250,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 175,
+        "offTheBall": 213,
+        "anticipation": 250,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 250,
+        "adaptability": 250,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 250,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1999", "club": "c0256-1888" },
+      { "season": "2000", "club": "c0256-1888" },
+      { "season": "2001", "club": "c0643-1975" },
+      { "season": "2001", "club": "c0270-1925" },
+      { "season": "2002", "club": "c0270-1925" },
+      { "season": "2003", "club": "c0270-1925" },
+      { "season": "2004", "club": "c0270-1925" },
+      { "season": "2005", "club": "c0633-1897" },
+      { "season": "2006", "club": "c0633-1897" },
+      { "season": "2007", "club": "c0633-1897" },
+      { "season": "2008", "club": "c0633-1897" },
+      { "season": "2009", "club": "c0633-1897" },
+      { "season": "2010", "club": "c0633-1897" },
+      { "season": "2011", "club": "c0256-1888" },
+      { "season": "2012", "club": "c0256-1888" },
+      { "season": "2013", "club": "c0256-1888" },
+      { "season": "2013", "club": "c0770-1907", "apps": 17, "goals": 0 },
+      { "season": "2014", "club": "c0256-1888" },
+      { "season": "2015", "club": "c0256-1888" },
+      { "season": "2016", "club": "c0348-1908" },
+      { "season": "2017", "club": "c0770-1907" }
+    ],
+    "nationalTeam": [
+      { "team": "UKR", "from": 2003, "to": 2003 },
+      { "team": "UKR", "from": 2004, "to": 2004 },
+      { "team": "UKR", "from": 2005, "to": 2005 },
+      { "team": "UKR", "from": 2006, "to": 2006 },
+      { "team": "UKR", "from": 2007, "to": 2007 },
+      { "team": "UKR", "from": 2008, "to": 2008 },
+      { "team": "UKR", "from": 2009, "to": 2009 },
+      { "team": "UKR", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZBL" }
+  }
+}

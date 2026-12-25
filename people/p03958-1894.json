@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Paul Reuvers", "given": "Paul", "family": "Reuvers" },
+  "born": "1894",
+  "nationality": "GER",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1920,
+    "mainClub": "c0248-1927",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1912/13", "clubName": "Polisportiva Fontadora" },
+      { "season": "1912/13", "clubName": "FK Liposk", "apps": 30, "goals": 2 },
+      { "season": "1913/14", "club": "c0248-1927", "apps": 20, "goals": 4 },
+      { "season": "1914/15", "club": "c0248-1927", "apps": 27, "goals": 10 },
+      { "season": "1915/16", "club": "c0248-1927", "apps": 25, "goals": 4 },
+      { "season": "1916/17", "club": "c0248-1927", "apps": 27, "goals": 8 },
+      { "season": "1917/18", "club": "c0248-1927", "apps": 25, "goals": 10 },
+      { "season": "1918/19", "club": "c0248-1927", "apps": 22, "goals": 6 },
+      { "season": "1919/20", "club": "c0248-1927", "apps": 26, "goals": 12 },
+      { "season": "1920/21", "club": "c0248-1927", "apps": 25, "goals": 13 },
+      { "season": "1921/22", "club": "c0248-1927", "apps": 14, "goals": 1 },
+      { "season": "1922/23", "club": "c0248-1927", "apps": 14, "goals": 2 },
+      { "season": "1923/24", "club": "c0248-1927", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "B", "from": 1915, "to": 1915 },
+      { "team": "GER", "from": 1915, "to": 1915 },
+      { "team": "GER", "from": 1916, "to": 1916 },
+      { "team": "GER", "from": 1917, "to": 1917 },
+      { "team": "GER", "from": 1918, "to": 1918 },
+      { "team": "GER", "from": 1919, "to": 1919 },
+      { "team": "GER", "from": 1920, "to": 1920 },
+      { "team": "GER", "from": 1921, "to": 1921 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BOO" }
+  }
+}

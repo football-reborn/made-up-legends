@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Mohamed Johannessen", "given": "Mohamed", "family": "Johannessen" },
+  "born": "1991",
+  "nationality": "NOR",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2017,
+    "mainClub": "c0926-1969",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2007", "club": "c0410-1974" },
+      { "season": "2008", "club": "c0410-1974" },
+      { "season": "2009", "club": "c0410-1974" },
+      { "season": "2010/11", "club": "c0410-1974" },
+      { "season": "2011/12", "club": "c0926-1969" },
+      { "season": "2012/13", "club": "c0926-1969" },
+      { "season": "2013/14", "club": "c0926-1969" },
+      { "season": "2014/15", "club": "c0926-1969" },
+      { "season": "2015", "club": "c0926-1969" },
+      { "season": "2016", "club": "c0926-1969" },
+      { "season": "2016/17", "club": "c0794-1905" },
+      { "season": "2017/18", "club": "c0931-1973" },
+      { "season": "2017", "club": "c0926-1969" }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "from": 2015, "to": 2015, "caps": 11, "goals": 0 },
+      { "team": "NOR", "from": 2016, "to": 2016, "caps": 1, "goals": 1 },
+      { "team": "NOR", "from": 2017, "to": 2017, "caps": 9, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BCT" }
+  }
+}

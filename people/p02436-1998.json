@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Jay Touray", "given": "Jay", "family": "Touray" },
+  "born": "1998",
+  "nationality": "USA",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2024,
+    "mainClub": "c0868-1897",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 232,
+        "finishing": 232,
+        "longShots": 232,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 194,
+        "heading": 213,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 250,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 250,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c0389-2003", "apps": 0, "goals": 0 },
+      { "season": "2015/16", "club": "c0389-2003", "apps": 1, "goals": 1 },
+      { "season": "2016/17", "club": "c0676-1901", "apps": 3, "goals": 1 },
+      { "season": "2016/17", "club": "c0389-2003", "apps": 11, "goals": 6 },
+      { "season": "2017/18", "club": "c0457-1947", "apps": 24, "goals": 8 },
+      { "season": "2018/19", "club": "c0868-1897", "apps": 31, "goals": 6 },
+      { "season": "2019/20", "club": "c0868-1897", "apps": 30, "goals": 6 },
+      { "season": "2020/21", "club": "c0868-1897", "apps": 34, "goals": 11 },
+      { "season": "2021/22", "club": "c0868-1897", "apps": 35, "goals": 15 },
+      { "season": "2022/23", "club": "c0868-1897", "apps": 34, "goals": 9 },
+      { "season": "2023/24", "club": "c0868-1897", "apps": 34, "goals": 8 },
+      { "season": "2024/25", "club": "c0868-1897", "apps": 29, "goals": 9 },
+      { "season": "2024/25", "club": "c1827-1901", "apps": 7, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "USA", "squad": "U16", "from": 2013, "to": 2013 },
+      { "team": "USA", "squad": "U16", "from": 2014, "to": 2014 },
+      { "team": "USA", "squad": "U16", "from": 2015, "to": 2015 },
+      { "team": "USA", "squad": "U17", "from": 2014, "to": 2014 },
+      { "team": "USA", "squad": "U17", "from": 2015, "to": 2015 },
+      { "team": "USA", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "USA", "squad": "U19", "from": 2016, "to": 2016 },
+      { "team": "USA", "squad": "U20", "from": 2016, "to": 2016 },
+      { "team": "USA", "squad": "U20", "from": 2017, "to": 2017 },
+      { "team": "USA", "squad": "U20", "from": 2018, "to": 2018 },
+      { "team": "USA", "squad": "U21", "from": 2016, "to": 2016 },
+      { "team": "USA", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "USA", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "USA", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "USA", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "USA", "from": 2020, "to": 2020, "caps": 3, "goals": 1 },
+      { "team": "USA", "from": 2021, "to": 2021, "caps": 12, "goals": 3 },
+      { "team": "USA", "from": 2022, "to": 2022, "caps": 8, "goals": 1 },
+      { "team": "USA", "from": 2023, "to": 2023, "caps": 13, "goals": 3 },
+      { "team": "USA", "from": 2024, "to": 2024, "caps": 5, "goals": 0 },
+      { "team": "USA", "from": 2025, "to": 2025, "caps": 9, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RAK" }
+  }
+}

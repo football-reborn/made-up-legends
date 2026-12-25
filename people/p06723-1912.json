@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Mousa Ngandu-Mwamba", "given": "Mousa", "family": "Ngandu-Mwamba" },
+  "born": "1912",
+  "nationality": "BEL",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CMF", "level": 2 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1937,
+    "mainClub": "c1139-1904",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 213,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 250,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 232,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 250,
+        "vision": 250,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 232,
+        "consistency": 250,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1930/31", "club": "c0376-1907" },
+      { "season": "1931/32", "club": "c0376-1907" },
+      { "season": "1932/33", "club": "c0376-1907" },
+      { "season": "1933/34", "club": "c0376-1907" },
+      { "season": "1935/36", "club": "c1139-1904" },
+      { "season": "1936/37", "club": "c1139-1904" },
+      { "season": "1937/38", "club": "c1139-1904" },
+      { "season": "1938", "club": "c1015-1967", "apps": 1, "goals": 0 },
+      { "season": "1939/40", "club": "c1139-1904" },
+      { "season": "1939", "club": "c1836-1916" },
+      { "season": "1940/41", "club": "c0489-1930" },
+      { "season": "1941", "clubName": "Racing Club Sauerre" },
+      { "season": "1941/42", "club": "c0935-1966" },
+      { "season": "1941/42", "clubName": "Polonia Brodov" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DRL" }
+  }
+}

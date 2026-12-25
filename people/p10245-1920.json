@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Cristián Ibarra", "given": "Cristián", "family": "Ibarra" },
+  "born": "1920",
+  "nationality": "CHI",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1951,
+    "mainClub": "c1712-1908",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 213,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 250,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 213,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1937", "club": "c0469-1911", "goals": 0 },
+      { "season": "1938", "club": "c0469-1911", "goals": 0 },
+      { "season": "1939", "club": "c0469-1911", "goals": 4 },
+      { "season": "1939/40", "club": "c1800-1897", "apps": 9, "goals": 0 },
+      { "season": "1940/41", "club": "c1800-1897", "apps": 25, "goals": 5 },
+      { "season": "1941/42", "club": "c1800-1897", "apps": 32, "goals": 3 },
+      { "season": "1942/43", "club": "c1800-1897", "apps": 29, "goals": 2 },
+      { "season": "1943/44", "club": "c0119-1909", "apps": 36, "goals": 3 },
+      { "season": "1944/45", "club": "c0119-1909", "apps": 32, "goals": 2 },
+      { "season": "1945/46", "club": "c1712-1908", "apps": 4, "goals": 0 },
+      { "season": "1946/47", "club": "c1712-1908", "apps": 29, "goals": 1 },
+      { "season": "1947/48", "club": "c1795-1897", "apps": 34, "goals": 1 },
+      { "season": "1948/49", "club": "c1795-1897", "apps": 30, "goals": 0 },
+      { "season": "1949/50", "club": "c1795-1897", "apps": 34, "goals": 4 },
+      { "season": "1950/51", "club": "c1795-1897", "apps": 24, "goals": 2 },
+      { "season": "1951/52", "club": "c0018-1943", "apps": 30, "goals": 0 },
+      { "season": "1952/53", "club": "c0018-1943", "apps": 32, "goals": 2 },
+      { "season": "1953/54", "club": "c0018-1943", "apps": 28, "goals": 1 },
+      { "season": "1954/55", "club": "c0018-1943", "apps": 12, "goals": 0 },
+      { "season": "1955/56", "club": "c0018-1943", "apps": 2, "goals": 0 },
+      { "season": "1956/57", "club": "c1800-1897", "apps": 28, "goals": 3 },
+      { "season": "1957/58", "club": "c1800-1897", "apps": 19, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "squad": "U17", "from": 1937, "to": 1937 },
+      { "team": "CHI", "squad": "U20", "from": 1939, "to": 1939 },
+      { "team": "CHI", "squad": "Olympic", "from": 1940, "to": 1940 },
+      { "team": "CHI", "from": 1940, "to": 1940, "caps": 5, "goals": 1 },
+      { "team": "CHI", "from": 1941, "to": 1941, "caps": 5, "goals": 1 },
+      { "team": "CHI", "from": 1942, "to": 1942, "caps": 5, "goals": 0 },
+      { "team": "CHI", "from": 1943, "to": 1943, "caps": 13, "goals": 0 },
+      { "team": "CHI", "from": 1944, "to": 1944, "caps": 9, "goals": 0 },
+      { "team": "CHI", "from": 1945, "to": 1945, "caps": 6, "goals": 0 },
+      { "team": "CHI", "from": 1946, "to": 1946, "caps": 5, "goals": 1 },
+      { "team": "CHI", "from": 1947, "to": 1947, "caps": 7, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "STE" }
+  }
+}

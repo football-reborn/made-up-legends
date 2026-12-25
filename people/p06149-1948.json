@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Márton Kozsla", "given": "Márton", "family": "Kozsla" },
+  "born": "1948",
+  "nationality": "HUN",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1973,
+    "mainClub": "c1018-1917",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1967/68", "club": "c1873-1920" },
+      { "season": "1968/69", "club": "c1873-1920" },
+      { "season": "1969/70", "club": "c1873-1920" },
+      { "season": "1970/71", "club": "c1018-1917", "apps": 27, "goals": 10 },
+      { "season": "1971/72", "club": "c1018-1917", "apps": 18, "goals": 7 },
+      { "season": "1972/73", "club": "c1018-1917", "apps": 28, "goals": 6 },
+      { "season": "1973/74", "club": "c1018-1917", "apps": 7, "goals": 1 },
+      { "season": "1974/75", "club": "c0222-1969" },
+      { "season": "1975/76", "club": "c0058-1930" },
+      { "season": "1976/77", "club": "c0058-1930" },
+      { "season": "1977/78", "club": "c0058-1930" },
+      { "season": "1978/79", "club": "c0453-1961" },
+      { "season": "1979/80", "club": "c0360-1921" },
+      { "season": "1980/81", "club": "c1308-1909" },
+      { "season": "1980/81", "club": "c0397-1950" },
+      { "season": "1981/82", "club": "c0397-1950" },
+      { "season": "1982/83", "club": "c1018-1917", "apps": 10, "goals": 3 },
+      { "season": "1983/84", "club": "c1018-1917", "apps": 17, "goals": 3 },
+      { "season": "1983/84", "club": "c0665-1916", "apps": 23, "goals": 8 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1972, "to": 1972 },
+      { "team": "HUN", "from": 1973, "to": 1973 },
+      { "team": "HUN", "from": 1974, "to": 1974 },
+      { "team": "HUN", "from": 1975, "to": 1975 },
+      { "team": "HUN", "from": 1976, "to": 1976 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SBD" }
+  }
+}

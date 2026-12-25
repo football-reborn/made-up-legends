@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Aurelio Insaurralde", "given": "Aurelio", "family": "Insaurralde" },
+  "born": "1960",
+  "nationality": "PAR",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1986,
+    "mainClub": "c1038-1892",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 42,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1978/79", "club": "c1038-1892" },
+      { "season": "1979/80", "club": "c1038-1892" },
+      { "season": "1980/81", "club": "c1038-1892" },
+      { "season": "1981/82", "club": "c1038-1892" },
+      { "season": "1982/83", "club": "c1038-1892" },
+      { "season": "1983/84", "club": "c1038-1892" },
+      { "season": "1984/85", "club": "c1038-1892" },
+      { "season": "1985/86", "club": "c1038-1892" },
+      { "season": "1986/87", "club": "c1038-1892" },
+      { "season": "1987/88", "club": "c1038-1892" },
+      { "season": "1988/89", "club": "c0430-1860" },
+      { "season": "1989/90", "club": "c0430-1860" },
+      { "season": "1990", "clubName": "Atlético Ubetuba" },
+      { "season": "1990/91", "club": "c1044-1894" },
+      { "season": "1991/92", "club": "c1044-1894" },
+      { "season": "1992/93", "club": "c1044-1894" },
+      { "season": "1993/94", "club": "c1044-1894" },
+      { "season": "1994/95", "club": "c1044-1894" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1983, "to": 1983 },
+      { "team": "PAR", "from": 1984, "to": 1984 },
+      { "team": "PAR", "from": 1985, "to": 1985 },
+      { "team": "PAR", "from": 1986, "to": 1986 },
+      { "team": "PAR", "from": 1987, "to": 1987 },
+      { "team": "PAR", "from": 1988, "to": 1988 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FIX" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Deportivo Zaralejo",
+  "shortName": "ZAE",
+  "country": "ESP",
+  "founded": "1968",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "gladius" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#1b1712", "socks": "#3a72c8" },
+      "away": { "shirt": "#1b1712", "shorts": "#3a72c8", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Aurona Fontium", "cloneShortName": "AUO" }
+  }
+}

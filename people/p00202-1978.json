@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Joaquim Neves", "given": "Joaquim", "family": "Neves" },
+  "born": "1978",
+  "nationality": "POR",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2008,
+    "mainClub": "c1798-1905",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1995/96", "clubName": "Sporting Takahama", "apps": 7, "goals": 1 },
+      { "season": "1996/97", "clubName": "Sporting Takahama", "apps": 12, "goals": 2 },
+      { "season": "1997/98", "club": "c1477-1921", "apps": 0, "goals": 0 },
+      { "season": "1998/99", "clubName": "Gimnasia Miralejo", "apps": 25, "goals": 0 },
+      { "season": "1999/00", "club": "c1477-1921", "apps": 0, "goals": 0 },
+      { "season": "2000/01", "clubName": "Rosville FC", "apps": 31, "goals": 12 },
+      { "season": "2001/02", "club": "c1798-1905", "apps": 33, "goals": 6 },
+      { "season": "2002/03", "club": "c1798-1905", "apps": 33, "goals": 16 },
+      { "season": "2003/04", "club": "c0020-1923", "apps": 38, "goals": 22 },
+      { "season": "2004/05", "club": "c1796-1899", "apps": 31, "goals": 12 },
+      { "season": "2005/06", "club": "c1796-1899", "apps": 24, "goals": 2 },
+      { "season": "2006/07", "club": "c0869-1908", "apps": 22, "goals": 3 },
+      { "season": "2007/08", "club": "c0869-1908", "apps": 37, "goals": 10 },
+      { "season": "2008/09", "club": "c1265-1905", "apps": 29, "goals": 2 },
+      { "season": "2009/10", "club": "c1728-1916", "apps": 22, "goals": 6 },
+      { "season": "2010/11", "club": "c1728-1916", "apps": 20, "goals": 1 },
+      { "season": "2011/12", "club": "c1728-1916", "apps": 29, "goals": 9 },
+      { "season": "2012/13", "clubName": "Sporting Hamnae", "apps": 29, "goals": 8 },
+      { "season": "2013/14", "clubName": "Sporting Hamnae", "apps": 25, "goals": 1 },
+      { "season": "2014/15", "clubName": "Funing FC", "apps": 25, "goals": 8 },
+      { "season": "2015/16", "clubName": "Académico de Barroouro", "apps": 19, "goals": 9 },
+      { "season": "2016", "clubName": "Académico de Barroouro", "apps": 12, "goals": 2 },
+      { "season": "2017", "clubName": "Vasegyház VSC", "goals": 14 },
+      { "season": "2018/19", "clubName": "Bab Qamar SC", "apps": 29, "goals": 8 },
+      { "season": "2019/20", "clubName": "Independiente Fuenllana", "apps": 30, "goals": 26 },
+      { "season": "2019/20", "clubName": "FC Baining", "goals": 11 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ODA" }
+  }
+}

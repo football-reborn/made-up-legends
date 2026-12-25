@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Alfréd Szűcs", "given": "Alfréd", "family": "Szűcs" },
+  "born": "1921",
+  "nationality": "HUN",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1949,
+    "mainClub": "c0978-1924",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 80,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1936/37", "club": "c0901-1915" },
+      { "season": "1937/38", "club": "c0901-1915" },
+      { "season": "1938/39", "club": "c0901-1915" },
+      { "season": "1939/40", "club": "c0901-1915" },
+      { "season": "1940/41", "clubName": "Gloria Mieroara" },
+      { "season": "1940/41", "club": "c1699-1902" },
+      { "season": "1941/42", "club": "c1699-1902" },
+      { "season": "1942/43", "club": "c1699-1902" },
+      { "season": "1942/43", "club": "c1676-1898" },
+      { "season": "1943/44", "club": "c1676-1898" },
+      { "season": "1944/45", "club": "c1699-1902" },
+      { "season": "1945/46", "club": "c1699-1902" },
+      { "season": "1946/47", "club": "c1699-1902" },
+      { "season": "1947/48", "club": "c0978-1924" },
+      { "season": "1948/49", "club": "c0978-1924" },
+      { "season": "1949/50", "club": "c0978-1924" },
+      { "season": "1950/51", "club": "c0978-1924" },
+      { "season": "1952/53", "club": "c0450-1940" },
+      { "season": "1953/54", "club": "c0450-1940" },
+      { "season": "1954/55", "club": "c0450-1940" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1939, "to": 1939 },
+      { "team": "HUN", "from": 1940, "to": 1940 },
+      { "team": "HUN", "from": 1941, "to": 1941 },
+      { "team": "HUN", "from": 1942, "to": 1942 },
+      { "team": "HUN", "from": 1943, "to": 1943 },
+      { "team": "HUN", "from": 1947, "to": 1947 },
+      { "team": "HUN", "from": 1948, "to": 1948 },
+      { "team": "HUN", "from": 1949, "to": 1949 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BVE" }
+  }
+}

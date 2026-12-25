@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Ma Chi Keung", "given": "Ma", "family": "Chi Keung" },
+  "born": "1914",
+  "nationality": "CHN",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1937,
+    "mainClub": "c0024-1966",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 156,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1931", "clubName": "Najm Khor Jadid" },
+      { "season": "1932", "clubName": "Najm Khor Jadid" },
+      { "season": "1933/34", "club": "c0591-2000" },
+      { "season": "1933", "clubName": "Najm Khor Jadid" },
+      { "season": "1934/35", "club": "c0591-2000" },
+      { "season": "1935/36", "club": "c0591-2000" },
+      { "season": "1936/37", "club": "c0591-2000" },
+      { "season": "1937/38", "club": "c0024-1966" },
+      { "season": "1938/39", "club": "c0024-1966" },
+      { "season": "1939/40", "club": "c0024-1966" },
+      { "season": "1940/41", "club": "c0024-1966" },
+      { "season": "1940/41", "club": "c0760-1962", "apps": 17, "goals": 0 },
+      { "season": "1941/42", "club": "c0024-1966" },
+      { "season": "1942/43", "club": "c0591-2000" },
+      { "season": "1943/44", "club": "c0591-2000" },
+      { "season": "1943/44", "clubName": "SV Oostkerk" }
+    ],
+    "nationalTeam": [
+      { "team": "CHN", "squad": "U23", "from": 1937, "to": 1937 },
+      { "team": "CHN", "from": 1937, "to": 1937 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RKB" }
+  }
+}

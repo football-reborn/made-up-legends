@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Phillip Arends", "given": "Phillip", "family": "Arends" },
+  "born": "1998",
+  "nationality": "NED",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "RDF", "level": 3 },
+      { "position": "CDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2024,
+    "mainClub": "c1799-1910",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 23,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 137,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 232,
+        "strength": 250,
+        "stamina": 250,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 250,
+        "flair": 137,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 175,
+        "anticipation": 250,
+        "vision": 194,
+        "decisions": 250,
+        "communication": 250,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 232,
+        "roleLearning": 194,
+        "consistency": 250,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "2017/18", "clubName": "América de Guarapetinga", "apps": 4, "goals": 0 },
+      { "season": "2017/18", "club": "c0457-1947", "apps": 13, "goals": 0 },
+      { "season": "2018/19", "clubName": "América de Guarapetinga", "apps": 1, "goals": 1 },
+      { "season": "2018/19", "club": "c0609-1896", "apps": 21, "goals": 1 },
+      { "season": "2019/20", "club": "c0609-1896", "apps": 34, "goals": 1 },
+      { "season": "2020/21", "club": "c0609-1896", "apps": 29, "goals": 0 },
+      { "season": "2021/22", "club": "c0002-1898", "apps": 32, "goals": 4 },
+      { "season": "2022/23", "club": "c0002-1898", "apps": 24, "goals": 0 },
+      { "season": "2023/24", "club": "c0002-1898", "apps": 25, "goals": 0 },
+      { "season": "2024/25", "club": "c0002-1898", "apps": 30, "goals": 4 },
+      { "season": "2025/26", "club": "c0002-1898", "apps": 0, "goals": 0 },
+      { "season": "2025/26", "club": "c1799-1910", "apps": 23, "goals": 0 },
+      { "season": "2026/27", "club": "c1799-1910", "apps": 23, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U19", "from": 2017, "to": 2017 },
+      { "team": "NED", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "NED", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "NED", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "NED", "from": 2019, "to": 2019, "caps": 1, "goals": 1 },
+      { "team": "NED", "from": 2020, "to": 2020, "caps": 16, "goals": 2 },
+      { "team": "NED", "from": 2021, "to": 2021, "caps": 8, "goals": 0 },
+      { "team": "NED", "from": 2022, "to": 2022, "caps": 5, "goals": 2 },
+      { "team": "NED", "from": 2023, "to": 2023, "caps": 12, "goals": 0 },
+      { "team": "NED", "from": 2024, "to": 2024, "caps": 5, "goals": 0 },
+      { "team": "NED", "from": 2025, "to": 2025, "caps": 4, "goals": 4 },
+      { "team": "NED", "from": 2026, "to": 2026, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BPH" }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Enzo Barahona", "given": "Enzo", "family": "Barahona" },
+  "born": "1992",
+  "nationality": "CHI",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2018,
+    "mainClub": "c0898-1928",
+    "categories": {
+      "technical": 80,
+      "physical": 156,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 213,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 156,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 250,
+        "flexibility": 137,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 156,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 80,
+        "anticipation": 250,
+        "vision": 99,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 194,
+        "sweeping": 194,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 250,
+        "ambition": 194,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c1865-1931" },
+      { "season": "2009/10", "club": "c1420-1928" },
+      { "season": "2010/11", "club": "c1865-1931" },
+      { "season": "2010/11", "club": "c1420-1928" },
+      { "season": "2011/12", "club": "c1865-1931" },
+      { "season": "2011/12", "club": "c1420-1928" },
+      { "season": "2012/13", "club": "c0898-1928" },
+      { "season": "2013/14", "club": "c0898-1928" },
+      { "season": "2014/15", "club": "c0898-1928" },
+      { "season": "2015/16", "club": "c0898-1928" },
+      { "season": "2016/17", "club": "c0898-1928" },
+      { "season": "2017/18", "club": "c0898-1928" },
+      { "season": "2018/19", "club": "c0898-1928" },
+      { "season": "2019/20", "club": "c0898-1928" },
+      { "season": "2020/21", "club": "c0898-1928" },
+      { "season": "2021/22", "club": "c0898-1928" },
+      { "season": "2022/23", "club": "c1018-1917" },
+      { "season": "2023/24", "club": "c1018-1917" },
+      { "season": "2024/25", "club": "c1018-1917" },
+      { "season": "2025/26", "club": "c1018-1917" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 2022, "to": 2022 },
+      { "team": "CHI", "from": 2023, "to": 2023 },
+      { "team": "CHI", "from": 2024, "to": 2024 },
+      { "team": "CHI", "from": 2025, "to": 2025 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HFT" }
+  }
+}

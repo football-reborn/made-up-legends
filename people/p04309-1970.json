@@ -1,0 +1,18 @@
+{
+  "name": { "known": "Igor Amanov", "given": "Igor", "family": "Amanov" },
+  "born": "1970",
+  "nationality": "RUS",
+  "coach": {
+    "stature": 137,
+    "formation": "5-4-1",
+    "otherFormations": ["4-2-3-1", "3-4-3"],
+    "characteristics": { "mentality": 2, "developing": -1, "motivating": 1 },
+    "spells": [
+      { "team": "c0436-1891", "from": 2008, "to": 2022 },
+      { "team": "c0436-1891", "from": 2025, "to": 2025, "caretaker": true }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BEV" }
+  }
+}

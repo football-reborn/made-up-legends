@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Walter Sinay", "given": "Walter", "family": "Sinay" },
+  "born": "1964",
+  "nationality": "ARG",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1991,
+    "mainClub": "c0530-1891",
+    "categories": {
+      "technical": 23,
+      "physical": 99,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 7,
+        "acceleration": 23,
+        "agility": 156,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 80,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 213,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 156,
+        "gkPositioning": 175,
+        "distribution": 137,
+        "sweeping": 99,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 42,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 99,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1983/84", "club": "c0631-1899", "apps": 24, "goals": 0 },
+      { "season": "1984/85", "club": "c0631-1899", "apps": 0, "goals": 0 },
+      { "season": "1985/86", "club": "c0631-1899", "apps": 30, "goals": 0 },
+      { "season": "1986/87", "club": "c0631-1899", "apps": 32, "goals": 0 },
+      { "season": "1987/88", "club": "c1509-1887", "apps": 8, "goals": 0 },
+      { "season": "1988/89", "club": "c1509-1887", "apps": 17, "goals": 1 },
+      { "season": "1989/90", "club": "c1551-1865", "apps": 8, "goals": 0 },
+      { "season": "1990/91", "club": "c0530-1891", "apps": 33, "goals": 0 },
+      { "season": "1991/92", "club": "c0530-1891", "apps": 31, "goals": 0 },
+      { "season": "1992/93", "clubName": "Sporting Namryeong" },
+      { "season": "1993/94", "clubName": "Sporting Namryeong" },
+      { "season": "1994/95", "clubName": "Sporting Namryeong" },
+      { "season": "1995/96", "clubName": "Sporting Namryeong" },
+      { "season": "1996/97", "clubName": "Sporting Namryeong" },
+      { "season": "1997/98", "clubName": "Sporting Namryeong" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U23", "from": 1984, "to": 1984 },
+      { "team": "ARG", "squad": "U23", "from": 1985, "to": 1985 },
+      { "team": "ARG", "squad": "U23", "from": 1986, "to": 1986 },
+      { "team": "ARG", "squad": "U23", "from": 1987, "to": 1987 },
+      { "team": "ARG", "from": 1985, "to": 1985 },
+      { "team": "ARG", "from": 1986, "to": 1986 },
+      { "team": "ARG", "from": 1987, "to": 1987 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EMA" }
+  }
+}

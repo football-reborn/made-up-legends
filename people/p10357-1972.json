@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Léo Rüd", "given": "Léo", "family": "Rüd" },
+  "born": "1972",
+  "nationality": "SUI",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1999,
+    "mainClub": "c0106-1891",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1993/94", "clubName": "Millwell United" },
+      { "season": "1994/95", "club": "c1151-1954" },
+      { "season": "1995/96", "club": "c1151-1954" },
+      { "season": "1996/97", "club": "c1659-1920" },
+      { "season": "1998/99", "club": "c0106-1891" },
+      { "season": "1999/00", "club": "c0106-1891" },
+      { "season": "2000/01", "club": "c0106-1891" },
+      { "season": "2001/02", "club": "c0106-1891" },
+      { "season": "2002/03", "club": "c0106-1891" },
+      { "season": "2003/04", "club": "c0106-1891" },
+      { "season": "2004/05", "club": "c0106-1891" },
+      { "season": "2005/06", "club": "c1738-1907", "apps": 31, "goals": 5 },
+      { "season": "2006/07", "club": "c1738-1907", "apps": 19, "goals": 0 },
+      { "season": "2007/08", "club": "c1028-1947", "apps": 26, "goals": 5 },
+      { "season": "2008/09", "clubName": "CD Rivedor" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 2000, "to": 2000 },
+      { "team": "SUI", "from": 2001, "to": 2001 },
+      { "team": "SUI", "from": 2002, "to": 2002 },
+      { "team": "SUI", "from": 2003, "to": 2003 },
+      { "team": "SUI", "from": 2004, "to": 2004 },
+      { "team": "SUI", "from": 2005, "to": 2005 },
+      { "team": "SUI", "from": 2000, "to": 2000, "caps": 2, "goals": 2 },
+      { "team": "SUI", "from": 2001, "to": 2001, "caps": 10, "goals": 0 },
+      { "team": "SUI", "from": 2002, "to": 2002, "caps": 7, "goals": 0 },
+      { "team": "SUI", "from": 2003, "to": 2003, "caps": 5, "goals": 0 },
+      { "team": "SUI", "from": 2004, "to": 2004, "caps": 10, "goals": 2 },
+      { "team": "SUI", "from": 2005, "to": 2005, "caps": 6, "goals": 0 },
+      { "team": "SUI", "from": 2000, "to": 2000, "caps": 1, "goals": 1 },
+      { "team": "SUI", "from": 2001, "to": 2001, "caps": 12, "goals": 0 },
+      { "team": "SUI", "from": 2002, "to": 2002, "caps": 7, "goals": 0 },
+      { "team": "SUI", "from": 2003, "to": 2003, "caps": 5, "goals": 0 },
+      { "team": "SUI", "from": 2004, "to": 2004, "caps": 9, "goals": 2 },
+      { "team": "SUI", "from": 2005, "to": 2005, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ENG" }
+  }
+}

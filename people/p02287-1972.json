@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Filip Kjeldgaard", "given": "Filip", "family": "Kjeldgaard" },
+  "born": "1972",
+  "nationality": "DEN",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "RDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1998,
+    "mainClub": "c0476-1948",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 250,
+        "longPassing": 232,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 250,
+        "decisions": 232,
+        "communication": 232,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 232,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1992/93", "club": "c0475-1926" },
+      { "season": "1993/94", "club": "c0475-1926" },
+      { "season": "1994/95", "club": "c0475-1926" },
+      { "season": "1995/96", "club": "c0475-1926" },
+      { "season": "1996/97", "club": "c0475-1926" },
+      { "season": "1997/98", "club": "c0476-1948", "apps": 31, "goals": 11 },
+      { "season": "1998/99", "club": "c0476-1948", "apps": 36, "goals": 8 },
+      { "season": "1999/00", "club": "c0476-1948", "apps": 34, "goals": 0 },
+      { "season": "2000/01", "club": "c0476-1948", "apps": 33, "goals": 3 },
+      { "season": "2001/02", "club": "c0641-1920", "apps": 16, "goals": 3 },
+      { "season": "2002/03", "club": "c0641-1920", "apps": 22, "goals": 5 },
+      { "season": "2003/04", "club": "c0641-1920", "apps": 33, "goals": 8 },
+      { "season": "2004/05", "club": "c0641-1920", "apps": 34, "goals": 7 },
+      { "season": "2005/06", "club": "c0641-1920", "apps": 10, "goals": 1 },
+      { "season": "2006/07", "club": "c0641-1920", "apps": 32, "goals": 8 },
+      { "season": "2007/08", "club": "c1214-1943" },
+      { "season": "2009/10", "club": "c0912-1900" },
+      { "season": "2010/11", "club": "c0383-1955" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "squad": "U20", "from": 1993, "to": 1993 },
+      { "team": "DEN", "from": 1998, "to": 1998 },
+      { "team": "DEN", "from": 1999, "to": 1999 },
+      { "team": "DEN", "from": 2000, "to": 2000 },
+      { "team": "DEN", "from": 2001, "to": 2001 },
+      { "team": "DEN", "from": 2002, "to": 2002 },
+      { "team": "DEN", "from": 2003, "to": 2003 },
+      { "team": "DEN", "from": 2004, "to": 2004 },
+      { "team": "DEN", "from": 2005, "to": 2005 },
+      { "team": "DEN", "from": 2006, "to": 2006 },
+      { "team": "DEN", "from": 2007, "to": 2007 },
+      { "team": "DEN", "from": 2008, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GSO" }
+  }
+}

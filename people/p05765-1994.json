@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Emin Zeynalov", "given": "Emin", "family": "Zeynalov" },
+  "born": "1994",
+  "nationality": "AZE",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LAM", "level": 1 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2020,
+    "mainClub": "c0885-1995",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c0978-1924", "apps": 5, "goals": 1 },
+      { "season": "2014/15", "club": "c0782-1974", "apps": 14, "goals": 0 },
+      { "season": "2015/16", "club": "c0190-1919", "apps": 8, "goals": 2 },
+      { "season": "2015/16", "club": "c0781-1915", "apps": 16, "goals": 3 },
+      { "season": "2016/17", "club": "c0978-1924", "apps": 34, "goals": 7 },
+      { "season": "2017/18", "club": "c0457-1947", "apps": 38, "goals": 13 },
+      { "season": "2018/19", "club": "c0457-1947", "apps": 26, "goals": 1 },
+      { "season": "2019/20", "club": "c0457-1947", "apps": 38, "goals": 6 },
+      { "season": "2020/21", "club": "c0457-1947", "apps": 31, "goals": 1 },
+      { "season": "2021/22", "club": "c0457-1947", "apps": 34, "goals": 6 },
+      { "season": "2022/23", "club": "c1198-1924", "apps": 27, "goals": 3 },
+      { "season": "2023/24", "club": "c1198-1924", "apps": 12, "goals": 0 },
+      { "season": "2024", "club": "c0885-1995", "apps": 34, "goals": 5 },
+      { "season": "2025", "club": "c0885-1995", "apps": 23, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "AZE", "squad": "U16", "from": 2010, "to": 2010 },
+      { "team": "AZE", "squad": "U18", "from": 2012, "to": 2012 },
+      { "team": "AZE", "squad": "U20", "from": 2014, "to": 2014 },
+      { "team": "AZE", "from": 2022, "to": 2022, "caps": 6, "goals": 1 },
+      { "team": "AZE", "from": 2023, "to": 2023, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AFU" }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Miguel Lepe", "given": "Miguel", "family": "Lepe" },
+  "born": "1993",
+  "nationality": "CHI",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2019,
+    "mainClub": "c1038-1892",
+    "categories": {
+      "technical": 213,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 232,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 232,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 250,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 232,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2011/12", "club": "c0672-1916", "apps": 3, "goals": 1 },
+      { "season": "2012/13", "club": "c0672-1916", "apps": 23, "goals": 2 },
+      { "season": "2013/14", "club": "c0672-1916", "apps": 20, "goals": 0 },
+      { "season": "2014/15", "club": "c0672-1916", "apps": 6, "goals": 0 },
+      { "season": "2014/15", "club": "c1038-1892", "apps": 11, "goals": 1 },
+      { "season": "2015/16", "club": "c1038-1892", "apps": 25, "goals": 1 },
+      { "season": "2016/17", "club": "c1038-1892", "apps": 15, "goals": 0 },
+      { "season": "2017/18", "club": "c1038-1892", "apps": 18, "goals": 2 },
+      { "season": "2018/19", "club": "c1038-1892", "apps": 6, "goals": 1 },
+      { "season": "2020/21", "clubName": "Stade Raya", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "squad": "U17", "from": 2008, "to": 2008 },
+      { "team": "CHI", "squad": "U17", "from": 2009, "to": 2009 },
+      { "team": "CHI", "squad": "U17", "from": 2010, "to": 2010 },
+      { "team": "CHI", "squad": "U19", "from": 2010, "to": 2010 },
+      { "team": "CHI", "squad": "U19", "from": 2011, "to": 2011 },
+      { "team": "CHI", "squad": "U19", "from": 2012, "to": 2012 },
+      { "team": "CHI", "squad": "U18", "from": 2011, "to": 2011 },
+      { "team": "CHI", "squad": "U20", "from": 2012, "to": 2012 },
+      { "team": "CHI", "squad": "U21", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HPM" }
+  }
+}

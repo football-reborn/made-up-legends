@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Luke Raistrick", "given": "Luke", "family": "Raistrick" },
+  "born": "1974",
+  "nationality": "ENG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 2 },
+      { "position": "LMF", "level": 1 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1998,
+    "mainClub": "c0378-1895",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 250,
+        "crossing": 250,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 250,
+        "roleLearning": 232,
+        "consistency": 213,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1993", "club": "c0770-1907" },
+      { "season": "1994", "club": "c0770-1907" },
+      { "season": "1995", "club": "c0770-1907" },
+      { "season": "1996", "club": "c0770-1907" },
+      { "season": "1996/97", "club": "c0378-1895", "apps": 30, "goals": 12 },
+      { "season": "1997/98", "club": "c0378-1895", "apps": 27, "goals": 5 },
+      { "season": "1998/99", "club": "c0378-1895", "apps": 31, "goals": 3 },
+      { "season": "1999/00", "club": "c0378-1895", "apps": 25, "goals": 4 },
+      { "season": "2000/01", "club": "c0378-1895", "apps": 22, "goals": 2 },
+      { "season": "2001/02", "clubName": "Club Calarosa", "apps": 16, "goals": 5 },
+      { "season": "2002", "club": "c0256-1888" },
+      { "season": "2003", "club": "c0256-1888" },
+      { "season": "2004", "club": "c0256-1888" },
+      { "season": "2005", "club": "c0256-1888" },
+      { "season": "2006", "club": "c0256-1888" },
+      { "season": "2007", "club": "c0256-1888" },
+      { "season": "2008", "club": "c0256-1888" },
+      { "season": "2009", "club": "c0256-1888" },
+      { "season": "2010", "club": "c0256-1888" },
+      { "season": "2011", "club": "c0256-1888" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1995, "to": 1995, "caps": 2, "goals": 0 },
+      { "team": "ENG", "from": 1996, "to": 1996, "caps": 3, "goals": 1 },
+      { "team": "ENG", "from": 1997, "to": 1997, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 1998, "to": 1998, "caps": 7, "goals": 1 },
+      { "team": "ENG", "from": 1999, "to": 1999, "caps": 2, "goals": 1 },
+      { "team": "ENG", "from": 2000, "to": 2000, "caps": 1, "goals": 0 },
+      { "team": "ENG", "from": 2001, "to": 2001, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 2002, "to": 2002, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 2003, "to": 2003, "caps": 1, "goals": 1 },
+      { "team": "ENG", "from": 2004, "to": 2004, "caps": 11, "goals": 3 },
+      { "team": "ENG", "from": 2005, "to": 2005, "caps": 7, "goals": 0 },
+      { "team": "ENG", "from": 2006, "to": 2006, "caps": 9, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TIL" }
+  }
+}

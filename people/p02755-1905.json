@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Alexander Eriksson", "given": "Alexander", "family": "Eriksson" },
+  "born": "1905",
+  "nationality": "SWE",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1931,
+    "mainClub": "c1314-1906",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 232,
+        "distribution": 80,
+        "sweeping": 61,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1923/24", "club": "c0156-1883" },
+      { "season": "1924/25", "club": "c0156-1883" },
+      { "season": "1925/26", "club": "c0156-1883" },
+      { "season": "1926/27", "club": "c0156-1883" },
+      { "season": "1927/28", "club": "c0156-1883" },
+      { "season": "1928/29", "club": "c0956-1908" },
+      { "season": "1929/30", "club": "c1314-1906" },
+      { "season": "1930", "club": "c1314-1906" },
+      { "season": "1931", "club": "c1314-1906" },
+      { "season": "1932", "club": "c1314-1906" },
+      { "season": "1933", "club": "c1314-1906" },
+      { "season": "1934", "club": "c1314-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1932, "to": 1932 },
+      { "team": "SWE", "from": 1933, "to": 1933 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CIR" }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Héctor Romano", "given": "Héctor", "family": "Romano" },
+  "born": "1990",
+  "nationality": "URU",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2016,
+    "mainClub": "c0285-1903",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2008/09", "clubName": "Okbong City" },
+      { "season": "2009/10", "club": "c0285-1903" },
+      { "season": "2010/11", "club": "c0285-1903" },
+      { "season": "2011/12", "club": "c0285-1903" },
+      { "season": "2012/13", "club": "c0285-1903" },
+      { "season": "2013/14", "club": "c0285-1903" },
+      { "season": "2017", "club": "c0467-1896" },
+      { "season": "2018", "club": "c0467-1896" },
+      { "season": "2019", "club": "c0467-1896" },
+      { "season": "2019", "club": "c0256-1888" },
+      { "season": "2020", "club": "c0256-1888" },
+      { "season": "2021", "club": "c0256-1888" },
+      { "season": "2021/22", "club": "c0350-1915" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 2009, "to": 2009 },
+      { "team": "URU", "from": 2010, "to": 2010 },
+      { "team": "URU", "from": 2011, "to": 2011 },
+      { "team": "URU", "from": 2012, "to": 2012 },
+      { "team": "URU", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HSV" }
+  }
+}

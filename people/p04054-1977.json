@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Masashi Ise", "given": "Masashi", "family": "Ise" },
+  "born": "1977",
+  "nationality": "JPN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2004,
+    "mainClub": "c0022-1967",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1995", "clubName": "Najm Jebel Safi" },
+      { "season": "1996", "clubName": "Najm Jebel Safi" },
+      { "season": "1997", "clubName": "Najm Jebel Safi" },
+      { "season": "1997/98", "club": "c1659-1920", "apps": 29, "goals": 8 },
+      { "season": "1998/99", "club": "c0303-1927", "apps": 16, "goals": 0 },
+      { "season": "2000", "clubName": "AJ Umm Jadid" },
+      { "season": "2000/01", "club": "c0386-1938" },
+      { "season": "2001/02", "club": "c0386-1938" },
+      { "season": "2002/03", "club": "c0022-1967" },
+      { "season": "2003/04", "club": "c0022-1967" },
+      { "season": "2004/05", "club": "c0022-1967" },
+      { "season": "2005/06", "club": "c1453-1925" },
+      { "season": "2006/07", "club": "c1453-1925" },
+      { "season": "2007/08", "club": "c1453-1925" },
+      { "season": "2008/09", "club": "c1453-1925" },
+      { "season": "2009/10", "club": "c1453-1925" },
+      { "season": "2010", "clubName": "SS Corvanone", "apps": 2, "goals": 0 },
+      { "season": "2011", "clubName": "CD Veganera" },
+      { "season": "2011", "clubName": "AE Neoia", "apps": 5, "goals": 1 },
+      { "season": "2011", "clubName": "Olympique Vilville" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RIQ" }
+  }
+}

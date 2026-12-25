@@ -1,0 +1,145 @@
+{
+  "name": { "known": "Zé Neto", "given": "Zé", "family": "Neto" },
+  "born": "1909",
+  "nationality": "BRA",
+  "appearance": { "height": 195 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "c0106-1891",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1927/28", "clubName": "Fortuna Weidenau" },
+      { "season": "1927", "clubName": "Racing Club Belleonne", "apps": 29, "goals": 27 },
+      { "season": "1928/29", "clubName": "Racing Club Belleonne", "apps": 20, "goals": 12 },
+      { "season": "1929", "clubName": "Racing Club Belleonne", "apps": 7, "goals": 3 },
+      { "season": "1929/30", "club": "c0173-1905", "apps": 17, "goals": 9 },
+      { "season": "1930/31", "club": "c0173-1905", "apps": 19, "goals": 11 },
+      { "season": "1931/32", "club": "c1198-1924", "apps": 31, "goals": 8 },
+      { "season": "1932/33", "club": "c1198-1924", "apps": 19, "goals": 0 },
+      { "season": "1933/34", "club": "c1198-1924", "apps": 2, "goals": 0 },
+      { "season": "1933/34", "club": "c0106-1891", "apps": 11, "goals": 12 },
+      { "season": "1934/35", "club": "c1198-1924", "apps": 14, "goals": 2 },
+      { "season": "1935/36", "club": "c0106-1891", "apps": 29, "goals": 20 },
+      { "season": "1936/37", "club": "c0106-1891", "apps": 23, "goals": 11 },
+      { "season": "1937/38", "club": "c0106-1891", "apps": 23, "goals": 3 },
+      { "season": "1938/39", "club": "c1455-1872", "apps": 36, "goals": 18 },
+      { "season": "1939/40", "club": "c1455-1872", "apps": 31, "goals": 8 },
+      { "season": "1940/41", "club": "c1455-1872", "apps": 28, "goals": 10 },
+      { "season": "1941/42", "club": "c1455-1872", "apps": 14, "goals": 1 },
+      { "season": "1941/42", "club": "c0212-1894", "apps": 5, "goals": 0 },
+      { "season": "1942/43", "club": "c0212-1894", "apps": 6, "goals": 0 },
+      { "season": "1943/44", "club": "c1572-1940", "apps": 24, "goals": 10 },
+      { "season": "1944/45", "club": "c1572-1940", "apps": 5, "goals": 0 },
+      { "season": "1945/46", "club": "c1572-1940", "apps": 2, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1929, "to": 1929, "caps": 2, "goals": 0 },
+      { "team": "BRA", "from": 1930, "to": 1930, "caps": 15, "goals": 10 },
+      { "team": "BRA", "from": 1931, "to": 1931, "caps": 5, "goals": 2 },
+      { "team": "BRA", "from": 1932, "to": 1932, "caps": 7, "goals": 2 },
+      { "team": "BRA", "from": 1933, "to": 1933, "caps": 6, "goals": 3 },
+      { "team": "BRA", "from": 1934, "to": 1934, "caps": 10, "goals": 3 },
+      { "team": "BRA", "from": 1935, "to": 1935, "caps": 4, "goals": 1 },
+      { "team": "BRA", "from": 1936, "to": 1936, "caps": 5, "goals": 1 },
+      { "team": "BRA", "from": 1937, "to": 1937, "caps": 7, "goals": 3 },
+      { "team": "BRA", "from": 1938, "to": 1938, "caps": 2, "goals": 2 },
+      { "team": "BRA", "from": 1939, "to": 1939, "caps": 4, "goals": 0 },
+      { "team": "BRA", "from": 1940, "to": 1940, "caps": 6, "goals": 1 },
+      { "team": "BRA", "from": 1941, "to": 1941, "caps": 3, "goals": 0 },
+      { "team": "BRA", "from": 1942, "to": 1942, "caps": 0, "goals": 0 },
+      { "team": "BRA", "from": 1943, "to": 1943 },
+      { "team": "BRA", "from": 1944, "to": 1944, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SXX" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Radnik Brodovsk",
+  "shortName": "BDK",
+  "country": "SVK",
+  "founded": "1922",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#3a72c8", "socks": "#dc3a2c" },
+      "away": { "shirt": "#3a72c8", "shorts": "#dc3a2c", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Soletum Stellarum", "cloneShortName": "XRC" }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Anatoliy Pylypenko", "given": "Anatoliy", "family": "Pylypenko" },
+  "born": "1992",
+  "nationality": "UKR",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2018,
+    "mainClub": "c0080-1889",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "c0080-1889", "apps": 25, "goals": 0 },
+      { "season": "2013/14", "club": "c0080-1889", "apps": 30, "goals": 2 },
+      { "season": "2014/15", "club": "c0080-1889", "apps": 18, "goals": 0 },
+      { "season": "2015/16", "club": "c0080-1889", "apps": 0, "goals": 0 },
+      { "season": "2015/16", "club": "c0190-1919", "apps": 17, "goals": 2 },
+      { "season": "2016/17", "club": "c0080-1889", "apps": 40, "goals": 3 },
+      { "season": "2017/18", "club": "c0080-1889", "apps": 32, "goals": 0 },
+      { "season": "2018/19", "club": "c0080-1889", "apps": 24, "goals": 0 },
+      { "season": "2019/20", "club": "c0080-1889", "apps": 35, "goals": 2 },
+      { "season": "2020/21", "club": "c0080-1889", "apps": 38, "goals": 0 },
+      { "season": "2021/22", "club": "c0080-1889", "apps": 36, "goals": 2 },
+      { "season": "2022/23", "club": "c0080-1889", "apps": 40, "goals": 5 },
+      { "season": "2023/24", "club": "c0080-1889", "apps": 40, "goals": 3 },
+      { "season": "2024/25", "club": "c0080-1889", "apps": 39, "goals": 5 },
+      { "season": "2025/26", "club": "c0080-1889", "apps": 6, "goals": 2 },
+      { "season": "2026/27", "club": "c0080-1889", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "UKR", "squad": "U21", "from": 2012, "to": 2012 },
+      { "team": "UKR", "squad": "U21", "from": 2013, "to": 2013 },
+      { "team": "UKR", "from": 2018, "to": 2018, "caps": 0, "goals": 0 },
+      { "team": "UKR", "from": 2019, "to": 2019, "caps": 3, "goals": 0 },
+      { "team": "UKR", "from": 2024, "to": 2024, "caps": 4, "goals": 1 },
+      { "team": "UKR", "from": 2025, "to": 2025, "caps": 12, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KUM" }
+  }
+}

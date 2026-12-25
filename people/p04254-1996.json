@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Željko Bijelić", "given": "Željko", "family": "Bijelić" },
+  "born": "1996",
+  "nationality": "SRB",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "c0609-1896",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 213,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2015/16", "clubName": "Olimpija Volovsk", "apps": 1, "goals": 1 },
+      { "season": "2016/17", "club": "c0177-1917", "apps": 3, "goals": 1 },
+      { "season": "2017/18", "club": "c1740-1932", "apps": 16, "goals": 4 },
+      { "season": "2017/18", "club": "c0805-1985", "apps": 13, "goals": 0 },
+      { "season": "2018/19", "club": "c1777-1882", "apps": 28, "goals": 14 },
+      { "season": "2019/20", "club": "c0423-1903", "apps": 30, "goals": 5 },
+      { "season": "2020/21", "club": "c0423-1903", "apps": 31, "goals": 2 },
+      { "season": "2021/22", "club": "c1754-1902", "apps": 30, "goals": 8 },
+      { "season": "2022/23", "club": "c1754-1902", "apps": 33, "goals": 15 },
+      { "season": "2023/24", "club": "c0609-1896", "apps": 34, "goals": 15 },
+      { "season": "2024/25", "club": "c0609-1896", "apps": 25, "goals": 12 },
+      { "season": "2025/26", "club": "c0609-1896", "apps": 5, "goals": 4 },
+      { "season": "2026/27", "club": "c0609-1896", "apps": 3, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "squad": "U17", "from": 2013, "to": 2013 },
+      { "team": "SRB", "squad": "U17", "from": 2014, "to": 2014 },
+      { "team": "SRB", "squad": "U19", "from": 2014, "to": 2014 },
+      { "team": "SRB", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "SRB", "squad": "U19", "from": 2016, "to": 2016 },
+      { "team": "SRB", "squad": "U21", "from": 2016, "to": 2016 },
+      { "team": "SRB", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "SRB", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "SRB", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "SRB", "from": 2020, "to": 2020, "caps": 10, "goals": 0 },
+      { "team": "SRB", "from": 2021, "to": 2021, "caps": 6, "goals": 1 },
+      { "team": "SRB", "from": 2022, "to": 2022, "caps": 9, "goals": 0 },
+      { "team": "SRB", "from": 2023, "to": 2023, "caps": 8, "goals": 1 },
+      { "team": "SRB", "from": 2024, "to": 2024, "caps": 4, "goals": 1 },
+      { "team": "SRB", "from": 2025, "to": 2025, "caps": 13, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BWX" }
+  }
+}

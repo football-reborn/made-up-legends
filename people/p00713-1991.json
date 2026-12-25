@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Freddy Becerra", "given": "Freddy", "family": "Becerra" },
+  "born": "1991",
+  "nationality": "COL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2017,
+    "mainClub": "c0161-1906",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c0161-1906" },
+      { "season": "2009/10", "club": "c0161-1906" },
+      { "season": "2010/11", "club": "c0161-1906" },
+      { "season": "2011/12", "club": "c0161-1906" },
+      { "season": "2012/13", "club": "c0161-1906" },
+      { "season": "2013/14", "club": "c0161-1906" },
+      { "season": "2014/15", "club": "c0161-1906" },
+      { "season": "2015/16", "club": "c0161-1906" },
+      { "season": "2016/17", "club": "c0161-1906" },
+      { "season": "2017/18", "club": "c0161-1906" },
+      { "season": "2018/19", "club": "c0161-1906" },
+      { "season": "2019/20", "club": "c0161-1906" },
+      { "season": "2020/21", "clubName": "Sporting Yunning", "apps": 22, "goals": 1 },
+      { "season": "2021/22", "club": "c0161-1906", "apps": 3, "goals": 0 },
+      { "season": "2022/23", "club": "c0161-1906", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 2013, "to": 2013 },
+      { "team": "COL", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PFA" }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Peter Gordon", "given": "Peter", "family": "Gordon" },
+  "born": "1873",
+  "nationality": "SCO",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1899,
+    "mainClub": "c0912-1900",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1890", "clubName": "Ningyang United" },
+      { "season": "1891", "club": "c0340-2016" },
+      { "season": "1892", "club": "c0340-2016" },
+      { "season": "1893", "club": "c0340-2016" },
+      { "season": "1894", "club": "c0229-1905", "apps": 37, "goals": 21 },
+      { "season": "1895/96", "club": "c0912-1900" },
+      { "season": "1896/97", "club": "c0912-1900" },
+      { "season": "1897/98", "club": "c0912-1900" },
+      { "season": "1897", "club": "c0469-1911" },
+      { "season": "1898/99", "club": "c0912-1900" },
+      { "season": "1898", "club": "c0469-1911" },
+      { "season": "1898/99", "club": "c0641-1920", "apps": 38, "goals": 6 },
+      { "season": "1899/00", "club": "c0641-1920" },
+      { "season": "1900/01", "club": "c0641-1920" },
+      { "season": "1900/01", "club": "c0239-1953" }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "squad": "U20", "from": 1893, "to": 1893 },
+      { "team": "SCO", "from": 1894, "to": 1894 }
+    ]
+  },
+  "referee": {},
+  "extensions": {
+    "footballReborn": { "dnaCode": "JGQ" }
+  }
+}

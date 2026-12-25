@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Johan Wettstein", "given": "Johan", "family": "Wettstein" },
+  "born": "1969",
+  "nationality": "SUI",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 1995,
+    "mainClub": "c0609-1896",
+    "categories": {
+      "technical": 80,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 23,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 137,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 99,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1988", "clubName": "Lingate Swifts" },
+      { "season": "1989", "clubName": "Lingate Swifts" },
+      { "season": "1990", "clubName": "Lingate Swifts" },
+      { "season": "1991/92", "clubName": "Lingate Swifts" },
+      { "season": "1992/93", "clubName": "Lingate Swifts" },
+      { "season": "1993/94", "club": "c1669-2001" },
+      { "season": "1994/95", "club": "c1669-2001" },
+      { "season": "1995/96", "club": "c0609-1896" },
+      { "season": "1996/97", "club": "c0609-1896" },
+      { "season": "1997/98", "club": "c0382-1901" },
+      { "season": "1999/00", "club": "c1484-1909" },
+      { "season": "2000/01", "club": "c1484-1909" },
+      { "season": "2002/03", "club": "c0812-1900" },
+      { "season": "2002/03", "club": "c0646-1926", "apps": 23, "goals": 1 },
+      { "season": "2003/04", "clubName": "Zorya Gorec", "apps": 16, "goals": 0 },
+      { "season": "2003/04", "clubName": "Salo Harriers", "apps": 21, "goals": 3 },
+      { "season": "2004/05", "club": "c0812-1900", "apps": 33, "goals": 3 },
+      { "season": "2004/05", "clubName": "Zorya Gorec" },
+      { "season": "2005/06", "club": "c0812-1900", "apps": 16, "goals": 0 },
+      { "season": "2006/07", "club": "c0812-1900", "apps": 8, "goals": 0 },
+      { "season": "2007/08", "club": "c1484-1909", "apps": 3, "goals": 0 },
+      { "season": "2007/08", "club": "c0646-1926" },
+      { "season": "2008/09", "clubName": "Lingate Swifts", "apps": 29, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1995, "to": 1995 },
+      { "team": "SUI", "from": 1996, "to": 1996 },
+      { "team": "SUI", "from": 1997, "to": 1997 },
+      { "team": "SUI", "from": 1998, "to": 1998 },
+      { "team": "SUI", "from": 1999, "to": 1999 },
+      { "team": "SUI", "from": 2000, "to": 2000 },
+      { "team": "SUI", "from": 2001, "to": 2001 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VRI" }
+  }
+}

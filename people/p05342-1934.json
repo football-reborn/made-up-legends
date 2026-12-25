@@ -1,0 +1,23 @@
+{
+  "name": { "known": "José Echauri", "given": "José", "family": "Echauri" },
+  "born": "1934",
+  "nationality": "ESP",
+  "coach": {
+    "stature": 99,
+    "formation": "4-4-2",
+    "otherFormations": ["4-3-2-1", "1-3-3-1-2", "4-4-1-1", "1-2-5-2", "4-3-3"],
+    "characteristics": { "mentality": 3, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "teamName": "Denizsu FK", "from": 1980, "to": 1981 },
+      { "teamName": "Racing Club Champville", "from": 1983, "to": 1983 },
+      { "teamName": "Kawata SC", "from": 1984, "to": 1986 },
+      { "teamName": "Kefilo Swifts", "from": 1989, "to": 1989 },
+      { "teamName": "Sporting Ripamonte", "from": 1989, "to": 1989 },
+      { "team": "c0556-1997", "from": 1989, "to": 1991 },
+      { "teamName": "Oknae City", "from": 1993, "to": 1994 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IAI" }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Mikel Zarrabeitia Díez", "given": "Mikel", "family": "Zarrabeitia Díez" },
+  "born": "1958",
+  "nationality": "ESP",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1984,
+    "mainClub": "c1666-1899",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1979/80", "club": "c0297-1930" },
+      { "season": "1979/80", "clubName": "Doxa Anoos" },
+      { "season": "1980/81", "clubName": "Doxa Anoos" },
+      { "season": "1981/82", "clubName": "Doxa Anoos" },
+      { "season": "1982/83", "club": "c1666-1899" },
+      { "season": "1983/84", "club": "c1666-1899", "apps": 32, "goals": 0 },
+      { "season": "1984/85", "club": "c1666-1899", "apps": 41, "goals": 0 },
+      { "season": "1985/86", "club": "c1666-1899", "apps": 37, "goals": 0 },
+      { "season": "1986/87", "club": "c1666-1899", "apps": 37, "goals": 1 },
+      { "season": "1987/88", "club": "c1666-1899", "apps": 31, "goals": 0 },
+      { "season": "1988/89", "club": "c1666-1899", "apps": 33, "goals": 1 },
+      { "season": "1989/90", "club": "c1666-1899", "apps": 32, "goals": 0 },
+      { "season": "1990/91", "club": "c1666-1899", "apps": 26, "goals": 0 },
+      { "season": "1991/92", "club": "c1666-1899", "apps": 29, "goals": 0 },
+      { "season": "1992/93", "club": "c1666-1899", "apps": 25, "goals": 0 },
+      { "season": "1993/94", "club": "c1666-1899", "apps": 12, "goals": 0 },
+      { "season": "1994/95", "clubName": "Tunmabe FC" },
+      { "season": "1994/95", "clubName": "Zvezda Lipoin", "apps": 32, "goals": 0 },
+      { "season": "1995/96", "clubName": "Juventud Loralares", "apps": 14, "goals": 0 },
+      { "season": "1996/97", "clubName": "Juventud Loralares", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1983, "to": 1983 },
+      { "team": "ESP", "from": 1984, "to": 1984 },
+      { "team": "ESP", "from": 1985, "to": 1985 },
+      { "team": "ESP", "from": 1986, "to": 1986 },
+      { "team": "ESP", "from": 1987, "to": 1987 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AII" }
+  }
+}

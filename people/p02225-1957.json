@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Teun Velthuis", "given": "Teun", "family": "Velthuis" },
+  "born": "1957",
+  "nationality": "NED",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1983,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 23,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 118,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 42,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 156,
+        "gkPositioning": 194,
+        "distribution": 99,
+        "sweeping": 80,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1975/76", "clubName": "Sporting Rikel" },
+      { "season": "1975/76", "club": "c0274-1945" },
+      { "season": "1976/77", "club": "c0274-1945" },
+      { "season": "1976/77", "club": "c0251-1913" },
+      { "season": "1977/78", "club": "c0251-1913" },
+      { "season": "1978/79", "club": "c0251-1913" },
+      { "season": "1979/80", "club": "c0251-1913" },
+      { "season": "1980/81", "club": "c0251-1913" },
+      { "season": "1981/82", "club": "c0376-1907", "apps": 25, "goals": 0 },
+      { "season": "1982/83", "club": "c0376-1907", "apps": 3, "goals": 0 },
+      { "season": "1983/84", "club": "c0376-1907", "apps": 14, "goals": 0 },
+      { "season": "1984/85", "club": "c0376-1907", "apps": 7, "goals": 0 },
+      { "season": "1985/86", "club": "c0376-1907", "apps": 0, "goals": 0 },
+      { "season": "1986/87", "club": "c0376-1907", "apps": 8, "goals": 0 },
+      { "season": "1987/88", "club": "c0376-1907" },
+      { "season": "1988/89", "club": "c0640-1924", "apps": 18, "goals": 0 },
+      { "season": "1989/90", "club": "c0640-1924", "apps": 18, "goals": 0 },
+      { "season": "1990/91", "club": "c0640-1924", "apps": 13, "goals": 0 },
+      { "season": "1991/92", "club": "c0809-1924" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "B", "from": 1978, "to": 1978 },
+      { "team": "NED", "squad": "B", "from": 1979, "to": 1979 },
+      { "team": "NED", "squad": "U21", "from": 1979, "to": 1979 },
+      { "team": "NED", "squad": "U21", "from": 1980, "to": 1980 },
+      { "team": "NED", "from": 1980, "to": 1980 },
+      { "team": "NED", "from": 1981, "to": 1981 },
+      { "team": "NED", "from": 1982, "to": 1982 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MPM" }
+  }
+}

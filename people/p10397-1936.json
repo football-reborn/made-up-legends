@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Julian Brockmann", "given": "Julian", "family": "Brockmann" },
+  "born": "1936",
+  "nationality": "GER",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1962,
+    "mainClub": "c0567-1871",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1955/56", "clubName": "Zalahalom SE" },
+      { "season": "1956/57", "club": "c1057-1949", "apps": 20, "goals": 1 },
+      { "season": "1957/58", "club": "c1057-1949", "apps": 27, "goals": 2 },
+      { "season": "1958/59", "club": "c1057-1949", "apps": 31, "goals": 2 },
+      { "season": "1959/60", "club": "c1057-1949", "apps": 31, "goals": 5 },
+      { "season": "1961/62", "club": "c1666-1899" },
+      { "season": "1962/63", "club": "c0567-1871", "apps": 0, "goals": 0 },
+      { "season": "1963/64", "club": "c0567-1871", "apps": 0, "goals": 0 },
+      { "season": "1964/65", "club": "c1057-1949", "apps": 1, "goals": 0 },
+      { "season": "1964/65", "club": "c0567-1871", "apps": 0, "goals": 0 },
+      { "season": "1964/65", "clubName": "Zvezda Gorino", "apps": 15, "goals": 3 },
+      { "season": "1965/66", "club": "c0511-1943", "apps": 5, "goals": 0 },
+      { "season": "1965/66", "club": "c1452-1904", "apps": 5, "goals": 1 },
+      { "season": "1966/67", "club": "c0511-1943", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "U21", "from": 1956, "to": 1956 },
+      { "team": "GER", "squad": "U21", "from": 1957, "to": 1957 },
+      { "team": "GER", "from": 1957, "to": 1957, "caps": 6, "goals": 0 },
+      { "team": "GER", "from": 1958, "to": 1958, "caps": 18, "goals": 1 },
+      { "team": "GER", "from": 1959, "to": 1959, "caps": 7, "goals": 1 },
+      { "team": "GER", "from": 1960, "to": 1960, "caps": 10, "goals": 0 },
+      { "team": "GER", "from": 1961, "to": 1961, "caps": 7, "goals": 0 },
+      { "team": "GER", "from": 1962, "to": 1962, "caps": 3, "goals": 1 },
+      { "team": "GER", "from": 1963, "to": 1963, "caps": 0, "goals": 0 },
+      { "team": "GER", "from": 1964, "to": 1964, "caps": 4, "goals": 0 },
+      { "team": "GER", "from": 1965, "to": 1965, "caps": 6, "goals": 0 },
+      { "team": "GER", "from": 1966, "to": 1966, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KZY" }
+  }
+}

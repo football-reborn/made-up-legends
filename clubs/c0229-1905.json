@@ -1,0 +1,17 @@
+{
+  "name": "CD Albanera",
+  "shortName": "ABN",
+  "country": "PAR",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "porta" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#1b1712", "socks": "#dc3a2c" },
+      "away": { "shirt": "#1b1712", "shorts": "#dc3a2c", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Castacum Liliorum", "cloneShortName": "DBU" }
+  }
+}

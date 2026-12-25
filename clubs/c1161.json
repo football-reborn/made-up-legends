@@ -1,0 +1,16 @@
+{
+  "name": "Progresul Roşiina",
+  "shortName": "RII",
+  "country": "ROU",
+  "colours": { "primary": "#8054c0", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "lilium" },
+  "kits": [
+    {
+      "home": { "shirt": "#8054c0", "shorts": "#1b1712", "socks": "#8054c0" },
+      "away": { "shirt": "#1b1712", "shorts": "#8054c0", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Doranum Aquilarum", "cloneShortName": "DNU" }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Timothée Fokou", "given": "Timothée", "family": "Fokou" },
+  "born": "1986",
+  "nationality": "CMR",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "LDF", "level": 3 },
+      { "position": "CDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2012,
+    "mainClub": "c0255-1916",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006", "club": "c0255-1916" },
+      { "season": "2007", "club": "c0255-1916" },
+      { "season": "2008", "club": "c0255-1916" },
+      { "season": "2009", "club": "c0255-1916" },
+      { "season": "2010", "club": "c0255-1916" },
+      { "season": "2011", "club": "c0255-1916" },
+      { "season": "2012", "club": "c0255-1916" },
+      { "season": "2013", "club": "c0255-1916" },
+      { "season": "2013/14", "club": "c0370-1909", "apps": 5, "goals": 0 },
+      { "season": "2014/15", "club": "c0648-1970" },
+      { "season": "2015/16", "club": "c0648-1970" },
+      { "season": "2016/17", "club": "c0648-1970" },
+      { "season": "2017/18", "club": "c0648-1970" },
+      { "season": "2018/19", "club": "c0501-1937" },
+      { "season": "2019", "club": "c0501-1937" },
+      { "season": "2020", "clubName": "Spartak Gorsk" },
+      { "season": "2021", "club": "c1671-1929" },
+      { "season": "2022", "club": "c0287-1911" },
+      { "season": "2023", "club": "c0287-1911" }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 2010, "to": 2010 },
+      { "team": "CMR", "from": 2011, "to": 2011 },
+      { "team": "CMR", "from": 2012, "to": 2012 },
+      { "team": "CMR", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QIN" }
+  }
+}

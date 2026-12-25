@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Kornel Krajč", "given": "Kornel", "family": "Krajč" },
+  "born": "1981",
+  "nationality": "SVK",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2006,
+    "mainClub": "c1377-1953",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 80,
+        "flair": 156,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2002/03", "clubName": "Ethnikos Katoissa" },
+      { "season": "2003/04", "club": "c1074-1920" },
+      { "season": "2004/05", "club": "c0594-1977" },
+      { "season": "2004/05", "club": "c1377-1953" },
+      { "season": "2005/06", "club": "c1377-1953" },
+      { "season": "2006/07", "club": "c1377-1953" },
+      { "season": "2007/08", "club": "c1377-1953" },
+      { "season": "2009/10", "club": "c1872-1923" },
+      { "season": "2009/10", "club": "c1774-1898" },
+      { "season": "2010/11", "club": "c1377-1953" },
+      { "season": "2010", "clubName": "Olympique Veroux" },
+      { "season": "2011", "clubName": "Olympique Veroux" },
+      { "season": "2012", "clubName": "AS Umm Baida", "apps": 17, "goals": 3 },
+      { "season": "2012/13", "clubName": "Jeunesse Penu", "apps": 9, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "SVK", "from": 2004, "to": 2004, "caps": 4, "goals": 0 },
+      { "team": "SVK", "from": 2005, "to": 2005, "caps": 8, "goals": 1 },
+      { "team": "SVK", "from": 2006, "to": 2006, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ESS" }
+  }
+}

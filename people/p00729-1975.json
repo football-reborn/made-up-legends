@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Youssoufa Ihle", "given": "Youssoufa", "family": "Ihle" },
+  "born": "1975",
+  "nationality": "GER",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2001,
+    "mainClub": "c0345-1930",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1993", "club": "c1677-1931" },
+      { "season": "1993/94", "club": "c0100-1898", "apps": 13, "goals": 0 },
+      { "season": "1994/95", "club": "c0308-1904", "apps": 17, "goals": 0 },
+      { "season": "1995/96", "club": "c0370-1909", "apps": 0, "goals": 0 },
+      { "season": "1996/97", "club": "c0370-1909", "apps": 0, "goals": 0 },
+      { "season": "1996/97", "club": "c0764-1922", "apps": 4, "goals": 0 },
+      { "season": "1997/98", "club": "c0372-1915", "apps": 39, "goals": 2 },
+      { "season": "1998/99", "club": "c0345-1930", "apps": 15, "goals": 1 },
+      { "season": "1999/00", "club": "c0345-1930", "apps": 34, "goals": 0 },
+      { "season": "2000/01", "club": "c1136-2004", "apps": 20, "goals": 0 },
+      { "season": "2001/02", "club": "c1136-2004", "apps": 11, "goals": 0 },
+      { "season": "2002/03", "clubName": "SV Grüningen", "apps": 29, "goals": 0 },
+      { "season": "2003/04", "club": "c0476-1948", "apps": 32, "goals": 2 },
+      { "season": "2004/05", "club": "c0476-1948", "apps": 28, "goals": 2 },
+      { "season": "2005/06", "club": "c0476-1948", "apps": 15, "goals": 1 },
+      { "season": "2006/07", "club": "c0476-1948", "apps": 18, "goals": 1 },
+      { "season": "2006/07", "club": "c0242-2009", "apps": 17, "goals": 0 },
+      { "season": "2007/08", "club": "c0242-2009", "apps": 31, "goals": 2 },
+      { "season": "2008/09", "clubName": "Viktoria Schöntal", "apps": 40, "goals": 1 },
+      { "season": "2009/10", "clubName": "Dynamo Kedu", "apps": 2, "goals": 2 },
+      { "season": "2010/11", "clubName": "Dynamo Kedu", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 2000, "to": 2000 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SXT" }
+  }
+}

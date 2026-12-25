@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Sam Wright", "given": "Sam", "family": "Wright" },
+  "born": "1970",
+  "nationality": "ENG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1997,
+    "mainClub": "c0122-2004",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1988/89", "club": "c1156-1909", "apps": 6, "goals": 0 },
+      { "season": "1989/90", "club": "c1156-1909", "apps": 7, "goals": 0 },
+      { "season": "1990/91", "club": "c1156-1909", "apps": 12, "goals": 0 },
+      { "season": "1990/91", "club": "c0870-1906", "apps": 17, "goals": 2 },
+      { "season": "1991/92", "club": "c1156-1909", "apps": 0, "goals": 0 },
+      { "season": "1991/92", "club": "c0122-2004", "apps": 38, "goals": 11 },
+      { "season": "1992/93", "club": "c0122-2004", "apps": 35, "goals": 9 },
+      { "season": "1993/94", "club": "c0122-2004", "apps": 35, "goals": 8 },
+      { "season": "1994/95", "club": "c0122-2004", "apps": 31, "goals": 5 },
+      { "season": "1995", "club": "c1064-1927", "apps": 9, "goals": 2 },
+      { "season": "1996", "club": "c1064-1927", "apps": 15, "goals": 2 },
+      { "season": "1996/97", "club": "c1846-2022", "apps": 10, "goals": 1 },
+      { "season": "1997/98", "club": "c1064-1927", "apps": 10, "goals": 0 },
+      { "season": "1998/99", "club": "c0215-1900", "apps": 31, "goals": 5 },
+      { "season": "1999/00", "club": "c0215-1900", "apps": 40, "goals": 13 },
+      { "season": "2000/01", "club": "c1158-1903", "apps": 37, "goals": 8 },
+      { "season": "2001/02", "club": "c1158-1903", "apps": 0, "goals": 0 },
+      { "season": "2001/02", "club": "c0014-1913", "apps": 40, "goals": 9 },
+      { "season": "2002/03", "club": "c1728-1916", "apps": 38, "goals": 6 },
+      { "season": "2003/04", "club": "c1728-1916", "apps": 20, "goals": 2 },
+      { "season": "2004/05", "club": "c1728-1916", "apps": 17, "goals": 3 },
+      { "season": "2005/06", "club": "c1728-1916", "apps": 0, "goals": 0 },
+      { "season": "2006/07", "club": "c1728-1916", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U21", "from": 1990, "to": 1990 },
+      { "team": "ENG", "squad": "U21", "from": 1991, "to": 1991 },
+      { "team": "ENG", "squad": "U21", "from": 1992, "to": 1992 },
+      { "team": "ENG", "squad": "U21", "from": 1993, "to": 1993 },
+      { "team": "ENG", "from": 1993, "to": 1993, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RNX" }
+  }
+}

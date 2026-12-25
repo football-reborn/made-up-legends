@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Martin Bubeník", "given": "Martin", "family": "Bubeník" },
+  "born": "1985",
+  "nationality": "CZE",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2010,
+    "mainClub": "c1700-1885",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c0457-1947", "apps": 6, "goals": 1 },
+      { "season": "2005/06", "club": "c1271-1923", "apps": 24, "goals": 3 },
+      { "season": "2006/07", "club": "c1271-1923", "apps": 31, "goals": 7 },
+      { "season": "2007/08", "club": "c1700-1885", "apps": 27, "goals": 4 },
+      { "season": "2008/09", "club": "c1700-1885", "apps": 25, "goals": 6 },
+      { "season": "2009/10", "club": "c1700-1885", "apps": 21, "goals": 8 },
+      { "season": "2010/11", "clubName": "FC Wesdam", "apps": 7, "goals": 2 },
+      { "season": "2010/11", "club": "c0938-1997", "apps": 3, "goals": 2 },
+      { "season": "2010/11", "club": "c0489-1930", "apps": 9, "goals": 3 },
+      { "season": "2011/12", "club": "c0496-1898", "apps": 10, "goals": 1 },
+      { "season": "2011/12", "clubName": "Ethnikos Limpolis", "apps": 3, "goals": 0 },
+      { "season": "2012/13", "club": "c0454-1963", "apps": 15, "goals": 3 },
+      { "season": "2012/13", "clubName": "Juventud Orellana", "apps": 9, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2008, "to": 2008, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ARX" }
+  }
+}

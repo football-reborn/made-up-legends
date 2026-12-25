@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Guy Van der Stockt", "given": "Guy", "family": "Van der Stockt" },
+  "born": "1940",
+  "nationality": "BEL",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1962,
+    "mainClub": "c1115-1901",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1959/60", "clubName": "Sporting Mokgol" },
+      { "season": "1960/61", "clubName": "Sporting Mokgol" },
+      { "season": "1961/62", "clubName": "Sporting Mokgol" },
+      { "season": "1961/62", "club": "c1115-1901" },
+      { "season": "1962/63", "club": "c0031-1920", "apps": 23, "goals": 0 },
+      { "season": "1963/64", "club": "c0031-1920", "apps": 30, "goals": 0 },
+      { "season": "1964/65", "club": "c0031-1920", "apps": 26, "goals": 0 },
+      { "season": "1965/66", "club": "c0031-1920", "apps": 25, "goals": 0 },
+      { "season": "1966/67", "club": "c0031-1920", "apps": 18, "goals": 0 },
+      { "season": "1967/68", "club": "c0031-1920", "apps": 16, "goals": 0 },
+      { "season": "1968/69", "club": "c0031-1920", "apps": 14, "goals": 0 },
+      { "season": "1969/70", "club": "c0031-1920", "apps": 17, "goals": 0 },
+      { "season": "1970/71", "club": "c0031-1920", "apps": 7, "goals": 0 },
+      { "season": "1971/72", "club": "c0031-1920", "apps": 12, "goals": 0 },
+      { "season": "1972/73", "club": "c0031-1920", "apps": 7, "goals": 0 },
+      { "season": "1973/74", "club": "c0031-1920", "apps": 0, "goals": 0 },
+      { "season": "1974/75", "clubName": "Espérance Liso" },
+      { "season": "1976/77", "clubName": "VfL Kirchtal" },
+      { "season": "1977/78", "clubName": "VfL Kirchtal" },
+      { "season": "1978/79", "clubName": "VfL Kirchtal" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1964, "to": 1964, "caps": 3, "goals": 1 },
+      { "team": "BEL", "from": 1965, "to": 1965 },
+      { "team": "BEL", "from": 1966, "to": 1966, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CRR" }
+  }
+}

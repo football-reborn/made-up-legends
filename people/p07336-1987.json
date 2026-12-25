@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Takahiro Kobayashi", "given": "Takahiro", "family": "Kobayashi" },
+  "born": "1987",
+  "nationality": "JPN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2013,
+    "mainClub": "c1543-1919",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 232,
+        "vision": 250,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2008", "club": "c1543-1919", "apps": 6, "goals": 0 },
+      { "season": "2009", "club": "c1543-1919", "apps": 7, "goals": 1 },
+      { "season": "2010", "club": "c1543-1919", "apps": 26, "goals": 6 },
+      { "season": "2011", "club": "c1543-1919", "apps": 26, "goals": 5 },
+      { "season": "2012", "club": "c1543-1919", "apps": 25, "goals": 3 },
+      { "season": "2013", "club": "c1543-1919", "apps": 13, "goals": 2 },
+      { "season": "2013/14", "club": "c0210-1888", "apps": 16, "goals": 0 },
+      { "season": "2014/15", "club": "c0109-1909", "apps": 17, "goals": 0 },
+      { "season": "2015/16", "club": "c0109-1909", "apps": 21, "goals": 0 },
+      { "season": "2016/17", "club": "c0109-1909", "apps": 23, "goals": 0 },
+      { "season": "2017/18", "club": "c0109-1909", "apps": 21, "goals": 0 },
+      { "season": "2018/19", "club": "c0760-1962", "apps": 30, "goals": 1 },
+      { "season": "2019/20", "club": "c0760-1962", "apps": 32, "goals": 2 },
+      { "season": "2020/21", "club": "c0760-1962", "apps": 15, "goals": 0 },
+      { "season": "2020/21", "club": "c1275-1906", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 2011, "to": 2011, "caps": 2, "goals": 3 },
+      { "team": "JPN", "from": 2012, "to": 2012, "caps": 11, "goals": 2 },
+      { "team": "JPN", "from": 2013, "to": 2013, "caps": 12, "goals": 0 },
+      { "team": "JPN", "from": 2014, "to": 2014, "caps": 2, "goals": 1 },
+      { "team": "JPN", "from": 2015, "to": 2015, "caps": 8, "goals": 1 },
+      { "team": "JPN", "from": 2016, "to": 2016, "caps": 9, "goals": 0 },
+      { "team": "JPN", "from": 2017, "to": 2017, "caps": 13, "goals": 1 },
+      { "team": "JPN", "from": 2018, "to": 2018, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LPH" }
+  }
+}

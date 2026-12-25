@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Luca Haldimann", "given": "Luca", "family": "Haldimann" },
+  "born": "1988",
+  "nationality": "SUI",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2014,
+    "mainClub": "c1824-1998",
+    "categories": {
+      "technical": 42,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 175,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 80,
+        "crossing": 7,
+        "heading": 80,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 61,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 175,
+        "distribution": 137,
+        "sweeping": 137,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2005/06", "club": "c1047-1910" },
+      { "season": "2006/07", "club": "c1047-1910" },
+      { "season": "2007", "club": "c1047-1910" },
+      { "season": "2008", "club": "c1047-1910" },
+      { "season": "2009", "club": "c1047-1910" },
+      { "season": "2010", "club": "c1047-1910" },
+      { "season": "2011", "club": "c1047-1910" },
+      { "season": "2012/13", "club": "c0491-1915", "apps": 20, "goals": 0 },
+      { "season": "2012", "club": "c1047-1910" },
+      { "season": "2013", "club": "c1047-1910", "apps": 7, "goals": 0 },
+      { "season": "2013/14", "club": "c1824-1998", "apps": 27, "goals": 0 },
+      { "season": "2014/15", "club": "c1824-1998", "apps": 28, "goals": 0 },
+      { "season": "2015/16", "club": "c1824-1998", "apps": 28, "goals": 0 },
+      { "season": "2016/17", "club": "c1047-1910" },
+      { "season": "2017/18", "club": "c1047-1910" },
+      { "season": "2018/19", "club": "c1047-1910" },
+      { "season": "2019/20", "club": "c1047-1910" },
+      { "season": "2020/21", "club": "c1047-1910" },
+      { "season": "2021/22", "club": "c1047-1910" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "squad": "U20", "from": 2007, "to": 2007 },
+      { "team": "SUI", "from": 2009, "to": 2009 },
+      { "team": "SUI", "from": 2010, "to": 2010 },
+      { "team": "SUI", "from": 2011, "to": 2011 },
+      { "team": "SUI", "from": 2012, "to": 2012 },
+      { "team": "SUI", "from": 2013, "to": 2013 },
+      { "team": "SUI", "from": 2014, "to": 2014 },
+      { "team": "SUI", "from": 2015, "to": 2015 },
+      { "team": "SUI", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CBR" }
+  }
+}

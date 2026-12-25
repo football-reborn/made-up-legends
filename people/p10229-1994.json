@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Gylmar Valença", "given": "Gylmar", "family": "Valença" },
+  "born": "1994",
+  "nationality": "BRA",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2019,
+    "mainClub": "c1712-1908",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2009", "clubName": "Alsu Belediyespor", "apps": 1, "goals": 0 },
+      { "season": "2010", "clubName": "Alsu Belediyespor", "apps": 1, "goals": 0 },
+      { "season": "2011", "clubName": "Alsu Belediyespor", "apps": 6, "goals": 0 },
+      { "season": "2012", "clubName": "Alsu Belediyespor", "apps": 43, "goals": 3 },
+      { "season": "2013/14", "club": "c1712-1908", "apps": 1, "goals": 0 },
+      { "season": "2013", "clubName": "Alsu Belediyespor", "apps": 18, "goals": 1 },
+      { "season": "2014/15", "club": "c0109-1909", "apps": 9, "goals": 0 },
+      { "season": "2014/15", "club": "c1729-1910", "apps": 7, "goals": 0 },
+      { "season": "2015", "club": "c0062-1903", "apps": 5, "goals": 0 },
+      { "season": "2016", "clubName": "Dinamo Starograd", "apps": 5, "goals": 0 },
+      { "season": "2016", "club": "c0802-1925", "apps": 21, "goals": 3 },
+      { "season": "2017", "club": "c0802-1925", "apps": 26, "goals": 0 },
+      { "season": "2018", "club": "c0802-1925", "apps": 4, "goals": 0 },
+      { "season": "2018/19", "club": "c1712-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2014, "to": 2014, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QER" }
+  }
+}

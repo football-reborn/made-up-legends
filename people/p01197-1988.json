@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Uroš Zelenov", "given": "Uroš", "family": "Zelenov" },
+  "born": "1988",
+  "nationality": "SRB",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2014,
+    "mainClub": "c1372-1945",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 175,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2005/06", "club": "c1614-1911", "apps": 27, "goals": 1 },
+      { "season": "2006/07", "club": "c1372-1945" },
+      { "season": "2007/08", "club": "c1372-1945" },
+      { "season": "2008/09", "club": "c1372-1945" },
+      { "season": "2009/10", "club": "c1372-1945" },
+      { "season": "2010/11", "club": "c1372-1945" },
+      { "season": "2011/12", "club": "c1372-1945" },
+      { "season": "2012/13", "club": "c1372-1945" },
+      { "season": "2013/14", "club": "c1372-1945" },
+      { "season": "2014/15", "club": "c1372-1945" },
+      { "season": "2015/16", "club": "c0978-1924", "apps": 36, "goals": 2 },
+      { "season": "2016/17", "club": "c0978-1924", "apps": 17, "goals": 1 },
+      { "season": "2017/18", "club": "c1372-1945" },
+      { "season": "2018/19", "club": "c0897-1916" }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "from": 2007, "to": 2007 },
+      { "team": "SRB", "from": 2008, "to": 2008 },
+      { "team": "SRB", "from": 2009, "to": 2009 },
+      { "team": "SRB", "from": 2010, "to": 2010 },
+      { "team": "SRB", "from": 2011, "to": 2011 },
+      { "team": "SRB", "from": 2012, "to": 2012 },
+      { "team": "SRB", "from": 2013, "to": 2013 },
+      { "team": "SRB", "from": 2014, "to": 2014 },
+      { "team": "SRB", "from": 2015, "to": 2015 },
+      { "team": "SRB", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FRI" }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Catriel Llontop", "given": "Catriel", "family": "Llontop" },
+  "born": "1991",
+  "nationality": "PER",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2013,
+    "mainClub": "c1666-1899",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2010", "club": "c0140-1904", "apps": 16, "goals": 1 },
+      { "season": "2011", "club": "c0140-1904", "apps": 48, "goals": 6 },
+      { "season": "2012", "club": "c0140-1904", "apps": 33, "goals": 8 },
+      { "season": "2013", "club": "c0140-1904", "apps": 12, "goals": 4 },
+      { "season": "2013/14", "club": "c1666-1899" },
+      { "season": "2014/15", "club": "c1666-1899" },
+      { "season": "2015/16", "club": "c1666-1899" },
+      { "season": "2016/17", "club": "c1666-1899" },
+      { "season": "2017/18", "club": "c0553-1971", "apps": 21, "goals": 1 },
+      { "season": "2018/19", "club": "c0553-1971", "apps": 1, "goals": 0 },
+      { "season": "2019/20", "club": "c0553-1971", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 2010, "to": 2010 },
+      { "team": "PER", "from": 2011, "to": 2011 },
+      { "team": "PER", "from": 2012, "to": 2012 },
+      { "team": "PER", "from": 2013, "to": 2013 },
+      { "team": "PER", "from": 2014, "to": 2014 },
+      { "team": "PER", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LII" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Milko Kukov", "given": "Milko", "family": "Kukov" },
+  "born": "1964",
+  "nationality": "BUL",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1990,
+    "mainClub": "c1372-1945",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 213,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 61,
+        "offTheBall": 42,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 232,
+        "aerialCommand": 175,
+        "oneOnOnes": 232,
+        "gkPositioning": 232,
+        "distribution": 156,
+        "sweeping": 137,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1980/81", "club": "c1372-1945" },
+      { "season": "1981/82", "club": "c1372-1945" },
+      { "season": "1982/83", "club": "c1372-1945" },
+      { "season": "1983/84", "club": "c1372-1945" },
+      { "season": "1984/85", "club": "c1372-1945" },
+      { "season": "1985/86", "club": "c1372-1945" },
+      { "season": "1986/87", "club": "c1372-1945" },
+      { "season": "1987/88", "club": "c1372-1945" },
+      { "season": "1988/89", "club": "c1372-1945" },
+      { "season": "1989/90", "club": "c1372-1945" },
+      { "season": "1990/91", "club": "c1372-1945" },
+      { "season": "1991/92", "club": "c1372-1945" },
+      { "season": "1992/93", "club": "c1372-1945" },
+      { "season": "1993/94", "club": "c1372-1945" },
+      { "season": "1994/95", "club": "c1372-1945" },
+      { "season": "1995/96", "club": "c1372-1945" },
+      { "season": "1996/97", "club": "c1372-1945" },
+      { "season": "1997/98", "club": "c1078-2001", "apps": 28, "goals": 0 },
+      { "season": "1997/98", "club": "c0397-1950" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 1988, "to": 1988 },
+      { "team": "BUL", "from": 1989, "to": 1989 },
+      { "team": "BUL", "from": 1990, "to": 1990 },
+      { "team": "BUL", "from": 1991, "to": 1991 },
+      { "team": "BUL", "from": 1992, "to": 1992 },
+      { "team": "BUL", "from": 1993, "to": 1993 },
+      { "team": "BUL", "from": 1994, "to": 1994 },
+      { "team": "BUL", "from": 1995, "to": 1995 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CVP" }
+  }
+}

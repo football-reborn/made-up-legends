@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Dettmar Kleinholz", "given": "Dettmar", "family": "Kleinholz" },
+  "born": "1969",
+  "nationality": "GER",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1993,
+    "mainClub": "c0621-1886",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1986/87", "club": "c1421-1916" },
+      { "season": "1987/88", "club": "c1421-1916" },
+      { "season": "1988/89", "club": "c1421-1916" },
+      { "season": "1989/90", "club": "c1221-1921" },
+      { "season": "1990/91", "club": "c1420-1928" },
+      { "season": "1991/92", "club": "c1420-1928" },
+      { "season": "1992/93", "club": "c1420-1928" },
+      { "season": "1994/95", "club": "c1372-1945", "apps": 35, "goals": 9 },
+      { "season": "1995/96", "club": "c1372-1945", "apps": 30, "goals": 3 },
+      { "season": "1996/97", "club": "c0621-1886" },
+      { "season": "1997/98", "club": "c0621-1886" },
+      { "season": "1998/99", "club": "c0621-1886" },
+      { "season": "1999/00", "club": "c0621-1886" },
+      { "season": "1999/00", "club": "c1305-1901", "apps": 10, "goals": 0 },
+      { "season": "2000/01", "club": "c1534-1940", "apps": 20, "goals": 2 },
+      { "season": "2001/02", "club": "c1420-1928", "apps": 32, "goals": 1 },
+      { "season": "2002/03", "club": "c1372-1945", "apps": 29, "goals": 4 },
+      { "season": "2003/04", "club": "c1420-1928" },
+      { "season": "2004/05", "club": "c1420-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1992, "to": 1992 },
+      { "team": "GER", "from": 1993, "to": 1993 },
+      { "team": "GER", "from": 1994, "to": 1994 },
+      { "team": "GER", "from": 1995, "to": 1995 },
+      { "team": "GER", "from": 1996, "to": 1996 },
+      { "team": "GER", "from": 1997, "to": 1997 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GQH" }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Pedro Vasconcelos", "given": "Pedro", "family": "Vasconcelos" },
+  "born": "1978",
+  "nationality": "POR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2004,
+    "mainClub": "c0760-1962",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1998", "club": "c1460-1989", "apps": 16, "goals": 0 },
+      { "season": "1999", "club": "c1460-1989", "apps": 19, "goals": 1 },
+      { "season": "2000", "club": "c1460-1989", "apps": 25, "goals": 2 },
+      { "season": "2001/02", "club": "c0434-1878", "apps": 7, "goals": 1 },
+      { "season": "2001/02", "club": "c0318-1884", "apps": 3, "goals": 0 },
+      { "season": "2002/03", "club": "c0434-1878", "apps": 23, "goals": 0 },
+      { "season": "2003/04", "club": "c0434-1878", "apps": 3, "goals": 0 },
+      { "season": "2003/04", "club": "c0095-1906", "apps": 9, "goals": 0 },
+      { "season": "2004/05", "club": "c0760-1962", "apps": 0, "goals": 0 },
+      { "season": "2005", "club": "c0614-1943", "apps": 10, "goals": 0 },
+      { "season": "2006", "club": "c0614-1943", "apps": 7, "goals": 0 },
+      { "season": "2006", "club": "c1340-1984", "apps": 22, "goals": 1 },
+      { "season": "2007", "club": "c1819-2003", "apps": 28, "goals": 0 },
+      { "season": "2008", "club": "c1343-1974", "apps": 6, "goals": 0 },
+      { "season": "2009", "club": "c1819-2003", "apps": 31, "goals": 1 },
+      { "season": "2010", "club": "c1819-2003", "apps": 32, "goals": 1 },
+      { "season": "2011", "club": "c1819-2003", "apps": 30, "goals": 0 },
+      { "season": "2012", "club": "c1819-2003", "apps": 17, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "squad": "U17", "from": 1995, "to": 1995 },
+      { "team": "POR", "squad": "U20", "from": 1996, "to": 1996 },
+      { "team": "POR", "squad": "U20", "from": 1997, "to": 1997 },
+      { "team": "POR", "squad": "U23", "from": 1998, "to": 1998 },
+      { "team": "POR", "squad": "U23", "from": 1999, "to": 1999 },
+      { "team": "POR", "squad": "U23", "from": 2000, "to": 2000 },
+      { "team": "POR", "from": 2000, "to": 2000, "caps": 0, "goals": 0 },
+      { "team": "POR", "from": 2001, "to": 2001, "caps": 0, "goals": 0 },
+      { "team": "POR", "from": 2002, "to": 2002, "caps": 6, "goals": 0 },
+      { "team": "POR", "from": 2003, "to": 2003, "caps": 2, "goals": 0 },
+      { "team": "POR", "from": 2004, "to": 2004, "caps": 1, "goals": 1 },
+      { "team": "POR", "from": 2006, "to": 2006, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NQG" }
+  }
+}

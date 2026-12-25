@@ -1,0 +1,29 @@
+{
+  "name": { "known": "Virgil Statia", "given": "Virgil", "family": "Statia" },
+  "born": "1920",
+  "nationality": "NED",
+  "coach": {
+    "stature": 99,
+    "formation": "4-1-2-1-2",
+    "otherFormations": ["4-2-4", "3-3-1-3", "4-5-1", "4-3-2-1", "4-1-4-1", "4-4-1-1", "4-2-3-1"],
+    "characteristics": { "mentality": 3, "developing": 0, "motivating": 0 },
+    "spells": [
+      { "team": "c0522-1945", "from": 1950, "to": 1952 },
+      { "team": "c0522-1945", "from": 1952, "to": 1956 },
+      { "team": "c1057-1949", "from": 1957, "to": 1957 },
+      { "teamName": "Bjørborg SK", "from": 1957, "to": 1958 },
+      { "team": "c0522-1945", "from": 1962, "to": 1965 },
+      { "team": "ROU", "from": 1965, "to": 1970 },
+      { "team": "c1121-1912", "from": 1971, "to": 1975 },
+      { "teamName": "Jeunesse Ain Qamar", "from": 1975, "to": 1978 },
+      { "team": "c0522-1945", "from": 1978, "to": 1979 },
+      { "team": "c1723-1953", "from": 1979, "to": 1981 },
+      { "teamName": "Libertas Gavirate", "from": 1981, "to": 1981 },
+      { "teamName": "Lancheng City", "from": 1981, "to": 1983 },
+      { "team": "c0491-1915", "from": 1990, "to": 1990 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GTD" }
+  }
+}

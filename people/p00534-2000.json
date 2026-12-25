@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Daniel Brandão-Mota", "given": "Daniel", "family": "Brandão-Mota" },
+  "born": "2000",
+  "nationality": "POR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2021,
+    "mainClub": "c0717-1877",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 250,
+        "finishing": 232,
+        "longShots": 232,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 250,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 137,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 250,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "c0717-1877", "apps": 0, "goals": 0 },
+      { "season": "2021/22", "club": "c0717-1877", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "clubName": "VV Gorshout" },
+      { "season": "2022/23", "club": "c0717-1877", "apps": 24, "goals": 3 },
+      { "season": "2022/23", "clubName": "VV Gorshout" },
+      { "season": "2023/24", "club": "c0717-1877", "apps": 25, "goals": 0 },
+      { "season": "2024/25", "club": "c0717-1877", "apps": 28, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "squad": "U17", "from": 2020, "to": 2020 },
+      { "team": "POR", "squad": "U17", "from": 2021, "to": 2021 },
+      { "team": "POR", "squad": "U18", "from": 2021, "to": 2021 },
+      { "team": "POR", "squad": "U19", "from": 2022, "to": 2022 },
+      { "team": "POR", "from": 2023, "to": 2023, "caps": 9, "goals": 1 },
+      { "team": "POR", "from": 2025, "to": 2025, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ITN" }
+  }
+}

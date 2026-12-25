@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Armin Paul", "given": "Armin", "family": "Paul" },
+  "born": "1993",
+  "nationality": "GER",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2019,
+    "mainClub": "c0979-1927",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2016/17", "clubName": "Sportul Mierani", "apps": 17, "goals": 1 },
+      { "season": "2016/17", "club": "c1551-1865", "apps": 6, "goals": 0 },
+      { "season": "2016/17", "club": "c1767-1931", "apps": 16, "goals": 0 },
+      { "season": "2017/18", "club": "c1767-1931", "apps": 14, "goals": 0 },
+      { "season": "2018/19", "club": "c1767-1931", "apps": 5, "goals": 0 },
+      { "season": "2018/19", "club": "c0194-1948", "apps": 11, "goals": 2 },
+      { "season": "2019/20", "club": "c0194-1948", "apps": 10, "goals": 0 },
+      { "season": "2020/21", "club": "c1286-1914", "apps": 17, "goals": 0 },
+      { "season": "2021/22", "club": "c1134-1909", "apps": 9, "goals": 0 },
+      { "season": "2022/23", "club": "c1134-1909", "apps": 36, "goals": 0 },
+      { "season": "2023/24", "club": "c0979-1927", "apps": 20, "goals": 0 },
+      { "season": "2024/25", "club": "c0979-1927", "apps": 35, "goals": 0 },
+      { "season": "2025/26", "club": "c0979-1927", "apps": 3, "goals": 1 },
+      { "season": "2026/27", "club": "c0979-1927", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 2019, "to": 2019, "caps": 1, "goals": 0 },
+      { "team": "GER", "from": 2021, "to": 2021, "caps": 3, "goals": 0 },
+      { "team": "GER", "from": 2023, "to": 2023, "caps": 6, "goals": 1 },
+      { "team": "GER", "from": 2024, "to": 2024, "caps": 5, "goals": 0 },
+      { "team": "GER", "from": 2025, "to": 2025, "caps": 8, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HFJ" }
+  }
+}

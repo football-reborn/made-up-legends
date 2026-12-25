@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Albert Soler", "given": "Albert", "family": "Soler" },
+  "born": "1970",
+  "nationality": "ESP",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 3 },
+      { "position": "CDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1996,
+    "mainClub": "c0566-1878",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 232,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 232,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1985/86", "club": "c0566-1878" },
+      { "season": "1986/87", "club": "c0566-1878" },
+      { "season": "1987/88", "club": "c0566-1878" },
+      { "season": "1988/89", "club": "c0566-1878" },
+      { "season": "1989/90", "club": "c0566-1878" },
+      { "season": "1990/91", "club": "c0566-1878" },
+      { "season": "1991/92", "club": "c0566-1878" },
+      { "season": "1992/93", "club": "c0566-1878" },
+      { "season": "1993/94", "club": "c0566-1878" },
+      { "season": "1994/95", "club": "c0566-1878" },
+      { "season": "1995/96", "club": "c0566-1878" },
+      { "season": "1996/97", "club": "c0566-1878" },
+      { "season": "1997/98", "club": "c0566-1878" },
+      { "season": "1998/99", "club": "c0566-1878" },
+      { "season": "1999/00", "club": "c0566-1878" },
+      { "season": "2000/01", "club": "c0566-1878" },
+      { "season": "2001/02", "club": "c0566-1878" },
+      { "season": "2002/03", "club": "c0566-1878" },
+      { "season": "2003/04", "club": "c0566-1878" },
+      { "season": "2004/05", "club": "c0566-1878" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1992, "to": 1992, "caps": 4, "goals": 1 },
+      { "team": "ESP", "from": 1993, "to": 1993, "caps": 9, "goals": 0 },
+      { "team": "ESP", "from": 1994, "to": 1994, "caps": 7, "goals": 1 },
+      { "team": "ESP", "from": 1995, "to": 1995, "caps": 8, "goals": 1 },
+      { "team": "ESP", "from": 1996, "to": 1996, "caps": 7, "goals": 0 },
+      { "team": "ESP", "from": 1997, "to": 1997, "caps": 6, "goals": 1 },
+      { "team": "ESP", "from": 1998, "to": 1998, "caps": 6, "goals": 0 },
+      { "team": "ESP", "from": 1999, "to": 1999, "caps": 8, "goals": 0 },
+      { "team": "ESP", "from": 2000, "to": 2000, "caps": 9, "goals": 0 },
+      { "team": "ESP", "from": 2001, "to": 2001, "caps": 8, "goals": 0 },
+      { "team": "ESP", "from": 2002, "to": 2002, "caps": 10, "goals": 1 },
+      { "team": "ESP", "from": 2003, "to": 2003, "caps": 8, "goals": 0 },
+      { "team": "ESP", "from": 2004, "to": 2004, "caps": 12, "goals": 1 },
+      { "team": "ESP", "from": 2005, "to": 2005, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YHV" }
+  }
+}

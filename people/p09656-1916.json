@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Jean Villagra", "given": "Jean", "family": "Villagra" },
+  "born": "1916",
+  "nationality": "CHI",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1941,
+    "mainClub": "c1555-1909",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1932/33", "club": "c0627-1899" },
+      { "season": "1933/34", "club": "c0627-1899" },
+      { "season": "1934/35", "club": "c0627-1899" },
+      { "season": "1935/36", "club": "c0627-1899" },
+      { "season": "1936/37", "club": "c0627-1899" },
+      { "season": "1937/38", "club": "c0627-1899" },
+      { "season": "1938/39", "club": "c0627-1899" },
+      { "season": "1939/40", "club": "c0627-1899" },
+      { "season": "1940/41", "club": "c0627-1899" },
+      { "season": "1941/42", "club": "c1555-1909" },
+      { "season": "1942/43", "club": "c1555-1909" },
+      { "season": "1943/44", "club": "c1555-1909" },
+      { "season": "1944/45", "club": "c1555-1909" },
+      { "season": "1945/46", "club": "c0008-1898" },
+      { "season": "1945/46", "club": "c0197-1996" },
+      { "season": "1946/47", "club": "c0008-1898" },
+      { "season": "1946/47", "club": "c0197-1996" },
+      { "season": "1947/48", "club": "c1337-1917" },
+      { "season": "1948/49", "club": "c1326-1901", "apps": 30, "goals": 11 },
+      { "season": "1949/50", "club": "c1326-1901", "apps": 20, "goals": 1 },
+      { "season": "1949/50", "club": "c1679-1917", "apps": 23, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1933, "to": 1933 },
+      { "team": "CHI", "from": 1934, "to": 1934 },
+      { "team": "CHI", "from": 1935, "to": 1935 },
+      { "team": "CHI", "from": 1936, "to": 1936 },
+      { "team": "CHI", "from": 1937, "to": 1937 },
+      { "team": "CHI", "from": 1938, "to": 1938 },
+      { "team": "CHI", "from": 1939, "to": 1939 },
+      { "team": "CHI", "from": 1940, "to": 1940 },
+      { "team": "CHI", "from": 1941, "to": 1941 },
+      { "team": "CHI", "from": 1942, "to": 1942 },
+      { "team": "CHI", "from": 1943, "to": 1943 },
+      { "team": "CHI", "from": 1944, "to": 1944 },
+      { "team": "CHI", "from": 1945, "to": 1945 },
+      { "team": "CHI", "from": 1946, "to": 1946 },
+      { "team": "CHI", "from": 1947, "to": 1947 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AYS" }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Konrad Hawelka", "given": "Konrad", "family": "Hawelka" },
+  "born": "1969",
+  "nationality": "AUT",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1995,
+    "mainClub": "c0285-1903",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1985/86", "club": "c1743-1960", "apps": 34, "goals": 0 },
+      { "season": "1986/87", "club": "c0264-1921" },
+      { "season": "1987/88", "club": "c0264-1921" },
+      { "season": "1988/89", "club": "c0285-1903" },
+      { "season": "1989/90", "club": "c0285-1903" },
+      { "season": "1990/91", "club": "c0285-1903" },
+      { "season": "1991/92", "club": "c0285-1903" },
+      { "season": "1992/93", "club": "c0285-1903" },
+      { "season": "1993/94", "club": "c0285-1903" },
+      { "season": "1994/95", "club": "c0285-1903" },
+      { "season": "1995/96", "club": "c0285-1903" },
+      { "season": "1996/97", "club": "c0285-1903" },
+      { "season": "1997/98", "club": "c0132-1895" },
+      { "season": "1998/99", "club": "c0132-1895" },
+      { "season": "1999/00", "club": "c0132-1895" },
+      { "season": "2001/02", "club": "c0117-1917" },
+      { "season": "2002/03", "club": "c0117-1917" }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "squad": "U18", "from": 1986, "to": 1986 },
+      { "team": "AUT", "squad": "U18", "from": 1987, "to": 1987 },
+      { "team": "AUT", "squad": "U20", "from": 1988, "to": 1988 },
+      { "team": "AUT", "squad": "U21", "from": 1989, "to": 1989 },
+      { "team": "AUT", "squad": "U21", "from": 1990, "to": 1990 },
+      { "team": "AUT", "squad": "U21", "from": 1991, "to": 1991 },
+      { "team": "AUT", "squad": "U23", "from": 1991, "to": 1991 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BIL" }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": { "known": "William Dodd", "given": "William", "family": "Dodd" },
+  "born": "1899",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "formation": "3-2-2-3",
+    "otherFormations": ["2-3-2-3", "2-3-5"],
+    "characteristics": { "mentality": 4, "developing": 0, "motivating": 0 },
+    "spells": [
+      { "team": "c0903-1941", "from": 1939, "to": 1941 },
+      { "team": "c1146-1949", "from": 1941, "to": 1943 },
+      { "teamName": "Ypiranga de Camatuba", "from": 1941, "to": 1945 },
+      { "teamName": "Najm Umm Nakhil", "from": 1942, "to": 1945 },
+      { "team": "c1146-1949", "from": 1944, "to": 1946 },
+      { "team": "c0903-1941", "from": 1945, "to": 1948 },
+      { "teamName": "SV Berkbroek", "from": 1951, "to": 1955 },
+      { "teamName": "Hamar Swifts", "from": 1955, "to": 1955 },
+      { "teamName": "Sluisdam", "from": 1956, "to": 1956 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DOD" }
+  }
+}

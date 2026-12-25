@@ -1,0 +1,25 @@
+{
+  "name": { "known": "João Tomasini", "given": "João", "family": "Tomasini" },
+  "born": "1919",
+  "nationality": "BRA",
+  "coach": {
+    "stature": 137,
+    "formation": "4-1-4-1",
+    "otherFormations": ["4-4-1-1", "4-4-2", "4-1-2-1-2", "4-3-1-2", "4-2-3-1", "1-3-3-3", "3-3-1-3"],
+    "characteristics": { "mentality": 3, "discipline": 2, "developing": 0, "motivating": -1 },
+    "spells": [
+      { "teamName": "Millworth Athletic", "from": 1957, "to": 1957 },
+      { "team": "c1777-1882", "from": 1957, "to": 1962 },
+      { "team": "c1506-1881", "from": 1962, "to": 1963 },
+      { "team": "c1782-1950", "from": 1963, "to": 1963 },
+      { "team": "c1678-1943", "from": 1963, "to": 1969 },
+      { "team": "AUT", "from": 1970, "to": 1977 },
+      { "team": "c0625-1890", "from": 1978, "to": 1979 },
+      { "teamName": "Sártelek FC", "from": 1980, "to": 1985 },
+      { "team": "c1688-1900", "from": 1986, "to": 1986 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EOT" }
+  }
+}

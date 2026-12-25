@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Marians Krūmiņš", "given": "Marians", "family": "Krūmiņš" },
+  "born": "1976",
+  "nationality": "LVA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2002,
+    "mainClub": "c0333-1949",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1996", "club": "c1706-1910" },
+      { "season": "1997", "club": "c1706-1910" },
+      { "season": "1998", "club": "c1706-1910" },
+      { "season": "1999", "club": "c1706-1910" },
+      { "season": "2000", "club": "c1706-1910" },
+      { "season": "2000", "club": "c0333-1949" },
+      { "season": "2001", "club": "c0333-1949" },
+      { "season": "2002", "club": "c0333-1949" },
+      { "season": "2003", "club": "c0333-1949" },
+      { "season": "2004", "club": "c0333-1949" },
+      { "season": "2005", "club": "c0333-1949" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JIQ" }
+  }
+}

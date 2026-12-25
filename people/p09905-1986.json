@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Sergio Rennie", "given": "Sergio", "family": "Rennie" },
+  "born": "1986",
+  "nationality": "ESP",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2012,
+    "mainClub": "c1740-1932",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 194,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c0078-1908" },
+      { "season": "2004", "club": "c1818-1967" },
+      { "season": "2005/06", "club": "c0078-1908" },
+      { "season": "2006/07", "club": "c0078-1908" },
+      { "season": "2006/07", "club": "c1727-1915", "apps": 22, "goals": 0 },
+      { "season": "2007/08", "club": "c0078-1908" },
+      { "season": "2008/09", "club": "c1583-1968", "apps": 21, "goals": 4 },
+      { "season": "2009/10", "club": "c0450-1940", "apps": 25, "goals": 2 },
+      { "season": "2010/11", "club": "c1762-1888" },
+      { "season": "2011/12", "club": "c1762-1888" },
+      { "season": "2012/13", "club": "c1740-1932" },
+      { "season": "2013/14", "club": "c1740-1932" },
+      { "season": "2014/15", "club": "c1740-1932" },
+      { "season": "2015/16", "club": "c0791-1896", "apps": 30, "goals": 3 },
+      { "season": "2016/17", "club": "c0791-1896", "apps": 19, "goals": 0 },
+      { "season": "2017/18", "club": "c0791-1896", "apps": 7, "goals": 0 },
+      { "season": "2018/19", "club": "c0441-1914", "apps": 24, "goals": 5 },
+      { "season": "2019/20", "clubName": "Makenu Stars", "apps": 23, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2005, "to": 2005 },
+      { "team": "ESP", "from": 2006, "to": 2006 },
+      { "team": "ESP", "from": 2007, "to": 2007 },
+      { "team": "ESP", "from": 2008, "to": 2008 },
+      { "team": "ESP", "from": 2009, "to": 2009 },
+      { "team": "ESP", "from": 2010, "to": 2010 },
+      { "team": "ESP", "from": 2011, "to": 2011 },
+      { "team": "ESP", "from": 2012, "to": 2012 },
+      { "team": "ESP", "from": 2013, "to": 2013 },
+      { "team": "ESP", "from": 2014, "to": 2014 },
+      { "team": "ESP", "from": 2015, "to": 2015 },
+      { "team": "ESP", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LEB" }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": { "known": "Bengt Tyrén", "given": "Bengt", "family": "Tyrén" },
+  "born": "1963",
+  "nationality": "SWE",
+  "coach": {
+    "stature": 137,
+    "formation": "4-2-2-2",
+    "otherFormations": ["3-4-3", "3-4-1-2", "5-3-2", "4-3-3", "4-2-3-1"],
+    "characteristics": { "mentality": 3, "developing": 2, "motivating": -1 },
+    "spells": [
+      { "team": "c0873-1900", "from": 2009, "to": 2011 },
+      { "team": "c0019-1899", "from": 2011, "to": 2016 },
+      { "team": "c0019-1899", "from": 2017, "to": 2018 },
+      { "team": "ITA", "from": 2018, "to": 2022 },
+      { "team": "c0019-1899", "from": 2023, "to": 2023 },
+      { "team": "c0979-1927", "from": 2025, "to": 2026 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BFN" }
+  }
+}

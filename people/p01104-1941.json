@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Florin Vlăduță", "given": "Florin", "family": "Vlăduță" },
+  "born": "1941",
+  "nationality": "ROU",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1963,
+    "mainClub": "c1373-1943",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 99,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1958/59", "clubName": "Espérance Sidi Rimal" },
+      { "season": "1959/60", "clubName": "Espérance Sidi Rimal" },
+      { "season": "1960/61", "clubName": "Espérance Sidi Rimal" },
+      { "season": "1960/61", "club": "c0899-1917", "apps": 27, "goals": 3 },
+      { "season": "1961/62", "club": "c1151-1954", "apps": 4, "goals": 0 },
+      { "season": "1962/63", "club": "c1619-1928" },
+      { "season": "1963/64", "club": "c1373-1943", "apps": 14, "goals": 0 },
+      { "season": "1964/65", "club": "c1373-1943", "apps": 26, "goals": 1 },
+      { "season": "1965/66", "club": "c1373-1943", "apps": 25, "goals": 1 },
+      { "season": "1966/67", "club": "c1373-1943", "apps": 23, "goals": 1 },
+      { "season": "1967/68", "club": "c0504-1974", "apps": 29, "goals": 0 },
+      { "season": "1968/69", "club": "c0504-1974", "apps": 21, "goals": 0 },
+      { "season": "1969/70", "club": "c0504-1974", "apps": 19, "goals": 0 },
+      { "season": "1970/71", "club": "c0504-1974", "apps": 21, "goals": 1 },
+      { "season": "1971/72", "club": "c0504-1974", "apps": 10, "goals": 0 },
+      { "season": "1972/73", "club": "c0504-1974", "apps": 5, "goals": 0 },
+      { "season": "1973/74", "club": "c0504-1974", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1964, "to": 1964 },
+      { "team": "ROU", "from": 1965, "to": 1965 },
+      { "team": "ROU", "from": 1966, "to": 1966 },
+      { "team": "ROU", "from": 1967, "to": 1967 },
+      { "team": "ROU", "from": 1968, "to": 1968 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VRV" }
+  }
+}

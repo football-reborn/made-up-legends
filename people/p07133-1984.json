@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Martín Montaldo", "given": "Martín", "family": "Montaldo" },
+  "born": "1984",
+  "nationality": "URU",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2011,
+    "mainClub": "c0685-1912",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2005", "club": "c1836-1916", "apps": 40, "goals": 19 },
+      { "season": "2006", "club": "c1836-1916", "apps": 0, "goals": 0 },
+      { "season": "2006", "club": "c0685-1912", "apps": 20, "goals": 10 },
+      { "season": "2007", "club": "c0685-1912", "apps": 23, "goals": 10 },
+      { "season": "2008", "club": "c0685-1912", "apps": 15, "goals": 12 },
+      { "season": "2009", "club": "c0685-1912", "apps": 28, "goals": 10 },
+      { "season": "2010", "club": "c0685-1912", "apps": 23, "goals": 14 },
+      { "season": "2011", "club": "c0393-1920", "apps": 29, "goals": 12 },
+      { "season": "2012", "club": "c0393-1920", "apps": 22, "goals": 3 },
+      { "season": "2013/14", "club": "c0393-1920", "apps": 3, "goals": 0 },
+      { "season": "2013", "club": "c0221-1912", "apps": 28, "goals": 6 },
+      { "season": "2013/14", "club": "c0179-1974", "apps": 0, "goals": 0 },
+      { "season": "2014", "club": "c0221-1912", "apps": 4, "goals": 0 },
+      { "season": "2015", "club": "c0685-1912" },
+      { "season": "2016", "club": "c0685-1912" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UYG" }
+  }
+}

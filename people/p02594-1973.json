@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Kazuya Ogawa", "given": "Kazuya", "family": "Ogawa" },
+  "born": "1973",
+  "nationality": "JPN",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2001,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1994/95", "club": "c0772-1931" },
+      { "season": "1995/96", "club": "c0376-1907", "apps": 34, "goals": 2 },
+      { "season": "1996/97", "club": "c0376-1907", "apps": 22, "goals": 0 },
+      { "season": "1997/98", "club": "c0376-1907", "apps": 21, "goals": 1 },
+      { "season": "1998/99", "club": "c0376-1907", "apps": 21, "goals": 0 },
+      { "season": "1999/00", "club": "c0376-1907", "apps": 26, "goals": 0 },
+      { "season": "2000/01", "club": "c0248-1927", "apps": 26, "goals": 1 },
+      { "season": "2001/02", "club": "c0248-1927", "apps": 31, "goals": 1 },
+      { "season": "2002/03", "club": "c0248-1927", "apps": 33, "goals": 2 },
+      { "season": "2003/04", "club": "c0248-1927", "apps": 28, "goals": 0 },
+      { "season": "2004/05", "club": "c0248-1927", "apps": 27, "goals": 0 },
+      { "season": "2005/06", "club": "c0248-1927", "apps": 39, "goals": 0 },
+      { "season": "2006/07", "club": "c0248-1927", "apps": 22, "goals": 0 },
+      { "season": "2007/08", "club": "c0248-1927", "apps": 19, "goals": 0 },
+      { "season": "2008/09", "club": "c0248-1927", "apps": 8, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "squad": "U16", "from": 1989, "to": 1989 },
+      { "team": "JPN", "squad": "U16", "from": 1990, "to": 1990 },
+      { "team": "JPN", "squad": "U18", "from": 1992, "to": 1992 },
+      { "team": "JPN", "squad": "U21", "from": 1995, "to": 1995 },
+      { "team": "JPN", "squad": "U23", "from": 1996, "to": 1996 },
+      { "team": "JPN", "from": 1997, "to": 1997 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DEM" }
+  }
+}

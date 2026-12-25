@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Jocelyn Kalfayan", "given": "Jocelyn", "family": "Kalfayan" },
+  "born": "1994",
+  "nationality": "FRA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2020,
+    "mainClub": "c1688-1900",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2012/13", "clubName": "Associação Jacuuna" },
+      { "season": "2013/14", "clubName": "Associação Jacuuna" },
+      { "season": "2014/15", "clubName": "Associação Jacuuna" },
+      { "season": "2015/16", "clubName": "Leehoven" },
+      { "season": "2016/17", "clubName": "Leehoven" },
+      { "season": "2017/18", "clubName": "Leehoven" },
+      { "season": "2018/19", "clubName": "Leehoven" },
+      { "season": "2019/20", "club": "c1688-1900" },
+      { "season": "2020/21", "club": "c1688-1900" },
+      { "season": "2021/22", "clubName": "Clube Atlético Jurutuba" },
+      { "season": "2023/24", "clubName": "Pro Albinone" },
+      { "season": "2024/25", "clubName": "Pro Albinone" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WGV" }
+  }
+}

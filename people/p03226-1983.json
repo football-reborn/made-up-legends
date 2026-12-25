@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Serge Gnato", "given": "Serge", "family": "Gnato" },
+  "born": "1983",
+  "nationality": "CIV",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2009,
+    "mainClub": "c0074-1997",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 42,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "c0074-1997", "apps": 6, "goals": 0 },
+      { "season": "2003/04", "club": "c0074-1997", "apps": 18, "goals": 0 },
+      { "season": "2004/05", "club": "c0074-1997", "apps": 24, "goals": 0 },
+      { "season": "2005/06", "club": "c0074-1997", "apps": 26, "goals": 0 },
+      { "season": "2006/07", "club": "c0074-1997", "apps": 16, "goals": 1 },
+      { "season": "2007/08", "club": "c0074-1997", "apps": 33, "goals": 0 },
+      { "season": "2008/09", "club": "c0074-1997", "apps": 27, "goals": 1 },
+      { "season": "2009/10", "club": "c0781-1915", "apps": 8, "goals": 0 },
+      { "season": "2010/11", "club": "c0781-1915", "apps": 18, "goals": 0 },
+      { "season": "2011/12", "club": "c0781-1915", "apps": 30, "goals": 0 },
+      { "season": "2012/13", "clubName": "Yangryeong FC", "apps": 6, "goals": 1 },
+      { "season": "2012/13", "club": "c0781-1915", "apps": 8, "goals": 0 },
+      { "season": "2013/14", "club": "c0781-1915", "apps": 16, "goals": 0 },
+      { "season": "2014/15", "clubName": "Yangryeong FC", "apps": 4, "goals": 0 },
+      { "season": "2014/15", "club": "c0781-1915", "apps": 10, "goals": 0 },
+      { "season": "2015/16", "club": "c0781-1915", "apps": 21, "goals": 0 },
+      { "season": "2016/17", "club": "c0781-1915", "apps": 33, "goals": 0 },
+      { "season": "2017/18", "club": "c0781-1915", "apps": 7, "goals": 0 },
+      { "season": "2018/19", "club": "c0781-1915", "apps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZLD" }
+  }
+}

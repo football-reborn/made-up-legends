@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Sebastian Svensson", "given": "Sebastian", "family": "Svensson" },
+  "born": "1999",
+  "nationality": "SWE",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2025,
+    "mainClub": "c0279-1987",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 175,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 156,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2018", "club": "c1174-1956", "apps": 15, "goals": 0 },
+      { "season": "2019", "club": "c1174-1956", "apps": 7, "goals": 0 },
+      { "season": "2020", "club": "c1174-1956", "apps": 40, "goals": 1 },
+      { "season": "2021/22", "clubName": "Fibeka Albion", "apps": 28, "goals": 0 },
+      { "season": "2021", "club": "c1174-1956", "apps": 13, "goals": 1 },
+      { "season": "2022/23", "club": "c1684-1940", "apps": 16, "goals": 2 },
+      { "season": "2023/24", "club": "c1684-1940", "apps": 14, "goals": 0 },
+      { "season": "2024/25", "club": "c1684-1940", "apps": 20, "goals": 0 },
+      { "season": "2024/25", "club": "c0637-1911", "apps": 15, "goals": 3 },
+      { "season": "2025/26", "club": "c0637-1911", "apps": 23, "goals": 0 },
+      { "season": "2026/27", "club": "c0637-1911", "apps": 35, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 2020, "to": 2020, "caps": 2, "goals": 1 },
+      { "team": "SWE", "from": 2021, "to": 2021, "caps": 7, "goals": 0 },
+      { "team": "SWE", "from": 2022, "to": 2022, "caps": 12, "goals": 4 },
+      { "team": "SWE", "from": 2023, "to": 2023, "caps": 2, "goals": 0 },
+      { "team": "SWE", "from": 2024, "to": 2024, "caps": 3, "goals": 0 },
+      { "team": "SWE", "from": 2025, "to": 2025, "caps": 5, "goals": 0 },
+      { "team": "SWE", "from": 2026, "to": 2026, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SUS" }
+  }
+}

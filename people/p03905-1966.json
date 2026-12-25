@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Mesut Ruschke", "given": "Mesut", "family": "Ruschke" },
+  "born": "1966",
+  "nationality": "GER",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1993,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 80,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1986/87", "club": "c0464-1924" },
+      { "season": "1986/87", "club": "c0472-1967" },
+      { "season": "1987/88", "club": "c0472-1967" },
+      { "season": "1988/89", "club": "c0472-1967" },
+      { "season": "1989/90", "club": "c0280-1902" },
+      { "season": "1990/91", "club": "c0280-1902" },
+      { "season": "1991/92", "club": "c0280-1902" },
+      { "season": "1992/93", "club": "c0766-1920" },
+      { "season": "1993/94", "club": "c0766-1920" },
+      { "season": "1994/95", "club": "c0766-1920" },
+      { "season": "1995/96", "club": "c0766-1920" },
+      { "season": "1996/97", "club": "c0766-1920" },
+      { "season": "1997/98", "club": "c0766-1920" },
+      { "season": "1998/99", "club": "c0766-1920" },
+      { "season": "1999/00", "clubName": "Nadi Bir Fajr" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "U18", "from": 1984, "to": 1984 },
+      { "team": "GER", "squad": "U18", "from": 1985, "to": 1985 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LEV" }
+  }
+}

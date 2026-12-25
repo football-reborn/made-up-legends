@@ -1,0 +1,17 @@
+{
+  "name": "Olympique Vilfort",
+  "shortName": "VIF",
+  "country": "FRA",
+  "founded": "1985",
+  "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "gladius" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#3a72c8", "socks": "#7fbcdc" },
+      "away": { "shirt": "#3a72c8", "shorts": "#7fbcdc", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Viraria Turrium", "cloneShortName": "DTF" }
+  }
+}

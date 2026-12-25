@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Stevie Brannan", "given": "Stevie", "family": "Brannan" },
+  "born": "1943",
+  "nationality": "SCO",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1969,
+    "mainClub": "c0633-1897",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 213,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 232,
+        "determination": 250,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1962", "clubName": "FC Eichburg", "apps": 14, "goals": 7 },
+      { "season": "1962", "club": "c0633-1897", "apps": 25, "goals": 12 },
+      { "season": "1963", "club": "c0633-1897", "apps": 5, "goals": 1 },
+      { "season": "1964", "club": "c0633-1897", "apps": 26, "goals": 15 },
+      { "season": "1965", "club": "c0633-1897", "apps": 26, "goals": 9 },
+      { "season": "1966", "club": "c0633-1897", "apps": 26, "goals": 20 },
+      { "season": "1967", "club": "c0633-1897", "apps": 26, "goals": 19 },
+      { "season": "1968", "club": "c0633-1897", "apps": 26, "goals": 12 },
+      { "season": "1969", "club": "c0633-1897", "apps": 26, "goals": 22 },
+      { "season": "1969/70", "club": "c0979-1927", "apps": 27, "goals": 25 },
+      { "season": "1970/71", "club": "c0979-1927", "apps": 17, "goals": 12 },
+      { "season": "1971", "club": "c0633-1897", "apps": 15, "goals": 15 },
+      { "season": "1972", "club": "c0633-1897", "apps": 26, "goals": 15 }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1961, "to": 1961, "caps": 2, "goals": 4 },
+      { "team": "SCO", "from": 1962, "to": 1962, "caps": 12, "goals": 11 },
+      { "team": "SCO", "from": 1963, "to": 1963 },
+      { "team": "SCO", "from": 1964, "to": 1964 },
+      { "team": "SCO", "from": 1965, "to": 1965, "caps": 5, "goals": 4 },
+      { "team": "SCO", "from": 1966, "to": 1966, "caps": 5, "goals": 6 },
+      { "team": "SCO", "from": 1967, "to": 1967, "caps": 3, "goals": 1 },
+      { "team": "SCO", "from": 1968, "to": 1968, "caps": 3, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YHQ" }
+  }
+}

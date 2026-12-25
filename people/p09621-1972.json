@@ -1,0 +1,23 @@
+{
+  "name": { "known": "Ștefan Vlădescu", "given": "Ștefan", "family": "Vlădescu" },
+  "born": "1972",
+  "nationality": "ROU",
+  "coach": {
+    "stature": 137,
+    "formation": "4-3-2-1",
+    "otherFormations": ["4-6-0", "4-1-4-1", "4-2-2-2", "4-1-2-1-2", "5-3-2", "4-3-3"],
+    "characteristics": { "pressing": 5, "passingStyle": 1, "mentality": 3, "developing": 0, "motivating": 0 },
+    "spells": [
+      { "team": "c0467-1896", "from": 2007, "to": 2012 },
+      { "team": "ARG", "from": 2012, "to": 2018 },
+      { "team": "URU", "from": 2019, "to": 2020 },
+      { "team": "c1156-1909", "from": 2020, "to": 2021 },
+      { "team": "c1214-1943", "from": 2021, "to": 2023 },
+      { "team": "c0221-1912", "from": 2023, "to": 2024 },
+      { "team": "c0467-1896", "from": 2026, "to": 2026 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LPU" }
+  }
+}

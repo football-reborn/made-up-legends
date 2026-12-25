@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Lamine Konté", "given": "Lamine", "family": "Konté" },
+  "born": "1997",
+  "nationality": "SEN",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2023,
+    "mainClub": "c0135-1965",
+    "categories": {
+      "technical": 137,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 118,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c0637-1911", "apps": 15, "goals": 0 },
+      { "season": "2018/19", "club": "c0637-1911", "apps": 15, "goals": 5 },
+      { "season": "2018/19", "club": "c0806-1910", "apps": 12, "goals": 0 },
+      { "season": "2019/20", "club": "c0806-1910", "apps": 15, "goals": 0 },
+      { "season": "2020/21", "club": "c0806-1910", "apps": 21, "goals": 0 },
+      { "season": "2021/22", "club": "c0806-1910", "apps": 7, "goals": 0 },
+      { "season": "2022/23", "club": "c1453-1925", "apps": 6, "goals": 1 },
+      { "season": "2022/23", "club": "c0135-1965", "apps": 19, "goals": 0 },
+      { "season": "2022/23", "club": "c0806-1910" },
+      { "season": "2023/24", "club": "c0135-1965", "apps": 31, "goals": 4 },
+      { "season": "2024/25", "club": "c0135-1965", "apps": 26, "goals": 2 },
+      { "season": "2025/26", "club": "c0135-1965" }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "from": 2018, "to": 2018, "caps": 3, "goals": 0 },
+      { "team": "SEN", "from": 2019, "to": 2019, "caps": 4, "goals": 0 },
+      { "team": "SEN", "from": 2020, "to": 2020, "caps": 2, "goals": 0 },
+      { "team": "SEN", "from": 2021, "to": 2021, "caps": 6, "goals": 3 },
+      { "team": "SEN", "from": 2022, "to": 2022, "caps": 7, "goals": 0 },
+      { "team": "SEN", "from": 2023, "to": 2023, "caps": 4, "goals": 0 },
+      { "team": "SEN", "from": 2024, "to": 2024, "caps": 2, "goals": 0 },
+      { "team": "SEN", "from": 2025, "to": 2025, "caps": 4, "goals": 1 },
+      { "team": "SEN", "from": 2026, "to": 2026, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WGS" }
+  }
+}

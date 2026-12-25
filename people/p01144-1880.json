@@ -1,0 +1,34 @@
+{
+  "name": { "known": "Bart Vermandere", "given": "Bart", "family": "Vermandere" },
+  "born": "1880",
+  "nationality": "BEL",
+  "coach": {
+    "stature": 175,
+    "formation": "2-3-5",
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 5,
+      "discipline": -1,
+      "reading": 2,
+      "developing": 1,
+      "motivating": 1
+    },
+    "spells": [
+      { "teamName": "Petrolul Bracea", "from": 1912, "to": 1912 },
+      { "teamName": "Minata FC", "from": 1914, "to": 1915 },
+      { "teamName": "Huaning United", "from": 1916, "to": 1920 },
+      { "team": "c0309-1857", "from": 1918, "to": 1920 },
+      { "team": "c1241-1862", "from": 1921, "to": 1924 },
+      { "team": "c1354-1914", "from": 1925, "to": 1932 },
+      { "team": "ENG", "from": 1935, "to": 1937, "caretaker": true },
+      { "teamName": "SV Hasselhausen", "from": 1936, "to": 1937 },
+      { "team": "ENG", "from": 1937, "to": 1937, "caretaker": true },
+      { "team": "c1033-1876", "from": 1938, "to": 1940 },
+      { "teamName": "Figo Stars", "from": 1940, "to": 1940 }
+    ]
+  },
+  "referee": {},
+  "extensions": {
+    "footballReborn": { "dnaCode": "GTA" }
+  }
+}

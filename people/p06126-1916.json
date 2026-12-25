@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Alejandro Duarte", "given": "Alejandro", "family": "Duarte" },
+  "born": "1916",
+  "nationality": "PER",
+  "appearance": { "height": 166 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1942,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 118,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 80,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1934/35", "club": "c0095-1906", "apps": 40, "goals": 11 },
+      { "season": "1935/36", "club": "c0095-1906", "apps": 38, "goals": 13 },
+      { "season": "1936/37", "club": "c0880-1880", "apps": 41, "goals": 14 },
+      { "season": "1937/38", "club": "c0880-1880", "apps": 39, "goals": 11 },
+      { "season": "1938/39", "club": "c0865-1887", "apps": 26, "goals": 8 },
+      { "season": "1939/40", "club": "c0865-1887", "apps": 20, "goals": 11 },
+      { "season": "1940/41", "club": "c0865-1887", "apps": 23, "goals": 6 },
+      { "season": "1941/42", "club": "c0865-1887", "apps": 8, "goals": 0 },
+      { "season": "1941/42", "club": "c0202-1880", "apps": 11, "goals": 1 },
+      { "season": "1942/43", "club": "c0202-1880", "apps": 33, "goals": 6 },
+      { "season": "1943/44", "club": "c0202-1880", "apps": 26, "goals": 2 },
+      { "season": "1944/45", "club": "c0202-1880", "apps": 29, "goals": 7 },
+      { "season": "1945/46", "club": "c0202-1880", "apps": 29, "goals": 3 },
+      { "season": "1945/46", "club": "c0434-1878", "apps": 2, "goals": 0 },
+      { "season": "1946/47", "club": "c0965-1902", "apps": 43, "goals": 9 },
+      { "season": "1947/48", "club": "c0965-1902", "apps": 30, "goals": 5 },
+      { "season": "1947/48", "club": "c0436-1891", "apps": 11, "goals": 4 },
+      { "season": "1948/49", "club": "c0436-1891", "apps": 39, "goals": 12 },
+      { "season": "1949/50", "club": "c0965-1902", "apps": 21, "goals": 5 },
+      { "season": "1949/50", "club": "c0436-1891", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "squad": "U21", "from": 1936, "to": 1936 },
+      { "team": "PER", "squad": "U21", "from": 1937, "to": 1937 },
+      { "team": "PER", "squad": "U21", "from": 1938, "to": 1938 },
+      { "team": "PER", "from": 1937, "to": 1937, "caps": 2, "goals": 1 },
+      { "team": "PER", "from": 1938, "to": 1938, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KUJ" }
+  }
+}

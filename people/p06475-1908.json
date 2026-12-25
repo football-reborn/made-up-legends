@@ -1,0 +1,127 @@
+{
+  "name": { "known": "József Pataj", "given": "József", "family": "Pataj" },
+  "born": "1908",
+  "nationality": "HUN",
+  "appearance": { "height": 169 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1933,
+    "mainClub": "c1712-1908",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 194,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1925/26", "club": "c0018-1943" },
+      { "season": "1926/27", "club": "c0018-1943", "apps": 12, "goals": 0 },
+      { "season": "1927/28", "club": "c0018-1943", "apps": 1, "goals": 0 },
+      { "season": "1928/29", "club": "c1155-1909", "apps": 33, "goals": 9 },
+      { "season": "1929/30", "club": "c1156-1909", "apps": 32, "goals": 5 },
+      { "season": "1930/31", "club": "c0126-1908", "apps": 34, "goals": 10 },
+      { "season": "1931/32", "club": "c0126-1908", "apps": 36, "goals": 19 },
+      { "season": "1932/33", "club": "c1712-1908", "apps": 32, "goals": 14 },
+      { "season": "1933/34", "club": "c1712-1908", "apps": 24, "goals": 9 },
+      { "season": "1934/35", "club": "c1712-1908", "apps": 20, "goals": 14 },
+      { "season": "1935/36", "club": "c1799-1910", "apps": 32, "goals": 13 },
+      { "season": "1936/37", "club": "c1799-1910", "apps": 30, "goals": 11 },
+      { "season": "1937/38", "club": "c1799-1910", "apps": 6, "goals": 2 },
+      { "season": "1937/38", "club": "c0868-1897", "apps": 19, "goals": 4 },
+      { "season": "1939/40", "club": "c0868-1897", "apps": 1, "goals": 1 },
+      { "season": "1939/40", "club": "c1515-1911", "apps": 19, "goals": 8 },
+      { "season": "1940/41", "club": "c1712-1908", "apps": 24, "goals": 5 },
+      { "season": "1941/42", "club": "c0979-1927", "apps": 15, "goals": 2 },
+      { "season": "1942/43", "club": "c0137-1903", "apps": 29, "goals": 11 },
+      { "season": "1943/44", "club": "c0137-1903", "apps": 25, "goals": 3 },
+      { "season": "1944/45", "club": "c1732-1911", "apps": 31, "goals": 4 },
+      { "season": "1945/46", "club": "c0003-1911", "apps": 23, "goals": 11 },
+      { "season": "1946/47", "clubName": "Achilles Sluismeer", "apps": 26, "goals": 10 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1933, "to": 1933 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "POQ" }
+  }
+}

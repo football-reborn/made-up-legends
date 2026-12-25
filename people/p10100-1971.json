@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Sebastian Brady", "given": "Sebastian", "family": "Brady" },
+  "born": "1971",
+  "nationality": "IRL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1997,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 80,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 156,
+        "ambition": 99,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1987/88", "clubName": "Ritun SC" },
+      { "season": "1988/89", "clubName": "Ritun SC" },
+      { "season": "1989/90", "clubName": "Ritun SC" },
+      { "season": "1990/91", "clubName": "Ritun SC" },
+      { "season": "1991/92", "club": "c0371-1915" },
+      { "season": "1992/93", "club": "c0376-1907", "apps": 25, "goals": 0 },
+      { "season": "1993/94", "club": "c0376-1907", "apps": 8, "goals": 0 },
+      { "season": "1994/95", "club": "c0376-1907", "apps": 4, "goals": 0 },
+      { "season": "1995/96", "club": "c0376-1907", "apps": 29, "goals": 1 },
+      { "season": "1996/97", "club": "c0376-1907", "apps": 17, "goals": 0 },
+      { "season": "1997/98", "club": "c0376-1907", "apps": 5, "goals": 0 },
+      { "season": "1998/99", "club": "c0376-1907", "apps": 5, "goals": 0 },
+      { "season": "1999/00", "club": "c0376-1907", "apps": 2, "goals": 0 },
+      { "season": "2000/01", "club": "c1252-1910", "apps": 9, "goals": 0 },
+      { "season": "2001/02", "club": "c1252-1910", "apps": 10, "goals": 0 },
+      { "season": "2002/03", "club": "c1252-1910", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "IRL", "from": 1992, "to": 1992 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NIS" }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Duncan Rudge", "given": "Duncan", "family": "Rudge" },
+  "born": "1978",
+  "nationality": "ENG",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2004,
+    "mainClub": "c0031-1920",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1998/99", "clubName": "Akagawa FC", "apps": 18, "goals": 1 },
+      { "season": "1998/99", "clubName": "Qingling United" },
+      { "season": "1999/00", "clubName": "Qingling United" },
+      { "season": "2000/01", "clubName": "Qingling United" },
+      { "season": "2001/02", "clubName": "Qingling United" },
+      { "season": "2002/03", "clubName": "Qingling United" },
+      { "season": "2004/05", "club": "c0031-1920" },
+      { "season": "2005/06", "club": "c0031-1920" },
+      { "season": "2006/07", "club": "c0031-1920" },
+      { "season": "2007/08", "club": "c0031-1920" },
+      { "season": "2008/09", "club": "c0031-1920" },
+      { "season": "2009/10", "club": "c1692-1879", "apps": 29, "goals": 0 },
+      { "season": "2010/11", "club": "c0852-1928", "apps": 7, "goals": 0 },
+      { "season": "2011/12", "club": "c0485-1923" },
+      { "season": "2012/13", "club": "c0485-1923" },
+      { "season": "2013/14", "club": "c0480-1963", "apps": 25, "goals": 0 },
+      { "season": "2014/15", "club": "c0480-1963", "apps": 2, "goals": 0 },
+      { "season": "2015/16", "clubName": "Qingling United" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 2008, "to": 2008 },
+      { "team": "ENG", "from": 2009, "to": 2009 },
+      { "team": "ENG", "from": 2010, "to": 2010 },
+      { "team": "ENG", "from": 2011, "to": 2011 },
+      { "team": "ENG", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LZO" }
+  }
+}

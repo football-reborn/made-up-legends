@@ -1,0 +1,110 @@
+{
+  "name": { "known": "Bernard Popadić", "given": "Bernard", "family": "Popadić" },
+  "born": "1927",
+  "nationality": "YUG",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1952,
+    "mainClub": "c0797-1927",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 232,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "nationalTeam": [
+      { "team": "YUG", "from": 1956, "to": 1956 },
+      { "team": "YUG", "from": 1957, "to": 1957 },
+      { "team": "YUG", "from": 1958, "to": 1958, "caps": 1, "goals": 1 },
+      { "team": "YUG", "from": 1959, "to": 1959, "caps": 1, "goals": 1 },
+      { "team": "YUG", "from": 1960, "to": 1960 },
+      { "team": "YUG", "from": 1961, "to": 1961 },
+      { "team": "YUG", "from": 1962, "to": 1962 },
+      { "team": "YUG", "from": 1963, "to": 1963, "caps": 5, "goals": 3 },
+      { "team": "YUG", "from": 1964, "to": 1964, "caps": 8, "goals": 4 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WUK" }
+  }
+}

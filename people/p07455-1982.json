@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Matt Pickersgill", "given": "Matt", "family": "Pickersgill" },
+  "born": "1982",
+  "nationality": "DEN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "LDM", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2008,
+    "mainClub": "c0630-1886",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 118,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 99,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2000/01", "clubName": "Be Quick Dorburg" },
+      { "season": "2001/02", "clubName": "Be Quick Dorburg" },
+      { "season": "2002/03", "clubName": "Be Quick Dorburg" },
+      { "season": "2003/04", "clubName": "Be Quick Dorburg" },
+      { "season": "2004/05", "club": "c0630-1886", "apps": 30, "goals": 2 },
+      { "season": "2005/06", "club": "c0630-1886", "apps": 28, "goals": 0 },
+      { "season": "2006/07", "club": "c0630-1886", "apps": 29, "goals": 3 },
+      { "season": "2007/08", "club": "c0630-1886", "apps": 29, "goals": 3 },
+      { "season": "2008/09", "club": "c0630-1886", "apps": 27, "goals": 3 },
+      { "season": "2009/10", "club": "c0630-1886", "apps": 26, "goals": 0 },
+      { "season": "2010/11", "club": "c0630-1886", "apps": 28, "goals": 0 },
+      { "season": "2011/12", "club": "c0630-1886", "apps": 28, "goals": 0 },
+      { "season": "2012/13", "club": "c0630-1886", "apps": 25, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 2006, "to": 2006 },
+      { "team": "DEN", "from": 2007, "to": 2007 },
+      { "team": "DEN", "from": 2008, "to": 2008 },
+      { "team": "DEN", "from": 2009, "to": 2009 },
+      { "team": "DEN", "from": 2010, "to": 2010 },
+      { "team": "DEN", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZUO" }
+  }
+}

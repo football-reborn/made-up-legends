@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Sigmund Wierzbicki", "given": "Sigmund", "family": "Wierzbicki" },
+  "born": "1952",
+  "nationality": "GER",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1977,
+    "mainClub": "c0808-1906",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 213,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 213,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 232,
+        "sportsmanship": 232,
+        "roleLearning": 232,
+        "consistency": 250,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1969", "club": "c0255-1916" },
+      { "season": "1970", "club": "c0255-1916" },
+      { "season": "1971", "club": "c0255-1916" },
+      { "season": "1972", "club": "c0255-1916" },
+      { "season": "1973", "club": "c0255-1916" },
+      { "season": "1974", "club": "c0808-1906" },
+      { "season": "1975", "club": "c0808-1906" },
+      { "season": "1976", "club": "c0808-1906" },
+      { "season": "1977", "club": "c0808-1906" },
+      { "season": "1978", "club": "c0808-1906" },
+      { "season": "1979", "club": "c0808-1906" },
+      { "season": "1980", "club": "c0808-1906" },
+      { "season": "1981", "club": "c0808-1906" },
+      { "season": "1982", "club": "c0808-1906" },
+      { "season": "1983", "club": "c0808-1906" },
+      { "season": "1984", "club": "c0808-1906" },
+      { "season": "1985", "club": "c0808-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1971, "to": 1971 },
+      { "team": "GER", "from": 1972, "to": 1972 },
+      { "team": "GER", "from": 1973, "to": 1973 },
+      { "team": "GER", "from": 1974, "to": 1974 },
+      { "team": "GER", "from": 1975, "to": 1975 },
+      { "team": "GER", "from": 1976, "to": 1976 },
+      { "team": "GER", "from": 1977, "to": 1977 },
+      { "team": "GER", "from": 1978, "to": 1978 },
+      { "team": "GER", "from": 1979, "to": 1979 },
+      { "team": "GER", "from": 1980, "to": 1980 },
+      { "team": "GER", "from": 1981, "to": 1981 },
+      { "team": "GER", "from": 1982, "to": 1982 },
+      { "team": "GER", "from": 1983, "to": 1983 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NEE" }
+  }
+}

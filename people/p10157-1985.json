@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Jack Gwyther", "given": "Jack", "family": "Gwyther" },
+  "born": "1985",
+  "nationality": "WAL",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2011,
+    "mainClub": "c0996-1930",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006/07", "clubName": "VV Katdijk" },
+      { "season": "2007/08", "club": "c0999-1908", "apps": 22, "goals": 0 },
+      { "season": "2008/09", "club": "c0999-1908", "apps": 24, "goals": 0 },
+      { "season": "2009/10", "club": "c0999-1908", "apps": 10, "goals": 0 },
+      { "season": "2010/11", "club": "c0999-1908", "apps": 24, "goals": 0 },
+      { "season": "2011/12", "club": "c0999-1908", "apps": 21, "goals": 0 },
+      { "season": "2012/13", "club": "c0999-1908", "apps": 19, "goals": 0 },
+      { "season": "2013/14", "club": "c0999-1908", "apps": 19, "goals": 0 },
+      { "season": "2014/15", "club": "c0999-1908", "apps": 21, "goals": 3 },
+      { "season": "2015/16", "club": "c0999-1908", "apps": 21, "goals": 3 },
+      { "season": "2016/17", "club": "c0999-1908", "apps": 21, "goals": 0 },
+      { "season": "2017/18", "clubName": "Grupo Desportivo Espedo", "apps": 23, "goals": 1 },
+      { "season": "2018/19", "club": "c0331-1920", "apps": 21, "goals": 1 },
+      { "season": "2019/20", "clubName": "Górnik Radoany", "apps": 15, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "WAL", "from": 2008, "to": 2008, "caps": 1, "goals": 0 },
+      { "team": "WAL", "from": 2009, "to": 2009, "caps": 3, "goals": 1 },
+      { "team": "WAL", "from": 2010, "to": 2010, "caps": 2, "goals": 0 },
+      { "team": "WAL", "from": 2011, "to": 2011, "caps": 3, "goals": 0 },
+      { "team": "WAL", "from": 2012, "to": 2012 },
+      { "team": "WAL", "from": 2013, "to": 2013 },
+      { "team": "WAL", "from": 2014, "to": 2014 },
+      { "team": "WAL", "from": 2015, "to": 2015, "caps": 7, "goals": 0 },
+      { "team": "WAL", "from": 2016, "to": 2016, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GRN" }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Antoni Pasek", "given": "Antoni", "family": "Pasek" },
+  "born": "1992",
+  "nationality": "POL",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c1827-1901",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2013", "club": "c0120-1926", "apps": 0, "goals": 0 },
+      { "season": "2014", "club": "c0120-1926", "apps": 0, "goals": 0 },
+      { "season": "2015", "club": "c0300-1923", "apps": 0, "goals": 0 },
+      { "season": "2015", "clubName": "Kawamoto United", "apps": 8, "goals": 0 },
+      { "season": "2016", "club": "c0300-1923", "apps": 12, "goals": 0 },
+      { "season": "2016", "club": "c1840-1935", "apps": 14, "goals": 0 },
+      { "season": "2016", "clubName": "Olimpia Slaţa", "apps": 0, "goals": 0 },
+      { "season": "2017", "club": "c0300-1923", "apps": 1, "goals": 1 },
+      { "season": "2017", "clubName": "Espérance Dar Fajr", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "club": "c0386-1938", "apps": 20, "goals": 0 },
+      { "season": "2018/19", "club": "c0023-1948", "apps": 17, "goals": 2 },
+      { "season": "2018/19", "club": "c1827-1901", "apps": 15, "goals": 0 },
+      { "season": "2019/20", "club": "c1827-1901", "apps": 28, "goals": 0 },
+      { "season": "2020/21", "club": "c1827-1901", "apps": 37, "goals": 0 },
+      { "season": "2021/22", "club": "c1827-1901", "apps": 26, "goals": 0 },
+      { "season": "2022/23", "club": "c0378-1895", "apps": 5, "goals": 0 },
+      { "season": "2023/24", "club": "c0378-1895", "apps": 7, "goals": 0 },
+      { "season": "2024/25", "club": "c0378-1895", "apps": 12, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SAA" }
+  }
+}

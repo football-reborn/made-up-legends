@@ -1,0 +1,147 @@
+{
+  "name": { "known": "Alban Mariotti", "given": "Alban", "family": "Mariotti" },
+  "born": "1937",
+  "nationality": "FRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1966,
+    "mainClub": "c0888-1912",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1954", "club": "c0770-1907" },
+      { "season": "1955", "club": "c0770-1907" },
+      { "season": "1956", "club": "c0770-1907" },
+      { "season": "1957", "club": "c0770-1907" },
+      { "season": "1958", "club": "c0770-1907" },
+      { "season": "1958", "club": "c0465-1927" },
+      { "season": "1959", "club": "c0465-1927" },
+      { "season": "1959", "club": "c0633-1897" },
+      { "season": "1960", "club": "c0633-1897" },
+      { "season": "1961/62", "club": "c0770-1907" },
+      { "season": "1961", "club": "c0883-1916" },
+      { "season": "1962", "club": "c0883-1916" },
+      { "season": "1962", "club": "c0888-1912" },
+      { "season": "1963", "club": "c0888-1912" },
+      { "season": "1964", "club": "c0888-1912" },
+      { "season": "1964/65", "club": "c0464-1924" },
+      { "season": "1965/66", "club": "c0464-1924" },
+      { "season": "1966", "club": "c1364-1893", "apps": 7 },
+      { "season": "1966/67", "club": "c1252-1910" },
+      { "season": "1967/68", "club": "c1252-1910" },
+      { "season": "1968", "club": "c0340-2016" },
+      { "season": "1969", "club": "c0340-2016" },
+      { "season": "1969", "club": "c1101-1911", "apps": 12 },
+      { "season": "1970", "club": "c1101-1911", "apps": 5 },
+      { "season": "1971/72", "club": "c0770-1907" },
+      { "season": "1971/72", "club": "c0633-1897" },
+      { "season": "1971", "club": "c1472-1908", "apps": 8 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "U20", "from": 1957, "to": 1957 },
+      { "team": "FRA", "from": 1957, "to": 1957 },
+      { "team": "FRA", "from": 1958, "to": 1958 },
+      { "team": "FRA", "from": 1959, "to": 1959 },
+      { "team": "FRA", "from": 1960, "to": 1960 },
+      { "team": "FRA", "from": 1961, "to": 1961 },
+      { "team": "FRA", "from": 1962, "to": 1962 },
+      { "team": "FRA", "from": 1963, "to": 1963 },
+      { "team": "FRA", "from": 1964, "to": 1964 },
+      { "team": "FRA", "from": 1965, "to": 1965 },
+      { "team": "FRA", "from": 1966, "to": 1966 },
+      { "team": "FRA", "from": 1967, "to": 1967 },
+      { "team": "FRA", "from": 1968, "to": 1968 },
+      { "team": "FRA", "from": 1969, "to": 1969 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZZE" }
+  }
+}

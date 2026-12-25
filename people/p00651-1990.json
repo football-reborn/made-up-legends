@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Emiliano Ciampelli", "given": "Emiliano", "family": "Ciampelli" },
+  "born": "1990",
+  "nationality": "ITA",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2016,
+    "mainClub": "c0911-1905",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c0636-1954" },
+      { "season": "2010/11", "club": "c1214-1943" },
+      { "season": "2011/12", "club": "c1214-1943" },
+      { "season": "2012/13", "club": "c1214-1943" },
+      { "season": "2014/15", "club": "c0911-1905" },
+      { "season": "2015/16", "club": "c0911-1905" },
+      { "season": "2016/17", "club": "c0911-1905" },
+      { "season": "2017/18", "club": "c0911-1905" },
+      { "season": "2018/19", "club": "c0911-1905" },
+      { "season": "2019/20", "club": "c0911-1905" },
+      { "season": "2020/21", "club": "c0911-1905" },
+      { "season": "2021/22", "club": "c0911-1905" },
+      { "season": "2022/23", "club": "c0911-1905" },
+      { "season": "2023/24", "club": "c0911-1905" },
+      { "season": "2024/25", "club": "c0911-1905" },
+      { "season": "2025/26", "club": "c0648-1970", "apps": 20, "goals": 1 },
+      { "season": "2026/27", "club": "c0648-1970", "apps": 8, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2016, "to": 2016 },
+      { "team": "ITA", "from": 2017, "to": 2017 },
+      { "team": "ITA", "from": 2018, "to": 2018 },
+      { "team": "ITA", "from": 2019, "to": 2019 },
+      { "team": "ITA", "from": 2020, "to": 2020 },
+      { "team": "ITA", "from": 2021, "to": 2021 },
+      { "team": "ITA", "from": 2022, "to": 2022 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KME" }
+  }
+}

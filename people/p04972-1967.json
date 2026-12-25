@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Vivian Lynton", "given": "Vivian", "family": "Lynton" },
+  "born": "1967",
+  "nationality": "ENG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1992,
+    "mainClub": "c1840-1935",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1987", "clubName": "SS Corvanone" },
+      { "season": "1988", "clubName": "SS Corvanone" },
+      { "season": "1989", "clubName": "SS Corvanone" },
+      { "season": "1990", "clubName": "SS Corvanone" },
+      { "season": "1990", "club": "c1840-1935" },
+      { "season": "1991", "club": "c1840-1935" },
+      { "season": "1992", "club": "c1840-1935" },
+      { "season": "1993", "club": "c1840-1935" },
+      { "season": "1994", "club": "c1840-1935" },
+      { "season": "1994", "club": "c0228-1978" },
+      { "season": "1995", "clubName": "Borussia Kirchingen" },
+      { "season": "1995", "clubName": "SC Hagenheim" },
+      { "season": "1996", "club": "c1837-1919" },
+      { "season": "1996", "club": "c0691-1900" },
+      { "season": "1997", "club": "c0691-1900" },
+      { "season": "1998", "club": "c0691-1900" },
+      { "season": "1999", "club": "c0691-1900" },
+      { "season": "2000", "club": "c1015-1967", "apps": 11, "goals": 1 },
+      { "season": "2001", "club": "c1015-1967", "apps": 20, "goals": 5 },
+      { "season": "2002", "clubName": "Sporting Mokdong" },
+      { "season": "2003", "clubName": "CD Veganera" },
+      { "season": "2004", "club": "c1837-1919" },
+      { "season": "2004", "clubName": "Achilles Berkerk" },
+      { "season": "2005", "clubName": "Achilles Berkerk" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HEU" }
+  }
+}

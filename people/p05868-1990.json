@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Carlos Rangel Aguilar", "given": "Carlos", "family": "Rangel Aguilar" },
+  "born": "1990",
+  "nationality": "MEX",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2016,
+    "mainClub": "c1627-1957",
+    "categories": {
+      "technical": 42,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 137,
+      "goalkeeping": 194,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 23,
+        "offTheBall": 42,
+        "anticipation": 213,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 232,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 156,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2011/12", "clubName": "Racing Navazal" },
+      { "season": "2012/13", "club": "c1627-1957", "apps": 16, "goals": 0, "conceded": 15 },
+      { "season": "2013/14", "club": "c1627-1957", "apps": 34, "goals": 0, "conceded": 30 },
+      { "season": "2014/15", "club": "c1627-1957", "apps": 4, "goals": 0, "conceded": 1 },
+      { "season": "2014/15", "club": "c0378-1895", "apps": 0, "goals": 0 },
+      { "season": "2015/16", "club": "c0378-1895", "apps": 1, "goals": 0, "conceded": 0 },
+      { "season": "2016/17", "club": "c0378-1895", "apps": 15, "goals": 0, "conceded": 19 },
+      { "season": "2017/18", "club": "c0367-1979", "apps": 37, "goals": 0, "conceded": 34 },
+      { "season": "2018/19", "club": "c0367-1979", "apps": 38, "goals": 0, "conceded": 37 },
+      { "season": "2019/20", "club": "c0367-1979", "apps": 28, "goals": 0, "conceded": 31 },
+      { "season": "2020/21", "club": "c0367-1979", "apps": 38, "goals": 0, "conceded": 41 },
+      { "season": "2021/22", "club": "c0367-1979", "apps": 38, "goals": 0, "conceded": 45 },
+      { "season": "2022/23", "club": "c0367-1979", "apps": 38, "goals": 0, "conceded": 52 },
+      { "season": "2023/24", "club": "c0367-1979", "apps": 38, "goals": 0, "conceded": 39 },
+      { "season": "2024/25", "club": "c0367-1979", "apps": 38, "goals": 0, "conceded": 8 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SFZ" }
+  }
+}

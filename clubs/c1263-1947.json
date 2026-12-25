@@ -1,0 +1,17 @@
+{
+  "name": "Real Vetunkel",
+  "shortName": "VET",
+  "country": "ISR",
+  "founded": "1947",
+  "colours": { "primary": "#88282e", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-bend", "charge": "navis" },
+  "kits": [
+    {
+      "home": { "shirt": "#88282e", "shorts": "#7fbcdc", "socks": "#88282e" },
+      "away": { "shirt": "#7fbcdc", "shorts": "#88282e", "socks": "#7fbcdc" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Arvona Silvarum", "cloneShortName": "ARO" }
+  }
+}

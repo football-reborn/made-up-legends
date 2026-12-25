@@ -1,0 +1,124 @@
+{
+  "name": { "known": "John Bisset", "given": "John", "family": "Bisset" },
+  "born": "1925",
+  "nationality": "SCO",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1954,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 42,
+        "agility": 118,
+        "balance": 80,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 42,
+        "anticipation": 175,
+        "vision": 23,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 42,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1942/43", "club": "c1248-1950" },
+      { "season": "1943/44", "club": "c1248-1950" },
+      { "season": "1944/45", "club": "c1248-1950", "apps": 1, "goals": 0 },
+      { "season": "1945/46", "club": "c1248-1950", "apps": 1, "goals": 0 },
+      { "season": "1946/47", "club": "c1248-1950", "apps": 0, "goals": 0 },
+      { "season": "1947/48", "club": "c1248-1950", "apps": 1, "goals": 0 },
+      { "season": "1948/49", "club": "c1248-1950", "apps": 23, "goals": 0 },
+      { "season": "1949/50", "club": "c0376-1907" },
+      { "season": "1950/51", "club": "c0370-1909", "apps": 24, "goals": 0 },
+      { "season": "1951/52", "club": "c0376-1907", "apps": 1, "goals": 0 },
+      { "season": "1952/53", "club": "c0376-1907", "apps": 25, "goals": 0 },
+      { "season": "1953/54", "club": "c0376-1907", "apps": 30, "goals": 0 },
+      { "season": "1954/55", "club": "c0376-1907", "apps": 22, "goals": 0 },
+      { "season": "1955/56", "club": "c0376-1907", "apps": 8, "goals": 0 },
+      { "season": "1956/57", "club": "c0376-1907", "apps": 30, "goals": 0 },
+      { "season": "1957/58", "club": "c0376-1907", "apps": 10, "goals": 0 },
+      { "season": "1958/59", "club": "c0376-1907", "apps": 3, "goals": 0 },
+      { "season": "1959/60", "club": "c1248-1950", "apps": 34, "goals": 0 },
+      { "season": "1960/61", "club": "c1248-1950", "apps": 5, "goals": 0 },
+      { "season": "1961/62", "club": "c1248-1950", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1953, "to": 1953 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NFW" }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Gustav Sæbø", "given": "Gustav", "family": "Sæbø" },
+  "born": "1912",
+  "nationality": "NOR",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1938,
+    "mainClub": "c1505-1895",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1931/32", "club": "c1505-1895", "apps": 26, "goals": 23 },
+      { "season": "1932/33", "club": "c1505-1895", "apps": 27, "goals": 12 },
+      { "season": "1933/34", "club": "c1505-1895", "apps": 30, "goals": 15 },
+      { "season": "1934/35", "club": "c1294-1891", "apps": 29, "goals": 10 },
+      { "season": "1935/36", "club": "c1294-1891", "apps": 34, "goals": 9 },
+      { "season": "1936/37", "club": "c1294-1891", "apps": 23, "goals": 6 },
+      { "season": "1937/38", "club": "c1505-1895", "apps": 33, "goals": 19 },
+      { "season": "1938/39", "club": "c1505-1895", "apps": 31, "goals": 19 },
+      { "season": "1939/40", "club": "c1505-1895", "apps": 33, "goals": 28 },
+      { "season": "1940/41", "club": "c1505-1895", "apps": 33, "goals": 30 },
+      { "season": "1941/42", "club": "c1505-1895", "apps": 31, "goals": 27 },
+      { "season": "1942/43", "club": "c1505-1895", "apps": 24, "goals": 12 },
+      { "season": "1943/44", "club": "c1505-1895", "apps": 20, "goals": 15 },
+      { "season": "1944/45", "club": "c1505-1895", "apps": 14, "goals": 11 },
+      { "season": "1945/46", "club": "c1505-1895", "apps": 7, "goals": 7 }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "squad": "U23", "from": 1933, "to": 1933 },
+      { "team": "NOR", "squad": "U23", "from": 1934, "to": 1934 },
+      { "team": "NOR", "from": 1934, "to": 1934 },
+      { "team": "NOR", "from": 1935, "to": 1935 },
+      { "team": "NOR", "from": 1936, "to": 1936 },
+      { "team": "NOR", "from": 1937, "to": 1937 },
+      { "team": "NOR", "from": 1938, "to": 1938 },
+      { "team": "NOR", "from": 1939, "to": 1939 },
+      { "team": "NOR", "from": 1940, "to": 1940 },
+      { "team": "NOR", "from": 1941, "to": 1941 },
+      { "team": "NOR", "from": 1942, "to": 1942 },
+      { "team": "NOR", "from": 1943, "to": 1943 },
+      { "team": "NOR", "from": 1934, "to": 1934, "caps": 1, "goals": 2 },
+      { "team": "NOR", "from": 1936, "to": 1936, "caps": 1, "goals": 1 },
+      { "team": "NOR", "from": 1937, "to": 1937, "caps": 3, "goals": 0 },
+      { "team": "NOR", "from": 1938, "to": 1938, "caps": 7, "goals": 0 },
+      { "team": "NOR", "from": 1939, "to": 1939, "caps": 5, "goals": 0 },
+      { "team": "NOR", "from": 1940, "to": 1940, "caps": 6, "goals": 3 },
+      { "team": "NOR", "from": 1941, "to": 1941, "caps": 5, "goals": 1 },
+      { "team": "NOR", "from": 1942, "to": 1942, "caps": 5, "goals": 4 },
+      { "team": "NOR", "from": 1943, "to": 1943, "caps": 2, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TNG" }
+  }
+}

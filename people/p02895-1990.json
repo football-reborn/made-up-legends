@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Gorka Tarín", "given": "Gorka", "family": "Tarín" },
+  "born": "1990",
+  "nationality": "ESP",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2016,
+    "mainClub": "c1309-1927",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 232,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 250,
+        "agility": 194,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2007/08", "clubName": "Sporting Duhadu", "apps": 5, "goals": 1 },
+      { "season": "2008/09", "clubName": "Sporting Duhadu", "apps": 7, "goals": 2 },
+      { "season": "2009/10", "clubName": "FC Dutunu", "apps": 13, "goals": 3 },
+      { "season": "2010/11", "club": "c1556-2002", "apps": 23, "goals": 2 },
+      { "season": "2011/12", "club": "c0965-1902", "apps": 29, "goals": 5 },
+      { "season": "2012/13", "club": "c0621-1886", "apps": 9, "goals": 1 },
+      { "season": "2012/13", "club": "c0967-1890", "apps": 4, "goals": 0 },
+      { "season": "2013/14", "club": "c1307-1905", "apps": 22, "goals": 9 },
+      { "season": "2014/15", "club": "c1309-1927", "apps": 26, "goals": 4 },
+      { "season": "2015/16", "club": "c1309-1927", "apps": 4, "goals": 0 },
+      { "season": "2016/17", "club": "c1075-1908", "apps": 26, "goals": 18 },
+      { "season": "2017/18", "club": "c1075-1908", "apps": 11, "goals": 2 },
+      { "season": "2018/19", "clubName": "CS Târia", "apps": 13, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U19", "from": 2009, "to": 2009 },
+      { "team": "ESP", "squad": "U19", "from": 2010, "to": 2010 },
+      { "team": "ESP", "squad": "U21", "from": 2010, "to": 2010 },
+      { "team": "ESP", "squad": "U21", "from": 2011, "to": 2011 },
+      { "team": "ESP", "squad": "U21", "from": 2012, "to": 2012 },
+      { "team": "ESP", "from": 2014, "to": 2014, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OOW" }
+  }
+}

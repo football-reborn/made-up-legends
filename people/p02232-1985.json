@@ -1,0 +1,131 @@
+{
+  "name": { "known": "José Fraga da Mota", "given": "José", "family": "Fraga da Mota" },
+  "born": "1985",
+  "nationality": "BRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2011,
+    "mainClub": "c0818-1920",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 156,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c0893-1926" },
+      { "season": "2005/06", "club": "c0893-1926" },
+      { "season": "2006/07", "club": "c0893-1926" },
+      { "season": "2007/08", "club": "c0893-1926" },
+      { "season": "2007/08", "club": "c0590-1914" },
+      { "season": "2008/09", "club": "c0893-1926" },
+      { "season": "2008/09", "club": "c0590-1914" },
+      { "season": "2009/10", "club": "c1868-1916" },
+      { "season": "2010/11", "club": "c1868-1916" },
+      { "season": "2011/12", "club": "c0818-1920" },
+      { "season": "2012/13", "club": "c0818-1920" },
+      { "season": "2013", "club": "c1461-1980", "apps": 25, "goals": 9 },
+      { "season": "2014", "club": "c1461-1980", "apps": 20, "goals": 9 },
+      { "season": "2015/16", "club": "c0818-1920", "apps": 13, "goals": 2 },
+      { "season": "2015", "club": "c1461-1980", "apps": 13, "goals": 4 },
+      { "season": "2016", "club": "c1461-1980", "apps": 21, "goals": 13 },
+      { "season": "2017", "club": "c1461-1980", "apps": 18, "goals": 10 },
+      { "season": "2018/19", "club": "c0818-1920", "apps": 9, "goals": 1 },
+      { "season": "2018", "club": "c1461-1980", "apps": 16, "goals": 5 },
+      { "season": "2019/20", "clubName": "Union Sportive Yatufi", "apps": 6, "goals": 1 },
+      { "season": "2020/21", "clubName": "Apollon Anoia" },
+      { "season": "2021/22", "clubName": "Apollon Anoia" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2013, "to": 2013 },
+      { "team": "BRA", "from": 2014, "to": 2014 },
+      { "team": "BRA", "from": 2015, "to": 2015 },
+      { "team": "BRA", "from": 2016, "to": 2016 },
+      { "team": "BRA", "from": 2017, "to": 2017 },
+      { "team": "BRA", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GFF" }
+  }
+}

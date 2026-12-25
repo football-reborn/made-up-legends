@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Marián Prokeš", "given": "Marián", "family": "Prokeš" },
+  "born": "1943",
+  "nationality": "TCH",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1970,
+    "mainClub": "c0317-1880",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1962/63", "club": "c0553-1971" },
+      { "season": "1963/64", "club": "c0429-1889", "apps": 5, "goals": 0 },
+      { "season": "1964/65", "club": "c0429-1889", "apps": 10, "goals": 0 },
+      { "season": "1965/66", "club": "c0429-1889", "apps": 1, "goals": 0 },
+      { "season": "1966/67", "club": "c0317-1880", "apps": 29, "goals": 0 },
+      { "season": "1967/68", "club": "c0317-1880", "apps": 27, "goals": 1 },
+      { "season": "1968/69", "club": "c0317-1880", "apps": 26, "goals": 0 },
+      { "season": "1969/70", "club": "c0317-1880", "apps": 46, "goals": 5 },
+      { "season": "1970/71", "club": "c0621-1886", "apps": 0, "goals": 0 },
+      { "season": "1970/71", "club": "c0564-1893", "apps": 1, "goals": 0 },
+      { "season": "1971/72", "club": "c0621-1886" },
+      { "season": "1971/72", "club": "c0880-1880" },
+      { "season": "1972/73", "clubName": "Grupo Desportivo Alvaar", "apps": 22, "goals": 1 },
+      { "season": "1973/74", "clubName": "Grupo Desportivo Alvaar", "apps": 40, "goals": 0 },
+      { "season": "1974/75", "clubName": "Grupo Desportivo Alvaar", "apps": 15, "goals": 0 },
+      { "season": "1975/76", "clubName": "Grupo Desportivo Alvaar", "apps": 17, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "squad": "Olympic", "from": 1964, "to": 1964 },
+      { "team": "TCH", "squad": "Olympic", "from": 1965, "to": 1965 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YEV" }
+  }
+}

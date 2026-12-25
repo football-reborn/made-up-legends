@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Do-keun Suk", "given": "Do-keun", "family": "Suk" },
+  "born": "1975",
+  "nationality": "KOR",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2001,
+    "mainClub": "c0071-1916",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1995", "club": "c1839-1925", "apps": 19, "goals": 1 },
+      { "season": "1996", "club": "c1839-1925", "apps": 16, "goals": 0 },
+      { "season": "1997", "club": "c0550-1996", "apps": 9, "goals": 2 },
+      { "season": "1998", "club": "c0550-1996", "apps": 15, "goals": 5 },
+      { "season": "1999", "club": "c0221-1912", "apps": 20, "goals": 2 },
+      { "season": "2000", "club": "c1101-1911", "apps": 23, "goals": 2 },
+      { "season": "2001", "club": "c0071-1916", "apps": 20, "goals": 5 },
+      { "season": "2002", "club": "c0687-1897", "apps": 20, "goals": 2 },
+      { "season": "2003", "club": "c0685-1912", "apps": 12, "goals": 0 },
+      { "season": "2004", "club": "c0685-1912", "apps": 16, "goals": 4 },
+      { "season": "2005", "club": "c0134-1898", "apps": 22, "goals": 1 },
+      { "season": "2006", "club": "c0134-1898", "apps": 22, "goals": 5 },
+      { "season": "2007", "club": "c0134-1898", "apps": 0, "goals": 0 },
+      { "season": "2007", "clubName": "SC Zandhout", "apps": 8, "goals": 0 },
+      { "season": "2008", "clubName": "SC Zandhout" },
+      { "season": "2008", "club": "c0462-1929" },
+      { "season": "2009", "club": "c0462-1929" },
+      { "season": "2010", "clubName": "Sportul Dumbiu" },
+      { "season": "2010", "clubName": "América de Tupacema" },
+      { "season": "2010", "clubName": "Brackworth County" },
+      { "season": "2011", "clubName": "Brackworth County" },
+      { "season": "2011", "clubName": "Olimpia Caraina" }
+    ],
+    "nationalTeam": [
+      { "team": "KOR", "squad": "U23", "from": 1995, "to": 1995 },
+      { "team": "KOR", "squad": "U23", "from": 1996, "to": 1996 },
+      { "team": "KOR", "from": 1995, "to": 1995, "caps": 3, "goals": 0 },
+      { "team": "KOR", "from": 1996, "to": 1996, "caps": 4, "goals": 1 },
+      { "team": "KOR", "from": 1997, "to": 1997, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EKJ" }
+  }
+}

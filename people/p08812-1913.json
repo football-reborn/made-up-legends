@@ -1,0 +1,22 @@
+{
+  "name": { "known": "Robert Ben Mabrouk", "given": "Robert", "family": "Ben Mabrouk" },
+  "born": "1913",
+  "nationality": "FRA",
+  "coach": {
+    "stature": 137,
+    "formation": "4-2-4",
+    "characteristics": { "mentality": 5, "developing": 0, "motivating": 0 },
+    "spells": [
+      { "teamName": "IFK Vikdal", "from": 1951, "to": 1951 },
+      { "team": "c0319-1900", "from": 1951, "to": 1952 },
+      { "team": "c1038-1892", "from": 1952, "to": 1956 },
+      { "team": "c0436-1891", "from": 1956, "to": 1960 },
+      { "team": "c0720-1879", "from": 1960, "to": 1961 },
+      { "team": "c1038-1892", "from": 1961, "to": 1964 },
+      { "teamName": "FC Tannau", "from": 1970, "to": 1970, "caretaker": true }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YED" }
+  }
+}

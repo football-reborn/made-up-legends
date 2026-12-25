@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Andrea Orlando", "given": "Andrea", "family": "Orlando" },
+  "born": "1982",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2008,
+    "mainClub": "c0370-1909",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1999", "club": "c0255-1916" },
+      { "season": "2000", "club": "c0255-1916" },
+      { "season": "2001", "club": "c0255-1916" },
+      { "season": "2002", "club": "c0255-1916" },
+      { "season": "2003", "club": "c0255-1916" },
+      { "season": "2004", "club": "c0256-1888" },
+      { "season": "2005", "club": "c0256-1888" },
+      { "season": "2005/06", "club": "c0812-1900" },
+      { "season": "2006/07", "club": "c0812-1900" },
+      { "season": "2007/08", "club": "c0812-1900" },
+      { "season": "2008/09", "club": "c0812-1900" },
+      { "season": "2009/10", "club": "c0812-1900" },
+      { "season": "2011/12", "club": "c0370-1909" },
+      { "season": "2013", "club": "c0633-1897" },
+      { "season": "2014", "club": "c0633-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2001, "to": 2001 },
+      { "team": "ITA", "from": 2002, "to": 2002 },
+      { "team": "ITA", "from": 2003, "to": 2003 },
+      { "team": "ITA", "from": 2004, "to": 2004 },
+      { "team": "ITA", "from": 2005, "to": 2005 },
+      { "team": "ITA", "from": 2006, "to": 2006 },
+      { "team": "ITA", "from": 2007, "to": 2007 },
+      { "team": "ITA", "from": 2008, "to": 2008 },
+      { "team": "ITA", "from": 2009, "to": 2009 },
+      { "team": "ITA", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BYT" }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "name": { "known": "William Morán", "given": "William", "family": "Morán" },
+  "born": "1975",
+  "nationality": "URU",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2002,
+    "mainClub": "c0367-1979",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1993/94", "club": "c0503-1900" },
+      { "season": "1994/95", "club": "c0503-1900" },
+      { "season": "1995/96", "club": "c1322-1917" },
+      { "season": "1996/97", "club": "c0177-1917" },
+      { "season": "1997/98", "club": "c0177-1917" },
+      { "season": "1997/98", "clubName": "Balahalom TE" },
+      { "season": "1998/99", "club": "c0177-1917" },
+      { "season": "1999/00", "club": "c0371-1915", "apps": 25, "goals": 0 },
+      { "season": "2000/01", "club": "c0371-1915", "apps": 33, "goals": 3 },
+      { "season": "2001/02", "club": "c0371-1915", "apps": 33, "goals": 1 },
+      { "season": "2002/03", "club": "c0367-1979" },
+      { "season": "2003/04", "club": "c0367-1979" },
+      { "season": "2004/05", "club": "c0367-1979" },
+      { "season": "2005/06", "club": "c0367-1979" },
+      { "season": "2006/07", "club": "c0367-1979" },
+      { "season": "2007/08", "club": "c0367-1979" },
+      { "season": "2008/09", "club": "c0367-1979" },
+      { "season": "2009/10", "club": "c0283-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 2001, "to": 2001 },
+      { "team": "URU", "from": 2002, "to": 2002 },
+      { "team": "URU", "from": 2003, "to": 2003 },
+      { "team": "URU", "from": 2004, "to": 2004 },
+      { "team": "URU", "from": 2005, "to": 2005 },
+      { "team": "URU", "from": 2006, "to": 2006 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JLS" }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Jan de Pater", "given": "Jan", "family": "de Pater" },
+  "born": "1973",
+  "nationality": "NED",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1998,
+    "mainClub": "c0212-1894",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1989/90", "club": "c0562-1935" },
+      { "season": "1990/91", "club": "c0562-1935", "apps": 9, "goals": 7 },
+      { "season": "1990/91", "club": "c1469-1869", "apps": 0, "goals": 0 },
+      { "season": "1990/91", "clubName": "IFK Vikholm", "apps": 9, "goals": 0 },
+      { "season": "1991/92", "club": "c1469-1869", "apps": 1, "goals": 0 },
+      { "season": "1991/92", "club": "c0210-1888", "apps": 28, "goals": 3 },
+      { "season": "1992/93", "club": "c1469-1869", "apps": 21, "goals": 1 },
+      { "season": "1993/94", "club": "c1469-1869", "apps": 6, "goals": 0 },
+      { "season": "1993/94", "club": "c1050-1941", "apps": 15, "goals": 4 },
+      { "season": "1993/94", "club": "c1241-1862", "apps": 14, "goals": 5 },
+      { "season": "1994/95", "club": "c1241-1862", "apps": 37, "goals": 8 },
+      { "season": "1995/96", "club": "c1241-1862", "apps": 27, "goals": 4 },
+      { "season": "1996/97", "club": "c0430-1860", "apps": 46, "goals": 14 },
+      { "season": "1997/98", "club": "c0430-1860", "apps": 4, "goals": 2 },
+      { "season": "1997/98", "club": "c0212-1894", "apps": 26, "goals": 8 },
+      { "season": "1998/99", "club": "c0212-1894", "apps": 29, "goals": 9 },
+      { "season": "1999/00", "club": "c0212-1894", "apps": 21, "goals": 3 },
+      { "season": "2000/01", "club": "c0212-1894", "apps": 33, "goals": 6 },
+      { "season": "2001/02", "club": "c0212-1894", "apps": 24, "goals": 10 },
+      { "season": "2002/03", "club": "c0212-1894", "apps": 26, "goals": 10 },
+      { "season": "2003/04", "club": "c0212-1894", "apps": 36, "goals": 10 },
+      { "season": "2004/05", "club": "c0212-1894", "apps": 33, "goals": 5 },
+      { "season": "2005/06", "club": "c0212-1894", "apps": 26, "goals": 6 },
+      { "season": "2006/07", "club": "c0212-1894", "apps": 14, "goals": 1 },
+      { "season": "2007/08", "club": "c0181-1991", "apps": 4, "goals": 0 },
+      { "season": "2008/09", "club": "c0316-1877", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2003, "to": 2003, "caps": 4, "goals": 1 },
+      { "team": "NED", "from": 2004, "to": 2004, "caps": 3, "goals": 2 },
+      { "team": "NED", "from": 2005, "to": 2005, "caps": 6, "goals": 0 },
+      { "team": "NED", "from": 2006, "to": 2006, "caps": 6, "goals": 2 },
+      { "team": "NED", "from": 2007, "to": 2007, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ARM" }
+  }
+}

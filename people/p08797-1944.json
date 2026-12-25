@@ -1,0 +1,157 @@
+{
+  "name": { "known": "Wim Hoeve", "given": "Wim", "family": "Hoeve" },
+  "born": "1944",
+  "nationality": "NED",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 1970,
+    "mainClub": "c0457-1947",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 250,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 250,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1963/64", "clubName": "União Ferinha", "apps": 7, "goals": 1 },
+      { "season": "1964/65", "clubName": "União Ferinha", "apps": 34, "goals": 10 },
+      { "season": "1965/66", "clubName": "União Ferinha", "apps": 1, "goals": 0 },
+      { "season": "1965/66", "club": "c0693-1878", "apps": 24, "goals": 1 },
+      { "season": "1966/67", "club": "c0693-1878", "apps": 22, "goals": 4 },
+      { "season": "1967/68", "club": "c0693-1878", "apps": 21, "goals": 2 },
+      { "season": "1968/69", "club": "c0693-1878", "apps": 16, "goals": 5 },
+      { "season": "1969/70", "club": "c1453-1925", "apps": 18, "goals": 13 },
+      { "season": "1970/71", "club": "c1453-1925", "apps": 13, "goals": 3 },
+      { "season": "1971/72", "club": "c1453-1925", "apps": 29, "goals": 10 },
+      { "season": "1972/73", "club": "c0413-1907", "apps": 13, "goals": 0 },
+      { "season": "1972/73", "club": "c0457-1947", "apps": 13, "goals": 6 },
+      { "season": "1973/74", "club": "c0457-1947", "apps": 31, "goals": 6 },
+      { "season": "1974/75", "club": "c1533-1918", "apps": 18, "goals": 4 },
+      { "season": "1975/76", "club": "c1533-1918", "apps": 22, "goals": 1 },
+      { "season": "1976/77", "club": "c1533-1918", "apps": 23, "goals": 5 },
+      { "season": "1977/78", "club": "c1533-1918", "apps": 20, "goals": 1 },
+      { "season": "1977/78", "clubName": "Zalahely SC", "apps": 22, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1969, "to": 1969, "caps": 3, "goals": 1 },
+      { "team": "NED", "from": 1970, "to": 1970, "caps": 2, "goals": 1 },
+      { "team": "NED", "from": 1971, "to": 1971, "caps": 11, "goals": 1 },
+      { "team": "NED", "from": 1972, "to": 1972, "caps": 6, "goals": 0 },
+      { "team": "NED", "from": 1973, "to": 1973, "caps": 12, "goals": 3 },
+      { "team": "NED", "from": 1974, "to": 1974, "caps": 2, "goals": 0 },
+      { "team": "NED", "from": 1975, "to": 1975, "caps": 2, "goals": 0 }
+    ]
+  },
+  "coach": {
+    "stature": 137,
+    "formation": "4-3-1-2",
+    "otherFormations": ["1-3-3-3", "4-3-2-1", "4-6-0", "3-3-1-3", "3-4-3"],
+    "characteristics": { "mentality": 3, "developing": 0, "motivating": -1 },
+    "spells": [
+      { "teamName": "Khor Rimal Club", "from": 1981, "to": 1982 },
+      { "team": "c0467-1896", "from": 1983, "to": 1984 },
+      { "teamName": "Lokomotiv Radoava", "from": 1986, "to": 1986 },
+      { "teamName": "Kawashiro United", "from": 1987, "to": 1987 },
+      { "teamName": "América de Caxacema", "from": 1990, "to": 1990 },
+      { "teamName": "Associação Parababa", "from": 1993, "to": 1993 },
+      { "teamName": "SpVgg Birkenburg", "from": 1993, "to": 1994 },
+      { "team": "c0333-1949", "from": 1994, "to": 1994 },
+      { "teamName": "Sogo Rangers", "from": 1994, "to": 1995 },
+      { "team": "c0382-1901", "from": 1995, "to": 1995 },
+      { "team": "c0369-1902", "from": 1998, "to": 1999 },
+      { "team": "c0467-1896", "from": 1999, "to": 2001 },
+      { "team": "c0382-1901", "from": 2001, "to": 2001 },
+      { "teamName": "FC Mokhwa", "from": 2001, "to": 2003 },
+      { "teamName": "FC Umm Khadra", "from": 2003, "to": 2004 },
+      { "teamName": "Associação Jacupetinga", "from": 2008, "to": 2008 },
+      { "team": "c0382-1901", "from": 2008, "to": 2008 },
+      { "team": "c1472-1908", "from": 2008, "to": 2008 },
+      { "teamName": "Tiszahely AC", "from": 2010, "to": 2010 },
+      { "team": "c0382-1901", "from": 2012, "to": 2012 },
+      { "teamName": "Holvang AIF", "from": 2016, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FWN" }
+  }
+}

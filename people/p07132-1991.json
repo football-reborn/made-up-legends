@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Agustín Benjumea", "given": "Agustín", "family": "Benjumea" },
+  "born": "1991",
+  "nationality": "COL",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2017,
+    "mainClub": "c0956-1908",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 250,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2009", "club": "c0956-1908" },
+      { "season": "2010", "club": "c0956-1908" },
+      { "season": "2011", "club": "c0956-1908" },
+      { "season": "2012", "club": "c0956-1908" },
+      { "season": "2013", "club": "c0956-1908" },
+      { "season": "2014", "club": "c0956-1908" },
+      { "season": "2015", "club": "c0956-1908" },
+      { "season": "2016/17", "club": "c0956-1908" },
+      { "season": "2017/18", "club": "c0956-1908" },
+      { "season": "2018/19", "club": "c0956-1908" },
+      { "season": "2019/20", "club": "c0956-1908" },
+      { "season": "2020/21", "club": "c0956-1908" },
+      { "season": "2021/22", "club": "c0959-1908" },
+      { "season": "2022", "club": "c0959-1908" },
+      { "season": "2023", "club": "c0959-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 2011, "to": 2011 },
+      { "team": "COL", "from": 2012, "to": 2012 },
+      { "team": "COL", "from": 2013, "to": 2013 },
+      { "team": "COL", "from": 2014, "to": 2014 },
+      { "team": "COL", "from": 2015, "to": 2015 },
+      { "team": "COL", "from": 2016, "to": 2016 },
+      { "team": "COL", "from": 2017, "to": 2017 },
+      { "team": "COL", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UNA" }
+  }
+}

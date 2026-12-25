@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Marcelo Pertile", "given": "Marcelo", "family": "Pertile" },
+  "born": "1984",
+  "nationality": "BRA",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2010,
+    "mainClub": "c0446-1910",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 232,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 194,
+        "strength": 250,
+        "stamina": 232,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 232,
+        "aggression": 250,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2004", "clubName": "Atromitos Megaissa" },
+      { "season": "2005", "club": "c0652-1928" },
+      { "season": "2006", "club": "c0652-1928" },
+      { "season": "2007", "club": "c0652-1928" },
+      { "season": "2008", "club": "c0652-1928" },
+      { "season": "2009", "club": "c0652-1928" },
+      { "season": "2010", "club": "c0652-1928" },
+      { "season": "2010/11", "club": "c0446-1910" },
+      { "season": "2011/12", "club": "c0446-1910" },
+      { "season": "2012/13", "club": "c0446-1910" },
+      { "season": "2013/14", "club": "c0446-1910" },
+      { "season": "2014", "club": "c0238-1929", "apps": 33, "goals": 0 },
+      { "season": "2015", "club": "c0260-1896" },
+      { "season": "2016", "club": "c0260-1896" },
+      { "season": "2016", "club": "c1476-1906", "apps": 0, "goals": 0 },
+      { "season": "2017", "club": "c0353-1915", "apps": 17, "goals": 0 },
+      { "season": "2017", "clubName": "Mezőegyház SC", "apps": 18, "goals": 1 },
+      { "season": "2018", "club": "c0260-1896", "apps": 23, "goals": 0 },
+      { "season": "2019", "clubName": "Atromitos Megaissa" },
+      { "season": "2020", "clubName": "Atromitos Megaissa" },
+      { "season": "2021", "clubName": "Atromitos Megaissa" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2006, "to": 2006, "caps": 5, "goals": 0 },
+      { "team": "BRA", "from": 2007, "to": 2007 },
+      { "team": "BRA", "from": 2008, "to": 2008, "caps": 4, "goals": 0 },
+      { "team": "BRA", "from": 2009, "to": 2009, "caps": 10, "goals": 3 },
+      { "team": "BRA", "from": 2010, "to": 2010, "caps": 10, "goals": 0 },
+      { "team": "BRA", "from": 2011, "to": 2011, "caps": 8, "goals": 3 },
+      { "team": "BRA", "from": 2012, "to": 2012, "caps": 11, "goals": 1 },
+      { "team": "BRA", "from": 2013, "to": 2013, "caps": 9, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DGE" }
+  }
+}

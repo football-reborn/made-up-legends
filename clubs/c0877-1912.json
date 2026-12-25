@@ -1,0 +1,17 @@
+{
+  "name": "Linbury Harriers",
+  "shortName": "LIR",
+  "country": "ENG",
+  "founded": "1912",
+  "colours": { "primary": "#dc3a2c", "secondary": "#7fbcdc" },
+  "crest": { "partition": "per-pale", "charge": "rosa" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#7fbcdc", "socks": "#dc3a2c" },
+      "away": { "shirt": "#7fbcdc", "shorts": "#dc3a2c", "socks": "#7fbcdc" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Paletum Aquilarum", "cloneShortName": "PAT" }
+  }
+}

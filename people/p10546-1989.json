@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Simon Trahearn", "given": "Simon", "family": "Trahearn" },
+  "born": "1989",
+  "nationality": "WAL",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2014,
+    "mainClub": "c1268-1885",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c1406-1898" },
+      { "season": "2008/09", "clubName": "Espérance Valières" },
+      { "season": "2009/10", "clubName": "Espérance Valières" },
+      { "season": "2010/11", "club": "c1268-1885" },
+      { "season": "2011/12", "club": "c1268-1885" },
+      { "season": "2012/13", "club": "c1268-1885" },
+      { "season": "2013/14", "club": "c1268-1885" },
+      { "season": "2014/15", "club": "c0173-1905" },
+      { "season": "2015/16", "club": "c0173-1905" },
+      { "season": "2016/17", "club": "c0173-1905" }
+    ],
+    "nationalTeam": [
+      { "team": "WAL", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EUU" }
+  }
+}

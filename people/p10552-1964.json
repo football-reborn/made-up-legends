@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Kurt Brinkhege", "given": "Kurt", "family": "Brinkhege" },
+  "born": "1964",
+  "nationality": "GER",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1990,
+    "mainClub": "c0652-1928",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1985", "clubName": "Mezőegyház SC" },
+      { "season": "1986", "club": "c0652-1928" },
+      { "season": "1987", "club": "c0652-1928" },
+      { "season": "1988", "club": "c0652-1928" },
+      { "season": "1989", "club": "c0652-1928" },
+      { "season": "1990", "club": "c0652-1928" },
+      { "season": "1991", "club": "c0260-1896", "apps": 5, "goals": 2 },
+      { "season": "1991/92", "club": "c0648-1970", "apps": 13, "goals": 0 },
+      { "season": "1992", "club": "c1211-1906" },
+      { "season": "1993", "club": "c1211-1906" },
+      { "season": "1994", "club": "c1211-1906" },
+      { "season": "1995", "club": "c0346-1960" },
+      { "season": "1996", "club": "c0346-1960" },
+      { "season": "1997", "club": "c0141-1961" },
+      { "season": "1998", "club": "c0141-1961" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1989, "to": 1989 },
+      { "team": "GER", "from": 1990, "to": 1990 },
+      { "team": "GER", "from": 1991, "to": 1991 },
+      { "team": "GER", "from": 1992, "to": 1992 },
+      { "team": "GER", "from": 1993, "to": 1993 }
+    ]
+  },
+  "coach": {
+    "stature": 137,
+    "formation": "4-3-3",
+    "characteristics": { "mentality": 4, "developing": 0, "motivating": -1 },
+    "spells": [
+      { "team": "ITA", "from": 1991, "to": 1991 },
+      { "team": "c0122-2004", "from": 1990, "to": 2000 },
+      { "team": "ITA", "from": 1999, "to": 2000 },
+      { "team": "ITA", "from": 2001, "to": 2002 },
+      { "team": "c0868-1897", "from": 2003, "to": 2004 },
+      { "team": "ITA", "from": 2006, "to": 2026 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JME" }
+  }
+}

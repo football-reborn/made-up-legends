@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Mikheil Soldatkin", "given": "Mikheil", "family": "Soldatkin" },
+  "born": "1944",
+  "nationality": "URS",
+  "appearance": { "height": 167 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1975,
+    "mainClub": "c0132-1895",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1960/61", "club": "c1262-1972" },
+      { "season": "1961/62", "club": "c0472-1967", "apps": 3, "goals": 0 },
+      { "season": "1962/63", "club": "c0472-1967", "apps": 31, "goals": 4 },
+      { "season": "1963/64", "club": "c0472-1967", "apps": 3, "goals": 1 },
+      { "season": "1963/64", "club": "c0280-1902", "apps": 31, "goals": 7 },
+      { "season": "1964/65", "club": "c0280-1902", "apps": 33, "goals": 2 },
+      { "season": "1965/66", "club": "c0280-1902", "apps": 17, "goals": 2 },
+      { "season": "1966/67", "club": "c0019-1899", "apps": 15, "goals": 0 },
+      { "season": "1967/68", "club": "c0791-1896", "apps": 12, "goals": 1 },
+      { "season": "1968/69", "club": "c0280-1902", "apps": 9, "goals": 0 },
+      { "season": "1969/70", "club": "c0019-1899", "apps": 1, "goals": 0 },
+      { "season": "1970/71", "club": "c0132-1895", "apps": 29, "goals": 0 },
+      { "season": "1971/72", "club": "c0132-1895", "apps": 25, "goals": 1 },
+      { "season": "1972/73", "club": "c0132-1895", "apps": 29, "goals": 3 },
+      { "season": "1973/74", "club": "c0132-1895", "apps": 30, "goals": 0 },
+      { "season": "1974/75", "club": "c0132-1895", "apps": 26, "goals": 0 },
+      { "season": "1975/76", "club": "c0132-1895", "apps": 12, "goals": 0 },
+      { "season": "1976/77", "club": "c0132-1895", "apps": 22, "goals": 4 },
+      { "season": "1977/78", "club": "c0132-1895", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "URS", "squad": "U16", "from": 1959, "to": 1959 },
+      { "team": "URS", "squad": "U16", "from": 1960, "to": 1960 },
+      { "team": "URS", "squad": "U17", "from": 1960, "to": 1960 },
+      { "team": "URS", "squad": "U18", "from": 1962, "to": 1962 },
+      { "team": "URS", "squad": "U20", "from": 1963, "to": 1963 },
+      { "team": "URS", "squad": "U21", "from": 1963, "to": 1963 },
+      { "team": "URS", "squad": "U21", "from": 1964, "to": 1964 },
+      { "team": "URS", "squad": "U23", "from": 1964, "to": 1964 },
+      { "team": "URS", "from": 1973, "to": 1973, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ACS" }
+  }
+}

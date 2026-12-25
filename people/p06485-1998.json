@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Servet Korkmaz", "given": "Servet", "family": "Korkmaz" },
+  "born": "1998",
+  "nationality": "TUR",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2025,
+    "mainClub": "c1441-1944",
+    "categories": {
+      "technical": 42,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 99,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 175,
+        "balance": 118,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 232,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 232,
+        "distribution": 175,
+        "sweeping": 118,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2022", "club": "c1433-1950" },
+      { "season": "2023", "club": "c1433-1950" },
+      { "season": "2024", "club": "c1433-1950" },
+      { "season": "2025", "club": "c1433-1950" },
+      { "season": "2025", "club": "c1441-1944" },
+      { "season": "2026", "club": "c1441-1944" }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 2022, "to": 2022, "caps": 4, "goals": 0, "conceded": 0 },
+      { "team": "TUR", "from": 2026, "to": 2026, "caps": 6, "goals": 0, "conceded": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YUM" }
+  }
+}

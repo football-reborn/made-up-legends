@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Gosho Pashov", "given": "Gosho", "family": "Pashov" },
+  "born": "1968",
+  "nationality": "BUL",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1995,
+    "mainClub": "c0469-1911",
+    "categories": {
+      "technical": 7,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 99,
+      "goalkeeping": 194,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 7,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 118,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 23,
+        "offTheBall": 42,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 250,
+        "handling": 232,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 194,
+        "distribution": 80,
+        "sweeping": 80,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 42,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1989", "club": "c0469-1911" },
+      { "season": "1990", "club": "c0469-1911" },
+      { "season": "1991", "club": "c0469-1911" },
+      { "season": "1992", "club": "c0469-1911" },
+      { "season": "1993", "club": "c0469-1911" },
+      { "season": "1994", "club": "c0469-1911" },
+      { "season": "1995", "club": "c0469-1911" },
+      { "season": "1996", "club": "c0469-1911" },
+      { "season": "1997/98", "clubName": "Club Calarosa", "apps": 19, "goals": 0 },
+      { "season": "1997", "club": "c0340-2016" },
+      { "season": "1998", "club": "c0340-2016" },
+      { "season": "1998/99", "club": "c0812-1900", "apps": 20, "goals": 0 },
+      { "season": "1999", "club": "c1706-1910" },
+      { "season": "2000", "club": "c1706-1910" },
+      { "season": "2001", "club": "c1706-1910" },
+      { "season": "2002", "club": "c1706-1910" },
+      { "season": "2002", "club": "c0221-1912", "apps": 0, "goals": 0 },
+      { "season": "2002", "club": "c1476-1906", "apps": 22, "goals": 0 },
+      { "season": "2002", "club": "c0650-1929" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 1991, "to": 1991, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "BUL", "from": 1992, "to": 1992 },
+      { "team": "BUL", "from": 1993, "to": 1993, "caps": 2, "goals": 0, "conceded": 7 },
+      { "team": "BUL", "from": 1994, "to": 1994 },
+      { "team": "BUL", "from": 1995, "to": 1995 },
+      { "team": "BUL", "from": 1996, "to": 1996, "caps": 0, "goals": 0, "conceded": 0 },
+      { "team": "BUL", "from": 1997, "to": 1997, "caps": 2, "goals": 0, "conceded": 0 },
+      { "team": "BUL", "from": 1998, "to": 1998, "caps": 4, "goals": 0, "conceded": 4 },
+      { "team": "BUL", "from": 1999, "to": 1999, "caps": 3, "goals": 0, "conceded": 4 },
+      { "team": "BUL", "from": 2000, "to": 2000, "caps": 3, "goals": 0, "conceded": 5 },
+      { "team": "BUL", "from": 2001, "to": 2001, "caps": 3, "goals": 0, "conceded": 2 },
+      { "team": "BUL", "from": 2002, "to": 2002, "caps": 1, "goals": 0, "conceded": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IOR" }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Manuel Tur", "given": "Manuel", "family": "Tur" },
+  "born": "1935",
+  "nationality": "ESP",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1961,
+    "mainClub": "c0285-1903",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 99,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1951/52", "clubName": "SC Falkental" },
+      { "season": "1952/53", "clubName": "SC Falkental" },
+      { "season": "1953/54", "club": "c0251-1913" },
+      { "season": "1954/55", "club": "c1201-1947" },
+      { "season": "1955/56", "club": "c1201-1947" },
+      { "season": "1956/57", "club": "c1201-1947" },
+      { "season": "1957/58", "club": "c0251-1913" },
+      { "season": "1958/59", "club": "c0251-1913" },
+      { "season": "1959/60", "club": "c0251-1913" },
+      { "season": "1960/61", "club": "c0285-1903" },
+      { "season": "1961/62", "club": "c0285-1903" },
+      { "season": "1961/62", "club": "c0375-1908" },
+      { "season": "1962/63", "club": "c0285-1903" },
+      { "season": "1962/63", "club": "c1578-1949", "apps": 24, "goals": 8 },
+      { "season": "1963/64", "clubName": "Sporting Shancheng", "apps": 35, "goals": 8 },
+      { "season": "1964/65", "clubName": "Sporting Shancheng", "apps": 22, "goals": 3 },
+      { "season": "1965/66", "clubName": "Sporting Shancheng", "apps": 14, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GAG" }
+  }
+}

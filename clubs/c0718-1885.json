@@ -1,0 +1,17 @@
+{
+  "name": "Hartstead",
+  "shortName": "HAS",
+  "country": "ENG",
+  "founded": "1885",
+  "colours": { "primary": "#a59c8c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "stella" },
+  "kits": [
+    {
+      "home": { "shirt": "#a59c8c", "shorts": "#3a72c8", "socks": "#a59c8c" },
+      "away": { "shirt": "#3a72c8", "shorts": "#a59c8c", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Sabum Taurorum", "cloneShortName": "XUP" }
+  }
+}

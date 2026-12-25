@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Kaio Bueno", "given": "Kaio", "family": "Bueno" },
+  "born": "1991",
+  "nationality": "BRA",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "c0733-2005",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2013/14", "clubName": "AS Bir Rimal" },
+      { "season": "2014/15", "clubName": "AS Bir Rimal" },
+      { "season": "2015/16", "clubName": "AS Bir Rimal", "apps": 33, "goals": 25 },
+      { "season": "2016/17", "clubName": "Rinu SC", "apps": 24, "goals": 12 },
+      { "season": "2017", "club": "c0733-2005", "apps": 13, "goals": 5 },
+      { "season": "2018", "club": "c0733-2005", "apps": 15, "goals": 4 },
+      { "season": "2018/19", "clubName": "Ethnikos Limpolis", "apps": 9, "goals": 4 },
+      { "season": "2019/20", "clubName": "Ethnikos Limpolis", "apps": 29, "goals": 18 },
+      { "season": "2020/21", "club": "c0454-1963", "apps": 32, "goals": 18 },
+      { "season": "2021/22", "club": "c0454-1963", "apps": 21, "goals": 8 },
+      { "season": "2021/22", "club": "c1347-1965", "apps": 7, "goals": 2 },
+      { "season": "2022/23", "club": "c0852-1928", "apps": 31, "goals": 17 },
+      { "season": "2023/24", "club": "c0852-1928", "apps": 29, "goals": 18 },
+      { "season": "2024/25", "club": "c0852-1928", "apps": 28, "goals": 18 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2017, "to": 2017, "caps": 14, "goals": 11 },
+      { "team": "BRA", "from": 2018, "to": 2018, "caps": 3, "goals": 0 },
+      { "team": "BRA", "from": 2019, "to": 2019, "caps": 0, "goals": 0 },
+      { "team": "BRA", "from": 2020, "to": 2020, "caps": 11, "goals": 8 },
+      { "team": "BRA", "from": 2021, "to": 2021, "caps": 7, "goals": 1 },
+      { "team": "BRA", "from": 2022, "to": 2022, "caps": 3, "goals": 1 },
+      { "team": "BRA", "from": 2023, "to": 2023, "caps": 14, "goals": 5 },
+      { "team": "BRA", "from": 2024, "to": 2024, "caps": 11, "goals": 6 },
+      { "team": "BRA", "from": 2025, "to": 2025, "caps": 9, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CLH" }
+  }
+}

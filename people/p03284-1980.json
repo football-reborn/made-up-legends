@@ -1,0 +1,149 @@
+{
+  "name": { "known": "José Mendoza", "given": "José", "family": "Mendoza" },
+  "born": "1980",
+  "nationality": "PER",
+  "appearance": { "height": 194 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LFW", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2006,
+    "mainClub": "c1372-1945",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1995/96", "clubName": "Fjellberg IF" },
+      { "season": "1996/97", "clubName": "Fjellberg IF" },
+      { "season": "1997/98", "clubName": "Fjellberg IF" },
+      { "season": "1999", "clubName": "Tiszahalom Vasutas" },
+      { "season": "2000", "clubName": "Tiszahalom Vasutas" },
+      { "season": "2000", "club": "c1372-1945" },
+      { "season": "2001", "club": "c1372-1945" },
+      { "season": "2002", "club": "c1372-1945" },
+      { "season": "2003", "club": "c1372-1945" },
+      { "season": "2004", "club": "c1372-1945" },
+      { "season": "2005", "club": "c1372-1945" },
+      { "season": "2006", "club": "c1372-1945" },
+      { "season": "2007", "club": "c1372-1945" },
+      { "season": "2008", "club": "c1372-1945" },
+      { "season": "2009/10", "club": "c1372-1945" },
+      { "season": "2010/11", "club": "c1372-1945" },
+      { "season": "2011/12", "club": "c1372-1945" },
+      { "season": "2012/13", "club": "c1372-1945" },
+      { "season": "2013/14", "club": "c1372-1945" },
+      { "season": "2014/15", "club": "c1372-1945" },
+      { "season": "2015/16", "club": "c1372-1945" },
+      { "season": "2016/17", "club": "c1372-1945" },
+      { "season": "2017/18", "clubName": "Stourbury Borough" },
+      { "season": "2018/19", "clubName": "Stourbury Borough" }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 2000, "to": 2000 },
+      { "team": "PER", "from": 2001, "to": 2001 },
+      { "team": "PER", "from": 2002, "to": 2002 },
+      { "team": "PER", "from": 2003, "to": 2003 },
+      { "team": "PER", "from": 2004, "to": 2004 },
+      { "team": "PER", "from": 2005, "to": 2005 },
+      { "team": "PER", "from": 2006, "to": 2006 },
+      { "team": "PER", "from": 2007, "to": 2007 },
+      { "team": "PER", "from": 2008, "to": 2008 },
+      { "team": "PER", "from": 2009, "to": 2009 },
+      { "team": "PER", "from": 2010, "to": 2010 },
+      { "team": "PER", "from": 2011, "to": 2011 },
+      { "team": "PER", "from": 2012, "to": 2012 },
+      { "team": "PER", "from": 2013, "to": 2013 },
+      { "team": "PER", "from": 2014, "to": 2014 },
+      { "team": "PER", "from": 2015, "to": 2015 },
+      { "team": "PER", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MKB" }
+  }
+}

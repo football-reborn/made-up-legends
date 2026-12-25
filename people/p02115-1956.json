@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Gerson dos Santos Filho", "given": "Gerson", "family": "dos Santos Filho" },
+  "born": "1956",
+  "nationality": "BRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1980,
+    "mainClub": "c0254-1920",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1973/74", "club": "c1741-1949", "apps": 17, "goals": 3 },
+      { "season": "1974/75", "club": "c0254-1920", "apps": 18, "goals": 1 },
+      { "season": "1976/77", "club": "c0254-1920", "apps": 32, "goals": 2 },
+      { "season": "1977/78", "club": "c0254-1920", "apps": 34, "goals": 5 },
+      { "season": "1978/79", "club": "c1799-1910", "apps": 21, "goals": 1 },
+      { "season": "1979/80", "club": "c1799-1910", "apps": 10, "goals": 0 },
+      { "season": "1980/81", "club": "c1799-1910", "apps": 2, "goals": 0 },
+      { "season": "1980/81", "club": "c0464-1924", "apps": 22, "goals": 2 },
+      { "season": "1981/82", "club": "c1799-1910", "apps": 16, "goals": 1 },
+      { "season": "1982/83", "club": "c0766-1920", "apps": 32, "goals": 4 },
+      { "season": "1983/84", "club": "c0766-1920", "apps": 17, "goals": 1 },
+      { "season": "1984/85", "club": "c0344-1921", "apps": 28, "goals": 1 },
+      { "season": "1985/86", "club": "c0344-1921", "apps": 31, "goals": 6 },
+      { "season": "1986/87", "club": "c0344-1921", "apps": 41, "goals": 8 },
+      { "season": "1987/88", "club": "c0344-1921", "apps": 34, "goals": 6 },
+      { "season": "1988/89", "club": "c0344-1921", "apps": 12, "goals": 1 },
+      { "season": "1989/90", "club": "c0647-1905", "apps": 30, "goals": 1 },
+      { "season": "1990/91", "club": "c0464-1924", "apps": 11, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U16", "from": 1971, "to": 1971 },
+      { "team": "BRA", "squad": "U16", "from": 1972, "to": 1972 },
+      { "team": "BRA", "squad": "U18", "from": 1973, "to": 1973 },
+      { "team": "BRA", "squad": "U18", "from": 1974, "to": 1974 },
+      { "team": "BRA", "squad": "U20", "from": 1975, "to": 1975 },
+      { "team": "BRA", "squad": "U21", "from": 1976, "to": 1976 },
+      { "team": "BRA", "squad": "U21", "from": 1977, "to": 1977 },
+      { "team": "BRA", "squad": "U21", "from": 1978, "to": 1978 },
+      { "team": "BRA", "from": 1977, "to": 1977, "caps": 1, "goals": 0 },
+      { "team": "BRA", "from": 1978, "to": 1978, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WDD" }
+  }
+}

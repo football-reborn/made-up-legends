@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Alexander Elkhattabi", "given": "Alexander", "family": "Elkhattabi" },
+  "born": "1967",
+  "nationality": "NOR",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1993,
+    "mainClub": "c1276-1998",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 250,
+        "stamina": 232,
+        "elevation": 250,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 232,
+        "flair": 118,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 232,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1990/91", "club": "c1373-1943", "apps": 3, "goals": 0 },
+      { "season": "1991", "club": "c1276-1998", "apps": 23, "goals": 0 },
+      { "season": "1992", "club": "c1276-1998", "apps": 19, "goals": 0 },
+      { "season": "1993", "club": "c1276-1998", "apps": 15, "goals": 0 },
+      { "season": "1994", "club": "c1276-1998", "apps": 23, "goals": 1 },
+      { "season": "1995", "club": "c1276-1998", "apps": 18, "goals": 0 },
+      { "season": "1996", "club": "c0968-1989", "apps": 25, "goals": 0 },
+      { "season": "1997", "club": "c0968-1989", "apps": 16, "goals": 0 },
+      { "season": "1998", "club": "c0968-1989", "apps": 1, "goals": 0 },
+      { "season": "1999", "clubName": "Jinseong City", "apps": 22, "goals": 1 },
+      { "season": "2000", "club": "c1594-2009", "apps": 15, "goals": 0 },
+      { "season": "2001", "clubName": "Doxa Megapolis", "apps": 4, "goals": 0 },
+      { "season": "2001", "club": "c1594-2009", "apps": 3, "goals": 0 },
+      { "season": "2002", "club": "c1594-2009", "apps": 16, "goals": 1 },
+      { "season": "2002", "clubName": "Ain Tawil SC", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "squad": "U17", "from": 1990, "to": 1990 },
+      { "team": "NOR", "from": 1990, "to": 1990, "caps": 2, "goals": 0 },
+      { "team": "NOR", "from": 1991, "to": 1991, "caps": 4, "goals": 1 },
+      { "team": "NOR", "from": 1992, "to": 1992, "caps": 2, "goals": 0 },
+      { "team": "NOR", "from": 1993, "to": 1993, "caps": 1, "goals": 0 },
+      { "team": "NOR", "from": 1994, "to": 1994, "caps": 2, "goals": 0 },
+      { "team": "NOR", "from": 1995, "to": 1995, "caps": 5, "goals": 0 },
+      { "team": "NOR", "from": 1996, "to": 1996, "caps": 2, "goals": 1 },
+      { "team": "NOR", "from": 1997, "to": 1997, "caps": 10, "goals": 0 },
+      { "team": "NOR", "from": 1998, "to": 1998, "caps": 5, "goals": 0 },
+      { "team": "NOR", "from": 1999, "to": 1999, "caps": 6, "goals": 0 },
+      { "team": "NOR", "from": 2000, "to": 2000, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EKI" }
+  }
+}

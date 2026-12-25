@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Gunnar Hammarlund", "given": "Gunnar", "family": "Hammarlund" },
+  "born": "1971",
+  "nationality": "SWE",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "CDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1997,
+    "mainClub": "c1437-1948",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 213,
+        "shortPassing": 250,
+        "longPassing": 213,
+        "crossing": 232,
+        "heading": 194,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 250,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 194,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 232,
+        "adaptability": 250,
+        "injuryResistance": 232,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1991", "clubName": "Quick Wessloot", "apps": 4, "goals": 0 },
+      { "season": "1994", "club": "c1437-1948", "apps": 18, "goals": 1 },
+      { "season": "1995", "club": "c1437-1948", "apps": 24, "goals": 3 },
+      { "season": "1996", "club": "c1437-1948", "apps": 8, "goals": 0 },
+      { "season": "1997", "club": "c1437-1948", "apps": 13, "goals": 0 },
+      { "season": "1998", "club": "c1633-1954", "apps": 34, "goals": 6 },
+      { "season": "1999", "club": "c1633-1954", "apps": 27, "goals": 8 },
+      { "season": "2000", "club": "c1633-1954", "apps": 24, "goals": 2 },
+      { "season": "2001", "club": "c0716-1994", "apps": 18, "goals": 2 },
+      { "season": "2002", "club": "c0716-1994", "apps": 13, "goals": 1 },
+      { "season": "2003", "club": "c0716-1994", "apps": 17, "goals": 1 },
+      { "season": "2004", "club": "c0716-1994", "apps": 23, "goals": 1 },
+      { "season": "2005", "club": "c0716-1994", "apps": 0, "goals": 0 },
+      { "season": "2006", "club": "c1015-1967", "apps": 0, "goals": 0 },
+      { "season": "2007", "club": "c1015-1967" },
+      { "season": "2008", "club": "c1015-1967" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "U20", "from": 1991, "to": 1991, "caps": 9, "goals": 2 },
+      { "team": "SWE", "from": 1992, "to": 1992, "caps": 0, "goals": 0 },
+      { "team": "SWE", "squad": "U23", "from": 1992, "to": 1992, "caps": 8, "goals": 2 },
+      { "team": "SWE", "squad": "U23", "from": 1993, "to": 1993, "caps": 7, "goals": 1 },
+      { "team": "SWE", "squad": "U23", "from": 1994, "to": 1994 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OEZ" }
+  }
+}

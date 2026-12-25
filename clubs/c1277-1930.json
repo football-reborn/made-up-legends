@@ -1,0 +1,17 @@
+{
+  "name": "Rossgate Rangers",
+  "shortName": "ROS",
+  "country": "ENG",
+  "founded": "1930",
+  "colours": { "primary": "#7fbcdc", "secondary": "#ec7820" },
+  "crest": { "partition": "per-bend-sinister", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#ec7820", "socks": "#7fbcdc" },
+      "away": { "shirt": "#ec7820", "shorts": "#7fbcdc", "socks": "#ec7820" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Castina Aquilarum", "cloneShortName": "CAS" }
+  }
+}

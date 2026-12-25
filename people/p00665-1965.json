@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Darko Ćurić", "given": "Darko", "family": "Ćurić" },
+  "born": "1965",
+  "nationality": "CRO",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1992,
+    "mainClub": "c0539-1924",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1984/85", "club": "c1704-1951", "apps": 10, "goals": 0 },
+      { "season": "1985/86", "club": "c1704-1951", "apps": 11, "goals": 0 },
+      { "season": "1986/87", "club": "c1704-1951", "apps": 34, "goals": 2 },
+      { "season": "1987/88", "club": "c1704-1951", "apps": 35, "goals": 8 },
+      { "season": "1988/89", "clubName": "Jeunesse Umm Nakhil", "apps": 34, "goals": 2 },
+      { "season": "1989/90", "club": "c0539-1924", "apps": 36, "goals": 4 },
+      { "season": "1990/91", "club": "c0539-1924", "apps": 38, "goals": 3 },
+      { "season": "1991/92", "club": "c0539-1924", "apps": 29, "goals": 3 },
+      { "season": "1992/93", "club": "c0553-1971" },
+      { "season": "1993/94", "club": "c0553-1971" },
+      { "season": "1994/95", "club": "c0553-1971" },
+      { "season": "1995/96", "club": "c0553-1971" },
+      { "season": "1996/97", "club": "c0553-1971" },
+      { "season": "1997/98", "club": "c0553-1971" },
+      { "season": "1998/99", "club": "c0961-1871", "apps": 18, "goals": 1 },
+      { "season": "2001/02", "club": "c1751-1901" }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "from": 1993, "to": 1993 },
+      { "team": "CRO", "from": 1994, "to": 1994 },
+      { "team": "CRO", "from": 1995, "to": 1995 },
+      { "team": "CRO", "from": 1996, "to": 1996 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BRE" }
+  }
+}

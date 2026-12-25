@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Carlos Tagne", "given": "Carlos", "family": "Tagne" },
+  "born": "1965",
+  "nationality": "CMR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1990,
+    "mainClub": "c0978-1924",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1981/82", "club": "c1336-1908" },
+      { "season": "1982/83", "club": "c1336-1908" },
+      { "season": "1983/84", "club": "c1336-1908" },
+      { "season": "1985/86", "club": "c0978-1924" },
+      { "season": "1986/87", "club": "c0978-1924" },
+      { "season": "1987/88", "club": "c0978-1924" },
+      { "season": "1988/89", "club": "c0978-1924" },
+      { "season": "1989/90", "club": "c0978-1924" },
+      { "season": "1990/91", "club": "c0978-1924" },
+      { "season": "1991/92", "club": "c0978-1924" },
+      { "season": "1992/93", "club": "c0978-1924" },
+      { "season": "1993/94", "club": "c0978-1924" },
+      { "season": "1994/95", "club": "c0978-1924" },
+      { "season": "1995/96", "club": "c1336-1908" },
+      { "season": "1996/97", "club": "c1336-1908" },
+      { "season": "1997/98", "club": "c1336-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 1988, "to": 1988 },
+      { "team": "CMR", "from": 1989, "to": 1989 },
+      { "team": "CMR", "from": 1990, "to": 1990 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MUS" }
+  }
+}

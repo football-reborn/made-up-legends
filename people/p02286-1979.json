@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Bryan Asafo", "given": "Bryan", "family": "Asafo" },
+  "born": "1979",
+  "nationality": "ENG",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2008,
+    "mainClub": "c1510-1894",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1998/99", "clubName": "FC Dutunu", "apps": 33, "goals": 16 },
+      { "season": "1999/00", "clubName": "FC Dutunu", "apps": 9, "goals": 3 },
+      { "season": "1999/00", "club": "c1510-1894", "apps": 20, "goals": 4 },
+      { "season": "2000/01", "club": "c1510-1894", "apps": 25, "goals": 3 },
+      { "season": "2001/02", "club": "c1510-1894", "apps": 32, "goals": 12 },
+      { "season": "2002/03", "club": "c1510-1894", "apps": 29, "goals": 4 },
+      { "season": "2003/04", "club": "c1510-1894", "apps": 32, "goals": 7 },
+      { "season": "2004/05", "club": "c1510-1894", "apps": 33, "goals": 14 },
+      { "season": "2005/06", "club": "c1510-1894", "apps": 34, "goals": 5 },
+      { "season": "2006/07", "club": "c1510-1894", "apps": 33, "goals": 10 },
+      { "season": "2007/08", "club": "c1510-1894", "apps": 28, "goals": 9 },
+      { "season": "2008/09", "club": "c1510-1894", "apps": 29, "goals": 8 },
+      { "season": "2009/10", "club": "c1510-1894", "apps": 27, "goals": 13 },
+      { "season": "2010/11", "club": "c1510-1894", "apps": 26, "goals": 5 },
+      { "season": "2011/12", "club": "c1510-1894", "apps": 16, "goals": 4 },
+      { "season": "2012/13", "club": "c1510-1894", "apps": 15, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U21", "from": 1999, "to": 1999 },
+      { "team": "ENG", "from": 2005, "to": 2005, "caps": 2, "goals": 0 },
+      { "team": "ENG", "from": 2006, "to": 2006, "caps": 6, "goals": 1 },
+      { "team": "ENG", "from": 2007, "to": 2007 },
+      { "team": "ENG", "from": 2008, "to": 2008, "caps": 2, "goals": 0 },
+      { "team": "ENG", "from": 2009, "to": 2009, "caps": 8, "goals": 3 },
+      { "team": "ENG", "from": 2010, "to": 2010, "caps": 8, "goals": 0 },
+      { "team": "ENG", "from": 2011, "to": 2011, "caps": 7, "goals": 2 },
+      { "team": "ENG", "from": 2012, "to": 2012, "caps": 8, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZGD" }
+  }
+}

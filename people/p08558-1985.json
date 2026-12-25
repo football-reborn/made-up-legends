@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Martin Ramadani", "given": "Martin", "family": "Ramadani" },
+  "born": "1985",
+  "nationality": "GER",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2013,
+    "mainClub": "c0192-1906",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 175,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c1555-1909" },
+      { "season": "2005/06", "club": "c0008-1898", "apps": 6, "goals": 0 },
+      { "season": "2006/07", "club": "c0627-1899", "apps": 34, "goals": 5 },
+      { "season": "2007/08", "club": "c1755-1943", "apps": 32, "goals": 4 },
+      { "season": "2008/09", "club": "c1774-1898" },
+      { "season": "2009/10", "club": "c1774-1898" },
+      { "season": "2010/11", "club": "c1770-1906", "apps": 15, "goals": 0 },
+      { "season": "2011/12", "club": "c0192-1906" },
+      { "season": "2012/13", "club": "c0192-1906" },
+      { "season": "2013/14", "club": "c0192-1906" },
+      { "season": "2014/15", "club": "c0192-1906" },
+      { "season": "2015/16", "club": "c0192-1906" },
+      { "season": "2016/17", "club": "c0192-1906" },
+      { "season": "2017/18", "clubName": "Espérance Ain Tawil" },
+      { "season": "2017/18", "club": "c1787-1923", "apps": 25, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 2009, "to": 2009 },
+      { "team": "GER", "from": 2010, "to": 2010 },
+      { "team": "GER", "from": 2011, "to": 2011 },
+      { "team": "GER", "from": 2012, "to": 2012 },
+      { "team": "GER", "from": 2013, "to": 2013 },
+      { "team": "GER", "from": 2014, "to": 2014 },
+      { "team": "GER", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SCL" }
+  }
+}

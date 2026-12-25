@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Roberto Gualandi", "given": "Roberto", "family": "Gualandi" },
+  "born": "1973",
+  "nationality": "ITA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1997,
+    "mainClub": "c1326-1901",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 194,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 80,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 80,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 118,
+        "vision": 42,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 232,
+        "parrying": 213,
+        "aerialCommand": 232,
+        "oneOnOnes": 175,
+        "gkPositioning": 232,
+        "distribution": 156,
+        "sweeping": 99,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 42,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1994/95", "club": "c0627-1899" },
+      { "season": "1995/96", "club": "c1326-1901" },
+      { "season": "1996/97", "club": "c1326-1901" },
+      { "season": "1997/98", "club": "c1326-1901" },
+      { "season": "1998/99", "club": "c1326-1901" },
+      { "season": "1999/00", "club": "c1326-1901" },
+      { "season": "2000/01", "club": "c1326-1901" },
+      { "season": "2001/02", "club": "c1326-1901" },
+      { "season": "2002/03", "club": "c1326-1901" },
+      { "season": "2003/04", "club": "c1326-1901" },
+      { "season": "2004/05", "club": "c1326-1901" },
+      { "season": "2005/06", "club": "c1326-1901" },
+      { "season": "2006/07", "club": "c1326-1901" },
+      { "season": "2007/08", "club": "c1326-1901" },
+      { "season": "2008/09", "club": "c1717-1930", "apps": 29, "conceded": 38 },
+      { "season": "2009/10", "club": "c1717-1930", "apps": 11, "conceded": 17 },
+      { "season": "2010/11", "club": "c1515-1911", "apps": 15, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1996, "to": 1996, "caps": 1, "goals": 0, "conceded": 4 },
+      { "team": "ITA", "from": 1997, "to": 1997 },
+      { "team": "ITA", "from": 1998, "to": 1998 },
+      { "team": "ITA", "from": 1999, "to": 1999, "caps": 1, "goals": 0, "conceded": 1 },
+      { "team": "ITA", "from": 2000, "to": 2000, "caps": 1, "goals": 0, "conceded": 1 },
+      { "team": "ITA", "from": 2001, "to": 2001, "caps": 7, "goals": 0, "conceded": 9 },
+      { "team": "ITA", "from": 2002, "to": 2002, "caps": 5, "goals": 0, "conceded": 6 },
+      { "team": "ITA", "from": 2003, "to": 2003, "caps": 6, "goals": 0, "conceded": 6 },
+      { "team": "ITA", "from": 2004, "to": 2004 },
+      { "team": "ITA", "from": 2005, "to": 2005, "caps": 1, "goals": 0, "conceded": 0 },
+      { "team": "ITA", "from": 2006, "to": 2006, "caps": 5, "goals": 0, "conceded": 9 },
+      { "team": "ITA", "from": 2007, "to": 2007, "caps": 6, "goals": 0, "conceded": 1 },
+      { "team": "ITA", "from": 2008, "to": 2008, "caps": 8, "goals": 0, "conceded": 5 },
+      { "team": "ITA", "from": 2009, "to": 2009, "caps": 7, "goals": 0, "conceded": 7 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KUD" }
+  }
+}

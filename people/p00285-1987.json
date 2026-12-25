@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Lajos Rosner", "given": "Lajos", "family": "Rosner" },
+  "born": "1987",
+  "nationality": "HUN",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2013,
+    "mainClub": "c0737-1969",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 232,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 118,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2008", "club": "c0975-1978", "apps": 7, "goals": 0 },
+      { "season": "2009", "club": "c0975-1978", "apps": 16, "goals": 1 },
+      { "season": "2010", "club": "c0975-1978", "apps": 20, "goals": 1 },
+      { "season": "2011", "club": "c0975-1978", "apps": 20, "goals": 2 },
+      { "season": "2012", "club": "c0737-1969", "apps": 24, "goals": 2 },
+      { "season": "2013", "club": "c0737-1969", "apps": 22, "goals": 1 },
+      { "season": "2014", "club": "c0737-1969", "apps": 24, "goals": 2 },
+      { "season": "2015", "club": "c0737-1969", "apps": 29, "goals": 5 },
+      { "season": "2016", "club": "c0973-2017", "apps": 24, "goals": 4 },
+      { "season": "2017", "club": "c0737-1969", "apps": 3, "goals": 0 },
+      { "season": "2017", "club": "c0973-2017", "apps": 26, "goals": 3 },
+      { "season": "2018", "club": "c0737-1969", "apps": 29, "goals": 7 },
+      { "season": "2019", "clubName": "Balaháza TE", "apps": 38, "goals": 4 },
+      { "season": "2020", "club": "c0975-1978", "apps": 8, "goals": 0 },
+      { "season": "2020", "clubName": "Balaháza TE", "apps": 17, "goals": 1 },
+      { "season": "2020/21", "club": "c0703-2002", "apps": 7, "goals": 0 },
+      { "season": "2021", "club": "c1460-1989", "apps": 14, "goals": 0 },
+      { "season": "2021", "clubName": "Sportul Caraţa", "apps": 13, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 2014, "to": 2014, "caps": 12, "goals": 1 },
+      { "team": "HUN", "from": 2015, "to": 2015, "caps": 2, "goals": 0 },
+      { "team": "HUN", "from": 2016, "to": 2016, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LPR" }
+  }
+}

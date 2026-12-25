@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Rami Jansson", "given": "Rami", "family": "Jansson" },
+  "born": "1946",
+  "nationality": "SWE",
+  "appearance": { "height": 163 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1972,
+    "mainClub": "c1512-1898",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1965/66", "clubName": "Tell Baida FC" },
+      { "season": "1966/67", "club": "c1326-1901", "apps": 26, "goals": 12 },
+      { "season": "1967/68", "club": "c1326-1901" },
+      { "season": "1968/69", "club": "c1326-1901" },
+      { "season": "1969/70", "club": "c1512-1898", "apps": 17, "goals": 1 },
+      { "season": "1970/71", "club": "c1512-1898", "apps": 18, "goals": 2 },
+      { "season": "1971/72", "club": "c1512-1898", "apps": 2, "goals": 0 },
+      { "season": "1972/73", "club": "c1512-1898", "apps": 11, "goals": 1 },
+      { "season": "1972/73", "club": "c1678-1943" },
+      { "season": "1973/74", "club": "c1556-2002" },
+      { "season": "1975/76", "club": "c1833-1948" },
+      { "season": "1976/77", "club": "c1833-1948" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1969, "to": 1969, "caps": 4, "goals": 0 },
+      { "team": "SWE", "from": 1970, "to": 1970, "caps": 1, "goals": 0 },
+      { "team": "SWE", "from": 1971, "to": 1971, "caps": 3, "goals": 1 },
+      { "team": "SWE", "from": 1972, "to": 1972, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DNO" }
+  }
+}

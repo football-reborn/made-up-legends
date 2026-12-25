@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Salvatore Ballario", "given": "Salvatore", "family": "Ballario" },
+  "born": "1981",
+  "nationality": "ITA",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2009,
+    "mainClub": "c0566-1878",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1996", "club": "c0410-1974", "apps": 6, "goals": 1 },
+      { "season": "1997", "club": "c0410-1974", "apps": 7, "goals": 3 },
+      { "season": "1998", "club": "c0819-1973", "apps": 26, "goals": 7 },
+      { "season": "1999", "club": "c1580-1977", "apps": 25, "goals": 5 },
+      { "season": "2000/01", "club": "c1358-1966" },
+      { "season": "2000", "club": "c1580-1977" },
+      { "season": "2001", "club": "c0819-1973", "apps": 25, "goals": 6 },
+      { "season": "2001/02", "club": "c1722-2002" },
+      { "season": "2002/03", "club": "c1722-2002" },
+      { "season": "2003/04", "club": "c0216-1939" },
+      { "season": "2004/05", "club": "c0216-1939" },
+      { "season": "2005/06", "club": "c0216-1939" },
+      { "season": "2006/07", "club": "c0566-1878", "apps": 7, "goals": 0 },
+      { "season": "2008", "club": "c0943-1920", "apps": 22, "goals": 0 },
+      { "season": "2009", "club": "c1613-1999" },
+      { "season": "2010", "club": "c1613-1999" },
+      { "season": "2011", "club": "c1613-1999" },
+      { "season": "2012", "club": "c1613-1999" },
+      { "season": "2013", "club": "c1857-1933" },
+      { "season": "2014/15", "club": "c1857-1933" },
+      { "season": "2015/16", "club": "c1857-1933" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2004, "to": 2004 },
+      { "team": "ITA", "from": 2005, "to": 2005 },
+      { "team": "ITA", "from": 2006, "to": 2006 },
+      { "team": "ITA", "from": 2007, "to": 2007 },
+      { "team": "ITA", "from": 2008, "to": 2008 },
+      { "team": "ITA", "from": 2009, "to": 2009 },
+      { "team": "ITA", "from": 2010, "to": 2010 },
+      { "team": "ITA", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AAD" }
+  }
+}

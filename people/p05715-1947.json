@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Marc Rosaria", "given": "Marc", "family": "Rosaria" },
+  "born": "1947",
+  "nationality": "NED",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1974,
+    "mainClub": "c0273-1906",
+    "categories": {
+      "technical": 23,
+      "physical": 99,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 118,
+        "balance": 99,
+        "strength": 156,
+        "stamina": 80,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 42,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 156,
+        "oneOnOnes": 156,
+        "gkPositioning": 194,
+        "distribution": 42,
+        "sweeping": 61,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1967", "club": "c0273-1906" },
+      { "season": "1968", "club": "c0273-1906" },
+      { "season": "1969", "club": "c0273-1906" },
+      { "season": "1970", "club": "c0273-1906" },
+      { "season": "1971/72", "club": "c0273-1906" },
+      { "season": "1972/73", "club": "c0273-1906" },
+      { "season": "1973/74", "club": "c0273-1906" },
+      { "season": "1974/75", "club": "c0273-1906" },
+      { "season": "1975/76", "club": "c0273-1906" },
+      { "season": "1976/77", "club": "c0273-1906" },
+      { "season": "1977/78", "club": "c0273-1906" },
+      { "season": "1978/79", "club": "c0273-1906" },
+      { "season": "1979/80", "club": "c0273-1906" },
+      { "season": "1981/82", "club": "c0475-1926" },
+      { "season": "1982/83", "club": "c0475-1926" },
+      { "season": "1984/85", "club": "c0808-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1979, "to": 1979 },
+      { "team": "NED", "from": 1980, "to": 1980 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FOA" }
+  }
+}

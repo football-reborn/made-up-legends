@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Simon Lindvall", "given": "Simon", "family": "Lindvall" },
+  "born": "1959",
+  "nationality": "SWE",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1984,
+    "mainClub": "c1269-1909",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 80,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 156,
+        "gkPositioning": 213,
+        "distribution": 99,
+        "sweeping": 80,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1978/79", "club": "c0173-1905" },
+      { "season": "1979/80", "club": "c0173-1905" },
+      { "season": "1980/81", "club": "c0173-1905" },
+      { "season": "1981/82", "club": "c0173-1905" },
+      { "season": "1982/83", "club": "c0173-1905" },
+      { "season": "1983/84", "club": "c1269-1909", "apps": 33, "goals": 0 },
+      { "season": "1984/85", "club": "c1269-1909", "apps": 32, "goals": 0 },
+      { "season": "1985/86", "club": "c1269-1909", "apps": 29, "goals": 0 },
+      { "season": "1986/87", "club": "c1269-1909", "apps": 34, "goals": 0 },
+      { "season": "1987/88", "club": "c1269-1909", "apps": 30, "goals": 0 },
+      { "season": "1988/89", "club": "c1269-1909", "apps": 30, "goals": 0 },
+      { "season": "1989/90", "club": "c1269-1909", "apps": 30, "goals": 0 },
+      { "season": "1990/91", "club": "c1269-1909", "apps": 29, "goals": 0 },
+      { "season": "1991/92", "club": "c1269-1909", "apps": 34, "goals": 0 },
+      { "season": "1992/93", "club": "c1269-1909", "apps": 34, "goals": 0 },
+      { "season": "1993/94", "club": "c1269-1909", "apps": 34, "goals": 0 },
+      { "season": "1994/95", "club": "c1269-1909", "apps": 3, "goals": 0 },
+      { "season": "1995/96", "club": "c1269-1909", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1982, "to": 1982 },
+      { "team": "SWE", "from": 1983, "to": 1983 },
+      { "team": "SWE", "from": 1984, "to": 1984 },
+      { "team": "SWE", "from": 1985, "to": 1985 },
+      { "team": "SWE", "from": 1986, "to": 1986 },
+      { "team": "SWE", "from": 1987, "to": 1987 },
+      { "team": "SWE", "from": 1988, "to": 1988 },
+      { "team": "SWE", "from": 1989, "to": 1989 },
+      { "team": "SWE", "from": 1990, "to": 1990 },
+      { "team": "SWE", "from": 1991, "to": 1991 },
+      { "team": "SWE", "from": 1992, "to": 1992 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZFF" }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Ján Trnavský", "given": "Ján", "family": "Trnavský" },
+  "born": "1934",
+  "nationality": "TCH",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1958,
+    "mainClub": "c0994-1908",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1955/56", "club": "c0994-1908" },
+      { "season": "1956/57", "club": "c0994-1908" },
+      { "season": "1957/58", "club": "c0994-1908" },
+      { "season": "1958/59", "club": "c0222-1969", "apps": 11, "goals": 0 },
+      { "season": "1959/60", "club": "c0994-1908", "apps": 24, "goals": 5 },
+      { "season": "1960/61", "club": "c0994-1908", "apps": 12, "goals": 1 },
+      { "season": "1961/62", "club": "c0994-1908", "apps": 15, "goals": 2 },
+      { "season": "1962/63", "club": "c1001-1919" },
+      { "season": "1963/64", "club": "c1001-1919" },
+      { "season": "1964/65", "clubName": "Grupo Desportivo Espedo" },
+      { "season": "1964/65", "club": "c0996-1930" },
+      { "season": "1965/66", "clubName": "Grupo Desportivo Espedo" },
+      { "season": "1965/66", "club": "c0996-1930" },
+      { "season": "1966/67", "clubName": "Grupo Desportivo Espedo" },
+      { "season": "1966/67", "club": "c0996-1930" },
+      { "season": "1967/68", "club": "c1001-1919" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1957, "to": 1957 },
+      { "team": "TCH", "from": 1958, "to": 1958 },
+      { "team": "TCH", "from": 1959, "to": 1959 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WFE" }
+  }
+}

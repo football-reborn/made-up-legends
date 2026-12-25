@@ -1,0 +1,157 @@
+{
+  "name": { "known": "Giuseppe Masi", "given": "Giuseppe", "family": "Masi" },
+  "born": "1955",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 1982,
+    "mainClub": "c0435-1886",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1974", "club": "c0580-1895" },
+      { "season": "1975/76", "club": "c0580-1895" },
+      { "season": "1976/77", "club": "c1363-1915", "apps": 32, "goals": 0 },
+      { "season": "1977/78", "club": "c1363-1915", "apps": 30, "goals": 1 },
+      { "season": "1978/79", "club": "c1363-1915", "apps": 31, "goals": 3 },
+      { "season": "1979/80", "club": "c1363-1915", "apps": 32, "goals": 4 },
+      { "season": "1980/81", "club": "c0435-1886", "apps": 36, "goals": 1 },
+      { "season": "1981/82", "club": "c0435-1886", "apps": 28, "goals": 1 },
+      { "season": "1982/83", "club": "c0435-1886", "apps": 37, "goals": 0 },
+      { "season": "1983/84", "club": "c0435-1886", "apps": 36, "goals": 1 },
+      { "season": "1984/85", "club": "c0597-1997", "apps": 28, "goals": 3 },
+      { "season": "1985/86", "club": "c0597-1997", "apps": 17, "goals": 0 },
+      { "season": "1986/87", "club": "c0566-1878" },
+      { "season": "1986/87", "club": "c0621-1886" },
+      { "season": "1986/87", "club": "c1039-1884" },
+      { "season": "1986/87", "club": "c1326-1901", "apps": 8, "goals": 0 },
+      { "season": "1987/88", "club": "c0580-1895", "apps": 9, "goals": 0 },
+      { "season": "1988/89", "clubName": "Achilles Dorbroek" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U21", "from": 1974, "to": 1974 },
+      { "team": "ITA", "squad": "U21", "from": 1975, "to": 1975 },
+      { "team": "ITA", "squad": "U21", "from": 1976, "to": 1976 },
+      { "team": "ITA", "squad": "U21", "from": 1977, "to": 1977 },
+      { "team": "ITA", "from": 1979, "to": 1979 },
+      { "team": "ITA", "from": 1980, "to": 1980 },
+      { "team": "ITA", "from": 1981, "to": 1981 },
+      { "team": "ITA", "from": 1982, "to": 1982 },
+      { "team": "ITA", "from": 1983, "to": 1983 }
+    ]
+  },
+  "coach": {
+    "stature": 99,
+    "formation": "1-3-3-1-2",
+    "otherFormations": ["4-4-1-1"],
+    "characteristics": { "mentality": 2, "developing": 2, "motivating": -1 },
+    "spells": [
+      { "team": "c0168-1930", "from": 1986, "to": 1988 },
+      { "teamName": "Csorszeg FC", "from": 1988, "to": 1989 },
+      { "teamName": "FC Marbourg", "from": 1989, "to": 1991 },
+      { "teamName": "FC Jinhai", "from": 1991, "to": 1992 },
+      { "teamName": "Akyurtspor", "from": 1992, "to": 1995 },
+      { "teamName": "Union Sportive Clairac", "from": 1995, "to": 1995 },
+      { "team": "c0106-1891", "from": 1995, "to": 1996 },
+      { "teamName": "Union Sportive Clairac", "from": 1996, "to": 1998 },
+      { "team": "c1453-1925", "from": 1998, "to": 1999 },
+      { "team": "c0216-1939", "from": 1999, "to": 2001 },
+      { "team": "c1717-1930", "from": 2001, "to": 2003 },
+      { "team": "c0457-1947", "from": 2005, "to": 2005 },
+      { "team": "c0868-1897", "from": 2005, "to": 2007 },
+      { "team": "c1195-1948", "from": 2007, "to": 2008 },
+      { "team": "c0676-1901", "from": 2008, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LEP" }
+  }
+}

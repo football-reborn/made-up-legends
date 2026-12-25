@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Arnoldo Arias", "given": "Arnoldo", "family": "Arias" },
+  "born": "2000",
+  "nationality": "COL",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2026,
+    "mainClub": "c0204-1878",
+    "categories": {
+      "technical": 194,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0472-1967", "apps": 1, "goals": 0 },
+      { "season": "2020/21", "clubName": "AE Kalaaki", "apps": 34, "goals": 1 },
+      { "season": "2021/22", "clubName": "AE Kalaaki", "apps": 21, "goals": 1 },
+      { "season": "2021/22", "club": "c1200-1934", "apps": 3, "goals": 0 },
+      { "season": "2022/23", "club": "c1287-1896", "apps": 28, "goals": 2 },
+      { "season": "2023/24", "club": "c1287-1896", "apps": 13, "goals": 0 },
+      { "season": "2024", "club": "c0538-1995", "apps": 25, "goals": 4 },
+      { "season": "2025", "club": "c0538-1995", "apps": 30, "goals": 2 },
+      { "season": "2026", "club": "c0538-1995", "apps": 27, "goals": 3 },
+      { "season": "2026/27", "club": "c0204-1878", "apps": 18, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "squad": "U20", "from": 2017, "to": 2017 },
+      { "team": "COL", "squad": "U20", "from": 2018, "to": 2018 },
+      { "team": "COL", "squad": "U20", "from": 2019, "to": 2019 },
+      { "team": "COL", "squad": "U20", "from": 2020, "to": 2020 },
+      { "team": "COL", "from": 2022, "to": 2022, "caps": 2, "goals": 1 },
+      { "team": "COL", "from": 2024, "to": 2024, "caps": 2, "goals": 0 },
+      { "team": "COL", "from": 2025, "to": 2025, "caps": 12, "goals": 2 },
+      { "team": "COL", "from": 2026, "to": 2026, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MWB" }
+  }
+}

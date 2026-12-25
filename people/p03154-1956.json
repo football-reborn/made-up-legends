@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Sergei Tolmachev", "given": "Sergei", "family": "Tolmachev" },
+  "born": "1956",
+  "nationality": "RUS",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1983,
+    "mainClub": "c1429-2010",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 175,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1973", "clubName": "Sporting Okgol", "apps": 2, "goals": 0 },
+      { "season": "1974", "clubName": "Sporting Okgol", "apps": 3, "goals": 0 },
+      { "season": "1975", "clubName": "Sporting Okgol", "apps": 24, "goals": 3 },
+      { "season": "1976", "clubName": "Sporting Okgol", "apps": 23, "goals": 5 },
+      { "season": "1977", "clubName": "Sporting Okgol", "apps": 18, "goals": 2 },
+      { "season": "1977", "clubName": "Nagyháza SC", "apps": 14, "goals": 1 },
+      { "season": "1978/79", "clubName": "Nagyháza SC", "apps": 37, "goals": 1 },
+      { "season": "1979/80", "club": "c1217-1921", "apps": 29, "goals": 3 },
+      { "season": "1980/81", "club": "c1429-2010", "apps": 29, "goals": 1 },
+      { "season": "1981/82", "club": "c1429-2010", "apps": 21, "goals": 0 },
+      { "season": "1982/83", "club": "c1429-2010", "apps": 21, "goals": 0 },
+      { "season": "1983/84", "club": "c1429-2010", "apps": 29, "goals": 2 },
+      { "season": "1984/85", "club": "c1429-2010", "apps": 28, "goals": 2 },
+      { "season": "1985/86", "club": "c1429-2010", "apps": 28, "goals": 2 },
+      { "season": "1986/87", "club": "c1429-2010", "apps": 11, "goals": 0 },
+      { "season": "1987/88", "club": "c1429-2010", "apps": 26, "goals": 3 },
+      { "season": "1988/89", "club": "c1429-2010", "apps": 16, "goals": 1 },
+      { "season": "1989/90", "club": "c0603-1931", "apps": 14, "goals": 3 },
+      { "season": "1990/91", "club": "c0603-1931", "apps": 7, "goals": 0 },
+      { "season": "1991/92", "club": "c1429-2010", "apps": 3, "goals": 1 },
+      { "season": "1991/92", "clubName": "Virtus Fontalia", "apps": 2, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "from": 1983, "to": 1983, "caps": 3, "goals": 1 },
+      { "team": "RUS", "from": 1984, "to": 1984, "caps": 1, "goals": 1 },
+      { "team": "RUS", "from": 1985, "to": 1985, "caps": 10, "goals": 1 },
+      { "team": "RUS", "from": 1986, "to": 1986, "caps": 0, "goals": 0 },
+      { "team": "RUS", "from": 1987, "to": 1987, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PAF" }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Sepp Grasshoff", "given": "Sepp", "family": "Grasshoff" },
+  "born": "1998",
+  "nationality": "GER",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2018,
+    "mainClub": "c0283-1908",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2016/17", "clubName": "Yeşilova FK", "apps": 30, "goals": 9 },
+      { "season": "2016/17", "club": "c0251-1913" },
+      { "season": "2017/18", "club": "c1201-1947" },
+      { "season": "2018/19", "club": "c1201-1947" },
+      { "season": "2019/20", "club": "c1201-1947" },
+      { "season": "2020/21", "club": "c0375-1908", "apps": 11, "goals": 0 },
+      { "season": "2020/21", "clubName": "AJ Fontaineeux", "apps": 21, "goals": 4 },
+      { "season": "2020/21", "club": "c0291-1909" },
+      { "season": "2021/22", "club": "c0143-1932" },
+      { "season": "2022/23", "clubName": "AJ Ain Tawil" },
+      { "season": "2023/24", "clubName": "Halfield Town", "apps": 10, "goals": 0 },
+      { "season": "2023/24", "clubName": "Asteras Korona", "apps": 26, "goals": 5 },
+      { "season": "2024/25", "clubName": "FC Dongcheng" },
+      { "season": "2025/26", "clubName": "FC Dongcheng" },
+      { "season": "2026/27", "clubName": "FK Liposk", "apps": 37, "goals": 6 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GCL" }
+  }
+}

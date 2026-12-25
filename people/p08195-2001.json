@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Ivan Nikolić", "given": "Ivan", "family": "Nikolić" },
+  "born": "2001",
+  "nationality": "SRB",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2024,
+    "mainClub": "c0557-1898",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 250,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 232,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2021", "club": "c0340-2016", "apps": 21, "goals": 2 },
+      { "season": "2022", "club": "c0340-2016", "apps": 19, "goals": 3 },
+      { "season": "2022", "clubName": "Penbridge Athletic", "apps": 5, "goals": 1 },
+      { "season": "2023", "clubName": "Penbridge Athletic", "apps": 19, "goals": 3 },
+      { "season": "2023/24", "club": "c0557-1898", "apps": 16, "goals": 1 },
+      { "season": "2024/25", "club": "c0557-1898", "apps": 32, "goals": 5 },
+      { "season": "2025/26", "club": "c0557-1898", "apps": 5, "goals": 1 },
+      { "season": "2026/27", "club": "c0557-1898", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "squad": "U20", "from": 2021, "to": 2021 },
+      { "team": "SRB", "squad": "U20", "from": 2022, "to": 2022 },
+      { "team": "SRB", "from": 2021, "to": 2021, "caps": 1, "goals": 1 },
+      { "team": "SRB", "from": 2022, "to": 2022, "caps": 4, "goals": 1 },
+      { "team": "SRB", "from": 2023, "to": 2023, "caps": 4, "goals": 0 },
+      { "team": "SRB", "from": 2024, "to": 2024, "caps": 8, "goals": 0 },
+      { "team": "SRB", "from": 2025, "to": 2025, "caps": 10, "goals": 0 },
+      { "team": "SRB", "squad": "U23", "from": 2022, "to": 2022 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LEW" }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "name": { "known": "Mark Ayuel", "given": "Mark", "family": "Ayuel" },
+  "born": "1960",
+  "nationality": "AUS",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1986,
+    "mainClub": "c0994-1908",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 232,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1982/83", "club": "c0994-1908" },
+      { "season": "1983/84", "club": "c0994-1908" },
+      { "season": "1984/85", "club": "c0994-1908" },
+      { "season": "1985/86", "club": "c0994-1908" },
+      { "season": "1986/87", "club": "c0994-1908" },
+      { "season": "1987/88", "club": "c0994-1908" },
+      { "season": "1988/89", "club": "c0994-1908" },
+      { "season": "1989/90", "club": "c0994-1908" },
+      { "season": "1990/91", "club": "c0994-1908" },
+      { "season": "1991/92", "club": "c0994-1908" },
+      { "season": "1992/93", "club": "c0994-1908" },
+      { "season": "1993/94", "club": "c0994-1908" },
+      { "season": "1994/95", "club": "c0994-1908" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MIT" }
+  }
+}

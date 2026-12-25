@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Dieter Holub", "given": "Dieter", "family": "Holub" },
+  "born": "1960",
+  "nationality": "GER",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1984,
+    "mainClub": "c0999-1908",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1977/78", "club": "c0999-1908" },
+      { "season": "1978/79", "club": "c0999-1908" },
+      { "season": "1979/80", "club": "c0999-1908" },
+      { "season": "1980/81", "club": "c0999-1908" },
+      { "season": "1981/82", "club": "c0999-1908" },
+      { "season": "1982/83", "club": "c0999-1908" },
+      { "season": "1983/84", "club": "c0999-1908" },
+      { "season": "1984/85", "club": "c0999-1908" },
+      { "season": "1985/86", "club": "c0999-1908" },
+      { "season": "1986/87", "club": "c0999-1908" },
+      { "season": "1987/88", "club": "c0999-1908" },
+      { "season": "1988/89", "club": "c0999-1908" },
+      { "season": "1989/90", "club": "c0999-1908" },
+      { "season": "1990/91", "club": "c0999-1908" },
+      { "season": "1991/92", "club": "c0999-1908" },
+      { "season": "1992/93", "club": "c0999-1908" },
+      { "season": "1993/94", "club": "c0999-1908" },
+      { "season": "1994/95", "club": "c0999-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1983, "to": 1983 },
+      { "team": "GER", "from": 1984, "to": 1984 },
+      { "team": "GER", "from": 1985, "to": 1985 },
+      { "team": "GER", "from": 1986, "to": 1986 },
+      { "team": "GER", "from": 1987, "to": 1987 },
+      { "team": "GER", "from": 1988, "to": 1988 },
+      { "team": "GER", "from": 1989, "to": 1989 },
+      { "team": "GER", "from": 1990, "to": 1990 },
+      { "team": "GER", "from": 1991, "to": 1991 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LSI" }
+  }
+}

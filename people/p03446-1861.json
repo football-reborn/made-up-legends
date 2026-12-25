@@ -1,0 +1,23 @@
+{
+  "name": { "known": "George Morrison", "given": "George", "family": "Morrison" },
+  "born": "1861",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 137,
+    "formation": "2-3-2-3",
+    "otherFormations": ["3-2-2-3", "2-3-5"],
+    "characteristics": { "mentality": 4, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "teamName": "Doxa Lefkpolis", "from": 1892, "to": 1897 },
+      { "teamName": "Polisportiva Moragnano", "from": 1898, "to": 1905 },
+      { "teamName": "Bab Jadid FC", "from": 1906, "to": 1911 },
+      { "team": "c0556-1997", "from": 1911, "to": 1917 },
+      { "team": "CHN", "from": 1917, "to": 1920 },
+      { "teamName": "1. FC Alteningen", "from": 1920, "to": 1920 },
+      { "teamName": "Alsholm IK", "from": 1922, "to": 1923 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SUQ" }
+  }
+}

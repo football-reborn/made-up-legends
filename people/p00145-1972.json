@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Robert Lindl", "given": "Robert", "family": "Lindl" },
+  "born": "1972",
+  "nationality": "AUT",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1999,
+    "mainClub": "c0020-1923",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 61,
+        "agility": 194,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 175,
+        "distribution": 118,
+        "sweeping": 99,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1991/92", "club": "c0014-1913" },
+      { "season": "1991/92", "clubName": "Associação Jacuópolis" },
+      { "season": "1992/93", "club": "c0014-1913" },
+      { "season": "1992/93", "club": "c1845-1918" },
+      { "season": "1994/95", "club": "c1515-1911", "apps": 46, "goals": 0 },
+      { "season": "1995/96", "club": "c1795-1897", "apps": 0, "goals": 0 },
+      { "season": "1995/96", "club": "c1134-1909", "apps": 37, "goals": 0 },
+      { "season": "1996/97", "club": "c0215-1900", "apps": 21, "goals": 0 },
+      { "season": "1998/99", "club": "c0434-1878" },
+      { "season": "1998/99", "club": "c0020-1923" },
+      { "season": "1999/00", "club": "c0020-1923" },
+      { "season": "2000/01", "club": "c0020-1923" },
+      { "season": "2001/02", "club": "c1158-1903", "apps": 0, "goals": 0 },
+      { "season": "2001/02", "clubName": "Kelport City", "apps": 32, "goals": 0 },
+      { "season": "2003/04", "clubName": "Zerbadora FC" }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "squad": "U17", "from": 1989, "to": 1989 },
+      { "team": "AUT", "squad": "U17", "from": 1990, "to": 1990 },
+      { "team": "AUT", "squad": "U18", "from": 1990, "to": 1990 },
+      { "team": "AUT", "squad": "U20", "from": 1991, "to": 1991 },
+      { "team": "AUT", "squad": "U20", "from": 1992, "to": 1992 },
+      { "team": "AUT", "squad": "U20", "from": 1993, "to": 1993 },
+      { "team": "AUT", "squad": "U21", "from": 1993, "to": 1993 },
+      { "team": "AUT", "squad": "U21", "from": 1994, "to": 1994 },
+      { "team": "AUT", "squad": "U21", "from": 1995, "to": 1995 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TCG" }
+  }
+}

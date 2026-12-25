@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Yahia Ghallab", "given": "Yahia", "family": "Ghallab" },
+  "born": "2000",
+  "nationality": "MAR",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2026,
+    "mainClub": "c0367-1979",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2018/19", "clubName": "Rossdale Town", "apps": 26, "goals": 5 },
+      { "season": "2018/19", "club": "c0367-1979", "apps": 6, "goals": 0 },
+      { "season": "2019/20", "clubName": "Rossdale Town", "apps": 3, "goals": 0 },
+      { "season": "2019/20", "club": "c0367-1979", "apps": 17, "goals": 1 },
+      { "season": "2020/21", "club": "c0367-1979", "apps": 12, "goals": 2 },
+      { "season": "2021/22", "clubName": "Libertas Sarratino", "apps": 40, "goals": 6 },
+      { "season": "2022/23", "club": "c1811-1904", "apps": 38, "goals": 8 },
+      { "season": "2023/24", "club": "c1811-1904", "apps": 36, "goals": 1 },
+      { "season": "2024/25", "club": "c1811-1904", "apps": 39, "goals": 15 },
+      { "season": "2025/26", "club": "c0720-1879", "apps": 35, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "MAR", "squad": "U19", "from": 2018, "to": 2018 },
+      { "team": "MAR", "squad": "U20", "from": 2019, "to": 2019 },
+      { "team": "MAR", "from": 2026, "to": 2026, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KKE" }
+  }
+}

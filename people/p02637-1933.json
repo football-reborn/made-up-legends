@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Étienne Lasserre", "given": "Étienne", "family": "Lasserre" },
+  "born": "1933",
+  "nationality": "FRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1957,
+    "mainClub": "c0038-1914",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1952/53", "clubName": "Virtus Savanone" },
+      { "season": "1953/54", "clubName": "Virtus Savanone" },
+      { "season": "1954/55", "club": "c1651-1929" },
+      { "season": "1956/57", "clubName": "Sporting Live" },
+      { "season": "1957/58", "clubName": "Sporting Live" },
+      { "season": "1959/60", "club": "c0038-1914", "apps": 33, "goals": 1 },
+      { "season": "1960/61", "club": "c0038-1914", "apps": 32, "goals": 0 },
+      { "season": "1961/62", "club": "c1192-1916", "apps": 8, "goals": 0 },
+      { "season": "1962/63", "clubName": "Sporting Live", "apps": 16, "goals": 0 },
+      { "season": "1963", "clubName": "Operário de Ipatinga" },
+      { "season": "1964", "clubName": "Operário de Ipatinga" },
+      { "season": "1965", "clubName": "Operário de Ipatinga" },
+      { "season": "1966", "clubName": "Operário de Ipatinga" },
+      { "season": "1967", "clubName": "Operário de Ipatinga" },
+      { "season": "1968", "clubName": "Operário de Ipatinga" },
+      { "season": "1969", "clubName": "Operário de Ipatinga" },
+      { "season": "1970", "clubName": "Operário de Ipatinga" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1953, "to": 1953 },
+      { "team": "FRA", "from": 1954, "to": 1954 },
+      { "team": "FRA", "from": 1955, "to": 1955 },
+      { "team": "FRA", "from": 1956, "to": 1956 },
+      { "team": "FRA", "from": 1957, "to": 1957 },
+      { "team": "FRA", "from": 1958, "to": 1958 },
+      { "team": "FRA", "from": 1959, "to": 1959 },
+      { "team": "FRA", "from": 1960, "to": 1960 },
+      { "team": "FRA", "from": 1961, "to": 1961 },
+      { "team": "FRA", "from": 1962, "to": 1962 },
+      { "team": "FRA", "from": 1963, "to": 1963 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ABU" }
+  }
+}

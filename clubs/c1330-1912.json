@@ -1,0 +1,17 @@
+{
+  "name": "SC Marienstedt",
+  "shortName": "MRI",
+  "country": "GER",
+  "founded": "1912",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "spica" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#1b1712", "socks": "#efe6d4" },
+      "away": { "shirt": "#1b1712", "shorts": "#efe6d4", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Palum Equorum", "cloneShortName": "PUM" }
+  }
+}

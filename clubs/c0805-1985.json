@@ -1,0 +1,17 @@
+{
+  "name": "Juventud Castilares",
+  "shortName": "CSL",
+  "country": "ESP",
+  "founded": "1985",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-bend", "charge": "equus" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#50b04a", "socks": "#ecc42a" },
+      "away": { "shirt": "#50b04a", "shorts": "#ecc42a", "socks": "#50b04a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Sabium Cervorum", "cloneShortName": "CPI" }
+  }
+}

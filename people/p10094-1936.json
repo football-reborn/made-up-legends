@@ -1,0 +1,25 @@
+{
+  "name": { "known": "Tommy Haddow", "given": "Tommy", "family": "Haddow" },
+  "born": "1936",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 99,
+    "formation": "4-3-1-2",
+    "otherFormations": ["1-2-5-2"],
+    "characteristics": { "mentality": 3, "developing": 1, "motivating": -1 },
+    "spells": [
+      { "team": "c1329-1905", "from": 1967, "to": 1968 },
+      { "team": "c1512-1898", "from": 1968, "to": 1973 },
+      { "team": "c1764-1896", "from": 1973, "to": 1977 },
+      { "team": "c1286-1914", "from": 1982, "to": 1985 },
+      { "team": "c0010-1909", "from": 1985, "to": 1986 },
+      { "team": "c0002-1898", "from": 1991, "to": 1992 },
+      { "team": "c0010-1909", "from": 1995, "to": 1996 },
+      { "team": "GER", "from": 1996, "to": 1999 },
+      { "team": "c1505-1895" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WHI" }
+  }
+}

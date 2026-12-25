@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Bořek Kolář", "given": "Bořek", "family": "Kolář" },
+  "born": "1993",
+  "nationality": "CZE",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c0062-1903",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2016", "club": "c0101-1944", "apps": 24, "goals": 0 },
+      { "season": "2017", "club": "c0101-1944", "apps": 29, "goals": 1 },
+      { "season": "2018", "club": "c0062-1903", "apps": 36, "goals": 1 },
+      { "season": "2018", "club": "c0101-1944", "apps": 0, "goals": 0 },
+      { "season": "2019", "club": "c0062-1903", "apps": 26, "goals": 3 },
+      { "season": "2020", "club": "c0062-1903", "apps": 25, "goals": 2 },
+      { "season": "2021", "club": "c0062-1903", "apps": 30, "goals": 0 },
+      { "season": "2022", "club": "c0062-1903", "apps": 26, "goals": 2 },
+      { "season": "2022/23", "club": "c1064-1927", "apps": 12, "goals": 0 },
+      { "season": "2023/24", "club": "c1064-1927", "apps": 30, "goals": 2 },
+      { "season": "2024/25", "club": "c1064-1927", "apps": 27, "goals": 1 },
+      { "season": "2025/26", "club": "c1064-1927", "apps": 7, "goals": 0 },
+      { "season": "2026/27", "club": "c1064-1927", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2022, "to": 2022, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CNB" }
+  }
+}

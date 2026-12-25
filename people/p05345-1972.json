@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Joey Chaouch", "given": "Joey", "family": "Chaouch" },
+  "born": "1972",
+  "nationality": "NED",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2002,
+    "mainClub": "c0521-1931",
+    "categories": {
+      "technical": 23,
+      "physical": 61,
+      "mental": 42,
+      "tactical": 42,
+      "goalkeeping": 194,
+      "intangibles": 42
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 23,
+        "acceleration": 23,
+        "agility": 61,
+        "balance": 42,
+        "strength": 23,
+        "stamina": 61,
+        "elevation": 42,
+        "reactions": 175,
+        "flexibility": 42,
+        "robustness": 42
+      },
+      "mental": {
+        "composure": 23,
+        "workRate": 61,
+        "leadership": 61,
+        "flair": 42,
+        "determination": 23,
+        "aggression": 23,
+        "bravery": 42,
+        "stability": 61,
+        "concentration": 61,
+        "thinkingSpeed": 23
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 23,
+        "offTheBall": 42,
+        "anticipation": 61,
+        "vision": 42,
+        "decisions": 61,
+        "communication": 42,
+        "gameReading": 23,
+        "tacticalDiscipline": 42,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 156,
+        "gkPositioning": 213,
+        "distribution": 156,
+        "sweeping": 118,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 42,
+        "professionalism": 42,
+        "versatility": 61,
+        "adaptability": 23,
+        "injuryResistance": 23,
+        "sportsmanship": 23,
+        "roleLearning": 61,
+        "consistency": 23,
+        "ambition": 23,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1994/95", "club": "c0521-1931", "apps": 15, "goals": 0 },
+      { "season": "1995/96", "club": "c0521-1931", "apps": 14, "goals": 0 },
+      { "season": "1996/97", "club": "c0521-1931", "apps": 17, "goals": 0 },
+      { "season": "1997/98", "club": "c0521-1931", "apps": 19, "goals": 0 },
+      { "season": "1998/99", "club": "c0521-1931", "apps": 15, "goals": 0 },
+      { "season": "1999/00", "club": "c0521-1931", "apps": 22, "goals": 0 },
+      { "season": "2000/01", "club": "c0521-1931", "apps": 20, "goals": 0 },
+      { "season": "2001/02", "clubName": "Sporting Zararosa" },
+      { "season": "2002/03", "clubName": "Sporting Zararosa" },
+      { "season": "2003/04", "clubName": "Sporting Zararosa" },
+      { "season": "2004/05", "clubName": "Sporting Zararosa" },
+      { "season": "2005/06", "clubName": "Sporting Zararosa" },
+      { "season": "2006/07", "clubName": "Desportivo Gouoso" },
+      { "season": "2007/08", "clubName": "Desportivo Gouoso" },
+      { "season": "2008/09", "clubName": "Desportivo Gouoso" },
+      { "season": "2009/10", "clubName": "Desportivo Gouoso" },
+      { "season": "2010", "clubName": "Desportivo Gouoso" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1996, "to": 1996 },
+      { "team": "NED", "from": 1997, "to": 1997 },
+      { "team": "NED", "from": 1998, "to": 1998 },
+      { "team": "NED", "from": 1999, "to": 1999 },
+      { "team": "NED", "from": 2000, "to": 2000 },
+      { "team": "NED", "from": 2001, "to": 2001 },
+      { "team": "NED", "from": 2002, "to": 2002 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MJH" }
+  }
+}

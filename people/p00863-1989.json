@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Mahmoud Mustafa", "given": "Mahmoud", "family": "Mustafa" },
+  "born": "1989",
+  "nationality": "EGY",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2013,
+    "mainClub": "c0633-1897",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2008", "club": "c1476-1906" },
+      { "season": "2009", "club": "c1476-1906" },
+      { "season": "2010/11", "club": "c0231-1909", "apps": 25, "goals": 1 },
+      { "season": "2011/12", "clubName": "Sokel United" },
+      { "season": "2012/13", "clubName": "Sokel United" },
+      { "season": "2013/14", "club": "c0633-1897", "apps": 10, "goals": 1 },
+      { "season": "2014/15", "club": "c0255-1916", "apps": 35, "goals": 5 },
+      { "season": "2015", "club": "c1476-1906" },
+      { "season": "2016", "club": "c1476-1906" },
+      { "season": "2017", "club": "c1476-1906" },
+      { "season": "2018", "club": "c1476-1906" },
+      { "season": "2018", "club": "c0691-1900", "apps": 20, "goals": 0 },
+      { "season": "2019", "club": "c1476-1906" },
+      { "season": "2020", "club": "c0828-1945" },
+      { "season": "2021", "club": "c0828-1945" }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XLI" }
+  }
+}

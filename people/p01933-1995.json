@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Marcelo Neves", "given": "Marcelo", "family": "Neves" },
+  "born": "1995",
+  "nationality": "BRA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c1477-1921",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2012", "club": "c0691-1900", "apps": 5, "goals": 0 },
+      { "season": "2013", "club": "c0691-1900", "apps": 8, "goals": 0 },
+      { "season": "2014", "club": "c0691-1900", "apps": 15, "goals": 0 },
+      { "season": "2015", "club": "c0691-1900", "apps": 19, "goals": 0 },
+      { "season": "2016", "club": "c0691-1900", "apps": 4, "goals": 0 },
+      { "season": "2016/17", "club": "c1796-1899", "apps": 36, "goals": 0 },
+      { "season": "2017/18", "club": "c1796-1899", "apps": 33, "goals": 0 },
+      { "season": "2018/19", "club": "c1796-1899", "apps": 35, "goals": 1 },
+      { "season": "2019/20", "club": "c1477-1921", "apps": 35, "goals": 3 },
+      { "season": "2020/21", "club": "c1477-1921", "apps": 29, "goals": 1 },
+      { "season": "2021/22", "club": "c1477-1921", "apps": 38, "goals": 4 },
+      { "season": "2022/23", "club": "c1477-1921", "apps": 33, "goals": 1 },
+      { "season": "2023/24", "club": "c1477-1921", "apps": 23, "goals": 2 },
+      { "season": "2024/25", "club": "c1567-1883", "apps": 24, "goals": 0 },
+      { "season": "2025/26", "club": "c1567-1883", "apps": 28, "goals": 0 },
+      { "season": "2025/26", "club": "c1168-1975", "apps": 22, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U20", "from": 2015, "to": 2015 },
+      { "team": "BRA", "from": 2022, "to": 2022, "caps": 1, "goals": 0 },
+      { "team": "BRA", "from": 2023, "to": 2023, "caps": 8, "goals": 0 },
+      { "team": "BRA", "from": 2024, "to": 2024, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JAR" }
+  }
+}

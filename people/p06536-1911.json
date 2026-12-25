@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Marques Seidel", "given": "Marques", "family": "Seidel" },
+  "born": "1911",
+  "nationality": "BRA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "c0861-1876",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1935", "club": "c0054-1920" },
+      { "season": "1936", "club": "c0054-1920" },
+      { "season": "1937", "club": "c0054-1920" },
+      { "season": "1938", "club": "c0054-1920" },
+      { "season": "1938/39", "club": "c0861-1876" },
+      { "season": "1939/40", "club": "c1044-1894" },
+      { "season": "1940/41", "clubName": "Ashwell United" },
+      { "season": "1942", "club": "c0428-1884" },
+      { "season": "1943", "club": "c0428-1884" },
+      { "season": "1944", "club": "c0428-1884" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1936, "to": 1936 },
+      { "team": "BRA", "from": 1937, "to": 1937 },
+      { "team": "BRA", "from": 1938, "to": 1938 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YPZ" }
+  }
+}

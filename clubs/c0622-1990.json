@@ -1,0 +1,17 @@
+{
+  "name": "Galworth Town",
+  "shortName": "GAW",
+  "country": "USA",
+  "founded": "1990",
+  "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-saltire", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#3a72c8", "socks": "#7fbcdc" },
+      "away": { "shirt": "#3a72c8", "shorts": "#7fbcdc", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Dorium Navium", "cloneShortName": "OZN" }
+  }
+}

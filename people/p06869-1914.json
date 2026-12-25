@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Jordan Danvers", "given": "Jordan", "family": "Danvers" },
+  "born": "1914",
+  "nationality": "ENG",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1940,
+    "mainClub": "c1751-1901",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 80,
+        "sweeping": 42,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1934/35", "clubName": "Spartak Starov" },
+      { "season": "1935/36", "clubName": "Spartak Starov" },
+      { "season": "1936/37", "club": "c1751-1901" },
+      { "season": "1937/38", "club": "c1751-1901" },
+      { "season": "1938/39", "club": "c1751-1901" },
+      { "season": "1939/40", "club": "c1751-1901" },
+      { "season": "1940/41", "club": "c1751-1901" },
+      { "season": "1941/42", "club": "c1751-1901" },
+      { "season": "1942/43", "club": "c1751-1901" },
+      { "season": "1943/44", "club": "c1519-1907" },
+      { "season": "1944/45", "club": "c1519-1907" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1935, "to": 1935 },
+      { "team": "ENG", "from": 1936, "to": 1936 },
+      { "team": "ENG", "from": 1937, "to": 1937 },
+      { "team": "ENG", "from": 1938, "to": 1938 },
+      { "team": "ENG", "from": 1939, "to": 1939 },
+      { "team": "ENG", "from": 1940, "to": 1940 },
+      { "team": "ENG", "from": 1941, "to": 1941 },
+      { "team": "ENG", "from": 1942, "to": 1942 },
+      { "team": "ENG", "from": 1943, "to": 1943 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YHJ" }
+  }
+}

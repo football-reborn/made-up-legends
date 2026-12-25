@@ -1,0 +1,146 @@
+{
+  "name": { "known": "David Pursglove", "given": "David", "family": "Pursglove" },
+  "born": "1952",
+  "nationality": "ENG",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 },
+      { "position": "CDM", "level": 1 },
+      { "position": "RDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1983,
+    "mainClub": "c0247-1939",
+    "categories": {
+      "technical": 61,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 213,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 118,
+        "crossing": 42,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 232,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 250,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 137,
+        "offTheBall": 99,
+        "anticipation": 250,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 250,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 250,
+        "handling": 232,
+        "parrying": 232,
+        "aerialCommand": 250,
+        "oneOnOnes": 232,
+        "gkPositioning": 250,
+        "distribution": 156,
+        "sweeping": 175,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 80,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 156,
+        "consistency": 250,
+        "ambition": 194,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1970", "club": "c0247-1939" },
+      { "season": "1971", "club": "c0247-1939" },
+      { "season": "1972", "club": "c0247-1939" },
+      { "season": "1973", "club": "c0247-1939" },
+      { "season": "1974", "club": "c0247-1939" },
+      { "season": "1975", "club": "c0382-1901" },
+      { "season": "1976", "club": "c0247-1939" },
+      { "season": "1976", "club": "c0382-1901" },
+      { "season": "1977", "club": "c0247-1939" },
+      { "season": "1978", "club": "c0247-1939" },
+      { "season": "1979", "club": "c0247-1939" },
+      { "season": "1980", "club": "c0247-1939" },
+      { "season": "1981", "club": "c0247-1939" },
+      { "season": "1982", "club": "c0247-1939" },
+      { "season": "1983", "club": "c0247-1939" },
+      { "season": "1984", "club": "c0247-1939" },
+      { "season": "1985", "club": "c0247-1939" },
+      { "season": "1986", "club": "c0247-1939" },
+      { "season": "1987", "club": "c0247-1939" },
+      { "season": "1988", "club": "c0247-1939" },
+      { "season": "1989", "club": "c0652-1928", "apps": 17, "goals": 0 },
+      { "season": "1990", "club": "c0247-1939" },
+      { "season": "1991", "club": "c0247-1939" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1973, "to": 1973 },
+      { "team": "ENG", "from": 1974, "to": 1974 },
+      { "team": "ENG", "from": 1975, "to": 1975 },
+      { "team": "ENG", "from": 1976, "to": 1976 },
+      { "team": "ENG", "from": 1977, "to": 1977 },
+      { "team": "ENG", "from": 1978, "to": 1978 },
+      { "team": "ENG", "from": 1979, "to": 1979 },
+      { "team": "ENG", "from": 1980, "to": 1980 },
+      { "team": "ENG", "from": 1981, "to": 1981 },
+      { "team": "ENG", "from": 1982, "to": 1982 },
+      { "team": "ENG", "from": 1983, "to": 1983 },
+      { "team": "ENG", "from": 1984, "to": 1984 },
+      { "team": "ENG", "from": 1985, "to": 1985 },
+      { "team": "ENG", "from": 1986, "to": 1986 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TEA" }
+  }
+}

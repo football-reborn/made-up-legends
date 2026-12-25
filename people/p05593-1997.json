@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Luis Arias", "given": "Luis", "family": "Arias" },
+  "born": "1997",
+  "nationality": "COL",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2022,
+    "mainClub": "c0202-1880",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c1815-1882", "apps": 46, "goals": 15 },
+      { "season": "2017/18", "club": "c1815-1882", "apps": 35, "goals": 2 },
+      { "season": "2018/19", "club": "c0202-1880", "apps": 6, "goals": 0 },
+      { "season": "2019/20", "club": "c1790-1900", "apps": 23, "goals": 2 },
+      { "season": "2020/21", "club": "c0202-1880", "apps": 15, "goals": 0 },
+      { "season": "2021/22", "club": "c0202-1880", "apps": 17, "goals": 2 },
+      { "season": "2022/23", "club": "c0202-1880", "apps": 0, "goals": 0 },
+      { "season": "2023/24", "club": "c1815-1882", "apps": 16, "goals": 4 },
+      { "season": "2024/25", "club": "c1815-1882", "apps": 27, "goals": 3 },
+      { "season": "2025/26", "club": "c1815-1882", "apps": 4, "goals": 1 },
+      { "season": "2026/27", "club": "c1815-1882", "apps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DQX" }
+  }
+}

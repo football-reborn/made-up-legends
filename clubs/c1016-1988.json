@@ -1,0 +1,17 @@
+{
+  "name": "NK Belaovac",
+  "shortName": "BEO",
+  "country": "SVK",
+  "founded": "1988",
+  "colours": { "primary": "#ec7820", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#efe6d4", "socks": "#ec7820" },
+      "away": { "shirt": "#efe6d4", "shorts": "#ec7820", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Castium Apium", "cloneShortName": "CSI" }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Ladislav Mudra", "given": "Ladislav", "family": "Mudra" },
+  "born": "1998",
+  "nationality": "CZE",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "c0202-1880",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 194,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 175,
+        "distribution": 156,
+        "sweeping": 137,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 80,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c1856-1951", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2018/19", "club": "c1856-1951", "apps": 1, "goals": 0, "conceded": 1 },
+      { "season": "2019/20", "club": "c1856-1951", "apps": 5, "goals": 0, "conceded": 8 },
+      { "season": "2020/21", "club": "c0601-1897", "apps": 0, "goals": 0, "conceded": 8 },
+      { "season": "2020/21", "clubName": "Sporting Ririra", "apps": 13, "goals": 0, "conceded": 14 },
+      { "season": "2021/22", "clubName": "Sporting Ririra", "apps": 30, "goals": 0, "conceded": 30 },
+      { "season": "2022/23", "clubName": "Apollon Agiakastro", "apps": 18, "goals": 0, "conceded": 6 },
+      { "season": "2023/24", "club": "c0601-1897", "apps": 19, "goals": 0, "conceded": 7 },
+      { "season": "2023/24", "club": "c0202-1880", "apps": 6, "goals": 0 },
+      { "season": "2024/25", "club": "c0202-1880", "apps": 7, "goals": 0, "conceded": 11 },
+      { "season": "2025/26", "club": "c0202-1880", "apps": 9, "goals": 0, "conceded": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2023, "to": 2023 },
+      { "team": "CZE", "from": 2025, "to": 2025, "caps": 1, "goals": 0, "conceded": 2 },
+      { "team": "CZE", "from": 2025, "to": 2025, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HIM" }
+  }
+}

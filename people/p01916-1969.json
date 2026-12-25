@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Nils Myhre", "given": "Nils", "family": "Myhre" },
+  "born": "1969",
+  "nationality": "NOR",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1995,
+    "mainClub": "c1796-1899",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 23,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 137,
+        "crossing": 61,
+        "heading": 213,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1989/90", "club": "c1598-1915", "apps": 36, "goals": 0 },
+      { "season": "1990/91", "club": "c1796-1899", "apps": 22, "goals": 0 },
+      { "season": "1991/92", "club": "c1796-1899", "apps": 20, "goals": 0 },
+      { "season": "1992/93", "club": "c1796-1899", "apps": 24, "goals": 0 },
+      { "season": "1993/94", "club": "c1796-1899", "apps": 26, "goals": 0 },
+      { "season": "1994/95", "club": "c1796-1899", "apps": 22, "goals": 0 },
+      { "season": "1995/96", "club": "c1796-1899", "apps": 7, "goals": 0 },
+      { "season": "1996/97", "club": "c1796-1899", "apps": 11, "goals": 0 },
+      { "season": "1996/97", "club": "c1156-1909", "apps": 8, "goals": 0 },
+      { "season": "1997/98", "club": "c1797-1917", "apps": 23, "goals": 0 },
+      { "season": "1998/99", "club": "c1796-1899", "apps": 0, "goals": 0 },
+      { "season": "1999/00", "club": "c0018-1943", "apps": 6, "goals": 0 },
+      { "season": "1999/00", "club": "c1716-1934", "apps": 3, "goals": 0 },
+      { "season": "2001/02", "club": "c1716-1934", "apps": 26, "goals": 0 },
+      { "season": "2002/03", "club": "c1797-1917", "apps": 13, "goals": 0 },
+      { "season": "2004/05", "clubName": "FC Peliani", "apps": 12, "goals": 0 },
+      { "season": "2005/06", "clubName": "FC Peliani", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "squad": "U16", "from": 1985, "to": 1985 },
+      { "team": "NOR", "squad": "U17", "from": 1985, "to": 1985 },
+      { "team": "NOR", "squad": "U18", "from": 1987, "to": 1987 },
+      { "team": "NOR", "squad": "U19", "from": 1987, "to": 1987 },
+      { "team": "NOR", "squad": "U19", "from": 1988, "to": 1988 },
+      { "team": "NOR", "squad": "U20", "from": 1988, "to": 1988 },
+      { "team": "NOR", "squad": "U20", "from": 1989, "to": 1989 },
+      { "team": "NOR", "squad": "U21", "from": 1989, "to": 1989 },
+      { "team": "NOR", "squad": "U21", "from": 1990, "to": 1990 },
+      { "team": "NOR", "squad": "U21", "from": 1991, "to": 1991 },
+      { "team": "NOR", "squad": "U23", "from": 1992, "to": 1992 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VIC" }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Daniel Okonkwo", "given": "Daniel", "family": "Okonkwo" },
+  "born": "1998",
+  "nationality": "NGA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2024,
+    "mainClub": "c0199-1874",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c1302-1886", "apps": 1, "goals": 0 },
+      { "season": "2015/16", "club": "c1302-1886", "apps": 13, "goals": 0 },
+      { "season": "2016/17", "club": "c1302-1886", "apps": 11, "goals": 0 },
+      { "season": "2017/18", "club": "c1302-1886", "apps": 16, "goals": 0 },
+      { "season": "2017/18", "club": "c1814-1892", "apps": 7, "goals": 0 },
+      { "season": "2018/19", "club": "c1814-1892", "apps": 17, "goals": 1 },
+      { "season": "2019/20", "club": "c1814-1892", "apps": 42, "goals": 4 },
+      { "season": "2020/21", "club": "c1814-1892", "apps": 43, "goals": 3 },
+      { "season": "2021/22", "club": "c1814-1892", "apps": 6, "goals": 1 },
+      { "season": "2021/22", "club": "c0429-1889", "apps": 22, "goals": 1 },
+      { "season": "2022/23", "club": "c1814-1892", "apps": 20, "goals": 3 },
+      { "season": "2022/23", "club": "c1033-1876", "apps": 12, "goals": 0 },
+      { "season": "2023/24", "club": "c0199-1874", "apps": 34, "goals": 3 },
+      { "season": "2024/25", "club": "c0199-1874", "apps": 45, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "from": 2021, "to": 2021, "caps": 12, "goals": 0 },
+      { "team": "NGA", "from": 2022, "to": 2022, "caps": 7, "goals": 1 },
+      { "team": "NGA", "from": 2023, "to": 2023, "caps": 6, "goals": 0 },
+      { "team": "NGA", "from": 2024, "to": 2024, "caps": 7, "goals": 0 },
+      { "team": "NGA", "from": 2025, "to": 2025, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NFE" }
+  }
+}

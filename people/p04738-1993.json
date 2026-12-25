@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Pedro Almeida da Cunha", "given": "Pedro", "family": "Almeida da Cunha" },
+  "born": "1993",
+  "nationality": "POR",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2020,
+    "mainClub": "c1239-2014",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 118,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 99,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "c1451-2001", "apps": 1, "goals": 1 },
+      { "season": "2013/14", "club": "c1451-2001", "apps": 0, "goals": 0 },
+      { "season": "2013", "clubName": "Cranbury Rangers", "apps": 21, "goals": 4 },
+      { "season": "2014/15", "club": "c1451-2001", "apps": 21, "goals": 6 },
+      { "season": "2015/16", "club": "c1451-2001", "apps": 29, "goals": 3 },
+      { "season": "2016/17", "club": "c1451-2001", "apps": 15, "goals": 3 },
+      { "season": "2017", "club": "c0968-1989", "apps": 29, "goals": 1 },
+      { "season": "2018", "club": "c0968-1989", "apps": 7, "goals": 1 },
+      { "season": "2019", "club": "c0968-1989", "apps": 31, "goals": 1 },
+      { "season": "2020", "club": "c0968-1989", "apps": 22, "goals": 0 },
+      { "season": "2020/21", "club": "c1239-2014", "apps": 11, "goals": 4 },
+      { "season": "2021/22", "club": "c1239-2014", "apps": 26, "goals": 14 },
+      { "season": "2022/23", "clubName": "Bjørvang SK", "apps": 12, "goals": 0 },
+      { "season": "2022/23", "club": "c1239-2014", "apps": 17, "goals": 6 },
+      { "season": "2023", "clubName": "Atlético Oliouro", "apps": 14, "goals": 3 },
+      { "season": "2024", "clubName": "Atlético Oliouro", "apps": 36, "goals": 8 },
+      { "season": "2025", "club": "c1014-1984", "apps": 34, "goals": 10 },
+      { "season": "2026", "club": "c1014-1984", "apps": 33, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 2015, "to": 2015, "caps": 5, "goals": 3 },
+      { "team": "POR", "from": 2021, "to": 2021, "caps": 2, "goals": 0 },
+      { "team": "POR", "from": 2023, "to": 2023, "caps": 9, "goals": 5 },
+      { "team": "POR", "from": 2024, "to": 2024, "caps": 7, "goals": 1 },
+      { "team": "POR", "from": 2025, "to": 2025, "caps": 9, "goals": 3 },
+      { "team": "POR", "from": 2026, "to": 2026, "caps": 14, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GUZ" }
+  }
+}

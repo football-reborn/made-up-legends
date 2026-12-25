@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Paolo Tittarelli", "given": "Paolo", "family": "Tittarelli" },
+  "born": "1910",
+  "nationality": "ITA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1929,
+    "mainClub": "c0202-1880",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1926/27", "clubName": "Ypiranga de Arapoã" },
+      { "season": "1927/28", "clubName": "Ypiranga de Arapoã" },
+      { "season": "1928/29", "clubName": "Ypiranga de Arapoã" },
+      { "season": "1929/30", "club": "c1044-1894" },
+      { "season": "1930/31", "club": "c1044-1894" },
+      { "season": "1931/32", "club": "c1044-1894" },
+      { "season": "1931/32", "clubName": "AS Vemoma" },
+      { "season": "1932/33", "club": "c1044-1894" },
+      { "season": "1933/34", "club": "c1044-1894" },
+      { "season": "1934/35", "club": "c1044-1894" },
+      { "season": "1935/36", "club": "c1044-1894" },
+      { "season": "1936/37", "club": "c0202-1880", "apps": 20, "goals": 11 },
+      { "season": "1937/38", "club": "c0202-1880", "apps": 40, "goals": 12 },
+      { "season": "1938/39", "club": "c0202-1880", "apps": 40, "goals": 17 },
+      { "season": "1939/40", "club": "c0202-1880", "apps": 32, "goals": 8 },
+      { "season": "1940/41", "club": "c0202-1880", "apps": 37, "goals": 7 },
+      { "season": "1941/42", "club": "c0202-1880", "apps": 34, "goals": 10 },
+      { "season": "1942/43", "club": "c0202-1880", "apps": 38, "goals": 9 },
+      { "season": "1943/44", "club": "c0202-1880", "apps": 38, "goals": 11 },
+      { "season": "1944/45", "club": "c0202-1880", "apps": 35, "goals": 5 },
+      { "season": "1945/46", "club": "c0202-1880" },
+      { "season": "1945/46", "clubName": "Kelport Albion" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1935, "to": 1935 },
+      { "team": "ITA", "from": 1936, "to": 1936 },
+      { "team": "ITA", "from": 1937, "to": 1937 },
+      { "team": "ITA", "from": 1938, "to": 1938 },
+      { "team": "ITA", "from": 1939, "to": 1939 },
+      { "team": "ITA", "from": 1940, "to": 1940 },
+      { "team": "ITA", "from": 1941, "to": 1941 },
+      { "team": "ITA", "from": 1942, "to": 1942 },
+      { "team": "ITA", "from": 1943, "to": 1943 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SPR" }
+  }
+}

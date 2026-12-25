@@ -1,0 +1,23 @@
+{
+  "name": { "known": "Francesco Cascone", "given": "Francesco", "family": "Cascone" },
+  "born": "1964",
+  "nationality": "ITA",
+  "coach": {
+    "stature": 99,
+    "formation": "4-4-2",
+    "otherFormations": ["4-5-1"],
+    "characteristics": { "mentality": 3, "developing": 0, "motivating": -1 },
+    "spells": [
+      { "teamName": "FC Kamar", "from": 2005, "to": 2005 },
+      { "team": "c0056-1917", "from": 2007, "to": 2010 },
+      { "team": "c0883-1916", "from": 2012, "to": 2016 },
+      { "teamName": "Yunhai United", "from": 2018, "to": 2019 },
+      { "team": "c0485-1923", "from": 2019, "to": 2020 },
+      { "team": "c0744-1913", "from": 2020, "to": 2020 },
+      { "teamName": "FC Kamar", "from": 2023, "to": 2024 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MSS" }
+  }
+}

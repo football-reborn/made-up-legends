@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Jasper Ramlal", "given": "Jasper", "family": "Ramlal" },
+  "born": "1904",
+  "nationality": "NED",
+  "appearance": { "height": 169 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1928,
+    "mainClub": "c1291-1901",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 175,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1922", "club": "c0401-1931" },
+      { "season": "1923", "club": "c0401-1931" },
+      { "season": "1924", "club": "c0401-1931" },
+      { "season": "1925", "club": "c0401-1931" },
+      { "season": "1926", "club": "c0401-1931" },
+      { "season": "1927", "club": "c0401-1931" },
+      { "season": "1928/29", "club": "c1762-1888" },
+      { "season": "1928", "club": "c0401-1931" },
+      { "season": "1929/30", "club": "c1291-1901" },
+      { "season": "1930/31", "club": "c1291-1901" },
+      { "season": "1931/32", "club": "c1291-1901" },
+      { "season": "1932/33", "club": "c1771-1902" },
+      { "season": "1933/34", "clubName": "Sarradora FC" },
+      { "season": "1934/35", "clubName": "Sarradora FC" },
+      { "season": "1935/36", "clubName": "Sarradora FC" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1924, "to": 1924 },
+      { "team": "NED", "from": 1925, "to": 1925 },
+      { "team": "NED", "from": 1926, "to": 1926 },
+      { "team": "NED", "from": 1927, "to": 1927 },
+      { "team": "NED", "from": 1928, "to": 1928 },
+      { "team": "NED", "from": 1929, "to": 1929 },
+      { "team": "NED", "from": 1930, "to": 1930 },
+      { "team": "NED", "from": 1931, "to": 1931 },
+      { "team": "NED", "from": 1932, "to": 1932 },
+      { "team": "NED", "from": 1933, "to": 1933 },
+      { "team": "NED", "from": 1934, "to": 1934 },
+      { "team": "NED", "from": 1935, "to": 1935 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NSB" }
+  }
+}

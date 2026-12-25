@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Michael Pybus", "given": "Michael", "family": "Pybus" },
+  "born": "1998",
+  "nationality": "ENG",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2023,
+    "mainClub": "c1691-1907",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 156,
+        "ambition": 194,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c1691-1907", "apps": 8, "goals": 0 },
+      { "season": "2018/19", "club": "c1659-1920", "apps": 9, "goals": 1 },
+      { "season": "2019", "clubName": "Velocitas Berkkerk", "apps": 12, "goals": 3 },
+      { "season": "2020", "clubName": "Velocitas Berkkerk", "apps": 19, "goals": 9 },
+      { "season": "2020/21", "clubName": "Tiszahalom AC", "apps": 26, "goals": 12 },
+      { "season": "2021/22", "clubName": "Tiszahalom AC", "apps": 26, "goals": 5 },
+      { "season": "2022/23", "clubName": "Tiszahalom AC", "apps": 16, "goals": 4 },
+      { "season": "2023/24", "clubName": "Tiszahalom AC", "apps": 21, "goals": 4 },
+      { "season": "2024/25", "club": "c1192-1916", "apps": 18, "goals": 2 },
+      { "season": "2025/26", "club": "c1192-1916", "apps": 3, "goals": 0 },
+      { "season": "2025/26", "clubName": "US Fontaineville", "apps": 13, "goals": 5 },
+      { "season": "2025/26", "clubName": "Akazawa FC", "apps": 26, "goals": 18 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TNP" }
+  }
+}

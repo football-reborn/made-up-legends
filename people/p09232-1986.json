@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Andriy Pylypenko", "given": "Andriy", "family": "Pylypenko" },
+  "born": "1986",
+  "nationality": "UKR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2012,
+    "mainClub": "c0256-1888",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 250,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 250,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 156,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2006", "club": "c0366-1891" },
+      { "season": "2007", "club": "c0366-1891" },
+      { "season": "2008", "club": "c0366-1891" },
+      { "season": "2009", "club": "c0366-1891" },
+      { "season": "2009", "club": "c0256-1888" },
+      { "season": "2010", "club": "c0256-1888" },
+      { "season": "2011", "club": "c0256-1888" },
+      { "season": "2012", "club": "c0256-1888" },
+      { "season": "2013", "club": "c0256-1888" },
+      { "season": "2014", "club": "c0256-1888" },
+      { "season": "2015", "club": "c0256-1888" },
+      { "season": "2016", "club": "c0256-1888" },
+      { "season": "2017", "club": "c0256-1888" },
+      { "season": "2018", "club": "c0256-1888" },
+      { "season": "2018/19", "club": "c0979-1927" },
+      { "season": "2019/20", "club": "c0979-1927" },
+      { "season": "2020/21", "clubName": "Rosville FC", "apps": 1, "goals": 0 },
+      { "season": "2020", "club": "c0633-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "UKR", "from": 2015, "to": 2015 },
+      { "team": "UKR", "from": 2016, "to": 2016 },
+      { "team": "UKR", "from": 2017, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GHC" }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Michal Hrubeš", "given": "Michal", "family": "Hrubeš" },
+  "born": "1990",
+  "nationality": "CZE",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2016,
+    "mainClub": "c1248-1950",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c0902-1920" },
+      { "season": "2010/11", "club": "c0902-1920" },
+      { "season": "2011/12", "club": "c0902-1920" },
+      { "season": "2012/13", "club": "c0806-1910", "apps": 17, "goals": 4 },
+      { "season": "2013/14", "club": "c0806-1910", "apps": 16, "goals": 4 },
+      { "season": "2014/15", "club": "c0806-1910", "apps": 26, "goals": 6 },
+      { "season": "2015/16", "club": "c1248-1950" },
+      { "season": "2016/17", "club": "c1248-1950" },
+      { "season": "2018/19", "club": "c0902-1920", "apps": 12, "goals": 3 },
+      { "season": "2019/20", "club": "c0065-1916" },
+      { "season": "2020/21", "club": "c0065-1916" },
+      { "season": "2021/22", "club": "c0485-1923" },
+      { "season": "2022/23", "club": "c0485-1923" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2009, "to": 2009, "caps": 2, "goals": 1 },
+      { "team": "CZE", "from": 2010, "to": 2010, "caps": 6, "goals": 3 },
+      { "team": "CZE", "from": 2011, "to": 2011, "caps": 4, "goals": 2 },
+      { "team": "CZE", "from": 2012, "to": 2012, "caps": 7, "goals": 0 },
+      { "team": "CZE", "from": 2013, "to": 2013, "caps": 3, "goals": 2 },
+      { "team": "CZE", "from": 2014, "to": 2014, "caps": 3, "goals": 1 },
+      { "team": "CZE", "from": 2015, "to": 2015, "caps": 6, "goals": 0 },
+      { "team": "CZE", "from": 2016, "to": 2016, "caps": 3, "goals": 3 },
+      { "team": "CZE", "from": 2017, "to": 2017, "caps": 3, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EPT" }
+  }
+}

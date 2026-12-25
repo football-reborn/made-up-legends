@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Arsen Vagin", "given": "Arsen", "family": "Vagin" },
+  "born": "1983",
+  "nationality": "RUS",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "LAM", "level": 1 },
+      { "position": "RAM", "level": 1 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2008,
+    "mainClub": "c1827-1901",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 232,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2000/01", "club": "c0822-1911", "apps": 9, "goals": 2 },
+      { "season": "2001/02", "club": "c0822-1911", "apps": 3, "goals": 0 },
+      { "season": "2002/03", "club": "c0822-1911", "apps": 8, "goals": 0 },
+      { "season": "2002/03", "clubName": "Zovesa Rovers", "apps": 6, "goals": 1 },
+      { "season": "2003/04", "club": "c0822-1911", "apps": 35, "goals": 19 },
+      { "season": "2004/05", "club": "c0822-1911", "apps": 4, "goals": 1 },
+      { "season": "2004/05", "club": "c0166-1955", "apps": 32, "goals": 17 },
+      { "season": "2005/06", "club": "c0166-1955", "apps": 33, "goals": 19 },
+      { "season": "2006/07", "club": "c0166-1955", "apps": 16, "goals": 5 },
+      { "season": "2006/07", "club": "c1827-1901", "apps": 14, "goals": 9 },
+      { "season": "2007/08", "club": "c1827-1901", "apps": 33, "goals": 15 },
+      { "season": "2008/09", "club": "c1827-1901", "apps": 32, "goals": 18 },
+      { "season": "2009/10", "club": "c1827-1901", "apps": 20, "goals": 6 },
+      { "season": "2010/11", "club": "c0059-1973", "apps": 14, "goals": 3 },
+      { "season": "2010/11", "club": "c0821-2019", "apps": 12, "goals": 8 },
+      { "season": "2011/12", "club": "c0251-1913", "apps": 35, "goals": 1 },
+      { "season": "2012/13", "club": "c0856-1965", "apps": 29, "goals": 13 },
+      { "season": "2013/14", "club": "c0856-1965", "apps": 28, "goals": 13 },
+      { "season": "2014/15", "club": "c1827-1901", "apps": 15, "goals": 8 },
+      { "season": "2014/15", "club": "c0856-1965", "apps": 19, "goals": 5 },
+      { "season": "2015/16", "club": "c1827-1901", "apps": 0, "goals": 0 },
+      { "season": "2015/16", "club": "c0823-1966", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c0823-1966" },
+      { "season": "2017/18", "club": "c0850-1964" },
+      { "season": "2018/19", "clubName": "Mezőtelek SC" }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "squad": "U18", "from": 2001, "to": 2001 },
+      { "team": "RUS", "squad": "U17", "from": 2001, "to": 2001 },
+      { "team": "RUS", "squad": "U19", "from": 2002, "to": 2002 },
+      { "team": "RUS", "squad": "U20", "from": 2004, "to": 2004 },
+      { "team": "RUS", "squad": "U21", "from": 2004, "to": 2004 },
+      { "team": "RUS", "from": 2006, "to": 2006 },
+      { "team": "RUS", "from": 2007, "to": 2007 },
+      { "team": "RUS", "from": 2008, "to": 2008 },
+      { "team": "RUS", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PTM" }
+  }
+}

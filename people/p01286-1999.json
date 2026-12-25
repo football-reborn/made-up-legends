@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Simeon Ochigbo", "given": "Simeon", "family": "Ochigbo" },
+  "born": "1999",
+  "nationality": "NGA",
+  "appearance": { "height": 164 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2022,
+    "mainClub": "c1477-1921",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 232,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 232,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 213,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0597-1997", "apps": 4, "goals": 0 },
+      { "season": "2020/21", "club": "c0597-1997", "apps": 15, "goals": 0 },
+      { "season": "2020/21", "club": "c0192-1906", "apps": 13, "goals": 6 },
+      { "season": "2021/22", "club": "c0192-1906", "apps": 5, "goals": 3 },
+      { "season": "2021/22", "club": "c1712-1908", "apps": 32, "goals": 9 },
+      { "season": "2022/23", "club": "c0717-1877", "apps": 30, "goals": 10 },
+      { "season": "2023/24", "club": "c0717-1877", "apps": 32, "goals": 4 },
+      { "season": "2024/25", "club": "c1477-1921", "apps": 33, "goals": 12 },
+      { "season": "2025/26", "club": "c1477-1921", "apps": 9, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "from": 2021, "to": 2021, "caps": 3, "goals": 1 },
+      { "team": "NGA", "from": 2022, "to": 2022, "caps": 8, "goals": 8 },
+      { "team": "NGA", "from": 2023, "to": 2023, "caps": 12, "goals": 0 },
+      { "team": "NGA", "from": 2024, "to": 2024, "caps": 8, "goals": 6 },
+      { "team": "NGA", "from": 2025, "to": 2025, "caps": 9, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BFI" }
+  }
+}

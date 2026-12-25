@@ -1,0 +1,25 @@
+{
+  "name": { "known": "Alexander Studer", "given": "Alexander", "family": "Studer" },
+  "born": "1914",
+  "nationality": "SUI",
+  "coach": {
+    "stature": 175,
+    "formation": "4-3-3",
+    "otherFormations": ["3-3-1-3", "4-1-2-1-2", "1-2-5-2", "1-3-3-1-2", "4-2-3-1", "4-4-1-1"],
+    "characteristics": { "mentality": 3, "discipline": 1, "reading": 1, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "c1277-1930", "from": 1954, "to": 1957 },
+      { "team": "c0199-1874", "from": 1958, "to": 1962 },
+      { "team": "c1738-1907", "from": 1967, "to": 1969 },
+      { "teamName": "Atromitos Lefkia", "from": 1969, "to": 1972 },
+      { "team": "c0676-1901", "from": 1972, "to": 1974 },
+      { "team": "c0100-1898", "from": 1975, "to": 1976 },
+      { "teamName": "Estudiantes de Vegarosa", "from": 1976, "to": 1977 },
+      { "team": "c0306-1916", "from": 1977, "to": 1978 },
+      { "teamName": "Atromitos Lefkia", "from": 1978, "to": 1978 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QUQ" }
+  }
+}

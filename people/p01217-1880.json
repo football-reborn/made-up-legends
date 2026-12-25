@@ -1,0 +1,34 @@
+{
+  "name": { "known": "Benoît Ferrando", "given": "Benoît", "family": "Ferrando" },
+  "born": "1880",
+  "nationality": "FRA",
+  "coach": {
+    "stature": 137,
+    "formation": "2-3-5",
+    "otherFormations": ["2-3-2-3"],
+    "characteristics": { "mentality": 5, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "teamName": "Kawahama FC", "from": 1910, "to": 1910 },
+      { "team": "c1628-1900", "from": 1912, "to": 1914 },
+      { "team": "c1738-1907", "from": 1914, "to": 1917 },
+      { "team": "c1717-1930", "from": 1917, "to": 1920 },
+      { "team": "c0979-1927", "from": 1920, "to": 1920 },
+      { "team": "c1738-1907", "from": 1920, "to": 1924 },
+      { "team": "c0018-1943", "from": 1923, "to": 1930 },
+      { "team": "c0019-1899", "from": 1929, "to": 1932 },
+      { "team": "ENG", "from": 1933, "to": 1938 },
+      { "team": "c0436-1891", "from": 1938, "to": 1940 },
+      { "team": "MEX", "from": 1940, "to": 1942 },
+      { "team": "c0309-1857", "from": 1940, "to": 1943 },
+      { "team": "CIV", "from": 1942, "to": 1943 },
+      { "team": "c0621-1886", "from": 1941, "to": 1943 },
+      { "teamName": "Académico de Feroso", "from": 1946, "to": 1946 },
+      { "teamName": "Atromitos Limia", "from": 1947, "to": 1947 },
+      { "team": "c0556-1997", "from": 1947, "to": 1949 },
+      { "team": "PHI", "from": 1951, "to": 1952 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DMG" }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Aleksandar Vukašinović", "given": "Aleksandar", "family": "Vukašinović" },
+  "born": "1901",
+  "nationality": "YUG",
+  "appearance": { "height": 163 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1927,
+    "mainClub": "c0254-1920",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 99,
+        "flexibility": 80,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 99,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 99,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1918/19", "club": "c1741-1949", "apps": 5, "goals": 0 },
+      { "season": "1919/20", "club": "c1741-1949", "apps": 10, "goals": 2 },
+      { "season": "1919/20", "clubName": "Étoile Sidi Nakhil", "apps": 14, "goals": 4 },
+      { "season": "1920/21", "club": "c0464-1924", "apps": 32, "goals": 9 },
+      { "season": "1921/22", "club": "c0254-1920", "apps": 28, "goals": 3 },
+      { "season": "1922/23", "club": "c0254-1920", "apps": 36, "goals": 8 },
+      { "season": "1923/24", "club": "c0254-1920", "apps": 29, "goals": 5 },
+      { "season": "1924/25", "club": "c0254-1920", "apps": 28, "goals": 0 },
+      { "season": "1925/26", "club": "c0254-1920", "apps": 26, "goals": 4 },
+      { "season": "1926/27", "club": "c0254-1920", "apps": 24, "goals": 4 },
+      { "season": "1927/28", "club": "c0254-1920", "apps": 22, "goals": 2 },
+      { "season": "1928/29", "club": "c0254-1920", "apps": 25, "goals": 3 },
+      { "season": "1929/30", "club": "c0254-1920", "apps": 32, "goals": 6 },
+      { "season": "1930/31", "club": "c0254-1920", "apps": 36, "goals": 6 },
+      { "season": "1931/32", "club": "c0254-1920", "apps": 16, "goals": 2 },
+      { "season": "1932/33", "club": "c0254-1920", "apps": 11, "goals": 0 },
+      { "season": "1932/33", "club": "c0676-1901", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "squad": "U18", "from": 1918, "to": 1918 },
+      { "team": "YUG", "squad": "U18", "from": 1919, "to": 1919 },
+      { "team": "YUG", "squad": "U20", "from": 1921, "to": 1921 },
+      { "team": "YUG", "squad": "U21", "from": 1922, "to": 1922 },
+      { "team": "YUG", "squad": "U21", "from": 1923, "to": 1923 },
+      { "team": "YUG", "squad": "U21", "from": 1924, "to": 1924 },
+      { "team": "YUG", "squad": "U23", "from": 1924, "to": 1924 },
+      { "team": "YUG", "from": 1928, "to": 1928 },
+      { "team": "YUG", "from": 1929, "to": 1929 },
+      { "team": "YUG", "from": 1930, "to": 1930 },
+      { "team": "YUG", "from": 1931, "to": 1931 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XDR" }
+  }
+}

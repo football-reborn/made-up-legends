@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Konrad Kozelsky", "given": "Konrad", "family": "Kozelsky" },
+  "born": "1928",
+  "nationality": "AUT",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1950,
+    "mainClub": "c0109-1909",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 80,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1944/45", "clubName": "Bera United" },
+      { "season": "1945/46", "clubName": "Bera United" },
+      { "season": "1946/47", "club": "c0483-1930" },
+      { "season": "1947/48", "club": "c0483-1930" },
+      { "season": "1948/49", "club": "c0483-1930" },
+      { "season": "1949/50", "club": "c0483-1930" },
+      { "season": "1950/51", "club": "c0109-1909" },
+      { "season": "1951/52", "club": "c0109-1909" },
+      { "season": "1952/53", "club": "c0109-1909" },
+      { "season": "1953/54", "club": "c0109-1909" },
+      { "season": "1954/55", "club": "c0109-1909" },
+      { "season": "1955/56", "club": "c0109-1909" },
+      { "season": "1956/57", "club": "c0408-1932" },
+      { "season": "1957/58", "club": "c0483-1930" }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 1950, "to": 1950 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NRY" }
+  }
+}

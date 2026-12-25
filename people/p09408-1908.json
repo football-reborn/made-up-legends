@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Johan Brännström", "given": "Johan", "family": "Brännström" },
+  "born": "1908",
+  "nationality": "SWE",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1932,
+    "mainClub": "c0216-1939",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 250,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1924/25", "clubName": "Huatai United" },
+      { "season": "1925/26", "clubName": "Atlético Valeinha" },
+      { "season": "1925/26", "club": "c1093-1953" },
+      { "season": "1926/27", "club": "c1647-1906", "apps": 1, "goals": 0 },
+      { "season": "1927/28", "club": "c1093-1953" },
+      { "season": "1928/29", "club": "c1010-1937", "apps": 25, "goals": 10 },
+      { "season": "1929/30", "club": "c1010-1937", "apps": 31, "goals": 13 },
+      { "season": "1930/31", "club": "c1555-1909", "apps": 34, "goals": 13 },
+      { "season": "1931/32", "club": "c1555-1909", "apps": 33, "goals": 17 },
+      { "season": "1932/33", "club": "c1200-1934", "apps": 12, "goals": 0 },
+      { "season": "1932/33", "club": "c0216-1939", "apps": 6, "goals": 2 },
+      { "season": "1932/33", "club": "c0436-1891", "apps": 0, "goals": 0 },
+      { "season": "1933/34", "club": "c0216-1939", "apps": 10, "goals": 1 },
+      { "season": "1934/35", "club": "c0160-1993", "apps": 27, "goals": 10 },
+      { "season": "1935/36", "club": "c0362-1972", "apps": 33, "goals": 6 },
+      { "season": "1936/37", "club": "c0362-1972", "apps": 18, "goals": 4 },
+      { "season": "1937/38", "club": "c0362-1972", "apps": 15, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "U17", "from": 1924, "to": 1924 },
+      { "team": "SWE", "squad": "U23", "from": 1926, "to": 1926 },
+      { "team": "SWE", "squad": "U20", "from": 1926, "to": 1926 },
+      { "team": "SWE", "squad": "U20", "from": 1927, "to": 1927 },
+      { "team": "SWE", "squad": "U20", "from": 1928, "to": 1928 },
+      { "team": "SWE", "from": 1932, "to": 1932, "caps": 3, "goals": 1 },
+      { "team": "SWE", "from": 1933, "to": 1933, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JAX" }
+  }
+}

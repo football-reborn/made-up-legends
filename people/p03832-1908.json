@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Sébastien Pralong", "given": "Sébastien", "family": "Pralong" },
+  "born": "1908",
+  "nationality": "SUI",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1933,
+    "mainClub": "c0469-1911",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1929", "club": "c0469-1911" },
+      { "season": "1930", "club": "c0469-1911" },
+      { "season": "1931", "club": "c0469-1911" },
+      { "season": "1932", "club": "c0469-1911" },
+      { "season": "1933", "club": "c0469-1911" },
+      { "season": "1934", "club": "c0469-1911" },
+      { "season": "1934/35", "club": "c0382-1901", "apps": 16, "goals": 0 },
+      { "season": "1935/36", "clubName": "Sporting Sarranello", "apps": 12, "goals": 0 },
+      { "season": "1936", "club": "c1174-1956", "apps": 21, "goals": 0 },
+      { "season": "1937", "club": "c0461-1918", "apps": 5, "goals": 0 },
+      { "season": "1938", "club": "c1096-1904" },
+      { "season": "1939", "club": "c0469-1911" },
+      { "season": "1939", "club": "c1096-1904" },
+      { "season": "1940", "club": "c0469-1911" },
+      { "season": "1941", "club": "c0469-1911" },
+      { "season": "1942", "club": "c0469-1911" },
+      { "season": "1942", "club": "c0340-2016" },
+      { "season": "1943", "club": "c0340-2016" },
+      { "season": "1944", "clubName": "Ningyang United" },
+      { "season": "1945", "clubName": "Espérance Umm Khadra" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1931, "to": 1931, "caps": 4, "goals": 1 },
+      { "team": "SUI", "from": 1932, "to": 1932 },
+      { "team": "SUI", "from": 1933, "to": 1933, "caps": 11, "goals": 3 },
+      { "team": "SUI", "from": 1934, "to": 1934 },
+      { "team": "SUI", "from": 1935, "to": 1935, "caps": 9, "goals": 0 },
+      { "team": "SUI", "from": 1936, "to": 1936, "caps": 6, "goals": 1 },
+      { "team": "SUI", "from": 1937, "to": 1937, "caps": 13, "goals": 1 },
+      { "team": "SUI", "from": 1938, "to": 1938 },
+      { "team": "SUI", "from": 1939, "to": 1939 },
+      { "team": "SUI", "from": 1940, "to": 1940, "caps": 12, "goals": 1 },
+      { "team": "SUI", "from": 1941, "to": 1941, "caps": 10, "goals": 1 },
+      { "team": "SUI", "from": 1942, "to": 1942, "caps": 6, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SAR" }
+  }
+}

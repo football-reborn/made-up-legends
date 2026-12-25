@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Atanas Chelebiev", "given": "Atanas", "family": "Chelebiev" },
+  "born": "1982",
+  "nationality": "BUL",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2008,
+    "mainClub": "c0161-1906",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 156,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 80,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 99,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2001/02", "clubName": "Apollon Agiapolis" },
+      { "season": "2002/03", "club": "c0161-1906" },
+      { "season": "2003/04", "club": "c0161-1906" },
+      { "season": "2004/05", "club": "c0161-1906" },
+      { "season": "2005/06", "club": "c0161-1906" },
+      { "season": "2006/07", "club": "c0161-1906" },
+      { "season": "2007/08", "club": "c0161-1906" },
+      { "season": "2008/09", "club": "c0161-1906" },
+      { "season": "2009/10", "clubName": "Thornbridge Harriers", "apps": 11, "goals": 2 },
+      { "season": "2010/11", "club": "c1834-1942" },
+      { "season": "2011/12", "club": "c1834-1942" },
+      { "season": "2012/13", "club": "c1834-1942" },
+      { "season": "2013/14", "club": "c1834-1942" },
+      { "season": "2013/14", "club": "c1827-1901", "apps": 4, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "squad": "U21", "from": 2002, "to": 2002 },
+      { "team": "BUL", "squad": "U21", "from": 2003, "to": 2003 },
+      { "team": "BUL", "squad": "U21", "from": 2004, "to": 2004 },
+      { "team": "BUL", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "BUL", "from": 2004, "to": 2004 },
+      { "team": "BUL", "from": 2005, "to": 2005 },
+      { "team": "BUL", "from": 2006, "to": 2006 },
+      { "team": "BUL", "from": 2007, "to": 2007 },
+      { "team": "BUL", "from": 2008, "to": 2008 },
+      { "team": "BUL", "from": 2009, "to": 2009 },
+      { "team": "BUL", "from": 2010, "to": 2010 },
+      { "team": "BUL", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AWX" }
+  }
+}

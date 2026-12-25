@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Jörg Hampe", "given": "Jörg", "family": "Hampe" },
+  "born": "1990",
+  "nationality": "GER",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2016,
+    "mainClub": "c1812-2011",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c1016-1988" },
+      { "season": "2009/10", "club": "c1016-1988" },
+      { "season": "2010/11", "club": "c1026-1991", "apps": 9, "goals": 1 },
+      { "season": "2011/12", "club": "c0667-1930", "apps": 3, "goals": 0 },
+      { "season": "2011/12", "clubName": "Eintracht Schönheim", "apps": 9, "goals": 1 },
+      { "season": "2012/13", "club": "c1016-1988", "apps": 16, "goals": 3 },
+      { "season": "2013/14", "club": "c1016-1988", "apps": 3, "goals": 7 },
+      { "season": "2013/14", "club": "c0597-1997", "apps": 9, "goals": 3 },
+      { "season": "2014", "club": "c1812-2011", "apps": 25, "goals": 9 },
+      { "season": "2015", "club": "c1812-2011", "apps": 33, "goals": 16 },
+      { "season": "2016", "club": "c1812-2011", "apps": 33, "goals": 16 },
+      { "season": "2017", "club": "c1812-2011", "apps": 22, "goals": 10 },
+      { "season": "2018", "club": "c1812-2011", "apps": 14, "goals": 3 },
+      { "season": "2018", "club": "c0219-2012", "apps": 11, "goals": 3 },
+      { "season": "2019", "club": "c0219-2012", "apps": 12, "goals": 1 },
+      { "season": "2020", "club": "c1032-1993", "apps": 12, "goals": 0 },
+      { "season": "2020", "clubName": "US Nudor", "apps": 10, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "U23", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CQJ" }
+  }
+}

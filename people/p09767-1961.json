@@ -1,0 +1,151 @@
+{
+  "name": { "known": "Raymundo Luna", "given": "Raymundo", "family": "Luna" },
+  "born": "1961",
+  "nationality": "MEX",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LFW", "level": 3 },
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1987,
+    "mainClub": "c1372-1945",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 137,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1978/79", "club": "c0665-1916" },
+      { "season": "1979/80", "club": "c0665-1916" },
+      { "season": "1980/81", "club": "c0665-1916" },
+      { "season": "1981/82", "club": "c0665-1916" },
+      { "season": "1982/83", "club": "c0665-1916" },
+      { "season": "1983/84", "club": "c0665-1916" },
+      { "season": "1983/84", "club": "c1372-1945" },
+      { "season": "1984/85", "club": "c0665-1916" },
+      { "season": "1985/86", "club": "c1372-1945" },
+      { "season": "1986/87", "club": "c1372-1945" },
+      { "season": "1987/88", "club": "c1372-1945" },
+      { "season": "1988/89", "club": "c1372-1945" },
+      { "season": "1989/90", "club": "c0978-1924" },
+      { "season": "1990/91", "club": "c0978-1924" },
+      { "season": "1991/92", "club": "c0023-1948" },
+      { "season": "1992/93", "club": "c0023-1948" },
+      { "season": "1993/94", "club": "c0023-1948" },
+      { "season": "1994/95", "club": "c0023-1948" },
+      { "season": "1994/95", "club": "c0665-1916", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1981, "to": 1981 },
+      { "team": "MEX", "from": 1982, "to": 1982 },
+      { "team": "MEX", "from": 1983, "to": 1983 },
+      { "team": "MEX", "from": 1984, "to": 1984 },
+      { "team": "MEX", "from": 1985, "to": 1985 },
+      { "team": "MEX", "from": 1986, "to": 1986 }
+    ]
+  },
+  "coach": {
+    "stature": 137,
+    "formation": "4-1-2-1-2",
+    "characteristics": { "mentality": 3, "developing": -1, "motivating": 0 },
+    "spells": [
+      { "teamName": "SC Tannburg", "from": 2000, "to": 2001 },
+      { "teamName": "AJ Jebel Zahra", "from": 2002, "to": 2002 },
+      { "teamName": "Étoile Nima", "from": 2004, "to": 2010 },
+      { "team": "c1250-2010", "from": 2010, "to": 2011 },
+      { "team": "c1433-1950", "from": 2011, "to": 2013 },
+      { "team": "c0650-1929", "from": 2013, "to": 2014 },
+      { "team": "c1433-1950", "from": 2014, "to": 2016 },
+      { "team": "c1441-1944", "from": 2016, "to": 2021 },
+      { "team": "c0474-1917", "from": 2023, "to": 2024 },
+      { "team": "c1441-1944", "from": 2024, "to": 2024 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DVM" }
+  }
+}

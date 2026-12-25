@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Darius Potter", "given": "Darius", "family": "Potter" },
+  "born": "1910",
+  "nationality": "ENG",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "CMF", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1939,
+    "mainClub": "c0518-1953",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 250,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 156,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1933", "club": "c1015-1967", "apps": 0, "goals": 0 },
+      { "season": "1933/34", "club": "c1782-1950", "apps": 10, "goals": 0 },
+      { "season": "1934/35", "club": "c1782-1950", "apps": 1, "goals": 0 },
+      { "season": "1935", "club": "c0828-1945", "apps": 41, "goals": 4 },
+      { "season": "1936", "club": "c0518-1953", "apps": 8, "goals": 1 },
+      { "season": "1937", "club": "c0518-1953", "apps": 27, "goals": 2 },
+      { "season": "1938", "club": "c0518-1953", "apps": 30, "goals": 3 },
+      { "season": "1939", "club": "c0518-1953", "apps": 27, "goals": 1 },
+      { "season": "1940", "club": "c0550-1996", "apps": 32, "goals": 0 },
+      { "season": "1941", "club": "c0550-1996", "apps": 4, "goals": 0 },
+      { "season": "1942", "club": "c0550-1996", "apps": 10, "goals": 0 },
+      { "season": "1942", "club": "c1631-1992", "apps": 13, "goals": 0 },
+      { "season": "1943", "club": "c1631-1992", "apps": 27, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1936, "to": 1936, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JEB" }
+  }
+}

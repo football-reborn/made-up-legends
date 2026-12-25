@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Abel Otero", "given": "Abel", "family": "Otero" },
+  "born": "1973",
+  "nationality": "COL",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1999,
+    "mainClub": "c1075-1908",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 232,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1993/94", "club": "c1725-1989", "apps": 11, "goals": 0 },
+      { "season": "1993/94", "clubName": "IFK Ulvås", "apps": 22, "goals": 1 },
+      { "season": "1994/95", "club": "c1075-1908", "apps": 17, "goals": 0 },
+      { "season": "1995/96", "club": "c1075-1908", "apps": 22, "goals": 4 },
+      { "season": "1996/97", "club": "c1075-1908", "apps": 12, "goals": 0 },
+      { "season": "1996/97", "club": "c1226-1914", "apps": 6, "goals": 2 },
+      { "season": "1998/99", "club": "c1226-1914", "apps": 23, "goals": 0 },
+      { "season": "1999/00", "club": "c1226-1914", "apps": 24, "goals": 0 },
+      { "season": "2000/01", "club": "c1226-1914", "apps": 8, "goals": 0 },
+      { "season": "2000/01", "club": "c1477-1921", "apps": 9, "goals": 0 },
+      { "season": "2002/03", "club": "c1477-1921", "apps": 12, "goals": 0 },
+      { "season": "2003/04", "club": "c0018-1943", "apps": 17, "goals": 0 },
+      { "season": "2004/05", "club": "c0868-1897", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "squad": "U17", "from": 1989, "to": 1989 },
+      { "team": "COL", "squad": "U18", "from": 1990, "to": 1990 },
+      { "team": "COL", "squad": "U19", "from": 1991, "to": 1991 },
+      { "team": "COL", "squad": "U19", "from": 1992, "to": 1992 },
+      { "team": "COL", "squad": "U21", "from": 1994, "to": 1994 },
+      { "team": "COL", "from": 1996, "to": 1996, "caps": 8, "goals": 0 },
+      { "team": "COL", "from": 1997, "to": 1997, "caps": 8, "goals": 0 },
+      { "team": "COL", "from": 1998, "to": 1998, "caps": 9, "goals": 0 },
+      { "team": "COL", "from": 1999, "to": 1999, "caps": 6, "goals": 1 },
+      { "team": "COL", "from": 2000, "to": 2000, "caps": 0, "goals": 0 },
+      { "team": "COL", "from": 2001, "to": 2001, "caps": 1, "goals": 1 },
+      { "team": "COL", "from": 2002, "to": 2002, "caps": 6, "goals": 0 },
+      { "team": "COL", "from": 2003, "to": 2003, "caps": 1, "goals": 1 },
+      { "team": "COL", "from": 2004, "to": 2004, "caps": 7, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DSA" }
+  }
+}

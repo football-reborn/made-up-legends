@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Oribe Pulido", "given": "Oribe", "family": "Pulido" },
+  "born": "1950",
+  "nationality": "MEX",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1973,
+    "mainClub": "c1666-1899",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1966/67", "club": "c1253-1903" },
+      { "season": "1967/68", "club": "c1253-1903" },
+      { "season": "1968/69", "club": "c0772-1931" },
+      { "season": "1968/69", "club": "c0376-1907" },
+      { "season": "1969/70", "club": "c0772-1931" },
+      { "season": "1969/70", "club": "c0376-1907" },
+      { "season": "1970/71", "club": "c0248-1927" },
+      { "season": "1971/72", "club": "c0248-1927" },
+      { "season": "1972/73", "club": "c0376-1907" },
+      { "season": "1973/74", "club": "c1666-1899" },
+      { "season": "1974/75", "club": "c0132-1895" },
+      { "season": "1975/76", "club": "c0132-1895" },
+      { "season": "1976/77", "club": "c0873-1900" },
+      { "season": "1977/78", "club": "c0248-1927" },
+      { "season": "1977/78", "club": "c0873-1900" },
+      { "season": "1978/79", "club": "c0106-1891" },
+      { "season": "1979/80", "club": "c0467-1896" },
+      { "season": "1979/80", "clubName": "Quick Maasmeer" },
+      { "season": "1980/81", "club": "c0493-1913" },
+      { "season": "1980/81", "club": "c0379-1922", "apps": 17, "goals": 1 },
+      { "season": "1981/82", "club": "c0273-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "squad": "U20", "from": 1968, "to": 1968 },
+      { "team": "MEX", "from": 1972, "to": 1972, "caps": 2, "goals": 0 },
+      { "team": "MEX", "from": 1973, "to": 1973, "caps": 1, "goals": 0 },
+      { "team": "MEX", "from": 1974, "to": 1974, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZMA" }
+  }
+}

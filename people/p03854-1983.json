@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Alfons Rombaut", "given": "Alfons", "family": "Rombaut" },
+  "born": "1983",
+  "nationality": "BEL",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2006,
+    "mainClub": "c0652-1928",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 194,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 250,
+        "longPassing": 232,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 194,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 250,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 232,
+        "roleLearning": 232,
+        "consistency": 250,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2004", "club": "c0652-1928" },
+      { "season": "2005", "club": "c0652-1928" },
+      { "season": "2006", "club": "c0652-1928" },
+      { "season": "2006/07", "club": "c0018-1943", "apps": 16, "goals": 3 },
+      { "season": "2007/08", "club": "c1732-1911" },
+      { "season": "2008/09", "club": "c1732-1911" },
+      { "season": "2009/10", "club": "c1732-1911" },
+      { "season": "2010/11", "club": "c1732-1911" },
+      { "season": "2011/12", "club": "c1732-1911" },
+      { "season": "2012/13", "club": "c1732-1911" },
+      { "season": "2013/14", "club": "c0870-1906", "apps": 7, "goals": 0 },
+      { "season": "2014/15", "club": "c1732-1911", "apps": 32, "goals": 1 },
+      { "season": "2015", "club": "c0652-1928", "apps": 9, "goals": 1 },
+      { "season": "2016", "club": "c0260-1896" },
+      { "season": "2017", "club": "c0260-1896" },
+      { "season": "2018", "club": "c1207-1964" },
+      { "season": "2019", "club": "c0353-1915", "apps": 12, "goals": 1 },
+      { "season": "2020", "clubName": "Mezőegyház SC" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 2003, "to": 2003 },
+      { "team": "BEL", "from": 2004, "to": 2004 },
+      { "team": "BEL", "from": 2005, "to": 2005 },
+      { "team": "BEL", "from": 2006, "to": 2006 },
+      { "team": "BEL", "from": 2007, "to": 2007 },
+      { "team": "BEL", "from": 2008, "to": 2008 },
+      { "team": "BEL", "from": 2009, "to": 2009 },
+      { "team": "BEL", "from": 2010, "to": 2010 },
+      { "team": "BEL", "from": 2011, "to": 2011 },
+      { "team": "BEL", "from": 2012, "to": 2012 },
+      { "team": "BEL", "from": 2013, "to": 2013 },
+      { "team": "BEL", "from": 2014, "to": 2014 },
+      { "team": "BEL", "from": 2015, "to": 2015 },
+      { "team": "BEL", "from": 2016, "to": 2016 },
+      { "team": "BEL", "from": 2017, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CIF" }
+  }
+}

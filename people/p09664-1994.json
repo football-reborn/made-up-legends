@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Damian Pyzik", "given": "Damian", "family": "Pyzik" },
+  "born": "1994",
+  "nationality": "POL",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2020,
+    "mainClub": "c0251-1913",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "c1868-1916", "apps": 24, "goals": 24 },
+      { "season": "2014/15", "club": "c1201-1947", "apps": 17, "goals": 31 },
+      { "season": "2015/16", "clubName": "Desportivo Feredo", "goals": 11 },
+      { "season": "2016/17", "club": "c1373-1943", "goals": 25 },
+      { "season": "2017/18", "club": "c1373-1943", "goals": 21 },
+      { "season": "2018/19", "club": "c1373-1943", "goals": 11 },
+      { "season": "2019/20", "club": "c1436-1934", "goals": 27 },
+      { "season": "2020/21", "club": "c1373-1943", "goals": 3 },
+      { "season": "2020/21", "club": "c0805-1985", "goals": 37 },
+      { "season": "2021/22", "club": "c0805-1985", "goals": 34 },
+      { "season": "2022/23", "club": "c0805-1985", "goals": 1 },
+      { "season": "2022/23", "club": "c0393-1920", "goals": 17 },
+      { "season": "2023/24", "club": "c0393-1920", "goals": 26 },
+      { "season": "2024/25", "club": "c0393-1920", "goals": 10 },
+      { "season": "2025/26", "club": "c0393-1920", "goals": 7 },
+      { "season": "2026/27", "club": "c0393-1920", "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "squad": "U17", "from": 2011, "to": 2011 },
+      { "team": "POL", "squad": "U17", "from": 2012, "to": 2012 },
+      { "team": "POL", "squad": "U19", "from": 2012, "to": 2012 },
+      { "team": "POL", "squad": "U19", "from": 2013, "to": 2013 },
+      { "team": "POL", "squad": "U19", "from": 2014, "to": 2014 },
+      { "team": "POL", "squad": "U20", "from": 2013, "to": 2013 },
+      { "team": "POL", "squad": "U20", "from": 2014, "to": 2014 },
+      { "team": "POL", "squad": "U21", "from": 2014, "to": 2014 },
+      { "team": "POL", "from": 2021, "to": 2021, "caps": 3, "goals": 1 },
+      { "team": "POL", "from": 2022, "to": 2022, "caps": 5, "goals": 0 },
+      { "team": "POL", "from": 2023, "to": 2023, "caps": 3, "goals": 0 },
+      { "team": "POL", "from": 2024, "to": 2024, "caps": 1, "goals": 0 },
+      { "team": "POL", "from": 2025, "to": 2025, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KOU" }
+  }
+}

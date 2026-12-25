@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Gerd Wiesenhofer", "given": "Gerd", "family": "Wiesenhofer" },
+  "born": "1997",
+  "nationality": "GER",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2021,
+    "mainClub": "c0676-1901",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c0676-1901", "apps": 10, "goals": 0 },
+      { "season": "2019/20", "club": "c0676-1901", "apps": 10, "goals": 1 },
+      { "season": "2020/21", "club": "c0676-1901", "apps": 28, "goals": 4 },
+      { "season": "2021/22", "club": "c0676-1901", "apps": 33, "goals": 1 },
+      { "season": "2022/23", "club": "c0676-1901", "apps": 32, "goals": 1 },
+      { "season": "2023/24", "club": "c0676-1901", "apps": 28, "goals": 3 },
+      { "season": "2024/25", "club": "c0676-1901", "apps": 29, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "U17", "from": 2016, "to": 2016 },
+      { "team": "GER", "squad": "U20", "from": 2018, "to": 2018 },
+      { "team": "GER", "squad": "U18", "from": 2018, "to": 2018 },
+      { "team": "GER", "squad": "U19", "from": 2018, "to": 2018 },
+      { "team": "GER", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "GER", "squad": "U21", "from": 2021, "to": 2021 },
+      { "team": "GER", "from": 2022, "to": 2022, "caps": 6, "goals": 2 },
+      { "team": "GER", "from": 2023, "to": 2023, "caps": 6, "goals": 0 },
+      { "team": "GER", "from": 2024, "to": 2024, "caps": 6, "goals": 1 },
+      { "team": "GER", "from": 2025, "to": 2025, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RQN" }
+  }
+}

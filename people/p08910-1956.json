@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Walter Giacomini", "given": "Walter", "family": "Giacomini" },
+  "born": "1956",
+  "nationality": "BRA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 1982,
+    "mainClub": "c0539-1924",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1976/77", "club": "c1338-1908", "apps": 18, "goals": 0 },
+      { "season": "1977/78", "club": "c1322-1917" },
+      { "season": "1978/79", "club": "c1322-1917" },
+      { "season": "1979/80", "club": "c0494-1906" },
+      { "season": "1980/81", "club": "c0494-1906" },
+      { "season": "1981/82", "club": "c0539-1924" },
+      { "season": "1982/83", "club": "c0539-1924" },
+      { "season": "1983/84", "club": "c0539-1924" },
+      { "season": "1984/85", "club": "c1764-1896" },
+      { "season": "1985/86", "club": "c1764-1896" },
+      { "season": "1986/87", "club": "c0494-1906", "apps": 24, "goals": 0 },
+      { "season": "1987/88", "clubName": "Torpedo Starava" },
+      { "season": "1988/89", "clubName": "Torpedo Starava" },
+      { "season": "1989/90", "clubName": "Wabe SC" },
+      { "season": "1990/91", "clubName": "Wabe SC" },
+      { "season": "1991/92", "club": "c0790-1904", "apps": 19, "goals": 1 },
+      { "season": "1992/93", "clubName": "Atromitos Chalaki" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1981, "to": 1981 },
+      { "team": "BRA", "from": 1982, "to": 1982 },
+      { "team": "BRA", "from": 1983, "to": 1983 },
+      { "team": "BRA", "from": 1984, "to": 1984 },
+      { "team": "BRA", "from": 1985, "to": 1985 },
+      { "team": "BRA", "from": 1986, "to": 1986 },
+      { "team": "BRA", "from": 1987, "to": 1987 },
+      { "team": "BRA", "from": 1988, "to": 1988 },
+      { "team": "BRA", "from": 1989, "to": 1989 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XIE" }
+  }
+}

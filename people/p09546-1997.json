@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Eduard Sobek", "given": "Eduard", "family": "Sobek" },
+  "born": "1997",
+  "nationality": "AUT",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "c0870-1906",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c0870-1906", "apps": 0, "goals": 0 },
+      { "season": "2015/16", "club": "c0870-1906", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c0870-1906", "apps": 2, "goals": 0 },
+      { "season": "2017/18", "club": "c0870-1906", "apps": 17, "goals": 2 },
+      { "season": "2018/19", "club": "c0870-1906", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c1612-1902", "apps": 10, "goals": 1 },
+      { "season": "2019/20", "club": "c0870-1906", "apps": 2, "goals": 0 },
+      { "season": "2019/20", "club": "c1612-1902" },
+      { "season": "2019/20", "club": "c1483-1902" },
+      { "season": "2020", "clubName": "Associação Toride", "apps": 12, "goals": 0 },
+      { "season": "2020/21", "club": "c0870-1906" },
+      { "season": "2020/21", "club": "c1393-1956" },
+      { "season": "2020/21", "club": "c1716-1934", "apps": 15, "goals": 0 },
+      { "season": "2022", "clubName": "Union Sportive Duso", "apps": 7, "goals": 2 },
+      { "season": "2023/24", "club": "c1393-1956" },
+      { "season": "2024/25", "club": "c1144-1914" },
+      { "season": "2024/25", "club": "c0406-1967" },
+      { "season": "2025/26", "club": "c0355-1936" },
+      { "season": "2026/27", "club": "c0355-1936" }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "squad": "U17", "from": 2014, "to": 2014 },
+      { "team": "AUT", "from": 2022, "to": 2022, "caps": 3, "goals": 0 },
+      { "team": "AUT", "from": 2023, "to": 2023, "caps": 8, "goals": 1 },
+      { "team": "AUT", "from": 2024, "to": 2024, "caps": 7, "goals": 0 },
+      { "team": "AUT", "from": 2025, "to": 2025, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ESW" }
+  }
+}

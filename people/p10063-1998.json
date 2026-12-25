@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Olimpiu Zaharia", "given": "Olimpiu", "family": "Zaharia" },
+  "born": "1998",
+  "nationality": "ROU",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2024,
+    "mainClub": "c0109-1909",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c0109-1909", "apps": 9, "goals": 0 },
+      { "season": "2018/19", "club": "c0109-1909", "apps": 14, "goals": 1 },
+      { "season": "2019/20", "club": "c0109-1909", "apps": 2, "goals": 0 },
+      { "season": "2020/21", "club": "c0109-1909", "apps": 6, "goals": 0 },
+      { "season": "2021/22", "club": "c1418-1918", "apps": 16, "goals": 0 },
+      { "season": "2022/23", "club": "c1868-1916", "apps": 6, "goals": 0 },
+      { "season": "2023/24", "club": "c0932-1912", "apps": 9, "goals": 1 },
+      { "season": "2024/25", "club": "c0932-1912", "apps": 25, "goals": 0 },
+      { "season": "2025/26", "club": "c0479-1929", "apps": 20, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "ROU", "squad": "U19", "from": 2016, "to": 2016 },
+      { "team": "ROU", "squad": "U19", "from": 2017, "to": 2017 },
+      { "team": "ROU", "squad": "U19", "from": 2018, "to": 2018 },
+      { "team": "ROU", "squad": "U19", "from": 2019, "to": 2019 },
+      { "team": "ROU", "squad": "U21", "from": 2019, "to": 2019 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GOR" }
+  }
+}

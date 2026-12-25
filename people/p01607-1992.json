@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Jules Konan", "given": "Jules", "family": "Konan" },
+  "born": "1992",
+  "nationality": "CIV",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2018,
+    "mainClub": "c0495-1913",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2009/10", "clubName": "Entente Montfort" },
+      { "season": "2009/10", "clubName": "Olympique Beaucourt" },
+      { "season": "2010", "club": "c0569-1968", "apps": 22, "goals": 7 },
+      { "season": "2011", "club": "c0569-1968", "apps": 34, "goals": 12 },
+      { "season": "2011/12", "club": "c0495-1913", "apps": 0, "goals": 0 },
+      { "season": "2012/13", "club": "c0495-1913", "apps": 24, "goals": 3 },
+      { "season": "2013/14", "club": "c0495-1913", "apps": 35, "goals": 2 },
+      { "season": "2014/15", "club": "c0495-1913", "apps": 28, "goals": 5 },
+      { "season": "2015/16", "club": "c0495-1913", "apps": 29, "goals": 3 },
+      { "season": "2016", "club": "c0507-1997", "apps": 12, "goals": 4 },
+      { "season": "2017", "clubName": "Atromitos Korkastro", "apps": 26, "goals": 17 },
+      { "season": "2018", "clubName": "Atromitos Korkastro", "apps": 30, "goals": 9 },
+      { "season": "2019", "clubName": "Atromitos Korkastro", "apps": 18, "goals": 4 },
+      { "season": "2020", "club": "c0556-1997", "apps": 22, "goals": 5 },
+      { "season": "2021", "club": "c0556-1997", "apps": 24, "goals": 8 },
+      { "season": "2022", "club": "c0556-1997", "apps": 14, "goals": 5 },
+      { "season": "2023", "clubName": "Stranddal Boldklub", "apps": 24, "goals": 3 },
+      { "season": "2024", "clubName": "Stranddal Boldklub", "apps": 30, "goals": 14 },
+      { "season": "2025", "clubName": "Académico de Toride", "apps": 19, "goals": 7 },
+      { "season": "2026", "clubName": "Académico de Toride", "apps": 8, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "squad": "U20", "from": 2011, "to": 2011 },
+      { "team": "CIV", "squad": "U20", "from": 2012, "to": 2012 },
+      { "team": "CIV", "from": 2011, "to": 2011, "caps": 1, "goals": 1 },
+      { "team": "CIV", "from": 2012, "to": 2012, "caps": 2, "goals": 1 },
+      { "team": "CIV", "from": 2014, "to": 2014, "caps": 7, "goals": 0 },
+      { "team": "CIV", "from": 2015, "to": 2015, "caps": 5, "goals": 0 },
+      { "team": "CIV", "from": 2016, "to": 2016, "caps": 7, "goals": 1 },
+      { "team": "CIV", "from": 2017, "to": 2017, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LRA" }
+  }
+}

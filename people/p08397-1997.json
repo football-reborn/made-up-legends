@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Philip Kjeldgaard", "given": "Philip", "family": "Kjeldgaard" },
+  "born": "1997",
+  "nationality": "DEN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2020,
+    "mainClub": "c1033-1876",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 232,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 194,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 232,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 99,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c1171-1898", "apps": 13, "goals": 7 },
+      { "season": "2019/20", "club": "c1171-1898", "apps": 17, "goals": 9 },
+      { "season": "2019/20", "club": "c0173-1905", "apps": 12, "goals": 3 },
+      { "season": "2020/21", "club": "c1171-1898", "apps": 11, "goals": 7 },
+      { "season": "2020/21", "club": "c0193-2008", "apps": 9, "goals": 0 },
+      { "season": "2021/22", "club": "c1171-1898", "apps": 32, "goals": 13 },
+      { "season": "2022/23", "club": "c0173-1905", "apps": 30, "goals": 18 },
+      { "season": "2023/24", "club": "c0173-1905", "apps": 30, "goals": 4 },
+      { "season": "2024/25", "club": "c1033-1876", "apps": 31, "goals": 7 },
+      { "season": "2025/26", "club": "c1033-1876", "apps": 7, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 2022, "to": 2022, "caps": 1, "goals": 1 },
+      { "team": "DEN", "from": 2023, "to": 2023, "caps": 7, "goals": 1 },
+      { "team": "DEN", "from": 2024, "to": 2024, "caps": 2, "goals": 1 },
+      { "team": "DEN", "from": 2025, "to": 2025, "caps": 8, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RVW" }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Martin Kozelek", "given": "Martin", "family": "Kozelek" },
+  "born": "1980",
+  "nationality": "CZE",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2008,
+    "mainClub": "c1567-1883",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 250,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1995/96", "club": "c0621-1886" },
+      { "season": "1996/97", "club": "c0621-1886" },
+      { "season": "1997/98", "club": "c0621-1886" },
+      { "season": "1998/99", "club": "c0621-1886", "apps": 7, "goals": 1 },
+      { "season": "1999/00", "club": "c0621-1886", "apps": 19, "goals": 3 },
+      { "season": "2000/01", "club": "c0621-1886", "apps": 9, "goals": 2 },
+      { "season": "2001/02", "club": "c0621-1886", "apps": 39, "goals": 17 },
+      { "season": "2002/03", "club": "c0621-1886", "apps": 40, "goals": 26 },
+      { "season": "2003/04", "club": "c0621-1886", "apps": 39, "goals": 22 },
+      { "season": "2004/05", "club": "c0621-1886", "apps": 41, "goals": 24 },
+      { "season": "2005/06", "club": "c1567-1883", "apps": 41, "goals": 30 },
+      { "season": "2006/07", "club": "c0280-1902", "apps": 41, "goals": 20 },
+      { "season": "2007/08", "club": "c0280-1902", "apps": 36, "goals": 16 },
+      { "season": "2008/09", "club": "c0280-1902", "apps": 26, "goals": 6 },
+      { "season": "2009/10", "club": "c0202-1880", "apps": 38, "goals": 24 },
+      { "season": "2010/11", "club": "c0202-1880", "apps": 32, "goals": 15 },
+      { "season": "2011/12", "club": "c0202-1880", "apps": 35, "goals": 28 },
+      { "season": "2013", "club": "c0550-1996", "apps": 7, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "squad": "B", "from": 2004, "to": 2004 },
+      { "team": "CZE", "from": 2004, "to": 2004, "caps": 2, "goals": 0 },
+      { "team": "CZE", "from": 2005, "to": 2005, "caps": 10, "goals": 5 },
+      { "team": "CZE", "from": 2006, "to": 2006, "caps": 9, "goals": 7 },
+      { "team": "CZE", "from": 2007, "to": 2007, "caps": 6, "goals": 8 },
+      { "team": "CZE", "from": 2008, "to": 2008, "caps": 11, "goals": 3 },
+      { "team": "CZE", "from": 2009, "to": 2009, "caps": 9, "goals": 3 },
+      { "team": "CZE", "from": 2010, "to": 2010, "caps": 14, "goals": 9 },
+      { "team": "CZE", "from": 2011, "to": 2011, "caps": 11, "goals": 8 },
+      { "team": "CZE", "from": 2012, "to": 2012, "caps": 7, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SAE" }
+  }
+}

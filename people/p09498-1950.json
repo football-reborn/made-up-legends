@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Kenji Campos", "given": "Kenji", "family": "Campos" },
+  "born": "1950",
+  "nationality": "PER",
+  "appearance": { "height": 169 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1971,
+    "mainClub": "c1028-1947",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1968/69", "clubName": "Doxa Palichori" },
+      { "season": "1969/70", "clubName": "Doxa Palichori" },
+      { "season": "1970/71", "club": "c1028-1947" },
+      { "season": "1971/72", "club": "c1028-1947", "apps": 13, "goals": 4 },
+      { "season": "1972/73", "club": "c1028-1947", "apps": 9, "goals": 0 },
+      { "season": "1973/74", "club": "c1028-1947", "apps": 20, "goals": 13 },
+      { "season": "1974/75", "club": "c1028-1947", "apps": 23, "goals": 14 },
+      { "season": "1975/76", "club": "c1028-1947", "apps": 26, "goals": 18 },
+      { "season": "1976/77", "club": "c1028-1947", "apps": 12, "goals": 6 },
+      { "season": "1977/78", "club": "c1028-1947", "apps": 1, "goals": 1 },
+      { "season": "1978/79", "club": "c1762-1888" },
+      { "season": "1979/80", "club": "c0626-1897", "apps": 11, "goals": 4 },
+      { "season": "1980/81", "club": "c0626-1897", "apps": 13, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 1974, "to": 1974 },
+      { "team": "PER", "from": 1975, "to": 1975 },
+      { "team": "PER", "from": 1976, "to": 1976 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GAR" }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Jean-Philippe Koné", "given": "Jean-Philippe", "family": "Koné" },
+  "born": "2000",
+  "nationality": "CIV",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "CDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2023,
+    "mainClub": "c0333-1949",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2020", "club": "c0333-1949", "apps": 4, "goals": 1 },
+      { "season": "2021", "club": "c0333-1949", "apps": 12, "goals": 0 },
+      { "season": "2021/22", "club": "c0566-1878", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "club": "c0566-1878" },
+      { "season": "2023", "club": "c0219-2012", "apps": 26, "goals": 2 },
+      { "season": "2023/24", "club": "c0464-1924", "apps": 16, "goals": 2 },
+      { "season": "2024/25", "club": "c0566-1878", "apps": 5, "goals": 0 },
+      { "season": "2025/26", "club": "c0566-1878", "apps": 27, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "from": 2023, "to": 2023, "caps": 4, "goals": 0 },
+      { "team": "CIV", "from": 2024, "to": 2024, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TCM" }
+  }
+}

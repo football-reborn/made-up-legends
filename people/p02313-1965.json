@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Daizen Ikuta", "given": "Daizen", "family": "Ikuta" },
+  "born": "1965",
+  "nationality": "JPN",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1991,
+    "mainClub": "c1018-1917",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 99,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 99,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 99,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1983/84", "club": "c0898-1928" },
+      { "season": "1984/85", "club": "c1027-1951" },
+      { "season": "1985/86", "club": "c1027-1951" },
+      { "season": "1986/87", "club": "c0898-1928" },
+      { "season": "1987/88", "club": "c0898-1928" },
+      { "season": "1988/89", "club": "c0898-1928" },
+      { "season": "1989/90", "club": "c1018-1917" },
+      { "season": "1990/91", "club": "c1018-1917" },
+      { "season": "1991/92", "club": "c1018-1917" },
+      { "season": "1992/93", "club": "c1018-1917" },
+      { "season": "1993/94", "club": "c1018-1917" },
+      { "season": "1994/95", "club": "c1018-1917" },
+      { "season": "1995/96", "club": "c1018-1917" },
+      { "season": "1996/97", "club": "c0032-1951" },
+      { "season": "1997/98", "club": "c0032-1951" }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 1988, "to": 1988 },
+      { "team": "JPN", "from": 1989, "to": 1989 },
+      { "team": "JPN", "from": 1990, "to": 1990 },
+      { "team": "JPN", "from": 1991, "to": 1991 },
+      { "team": "JPN", "from": 1992, "to": 1992 },
+      { "team": "JPN", "from": 1993, "to": 1993 },
+      { "team": "JPN", "from": 1994, "to": 1994 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EJZ" }
+  }
+}

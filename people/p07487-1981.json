@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Charles Hürlimann", "given": "Charles", "family": "Hürlimann" },
+  "born": "1981",
+  "nationality": "SUI",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2009,
+    "mainClub": "c0808-1906",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1999", "club": "c0808-1906" },
+      { "season": "2000", "club": "c0808-1906" },
+      { "season": "2001", "club": "c0808-1906" },
+      { "season": "2002", "clubName": "Thorngate" },
+      { "season": "2003", "club": "c1668-1919" },
+      { "season": "2004", "club": "c1204-1921" },
+      { "season": "2004", "club": "c0273-1906" },
+      { "season": "2005", "club": "c0273-1906" },
+      { "season": "2006", "club": "c0273-1906" },
+      { "season": "2007", "club": "c0273-1906" },
+      { "season": "2008", "club": "c1484-1909", "apps": 4, "goals": 1 },
+      { "season": "2009", "club": "c0273-1906", "apps": 10, "goals": 6 },
+      { "season": "2010", "club": "c0369-1902" },
+      { "season": "2011", "club": "c0369-1902" },
+      { "season": "2012", "club": "c0369-1902" },
+      { "season": "2013", "club": "c0369-1902" },
+      { "season": "2014", "club": "c0369-1902" },
+      { "season": "2015", "club": "c0369-1902" },
+      { "season": "2016", "club": "c0369-1902" },
+      { "season": "2016", "clubName": "Denizyurt SK" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 2004, "to": 2004 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SVS" }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Christian Ståhl", "given": "Christian", "family": "Ståhl" },
+  "born": "2000",
+  "nationality": "SWE",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2026,
+    "mainClub": "c0686-1898",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2018", "club": "c0335-1936" },
+      { "season": "2019", "club": "c0335-1936" },
+      { "season": "2019", "club": "c0281-1998" },
+      { "season": "2020", "club": "c0335-1936" },
+      { "season": "2020", "club": "c1670-2024" },
+      { "season": "2021", "club": "c0335-1936" },
+      { "season": "2021", "clubName": "Lokomotiv Lipoovsk" },
+      { "season": "2022", "club": "c0335-1936" },
+      { "season": "2023", "club": "c0335-1936" },
+      { "season": "2024", "club": "c1202-1922" },
+      { "season": "2025", "club": "c1202-1922" },
+      { "season": "2026", "club": "c1202-1922" },
+      { "season": "2026", "clubName": "Lokomotiv Lipoovsk" },
+      { "season": "2026", "club": "c0255-1916" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OBE" }
+  }
+}

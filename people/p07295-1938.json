@@ -1,0 +1,113 @@
+{
+  "name": { "known": "José Areco", "given": "José", "family": "Areco" },
+  "born": "1938",
+  "nationality": "PAR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1967,
+    "mainClub": "c0334-1907",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 118,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 250,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1957", "club": "c0334-1907" },
+      { "season": "1958", "club": "c0334-1907" },
+      { "season": "1959", "club": "c0334-1907" },
+      { "season": "1960", "club": "c0334-1907" },
+      { "season": "1960", "clubName": "Gökyurt SK", "apps": 6, "goals": 1 },
+      { "season": "1961", "clubName": "Gökyurt SK", "apps": 8, "goals": 1 },
+      { "season": "1968", "club": "c0334-1907" },
+      { "season": "1969", "club": "c0334-1907" },
+      { "season": "1970", "club": "c0334-1907" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1963, "to": 1963, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NZG" }
+  }
+}

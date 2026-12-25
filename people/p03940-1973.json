@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Davide Zoffoli", "given": "Davide", "family": "Zoffoli" },
+  "born": "1973",
+  "nationality": "ITA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2001,
+    "mainClub": "c0622-1990",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 99,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1993", "clubName": "Brackport Albion", "apps": 2, "goals": 0 },
+      { "season": "1994", "clubName": "Brackport Albion", "apps": 6, "goals": 1 },
+      { "season": "1995", "clubName": "Longhai SC", "apps": 7, "goals": 2 },
+      { "season": "1996", "clubName": "Longhai SC", "apps": 21, "goals": 11 },
+      { "season": "1996", "club": "c0622-1990", "apps": 5, "goals": 1 },
+      { "season": "1997", "club": "c0622-1990", "apps": 23, "goals": 4 },
+      { "season": "1998", "club": "c0622-1990", "apps": 13, "goals": 1 },
+      { "season": "1998", "club": "c0201-1999", "apps": 7, "goals": 0 },
+      { "season": "1999", "club": "c0201-1999", "apps": 9, "goals": 0 },
+      { "season": "2000", "club": "c1051-2009", "apps": 29, "goals": 4 },
+      { "season": "2000/01", "clubName": "Ersuspor", "apps": 19, "goals": 6 },
+      { "season": "2001/02", "club": "c0480-1963", "apps": 12, "goals": 0 },
+      { "season": "2002", "club": "c0582-1909", "apps": 24, "goals": 6 },
+      { "season": "2002/03", "clubName": "Fontaineville FC", "apps": 10, "goals": 2 },
+      { "season": "2003", "club": "c0582-1909", "apps": 5, "goals": 0 },
+      { "season": "2005", "clubName": "Racing Navanera", "apps": 25, "goals": 5 },
+      { "season": "2006", "clubName": "Vikvik Boldklub", "apps": 26, "goals": 16 },
+      { "season": "2007", "clubName": "Vikvik Boldklub", "apps": 4, "goals": 2 },
+      { "season": "2008", "clubName": "Vikvik Boldklub", "apps": 17, "goals": 4 },
+      { "season": "2009", "clubName": "Dinamo Vesava", "apps": 26, "goals": 5 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GMD" }
+  }
+}

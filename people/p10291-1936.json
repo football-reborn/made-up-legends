@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Anzor Holovnyi", "given": "Anzor", "family": "Holovnyi" },
+  "born": "1936",
+  "nationality": "URS",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1960,
+    "mainClub": "c1038-1892",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1954/55", "club": "c0861-1876", "apps": 5, "goals": 1 },
+      { "season": "1955/56", "club": "c0861-1876", "apps": 39, "goals": 20 },
+      { "season": "1956/57", "club": "c0861-1876", "apps": 20, "goals": 16 },
+      { "season": "1956/57", "club": "c1587-1889", "apps": 18, "goals": 3 },
+      { "season": "1957/58", "club": "c1587-1889", "apps": 10, "goals": 2 },
+      { "season": "1957/58", "club": "c0319-1900", "apps": 11, "goals": 4 },
+      { "season": "1958/59", "club": "c0319-1900", "apps": 21, "goals": 7 },
+      { "season": "1959/60", "club": "c0319-1900", "apps": 36, "goals": 13 },
+      { "season": "1960/61", "club": "c0319-1900", "apps": 31, "goals": 8 },
+      { "season": "1961/62", "club": "c0319-1900", "apps": 32, "goals": 16 },
+      { "season": "1962/63", "club": "c0319-1900", "apps": 33, "goals": 13 },
+      { "season": "1963/64", "club": "c0630-1886", "apps": 26, "goals": 6 },
+      { "season": "1964/65", "club": "c0630-1886", "apps": 4, "goals": 1 },
+      { "season": "1964/65", "club": "c1038-1892", "apps": 18, "goals": 4 },
+      { "season": "1965/66", "club": "c1038-1892", "apps": 16, "goals": 1 },
+      { "season": "1966/67", "club": "c1038-1892", "apps": 24, "goals": 6 },
+      { "season": "1967/68", "club": "c1038-1892", "apps": 29, "goals": 16 },
+      { "season": "1968/69", "club": "c1587-1889", "apps": 46, "goals": 19 },
+      { "season": "1969/70", "club": "c1587-1889", "apps": 21, "goals": 5 },
+      { "season": "1970/71", "club": "c0728-1927", "apps": 3, "goals": 2 },
+      { "season": "1970/71", "club": "c1469-1869", "apps": 32, "goals": 5 },
+      { "season": "1971/72", "club": "c1469-1869", "apps": 7, "goals": 1 },
+      { "season": "1972/73", "club": "c1469-1869", "apps": 6, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "URS", "from": 1962, "to": 1962, "caps": 4, "goals": 2 },
+      { "team": "URS", "from": 1963, "to": 1963, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WFI" }
+  }
+}

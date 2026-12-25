@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Cosmin Cârciumaru", "given": "Cosmin", "family": "Cârciumaru" },
+  "born": "1948",
+  "nationality": "ROU",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1974,
+    "mainClub": "c0760-1962",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 232,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1965", "club": "c0340-2016" },
+      { "season": "1966", "club": "c0340-2016" },
+      { "season": "1967", "club": "c0340-2016" },
+      { "season": "1968", "clubName": "AS Bir Tawil" },
+      { "season": "1968", "clubName": "Mokri SC" },
+      { "season": "1969", "clubName": "Mokri SC" },
+      { "season": "1970", "club": "c0340-2016" },
+      { "season": "1971", "club": "c0340-2016" },
+      { "season": "1972", "club": "c0340-2016" },
+      { "season": "1973", "club": "c0340-2016" },
+      { "season": "1973/74", "club": "c0264-1921", "apps": 6, "goals": 0 },
+      { "season": "1974", "club": "c0340-2016" },
+      { "season": "1974/75", "club": "c0760-1962" },
+      { "season": "1975", "club": "c1476-1906" },
+      { "season": "1976", "club": "c1476-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1971, "to": 1971 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JOG" }
+  }
+}

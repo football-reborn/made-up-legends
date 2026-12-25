@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Lucílio Mendes", "given": "Lucílio", "family": "Mendes" },
+  "born": "1998",
+  "nationality": "POR",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "c0937-1927",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 99,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0937-1927" },
+      { "season": "2020/21", "club": "c1224-1907" },
+      { "season": "2021/22", "club": "c1224-1907" },
+      { "season": "2022/23", "club": "c1224-1907" },
+      { "season": "2023/24", "club": "c1224-1907" },
+      { "season": "2024/25", "club": "c1394-1912" },
+      { "season": "2025/26", "club": "c1394-1912" }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "squad": "U17", "from": 2014, "to": 2014 },
+      { "team": "POR", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "POR", "from": 2025, "to": 2025, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CVY" }
+  }
+}

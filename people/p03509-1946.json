@@ -1,0 +1,147 @@
+{
+  "name": { "known": "John Gray", "given": "John", "family": "Gray" },
+  "born": "1946",
+  "nationality": "SCO",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 250,
+    "primeYear": 1970,
+    "mainClub": "c0690-1915",
+    "categories": {
+      "technical": 175,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 250,
+        "finishing": 232,
+        "longShots": 232,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 250,
+        "balance": 232,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 250,
+        "flexibility": 213,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 250,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 250,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1959", "clubName": "VfB Dornbrück" },
+      { "season": "1960", "clubName": "VfB Dornbrück" },
+      { "season": "1961", "clubName": "VfB Dornbrück" },
+      { "season": "1962", "club": "c0690-1915" },
+      { "season": "1963", "club": "c0690-1915", "apps": 29, "goals": 36 },
+      { "season": "1964", "club": "c0690-1915", "apps": 38, "goals": 58 },
+      { "season": "1965", "club": "c0690-1915", "apps": 32, "goals": 45 },
+      { "season": "1966", "club": "c0690-1915", "apps": 30, "goals": 33 },
+      { "season": "1967", "club": "c0690-1915", "apps": 26, "goals": 47 },
+      { "season": "1968", "club": "c0690-1915", "apps": 26, "goals": 37 },
+      { "season": "1969", "club": "c0690-1915", "apps": 19, "goals": 22 },
+      { "season": "1970", "club": "c0690-1915", "apps": 21, "goals": 34 },
+      { "season": "1971", "club": "c0690-1915", "apps": 28, "goals": 49 },
+      { "season": "1972", "club": "c0690-1915", "apps": 14, "goals": 13 },
+      { "season": "1973", "club": "c0690-1915", "apps": 18, "goals": 17 },
+      { "season": "1974", "club": "c0690-1915", "apps": 21, "goals": 17 },
+      { "season": "1975", "club": "c0690-1915", "apps": 25, "goals": 26 },
+      { "season": "1976", "club": "c0690-1915", "apps": 15, "goals": 7 },
+      { "season": "1977", "club": "c0690-1915", "apps": 19, "goals": 6 },
+      { "season": "1978", "club": "c0690-1915", "apps": 20, "goals": 9 },
+      { "season": "1979", "club": "c0690-1915", "apps": 19, "goals": 11 },
+      { "season": "1980", "club": "c0690-1915", "apps": 10, "goals": 1 },
+      { "season": "1981", "clubName": "Jinseong City", "apps": 9, "goals": 5 },
+      { "season": "1982", "clubName": "Jinseong City", "apps": 22, "goals": 13 },
+      { "season": "1983", "clubName": "Jinseong City", "apps": 17, "goals": 8 },
+      { "season": "1984", "clubName": "Jinseong City", "apps": 8, "goals": 5 }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1963, "to": 1963, "caps": 1, "goals": 1 },
+      { "team": "SCO", "from": 1964, "to": 1964, "caps": 7, "goals": 8 },
+      { "team": "SCO", "from": 1965, "to": 1965, "caps": 9, "goals": 11 },
+      { "team": "SCO", "from": 1966, "to": 1966, "caps": 7, "goals": 3 },
+      { "team": "SCO", "from": 1967, "to": 1967, "caps": 0, "goals": 0 },
+      { "team": "SCO", "from": 1968, "to": 1968, "caps": 7, "goals": 7 },
+      { "team": "SCO", "from": 1969, "to": 1969, "caps": 7, "goals": 7 },
+      { "team": "SCO", "from": 1970, "to": 1970, "caps": 4, "goals": 1 },
+      { "team": "SCO", "from": 1971, "to": 1971, "caps": 8, "goals": 8 },
+      { "team": "SCO", "from": 1972, "to": 1972, "caps": 9, "goals": 5 },
+      { "team": "SCO", "from": 1973, "to": 1973, "caps": 1, "goals": 1 },
+      { "team": "SCO", "from": 1974, "to": 1974, "caps": 8, "goals": 5 },
+      { "team": "SCO", "from": 1975, "to": 1975, "caps": 9, "goals": 8 },
+      { "team": "SCO", "from": 1976, "to": 1976, "caps": 15, "goals": 8 },
+      { "team": "SCO", "from": 1977, "to": 1977, "caps": 2, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VCM" }
+  }
+}

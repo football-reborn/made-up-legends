@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Prince Djan", "given": "Prince", "family": "Djan" },
+  "born": "1999",
+  "nationality": "GHA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "c1598-1915",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "c1598-1915", "apps": 23, "goals": 1 },
+      { "season": "2021/22", "club": "c1799-1910", "apps": 20, "goals": 0 },
+      { "season": "2022/23", "club": "c1799-1910", "apps": 23, "goals": 1 },
+      { "season": "2023/24", "club": "c1799-1910", "apps": 22, "goals": 2 },
+      { "season": "2024/25", "club": "c0122-2004", "apps": 15, "goals": 0 },
+      { "season": "2024/25", "club": "c1586-1899", "apps": 14, "goals": 2 },
+      { "season": "2025/26", "club": "c1002-1976", "apps": 3, "goals": 1 },
+      { "season": "2026/27", "club": "c1002-1976", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GHA", "from": 2021, "to": 2021, "caps": 8, "goals": 0 },
+      { "team": "GHA", "from": 2022, "to": 2022, "caps": 9, "goals": 1 },
+      { "team": "GHA", "from": 2023, "to": 2023, "caps": 13, "goals": 0 },
+      { "team": "GHA", "from": 2024, "to": 2024, "caps": 8, "goals": 1 },
+      { "team": "GHA", "from": 2025, "to": 2025, "caps": 8, "goals": 4 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LAM" }
+  }
+}

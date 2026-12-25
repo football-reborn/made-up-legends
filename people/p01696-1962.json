@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Zoran Rashkov", "given": "Zoran", "family": "Rashkov" },
+  "born": "1962",
+  "nationality": "BUL",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1988,
+    "mainClub": "c1174-1956",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 7,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 80,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 250,
+        "handling": 175,
+        "parrying": 232,
+        "aerialCommand": 232,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 118,
+        "sweeping": 99,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 213,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1981/82", "clubName": "US Boismont", "apps": 24, "goals": 0 },
+      { "season": "1982/83", "club": "c0472-1967", "apps": 3, "goals": 0, "conceded": 4 },
+      { "season": "1983/84", "club": "c0472-1967", "apps": 12, "goals": 0, "conceded": 13 },
+      { "season": "1984/85", "club": "c0472-1967", "apps": 9, "goals": 0, "conceded": 14 },
+      { "season": "1985/86", "club": "c0472-1967", "apps": 21, "goals": 0, "conceded": 33 },
+      { "season": "1985/86", "club": "c0280-1902", "apps": 0, "goals": 0 },
+      { "season": "1986/87", "club": "c0472-1967", "apps": 34, "goals": 0, "conceded": 37 },
+      { "season": "1987/88", "club": "c0472-1967", "apps": 1, "conceded": 2 },
+      { "season": "1987/88", "club": "c0280-1902", "apps": 1, "goals": 0 },
+      { "season": "1988/89", "club": "c0472-1967", "apps": 0, "conceded": 0 },
+      { "season": "1988/89", "club": "c0280-1902", "apps": 0, "goals": 0 },
+      { "season": "1989/90", "club": "c0280-1902", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "1990/91", "club": "c1251-1930", "apps": 42, "goals": 0, "conceded": 55 },
+      { "season": "1991/92", "club": "c1251-1930", "apps": 35, "goals": 0, "conceded": 45 },
+      { "season": "1992/93", "club": "c1251-1930", "apps": 35, "goals": 0, "conceded": 39 },
+      { "season": "1993/94", "club": "c1251-1930", "apps": 25, "goals": 0, "conceded": 40 },
+      { "season": "1994/95", "club": "c1251-1930", "apps": 23, "goals": 0, "conceded": 20 },
+      { "season": "1995/96", "club": "c1251-1930", "apps": 28, "goals": 0, "conceded": 42 },
+      { "season": "1996/97", "club": "c1251-1930", "apps": 31, "goals": 0, "conceded": 22 }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "squad": "U17", "from": 1977, "to": 1977 },
+      { "team": "BUL", "squad": "U17", "from": 1978, "to": 1978 },
+      { "team": "BUL", "squad": "U17", "from": 1979, "to": 1979 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OYO" }
+  }
+}

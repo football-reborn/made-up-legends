@@ -1,0 +1,20 @@
+{
+  "name": { "known": "Christopher Rendall", "given": "Christopher", "family": "Rendall" },
+  "born": "1888",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "formation": "2-3-2-3",
+    "otherFormations": ["2-3-5", "3-2-2-3"],
+    "characteristics": { "mentality": 4, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "team": "c0446-1910", "from": 1911, "to": 1911 },
+      { "team": "c0446-1910", "from": 1915, "to": 1949 },
+      { "team": "c0446-1910", "from": 1951, "to": 1956 },
+      { "team": "c0078-1908", "from": 1956, "to": 1957 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RMY" }
+  }
+}

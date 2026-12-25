@@ -1,0 +1,128 @@
+{
+  "name": { "known": "William Lohse", "given": "William", "family": "Lohse" },
+  "born": "1962",
+  "nationality": "DEN",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1988,
+    "mainClub": "c1202-1922",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 42,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1988", "club": "c1202-1922" },
+      { "season": "1989", "club": "c1202-1922" },
+      { "season": "1990", "club": "c1202-1922" },
+      { "season": "1991", "club": "c1202-1922" },
+      { "season": "1992", "club": "c1202-1922" },
+      { "season": "1993", "club": "c1202-1922" },
+      { "season": "1993", "club": "c1210-1928" },
+      { "season": "1994", "club": "c1210-1928" },
+      { "season": "1995", "club": "c1210-1928" },
+      { "season": "1996", "club": "c1210-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 1982, "to": 1982 },
+      { "team": "DEN", "from": 1983, "to": 1983 },
+      { "team": "DEN", "from": 1984, "to": 1984 },
+      { "team": "DEN", "from": 1985, "to": 1985 },
+      { "team": "DEN", "from": 1986, "to": 1986 },
+      { "team": "DEN", "from": 1987, "to": 1987 },
+      { "team": "DEN", "from": 1988, "to": 1988 },
+      { "team": "DEN", "from": 1989, "to": 1989 },
+      { "team": "DEN", "from": 1990, "to": 1990 },
+      { "team": "DEN", "from": 1991, "to": 1991 },
+      { "team": "DEN", "from": 1992, "to": 1992 },
+      { "team": "DEN", "from": 1993, "to": 1993 },
+      { "team": "DEN", "from": 1994, "to": 1994 },
+      { "team": "DEN", "from": 1995, "to": 1995 },
+      { "team": "DEN", "from": 1996, "to": 1996 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FYG" }
+  }
+}

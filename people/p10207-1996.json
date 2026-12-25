@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Felipe Gómez", "given": "Felipe", "family": "Gómez" },
+  "born": "1996",
+  "nationality": "COL",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2022,
+    "mainClub": "c0198-1999",
+    "categories": {
+      "technical": 213,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 232,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c1685-1936", "apps": 10, "goals": 0 },
+      { "season": "2018", "club": "c1476-1906", "apps": 0, "goals": 0 },
+      { "season": "2019", "club": "c1476-1906", "apps": 13, "goals": 0 },
+      { "season": "2020/21", "club": "c0430-1860", "apps": 3, "goals": 0 },
+      { "season": "2020", "club": "c1476-1906", "apps": 13, "goals": 1 },
+      { "season": "2021", "club": "c1300-2001", "apps": 6, "goals": 0 },
+      { "season": "2022", "club": "c1300-2001", "apps": 30, "goals": 0 },
+      { "season": "2023", "club": "c1300-2001", "apps": 33, "goals": 2 },
+      { "season": "2024", "club": "c1300-2001", "apps": 30, "goals": 2 },
+      { "season": "2025", "clubName": "FC Xizhou", "apps": 23, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 2020, "to": 2020, "caps": 3, "goals": 0 },
+      { "team": "COL", "from": 2021, "to": 2021, "caps": 6, "goals": 0 },
+      { "team": "COL", "from": 2022, "to": 2022, "caps": 2, "goals": 1 },
+      { "team": "COL", "from": 2024, "to": 2024, "caps": 6, "goals": 0 },
+      { "team": "COL", "from": 2025, "to": 2025, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DWB" }
+  }
+}

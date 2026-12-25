@@ -1,0 +1,108 @@
+{
+  "name": { "known": "Santiago Bertolotto", "given": "Santiago", "family": "Bertolotto" },
+  "born": "1909",
+  "nationality": "ARG",
+  "appearance": { "height": 167 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1933,
+    "mainClub": "c0327-1917",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "nationalTeam": [
+      { "team": "ARG", "from": 1935, "to": 1935 },
+      { "team": "ARG", "from": 1936, "to": 1936 },
+      { "team": "ARG", "from": 1937, "to": 1937 },
+      { "team": "ARG", "from": 1938, "to": 1938 },
+      { "team": "ARG", "from": 1939, "to": 1939 },
+      { "team": "ARG", "from": 1940, "to": 1940 },
+      { "team": "ARG", "squad": "B", "from": 1936, "to": 1936 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SVN" }
+  }
+}

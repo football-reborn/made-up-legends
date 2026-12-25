@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Ricardo Gallardo", "given": "Ricardo", "family": "Gallardo" },
+  "born": "1951",
+  "nationality": "ARG",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1977,
+    "mainClub": "c0667-1930",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1970", "club": "c0667-1930" },
+      { "season": "1971", "club": "c0667-1930" },
+      { "season": "1972", "club": "c0667-1930" },
+      { "season": "1973", "club": "c0667-1930" },
+      { "season": "1974", "club": "c0667-1930" },
+      { "season": "1975", "club": "c0667-1930" },
+      { "season": "1976", "club": "c0667-1930" },
+      { "season": "1977", "club": "c0667-1930" },
+      { "season": "1978", "club": "c0667-1930" },
+      { "season": "1979", "club": "c0667-1930" },
+      { "season": "1980", "club": "c0667-1930" },
+      { "season": "1981", "club": "c0667-1930" },
+      { "season": "1981/82", "club": "c1809-1876", "apps": 20, "goals": 1 },
+      { "season": "1982/83", "club": "c1809-1876", "apps": 8, "goals": 0 },
+      { "season": "1983/84", "clubName": "Ranuban United", "apps": 34, "goals": 0 },
+      { "season": "1984/85", "clubName": "Ranuban United", "apps": 31, "goals": 1 },
+      { "season": "1985/86", "clubName": "Ranuban United", "apps": 25, "goals": 0 },
+      { "season": "1986/87", "clubName": "Vashely SC" },
+      { "season": "1986/87", "club": "c1480-1990", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1973, "to": 1973 },
+      { "team": "ARG", "from": 1974, "to": 1974 },
+      { "team": "ARG", "from": 1975, "to": 1975 },
+      { "team": "ARG", "from": 1976, "to": 1976 },
+      { "team": "ARG", "from": 1977, "to": 1977 },
+      { "team": "ARG", "from": 1978, "to": 1978 },
+      { "team": "ARG", "from": 1979, "to": 1979 },
+      { "team": "ARG", "from": 1980, "to": 1980 },
+      { "team": "ARG", "from": 1981, "to": 1981 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LPB" }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Nosa Elijah", "given": "Nosa", "family": "Elijah" },
+  "born": "1993",
+  "nationality": "NGA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "c1444-1898",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 80,
+        "flair": 194,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 232,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2011/12", "club": "c1128-1926", "apps": 0, "goals": 0 },
+      { "season": "2012/13", "clubName": "Kızılkale SK", "apps": 7, "goals": 1 },
+      { "season": "2012/13", "clubName": "AE Megaona", "apps": 13, "goals": 2 },
+      { "season": "2013/14", "clubName": "AE Megaona", "apps": 35, "goals": 5 },
+      { "season": "2014/15", "club": "c1514-1944", "apps": 31, "goals": 4 },
+      { "season": "2015/16", "clubName": "Sárkút SC", "apps": 34, "goals": 17 },
+      { "season": "2016/17", "club": "c1354-1914", "apps": 20, "goals": 1 },
+      { "season": "2017/18", "club": "c1825-1972", "apps": 29, "goals": 5 },
+      { "season": "2018/19", "club": "c1825-1972", "apps": 22, "goals": 5 },
+      { "season": "2019/20", "club": "c1825-1972", "apps": 32, "goals": 10 },
+      { "season": "2020/21", "club": "c1444-1898", "apps": 30, "goals": 1 },
+      { "season": "2021/22", "club": "c1444-1898", "apps": 14, "goals": 2 },
+      { "season": "2022/23", "club": "c1444-1898", "apps": 29, "goals": 4 },
+      { "season": "2023/24", "club": "c1444-1898", "apps": 18, "goals": 1 },
+      { "season": "2024/25", "club": "c1444-1898", "apps": 27, "goals": 4 },
+      { "season": "2025/26", "club": "c0870-1906" },
+      { "season": "2026/27", "club": "c0870-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "from": 2018, "to": 2018, "caps": 6, "goals": 2 },
+      { "team": "NGA", "from": 2019, "to": 2019, "caps": 5, "goals": 1 },
+      { "team": "NGA", "from": 2020, "to": 2020, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JIR" }
+  }
+}

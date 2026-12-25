@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Martín da Silva", "given": "Martín", "family": "da Silva" },
+  "born": "1985",
+  "nationality": "URU",
+  "appearance": { "height": 194 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2013,
+    "mainClub": "c0132-1895",
+    "categories": {
+      "technical": 23,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 80,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 213,
+        "oneOnOnes": 175,
+        "gkPositioning": 175,
+        "distribution": 137,
+        "sweeping": 80,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c0132-1895" },
+      { "season": "2010/11", "club": "c0132-1895" },
+      { "season": "2011/12", "club": "c0132-1895" },
+      { "season": "2012/13", "club": "c0132-1895" },
+      { "season": "2013/14", "club": "c0132-1895" },
+      { "season": "2014/15", "club": "c0376-1907" },
+      { "season": "2015/16", "club": "c0376-1907" },
+      { "season": "2016/17", "club": "c0376-1907" },
+      { "season": "2017/18", "club": "c0376-1907" },
+      { "season": "2018/19", "club": "c0766-1920" },
+      { "season": "2019/20", "club": "c0766-1920" },
+      { "season": "2019/20", "club": "c0370-1909" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "squad": "B", "from": 2011, "to": 2011 },
+      { "team": "URU", "squad": "B", "from": 2012, "to": 2012 },
+      { "team": "URU", "squad": "B", "from": 2013, "to": 2013 },
+      { "team": "URU", "squad": "B", "from": 2014, "to": 2014 },
+      { "team": "URU", "from": 2015, "to": 2015 },
+      { "team": "URU", "from": 2016, "to": 2016 },
+      { "team": "URU", "from": 2017, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VKY" }
+  }
+}

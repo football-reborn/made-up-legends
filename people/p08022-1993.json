@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Sergej Stanimirović", "given": "Sergej", "family": "Stanimirović" },
+  "born": "1993",
+  "nationality": "SRB",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LMF", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2019,
+    "mainClub": "c1186-1910",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 250,
+        "shortPassing": 232,
+        "longPassing": 250,
+        "crossing": 213,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 250,
+        "balance": 250,
+        "strength": 175,
+        "stamina": 250,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 232,
+        "determination": 232,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 137,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 175,
+        "gameReading": 250,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 232,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2011/12", "clubName": "Rot-Weiss Grüntal", "apps": 10, "goals": 1 },
+      { "season": "2012/13", "club": "c0436-1891" },
+      { "season": "2013/14", "club": "c1815-1882", "apps": 21, "goals": 1 },
+      { "season": "2014/15", "club": "c1186-1910", "apps": 32, "goals": 1 },
+      { "season": "2015/16", "club": "c1796-1899", "apps": 22, "goals": 5 },
+      { "season": "2016/17", "club": "c1796-1899", "apps": 27, "goals": 3 },
+      { "season": "2017/18", "club": "c1796-1899", "apps": 31, "goals": 2 },
+      { "season": "2018/19", "club": "c1796-1899", "apps": 32, "goals": 3 },
+      { "season": "2019/20", "club": "c0078-1908", "apps": 30, "goals": 2 },
+      { "season": "2020/21", "club": "c0078-1908", "apps": 38, "goals": 8 },
+      { "season": "2021/22", "club": "c0078-1908", "apps": 35, "goals": 7 },
+      { "season": "2022/23", "club": "c0989-1959", "apps": 14, "goals": 0 },
+      { "season": "2022/23", "clubName": "Juventud Zarallana", "apps": 14, "goals": 2 },
+      { "season": "2023/24", "clubName": "Juventud Zarallana", "apps": 13, "goals": 0 },
+      { "season": "2023/24", "club": "c0794-1905", "apps": 16, "goals": 1 },
+      { "season": "2024/25", "club": "c0794-1905", "apps": 12, "goals": 1 },
+      { "season": "2024/25", "club": "c0106-1891", "apps": 12, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "squad": "U16", "from": 2009, "to": 2009 },
+      { "team": "SRB", "squad": "U16", "from": 2010, "to": 2010 },
+      { "team": "SRB", "squad": "U17", "from": 2010, "to": 2010 },
+      { "team": "SRB", "squad": "U17", "from": 2011, "to": 2011 },
+      { "team": "SRB", "squad": "U18", "from": 2011, "to": 2011 },
+      { "team": "SRB", "squad": "U18", "from": 2012, "to": 2012 },
+      { "team": "SRB", "squad": "U19", "from": 2012, "to": 2012 },
+      { "team": "SRB", "from": 2016, "to": 2016, "caps": 2, "goals": 0 },
+      { "team": "SRB", "from": 2017, "to": 2017, "caps": 0, "goals": 0 },
+      { "team": "SRB", "from": 2018, "to": 2018, "caps": 5, "goals": 1 },
+      { "team": "SRB", "from": 2019, "to": 2019, "caps": 1, "goals": 0 },
+      { "team": "SRB", "from": 2020, "to": 2020, "caps": 0, "goals": 0 },
+      { "team": "SRB", "from": 2021, "to": 2021, "caps": 3, "goals": 2 },
+      { "team": "SRB", "from": 2022, "to": 2022, "caps": 5, "goals": 3 },
+      { "team": "SRB", "from": 2023, "to": 2023, "caps": 14, "goals": 3 },
+      { "team": "SRB", "from": 2024, "to": 2024, "caps": 5, "goals": 1 },
+      { "team": "SRB", "from": 2025, "to": 2025, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LBW" }
+  }
+}

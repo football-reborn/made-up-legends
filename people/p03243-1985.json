@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Árpád Répási", "given": "Árpád", "family": "Répási" },
+  "born": "1985",
+  "nationality": "HUN",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2014,
+    "mainClub": "c1343-1974",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2007", "club": "c1462-1923" },
+      { "season": "2008", "club": "c1462-1923", "apps": 39, "goals": 8 },
+      { "season": "2009", "club": "c1462-1923", "apps": 7, "goals": 1 },
+      { "season": "2010", "club": "c1343-1974", "apps": 14, "goals": 0 },
+      { "season": "2011", "club": "c1343-1974", "apps": 18, "goals": 4 },
+      { "season": "2012", "club": "c0735-1997", "apps": 18, "goals": 2 },
+      { "season": "2013", "club": "c1342-1994", "apps": 16, "goals": 0 },
+      { "season": "2014", "club": "c0735-1997", "apps": 10, "goals": 1 },
+      { "season": "2015", "club": "c0735-1997", "apps": 10, "goals": 1 },
+      { "season": "2016", "club": "c1460-1989", "apps": 5, "goals": 0 },
+      { "season": "2016", "club": "c0549-2001", "apps": 18, "goals": 3 },
+      { "season": "2017", "club": "c1749-1997", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "clubName": "Stourwick", "apps": 8, "goals": 0 },
+      { "season": "2018/19", "clubName": "SC Hildijk" },
+      { "season": "2019/20", "clubName": "Halfors IF", "apps": 13, "goals": 2 },
+      { "season": "2020/21", "clubName": "Mokryeong United" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "squad": "U20", "from": 2004, "to": 2004 },
+      { "team": "HUN", "from": 2005, "to": 2005, "caps": 2, "goals": 1 },
+      { "team": "HUN", "from": 2006, "to": 2006, "caps": 1, "goals": 1 },
+      { "team": "HUN", "from": 2007, "to": 2007, "caps": 4, "goals": 6 },
+      { "team": "HUN", "from": 2008, "to": 2008, "caps": 5, "goals": 1 },
+      { "team": "HUN", "from": 2009, "to": 2009, "caps": 4, "goals": 1 },
+      { "team": "HUN", "squad": "U23", "from": 2006, "to": 2006 },
+      { "team": "HUN", "squad": "U23", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CFP" }
+  }
+}

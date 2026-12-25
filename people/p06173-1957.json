@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Jim Petrie", "given": "Jim", "family": "Petrie" },
+  "born": "1957",
+  "nationality": "SCO",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1982,
+    "mainClub": "c1269-1909",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1975/76", "club": "c1326-1901" },
+      { "season": "1976/77", "club": "c1326-1901" },
+      { "season": "1977/78", "club": "c1326-1901" },
+      { "season": "1978/79", "club": "c1326-1901" },
+      { "season": "1979/80", "club": "c1326-1901" },
+      { "season": "1980/81", "club": "c1326-1901" },
+      { "season": "1981/82", "club": "c1553-1901", "apps": 23, "goals": 5 },
+      { "season": "1982/83", "club": "c1269-1909" },
+      { "season": "1983/84", "club": "c1269-1909" },
+      { "season": "1984/85", "club": "c1269-1909" },
+      { "season": "1985/86", "club": "c1269-1909" },
+      { "season": "1986/87", "club": "c1679-1917" },
+      { "season": "1987/88", "club": "c1679-1917" },
+      { "season": "1988/89", "club": "c1679-1917" },
+      { "season": "1989/90", "club": "c1679-1917" },
+      { "season": "1989/90", "club": "c0627-1899" }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1976, "to": 1976 },
+      { "team": "SCO", "from": 1977, "to": 1977 },
+      { "team": "SCO", "from": 1978, "to": 1978 },
+      { "team": "SCO", "from": 1979, "to": 1979 },
+      { "team": "SCO", "from": 1980, "to": 1980 },
+      { "team": "SCO", "from": 1981, "to": 1981 },
+      { "team": "SCO", "from": 1982, "to": 1982 },
+      { "team": "SCO", "from": 1983, "to": 1983 },
+      { "team": "SCO", "from": 1984, "to": 1984 },
+      { "team": "SCO", "from": 1985, "to": 1985 },
+      { "team": "SCO", "from": 1986, "to": 1986 },
+      { "team": "SCO", "from": 1987, "to": 1987 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WER" }
+  }
+}

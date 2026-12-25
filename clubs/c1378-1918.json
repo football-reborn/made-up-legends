@@ -1,0 +1,17 @@
+{
+  "name": "Sloboda Krasnik",
+  "shortName": "KRI",
+  "country": "CRO",
+  "founded": "1918",
+  "colours": { "primary": "#8054c0", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend-sinister", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": { "shirt": "#8054c0", "shorts": "#1b1712", "socks": "#8054c0" },
+      "away": { "shirt": "#1b1712", "shorts": "#8054c0", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Fontacum Corvorum", "cloneShortName": "UNM" }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Nicolás Fiorini", "given": "Nicolás", "family": "Fiorini" },
+  "born": "1982",
+  "nationality": "ARG",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2008,
+    "mainClub": "c0632-2008",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 250,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 175,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1999/00", "club": "c0626-1897" },
+      { "season": "2000/01", "club": "c0626-1897" },
+      { "season": "2001/02", "club": "c0626-1897" },
+      { "season": "2002/03", "club": "c0003-1911" },
+      { "season": "2003/04", "club": "c0003-1911" },
+      { "season": "2004/05", "club": "c0003-1911" },
+      { "season": "2005/06", "club": "c0003-1911" },
+      { "season": "2006/07", "club": "c0003-1911" },
+      { "season": "2007/08", "club": "c0632-2008" },
+      { "season": "2008/09", "club": "c0632-2008" },
+      { "season": "2009/10", "club": "c0632-2008" },
+      { "season": "2010/11", "club": "c0606-1913" },
+      { "season": "2011/12", "club": "c0606-1913" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2003, "to": 2003 },
+      { "team": "ARG", "from": 2004, "to": 2004 },
+      { "team": "ARG", "from": 2005, "to": 2005 },
+      { "team": "ARG", "from": 2006, "to": 2006 },
+      { "team": "ARG", "from": 2007, "to": 2007 },
+      { "team": "ARG", "from": 2008, "to": 2008 },
+      { "team": "ARG", "from": 2003, "to": 2003, "caps": 1, "goals": 1 },
+      { "team": "ARG", "from": 2004, "to": 2004, "caps": 1, "goals": 0 },
+      { "team": "ARG", "from": 2005, "to": 2005, "caps": 2, "goals": 0 },
+      { "team": "ARG", "from": 2007, "to": 2007, "caps": 3, "goals": 1 },
+      { "team": "ARG", "from": 2008, "to": 2008, "caps": 6, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SRP" }
+  }
+}

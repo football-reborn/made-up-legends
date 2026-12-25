@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Jan Suchý", "given": "Jan", "family": "Suchý" },
+  "born": "1985",
+  "nationality": "CZE",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2011,
+    "mainClub": "c0808-1906",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2003", "club": "c1202-1922" },
+      { "season": "2004", "club": "c1202-1922" },
+      { "season": "2005", "club": "c1202-1922" },
+      { "season": "2006", "club": "c1202-1922" },
+      { "season": "2007", "club": "c1202-1922" },
+      { "season": "2008", "club": "c1202-1922" },
+      { "season": "2009", "club": "c1202-1922" },
+      { "season": "2010", "club": "c1202-1922" },
+      { "season": "2011", "club": "c0808-1906" },
+      { "season": "2012", "club": "c0808-1906" },
+      { "season": "2013", "club": "c1174-1956" },
+      { "season": "2014", "club": "c1174-1956" },
+      { "season": "2015", "club": "c1174-1956" },
+      { "season": "2016", "club": "c1174-1956" },
+      { "season": "2017/18", "clubName": "Lundfors IK", "apps": 29, "goals": 11 },
+      { "season": "2018", "club": "c1202-1922" },
+      { "season": "2019", "club": "c1202-1922" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2005, "to": 2005 },
+      { "team": "CZE", "from": 2006, "to": 2006 },
+      { "team": "CZE", "from": 2007, "to": 2007 },
+      { "team": "CZE", "from": 2008, "to": 2008 },
+      { "team": "CZE", "from": 2009, "to": 2009 },
+      { "team": "CZE", "from": 2010, "to": 2010 },
+      { "team": "CZE", "from": 2011, "to": 2011 },
+      { "team": "CZE", "from": 2012, "to": 2012 },
+      { "team": "CZE", "from": 2013, "to": 2013 },
+      { "team": "CZE", "from": 2014, "to": 2014 },
+      { "team": "CZE", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TDU" }
+  }
+}

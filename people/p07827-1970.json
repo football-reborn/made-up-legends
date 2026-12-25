@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Olivier Vandenabeele", "given": "Olivier", "family": "Vandenabeele" },
+  "born": "1970",
+  "nationality": "BEL",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 4 },
+      { "position": "LFW", "level": 4 },
+      { "position": "CAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1996,
+    "mainClub": "c0132-1895",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 232,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1993/94", "club": "c1666-1899", "apps": 7, "goals": 0 },
+      { "season": "1994/95", "club": "c1666-1899", "apps": 3, "goals": 0 },
+      { "season": "1994/95", "club": "c0805-1985" },
+      { "season": "1994/95", "clubName": "Sporting Tunma" },
+      { "season": "1995/96", "clubName": "Riha Harriers" },
+      { "season": "1995/96", "club": "c0132-1895", "apps": 36, "goals": 6 },
+      { "season": "1996/97", "club": "c0132-1895", "apps": 26, "goals": 5 },
+      { "season": "1997/98", "club": "c0132-1895", "apps": 22, "goals": 3 },
+      { "season": "1998/99", "club": "c0132-1895", "apps": 32, "goals": 7 },
+      { "season": "1999/00", "club": "c0132-1895", "apps": 23, "goals": 8 },
+      { "season": "2000/01", "club": "c0132-1895", "apps": 4, "goals": 0 },
+      { "season": "2002", "club": "c1476-1906" },
+      { "season": "2003/04", "club": "c0805-1985", "apps": 9, "goals": 1 },
+      { "season": "2003", "club": "c1476-1906" },
+      { "season": "2004", "club": "c1202-1922" },
+      { "season": "2005", "club": "c1202-1922" },
+      { "season": "2006", "club": "c1476-1906" },
+      { "season": "2006", "club": "c1258-1920" },
+      { "season": "2007", "club": "c0347-1901" },
+      { "season": "2008", "club": "c0347-1901" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1996, "to": 1996 },
+      { "team": "BEL", "from": 1997, "to": 1997 },
+      { "team": "BEL", "from": 1998, "to": 1998 },
+      { "team": "BEL", "from": 1999, "to": 1999 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HSQ" }
+  }
+}

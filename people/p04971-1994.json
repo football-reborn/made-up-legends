@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Marcelino Rouco", "given": "Marcelino", "family": "Rouco" },
+  "born": "1994",
+  "nationality": "ESP",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "c0067",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 194,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 61,
+        "longPassing": 80,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 23,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 175,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 175,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 118,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2013/14", "clubName": "Eintracht Falkeningen", "apps": 16, "goals": 0, "conceded": 24 },
+      { "season": "2013/14", "club": "c0021-1936", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2014/15", "club": "c0305-1917", "apps": 19, "goals": 0, "conceded": 24 },
+      { "season": "2015/16", "club": "c1666-1899", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2015/16", "club": "c0306-1916", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2016/17", "club": "c1453-1925", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2016/17", "club": "c0306-1916", "apps": 10, "goals": 0 },
+      { "season": "2017/18", "club": "c0720-1879", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2017/18", "clubName": "FC Haban", "apps": 5, "goals": 0 },
+      { "season": "2018/19", "clubName": "Atlético Bagepava", "apps": 15, "goals": 0, "conceded": 14 },
+      { "season": "2019/20", "clubName": "Atlético Bagepava", "apps": 8, "goals": 0, "conceded": 7 },
+      { "season": "2020/21", "club": "c1506-1881", "apps": 35, "goals": 0, "conceded": 55 },
+      { "season": "2021/22", "club": "c1506-1881", "apps": 28, "goals": 0, "conceded": 46 },
+      { "season": "2022/23", "clubName": "Zalahely SC", "apps": 29, "goals": 0, "conceded": 44 },
+      { "season": "2023/24", "clubName": "Zalahely SC", "apps": 13, "goals": 0 },
+      { "season": "2024/25", "club": "c0067", "apps": 3, "goals": 0, "conceded": 28 },
+      { "season": "2024/25", "club": "c0512-1903", "apps": 0, "goals": 0, "conceded": 10 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U19", "from": 2013, "to": 2013 },
+      { "team": "ESP", "squad": "U20", "from": 2013, "to": 2013 },
+      { "team": "ESP", "squad": "U20", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BGE" }
+  }
+}

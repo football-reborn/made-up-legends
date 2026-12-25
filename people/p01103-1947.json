@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Wilbert Haverman", "given": "Wilbert", "family": "Haverman" },
+  "born": "1947",
+  "nationality": "NED",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1973,
+    "mainClub": "c1651-1929",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 232,
+        "flair": 156,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 213,
+        "anticipation": 250,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 232,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 232,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1972/73", "club": "c1651-1929" },
+      { "season": "1973/74", "club": "c1651-1929" },
+      { "season": "1974/75", "club": "c1651-1929" },
+      { "season": "1975/76", "club": "c1651-1929" },
+      { "season": "1976/77", "club": "c1651-1929" },
+      { "season": "1977/78", "club": "c1651-1929" },
+      { "season": "1978/79", "club": "c0503-1900", "apps": 14, "goals": 0 },
+      { "season": "1979/80", "club": "c1085-1930", "apps": 32, "goals": 3 },
+      { "season": "1980/81", "clubName": "Shabab Qasr Jadid" },
+      { "season": "1982/83", "clubName": "AS Rocheange" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1971, "to": 1971 },
+      { "team": "NED", "from": 1972, "to": 1972 },
+      { "team": "NED", "from": 1973, "to": 1973 },
+      { "team": "NED", "from": 1974, "to": 1974 },
+      { "team": "NED", "from": 1975, "to": 1975 },
+      { "team": "NED", "from": 1976, "to": 1976 },
+      { "team": "NED", "from": 1977, "to": 1977 },
+      { "team": "NED", "from": 1978, "to": 1978 },
+      { "team": "NED", "from": 1979, "to": 1979 },
+      { "team": "NED", "from": 1980, "to": 1980 },
+      { "team": "NED", "from": 1981, "to": 1981 },
+      { "team": "NED", "from": 1982, "to": 1982 },
+      { "team": "NED", "from": 1983, "to": 1983 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SPW" }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Kevin Benfield", "given": "Kevin", "family": "Benfield" },
+  "born": "1973",
+  "nationality": "ENG",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 4 },
+      { "position": "RAM", "level": 4 },
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1996,
+    "mainClub": "c1838-1912",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 250,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 232,
+        "determination": 250,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 232,
+        "vision": 232,
+        "decisions": 250,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 250,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1989", "clubName": "Sporting Mokdong" },
+      { "season": "1990", "clubName": "Sporting Mokdong" },
+      { "season": "1991", "clubName": "Sporting Mokdong" },
+      { "season": "1992", "clubName": "Sporting Mokdong" },
+      { "season": "1993", "clubName": "Sporting Mokdong", "apps": 0, "goals": 0 },
+      { "season": "1994", "clubName": "Sporting Mokdong", "apps": 0, "goals": 0 },
+      { "season": "1995", "clubName": "Sporting Mokdong", "apps": 13, "goals": 5 },
+      { "season": "1996", "club": "c1839-1925", "apps": 12, "goals": 1 },
+      { "season": "1997", "club": "c1838-1912", "apps": 20, "goals": 2 },
+      { "season": "1998", "club": "c1838-1912", "apps": 22, "goals": 9 },
+      { "season": "1999", "club": "c1101-1911", "apps": 29, "goals": 6 },
+      { "season": "2000", "club": "c0552-1965", "apps": 16, "goals": 12 },
+      { "season": "2001", "club": "c1101-1911", "apps": 10, "goals": 0 },
+      { "season": "2002", "club": "c0691-1900", "apps": 8, "goals": 1 },
+      { "season": "2003", "club": "c0691-1900", "apps": 14, "goals": 7 },
+      { "season": "2004", "club": "c0691-1900", "apps": 0, "goals": 0 },
+      { "season": "2004", "club": "c1437-1948", "apps": 14, "goals": 7 },
+      { "season": "2005", "club": "c1437-1948", "apps": 22, "goals": 4 },
+      { "season": "2006", "clubName": "SC Zandhout", "apps": 35, "goals": 3 },
+      { "season": "2007", "club": "c1838-1912", "apps": 27, "goals": 7 },
+      { "season": "2008", "clubName": "Sporting Mokdong" },
+      { "season": "2009", "clubName": "Sporting Mokdong" },
+      { "season": "2009", "clubName": "Étoile Sidi Rimal" },
+      { "season": "2010", "clubName": "Sporting Mokdong" },
+      { "season": "2011", "clubName": "Sporting Mokdong" },
+      { "season": "2012", "clubName": "Sporting Mokdong" },
+      { "season": "2013", "clubName": "Sporting Mokdong" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 2002, "to": 2002, "caps": 2, "goals": 0 },
+      { "team": "ENG", "from": 2003, "to": 2003, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VKO" }
+  }
+}

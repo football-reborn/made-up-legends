@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Crizam Matos Rangel", "given": "Crizam", "family": "Matos Rangel" },
+  "born": "1963",
+  "nationality": "BRA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1987,
+    "mainClub": "c0591-2000",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1980/81", "club": "c1680-1921" },
+      { "season": "1981/82", "club": "c1680-1921", "apps": 1, "goals": 0 },
+      { "season": "1983/84", "club": "c1680-1921" },
+      { "season": "1983", "club": "c1854-1930" },
+      { "season": "1984/85", "club": "c1854-1930", "apps": 20, "goals": 0 },
+      { "season": "1985/86", "club": "c1854-1930", "apps": 6, "goals": 0 },
+      { "season": "1986/87", "club": "c1854-1930", "apps": 5, "goals": 0 },
+      { "season": "1987/88", "club": "c0591-2000", "apps": 21, "goals": 3 },
+      { "season": "1988/89", "club": "c0591-2000", "apps": 8, "goals": 2 },
+      { "season": "1989/90", "club": "c0760-1962", "apps": 0, "goals": 0 },
+      { "season": "1990", "club": "c1817-1992", "apps": 25, "goals": 5 },
+      { "season": "1991/92", "club": "c1680-1921", "apps": 9, "goals": 0 },
+      { "season": "1991", "club": "c1594-2009", "apps": 9, "goals": 1 },
+      { "season": "1992/93", "club": "c1680-1921", "apps": 31, "goals": 12 },
+      { "season": "1993", "club": "c0738-2013", "apps": 8, "goals": 0 },
+      { "season": "1993/94", "club": "c1451-2001", "apps": 22, "goals": 5 },
+      { "season": "1994/95", "club": "c1451-2001", "apps": 13, "goals": 5 },
+      { "season": "1995/96", "club": "c1451-2001", "apps": 13, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U17", "from": 1979, "to": 1979 },
+      { "team": "BRA", "squad": "U17", "from": 1980, "to": 1980 },
+      { "team": "BRA", "squad": "U20", "from": 1981, "to": 1981 },
+      { "team": "BRA", "squad": "U20", "from": 1982, "to": 1982 },
+      { "team": "BRA", "from": 1982, "to": 1982 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VYG" }
+  }
+}

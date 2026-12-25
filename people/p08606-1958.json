@@ -1,0 +1,32 @@
+{
+  "name": { "known": "Raoul Teriitahi", "given": "Raoul", "family": "Teriitahi" },
+  "born": "1958",
+  "nationality": "FRA",
+  "coach": {
+    "stature": 61,
+    "formation": "3-5-2",
+    "otherFormations": ["4-3-2-1", "4-1-2-1-2", "3-3-1-3", "4-6-0", "4-2-3-1"],
+    "characteristics": { "mentality": 3, "developing": 0, "motivating": -1 },
+    "spells": [
+      { "team": "c0895-1889", "from": 1995, "to": 1996 },
+      { "team": "c0790-1904", "from": 1996, "to": 1997 },
+      { "teamName": "Watake FC", "from": 1997, "to": 2001 },
+      { "team": "GAB", "from": 2001, "to": 2001 },
+      { "team": "c1246-1977", "from": 2001, "to": 2002 },
+      { "team": "c0978-1924", "from": 2002, "to": 2002 },
+      { "team": "c0180-1957", "from": 2002, "to": 2004 },
+      { "team": "CZE", "from": 2004, "to": 2005 },
+      { "team": "c0180-1957", "from": 2005, "to": 2005 },
+      { "team": "c1351-1955", "from": 2006, "to": 2006 },
+      { "teamName": "Torpedo Starava", "from": 2009, "to": 2010 },
+      { "teamName": "Kawayama FC", "from": 2010, "to": 2011 },
+      { "teamName": "IK Linköping", "from": 2011, "to": 2012 },
+      { "teamName": "Kawayama FC", "from": 2013, "to": 2013 },
+      { "teamName": "Tagosa Albion", "from": 2017, "to": 2018 },
+      { "team": "CZE", "from": 2019, "to": 2020 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JUP" }
+  }
+}

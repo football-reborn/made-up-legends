@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Braulio Dávila", "given": "Braulio", "family": "Dávila" },
+  "born": "1950",
+  "nationality": "MEX",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1976,
+    "mainClub": "c0895-1889",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1968/69", "club": "c1394-1912" },
+      { "season": "1970/71", "club": "c0895-1889" },
+      { "season": "1972/73", "club": "c0940-2000" },
+      { "season": "1974/75", "club": "c0895-1889" },
+      { "season": "1975/76", "club": "c0895-1889" },
+      { "season": "1977/78", "club": "c0895-1889" },
+      { "season": "1977/78", "club": "c1147-1907" },
+      { "season": "1978/79", "club": "c0895-1889" },
+      { "season": "1979/80", "club": "c0905-1900" },
+      { "season": "1980/81", "club": "c0905-1900" },
+      { "season": "1981/82", "club": "c1863-1898" },
+      { "season": "1982/83", "club": "c1863-1898" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KIL" }
+  }
+}

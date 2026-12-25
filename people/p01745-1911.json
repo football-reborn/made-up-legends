@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Julio Quezada", "given": "Julio", "family": "Quezada" },
+  "born": "1911",
+  "nationality": "CHI",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1938,
+    "mainClub": "c0136-1896",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1929", "club": "c1838-1912" },
+      { "season": "1930", "club": "c1838-1912" },
+      { "season": "1931", "club": "c1838-1912" },
+      { "season": "1932", "club": "c1838-1912" },
+      { "season": "1933", "club": "c1838-1912" },
+      { "season": "1934", "clubName": "Sporting Mokdong" },
+      { "season": "1935", "club": "c0691-1900" },
+      { "season": "1935", "clubName": "Oakwell Wanderers" },
+      { "season": "1935/36", "club": "c0136-1896" },
+      { "season": "1936/37", "club": "c0136-1896" },
+      { "season": "1937/38", "club": "c0136-1896" },
+      { "season": "1938/39", "club": "c1453-1925" },
+      { "season": "1939/40", "club": "c1453-1925" },
+      { "season": "1940/41", "club": "c0978-1924", "apps": 10, "goals": 1 },
+      { "season": "1941/42", "club": "c0806-1910", "apps": 17, "goals": 0 },
+      { "season": "1942/43", "club": "c0806-1910" },
+      { "season": "1944/45", "clubName": "Juha Wanderers", "apps": 10, "goals": 2 },
+      { "season": "1944/45", "clubName": "FC Jingol" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OSU" }
+  }
+}

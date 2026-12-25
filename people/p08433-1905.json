@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Wilhelm Leidinger", "given": "Wilhelm", "family": "Leidinger" },
+  "born": "1905",
+  "nationality": "AUT",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1935,
+    "mainClub": "c1827-1901",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 232,
+        "crossing": 175,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 213,
+        "leadership": 250,
+        "flair": 175,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 250,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1922/23", "club": "c1827-1901", "apps": 3, "goals": 0 },
+      { "season": "1923/24", "club": "c1827-1901", "apps": 0, "goals": 0 },
+      { "season": "1923/24", "club": "c1829-1972", "apps": 1, "goals": 0 },
+      { "season": "1924/25", "club": "c0224-1952", "apps": 18, "goals": 0 },
+      { "season": "1925/26", "club": "c1827-1901", "apps": 30, "goals": 1 },
+      { "season": "1926/27", "club": "c1827-1901", "apps": 25, "goals": 0 },
+      { "season": "1927/28", "club": "c1827-1901", "apps": 29, "goals": 0 },
+      { "season": "1928/29", "club": "c1827-1901", "apps": 19, "goals": 0 },
+      { "season": "1929/30", "club": "c1827-1901", "apps": 21, "goals": 2 },
+      { "season": "1930/31", "club": "c1827-1901", "apps": 20, "goals": 2 },
+      { "season": "1931/32", "club": "c0895-1889", "apps": 8, "goals": 0 },
+      { "season": "1932/33", "club": "c1827-1901", "apps": 5, "goals": 0 },
+      { "season": "1932/33", "club": "c0895-1889", "apps": 10, "goals": 0 },
+      { "season": "1933/34", "club": "c0895-1889", "apps": 10, "goals": 2 },
+      { "season": "1934/35", "club": "c0046-1984", "apps": 32, "goals": 1 },
+      { "season": "1934/35", "club": "c1827-1901", "apps": 2, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "squad": "U15", "from": 1920, "to": 1920 },
+      { "team": "AUT", "squad": "U16", "from": 1920, "to": 1920 },
+      { "team": "AUT", "squad": "U16", "from": 1921, "to": 1921 },
+      { "team": "AUT", "squad": "U17", "from": 1920, "to": 1920 },
+      { "team": "AUT", "squad": "U17", "from": 1921, "to": 1921 },
+      { "team": "AUT", "squad": "U17", "from": 1922, "to": 1922 },
+      { "team": "AUT", "squad": "U18", "from": 1921, "to": 1921 },
+      { "team": "AUT", "squad": "U18", "from": 1922, "to": 1922 },
+      { "team": "AUT", "squad": "U18", "from": 1923, "to": 1923 },
+      { "team": "AUT", "squad": "U19", "from": 1923, "to": 1923 },
+      { "team": "AUT", "squad": "U21", "from": 1923, "to": 1923 },
+      { "team": "AUT", "squad": "U21", "from": 1924, "to": 1924 },
+      { "team": "AUT", "squad": "U21", "from": 1925, "to": 1925 },
+      { "team": "AUT", "from": 1926, "to": 1926, "caps": 9, "goals": 1 },
+      { "team": "AUT", "from": 1927, "to": 1927, "caps": 9, "goals": 0 },
+      { "team": "AUT", "from": 1928, "to": 1928, "caps": 4, "goals": 0 },
+      { "team": "AUT", "from": 1929, "to": 1929, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DVY" }
+  }
+}

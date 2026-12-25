@@ -1,0 +1,17 @@
+{
+  "name": "1. FC Steinfeld",
+  "shortName": "STF",
+  "country": "GER",
+  "founded": "1909",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "quarterly", "charge": "taurus" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Cervetum Corvorum", "cloneShortName": "CVE" }
+  }
+}

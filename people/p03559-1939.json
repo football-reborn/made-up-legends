@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Fatih Erdem", "given": "Fatih", "family": "Erdem" },
+  "born": "1939",
+  "nationality": "TUR",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1969,
+    "mainClub": "c0393-1920",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 137,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1958", "clubName": "Ningyang United", "apps": 21, "goals": 7 },
+      { "season": "1958", "club": "c1476-1906", "apps": 12, "goals": 1 },
+      { "season": "1959", "clubName": "US Rakadu", "apps": 17, "goals": 8 },
+      { "season": "1959/60", "club": "c1658-1947", "apps": 29, "goals": 10 },
+      { "season": "1960/61", "club": "c1738-1907", "apps": 21, "goals": 2 },
+      { "season": "1961/62", "club": "c0387-2000", "apps": 1, "goals": 0 },
+      { "season": "1961/62", "club": "c1854-1930", "apps": 17, "goals": 6 },
+      { "season": "1962/63", "club": "c1854-1930", "apps": 14, "goals": 1 },
+      { "season": "1963/64", "club": "c1854-1930", "apps": 16, "goals": 8 },
+      { "season": "1963/64", "club": "c0393-1920", "apps": 11, "goals": 2 },
+      { "season": "1964/65", "club": "c0393-1920", "apps": 21, "goals": 2 },
+      { "season": "1965/66", "club": "c0393-1920", "apps": 21, "goals": 3 },
+      { "season": "1966/67", "club": "c0393-1920", "apps": 23, "goals": 3 },
+      { "season": "1967/68", "club": "c0393-1920", "apps": 12, "goals": 1 },
+      { "season": "1968", "club": "c0382-1901", "apps": 5, "goals": 4 },
+      { "season": "1969", "club": "c0382-1901", "apps": 11, "goals": 1 },
+      { "season": "1969", "club": "c0340-2016", "apps": 14, "goals": 9 },
+      { "season": "1970", "club": "c0340-2016", "apps": 41, "goals": 18 },
+      { "season": "1971", "club": "c0340-2016", "apps": 29, "goals": 11 },
+      { "season": "1972", "club": "c0340-2016", "apps": 24, "goals": 5 },
+      { "season": "1973", "club": "c0340-2016", "apps": 34, "goals": 11 },
+      { "season": "1974", "club": "c0340-2016", "apps": 19, "goals": 13 }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "squad": "U20", "from": 1957, "to": 1957 },
+      { "team": "TUR", "squad": "U20", "from": 1958, "to": 1958 },
+      { "team": "TUR", "from": 1960, "to": 1960 },
+      { "team": "TUR", "from": 1961, "to": 1961 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GNE" }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "name": { "known": "David Tazón", "given": "David", "family": "Tazón" },
+  "born": "1971",
+  "nationality": "ESP",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1997,
+    "mainClub": "c0778-1971",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1989", "club": "c1005-1985", "apps": 3, "goals": 0 },
+      { "season": "1990", "club": "c1005-1985", "apps": 6, "goals": 1 },
+      { "season": "1991", "club": "c1005-1985", "apps": 19, "goals": 1 },
+      { "season": "1992", "club": "c1005-1985", "apps": 25, "goals": 1 },
+      { "season": "1993", "club": "c1005-1985", "apps": 7, "goals": 1 },
+      { "season": "1993", "club": "c1064-1927", "apps": 18, "goals": 1 },
+      { "season": "1994", "club": "c1064-1927", "apps": 0, "goals": 0 },
+      { "season": "1995", "club": "c1064-1927", "apps": 0, "goals": 0 },
+      { "season": "1995", "club": "c1342-1994", "apps": 5, "goals": 1 },
+      { "season": "1996", "club": "c1342-1994", "apps": 28, "goals": 2 },
+      { "season": "1996/97", "club": "c0778-1971", "apps": 23, "goals": 0 },
+      { "season": "1997", "club": "c1011-1967", "apps": 14, "goals": 1 },
+      { "season": "1998", "club": "c1005-1985", "apps": 33, "goals": 0 },
+      { "season": "1999", "club": "c1005-1985", "apps": 30, "goals": 0 },
+      { "season": "2000", "club": "c0973-2017", "apps": 32, "goals": 0 },
+      { "season": "2001", "club": "c1005-1985", "apps": 10, "goals": 1 },
+      { "season": "2001", "club": "c0973-2017", "apps": 17, "goals": 2 },
+      { "season": "2002", "club": "c0538-1995", "apps": 11, "goals": 0 },
+      { "season": "2003", "club": "c0538-1995", "apps": 11, "goals": 0 },
+      { "season": "2004", "clubName": "Deniztepe Gençlik", "apps": 19, "goals": 0 },
+      { "season": "2005", "clubName": "Deniztepe Gençlik", "apps": 17, "goals": 1 },
+      { "season": "2006", "clubName": "Deniztepe Gençlik", "apps": 14, "goals": 0 },
+      { "season": "2007/08", "clubName": "Bjørvik Boldklub", "apps": 13, "goals": 1 },
+      { "season": "2008", "club": "c1005-1985", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U20", "from": 1990, "to": 1990 },
+      { "team": "ESP", "from": 1992, "to": 1992, "caps": 1, "goals": 0 },
+      { "team": "ESP", "from": 1993, "to": 1993, "caps": 14, "goals": 1 },
+      { "team": "ESP", "from": 1994, "to": 1994, "caps": 6, "goals": 1 },
+      { "team": "ESP", "from": 1995, "to": 1995, "caps": 1, "goals": 1 },
+      { "team": "ESP", "from": 2001, "to": 2001, "caps": 1, "goals": 0 },
+      { "team": "ESP", "squad": "U23", "from": 1993, "to": 1993 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DJZ" }
+  }
+}

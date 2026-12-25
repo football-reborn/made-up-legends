@@ -1,0 +1,17 @@
+{
+  "name": "CF Veganera",
+  "shortName": "VGE",
+  "country": "ESP",
+  "founded": "1955",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "chief", "charge": "gladius" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" },
+      "away": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Silina Liliorum", "cloneShortName": "QSM" }
+  }
+}

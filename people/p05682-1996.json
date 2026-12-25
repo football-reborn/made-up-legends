@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Aleksandar Kovachev", "given": "Aleksandar", "family": "Kovachev" },
+  "born": "1996",
+  "nationality": "BUL",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2022,
+    "mainClub": "c1069-1906",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 175,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 194,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c1864-1922", "apps": 17, "goals": 3 },
+      { "season": "2015/16", "club": "c1864-1922", "apps": 10, "goals": 0 },
+      { "season": "2016/17", "club": "c0895-1889", "apps": 22, "goals": 2 },
+      { "season": "2017/18", "club": "c0895-1889", "apps": 21, "goals": 2 },
+      { "season": "2018/19", "club": "c0895-1889", "apps": 10, "goals": 2 },
+      { "season": "2019/20", "club": "c0895-1889", "apps": 10, "goals": 3 },
+      { "season": "2019/20", "club": "c1856-1951" },
+      { "season": "2020/21", "club": "c1069-1906" },
+      { "season": "2021/22", "club": "c1069-1906" },
+      { "season": "2022/23", "club": "c1069-1906" },
+      { "season": "2023/24", "club": "c1872-1923" },
+      { "season": "2024/25", "club": "c1872-1923" },
+      { "season": "2025/26", "club": "c1872-1923" },
+      { "season": "2026/27", "club": "c1872-1923" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "squad": "U17", "from": 2012, "to": 2012 },
+      { "team": "BUL", "squad": "U17", "from": 2013, "to": 2013 },
+      { "team": "BUL", "squad": "U19", "from": 2013, "to": 2013 },
+      { "team": "BUL", "squad": "U19", "from": 2014, "to": 2014 },
+      { "team": "BUL", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "BUL", "squad": "U21", "from": 2015, "to": 2015 },
+      { "team": "BUL", "squad": "U21", "from": 2016, "to": 2016 },
+      { "team": "BUL", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "BUL", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "BUL", "squad": "U21", "from": 2019, "to": 2019 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LBS" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Operário de Bageuna",
+  "shortName": "BGU",
+  "country": "BRA",
+  "founded": "1904",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "aper" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" },
+      "away": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Terentum Portuum", "cloneShortName": "XDA" }
+  }
+}

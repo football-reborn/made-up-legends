@@ -1,0 +1,32 @@
+{
+  "name": { "known": "Glen Nielsen", "given": "Glen", "family": "Nielsen" },
+  "born": "1933",
+  "nationality": "DEN",
+  "coach": {
+    "stature": 194,
+    "formation": "4-1-2-1-2",
+    "otherFormations": ["4-1-4-1"],
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 3,
+      "discipline": 1,
+      "reading": 2,
+      "developing": -1,
+      "motivating": 2
+    },
+    "spells": [
+      { "teamName": "Gokseong United", "from": 1968, "to": 1973 },
+      { "teamName": "Independiente Escacillo", "from": 1971, "to": 1973 },
+      { "teamName": "Deniztepe Belediyespor", "from": 1977, "to": 1978 },
+      { "teamName": "Deniztepe Belediyespor", "from": 1980, "to": 1983 },
+      { "team": "c0177-1917", "from": 1984, "to": 1984 },
+      { "teamName": "Sloboda Bregovsk", "from": 1986, "to": 1991 },
+      { "teamName": "Apollon Megaaki", "from": 1991, "to": 1993 },
+      { "teamName": "Stourmore Wanderers", "from": 1994, "to": 1994 },
+      { "team": "ESP", "from": 1994, "to": 1998 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NEN" }
+  }
+}

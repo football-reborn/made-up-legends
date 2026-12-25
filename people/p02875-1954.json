@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Fernand Bruyninckx", "given": "Fernand", "family": "Bruyninckx" },
+  "born": "1954",
+  "nationality": "BEL",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1980,
+    "mainClub": "c1286-1914",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 80,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1975", "clubName": "Sporting Mokdong" },
+      { "season": "1976", "clubName": "Sporting Mokdong" },
+      { "season": "1977", "clubName": "Sporting Mokdong" },
+      { "season": "1977", "club": "c1838-1912" },
+      { "season": "1978", "club": "c0071-1916" },
+      { "season": "1978/79", "club": "c1286-1914" },
+      { "season": "1979/80", "club": "c1286-1914" },
+      { "season": "1980/81", "club": "c1286-1914" },
+      { "season": "1980/81", "club": "c1156-1909" },
+      { "season": "1981/82", "club": "c1286-1914" },
+      { "season": "1982/83", "club": "c1286-1914" },
+      { "season": "1983/84", "club": "c1286-1914" },
+      { "season": "1984", "club": "c1838-1912", "apps": 7, "goals": 0 },
+      { "season": "1985/86", "club": "c1782-1950", "apps": 3, "goals": 0 },
+      { "season": "1985", "club": "c0300-1923", "apps": 7, "goals": 2 },
+      { "season": "1986", "clubName": "Defensor Guacillo", "apps": 2, "goals": 0 },
+      { "season": "1987", "club": "c0687-1897", "apps": 0, "goals": 0 },
+      { "season": "1988", "clubName": "Sporting Mokdong" },
+      { "season": "1989", "clubName": "Sporting Mokdong" },
+      { "season": "1990", "clubName": "Union Schöndorf" },
+      { "season": "1991", "clubName": "Gloria Slaia" },
+      { "season": "1991", "clubName": "FC Bedorfi" },
+      { "season": "1992", "clubName": "FC Bedorfi" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1978, "to": 1978 },
+      { "team": "BEL", "from": 1979, "to": 1979 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BVM" }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Morten Bjørnstad", "given": "Morten", "family": "Bjørnstad" },
+  "born": "1978",
+  "nationality": "NOR",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LFW", "level": 2 },
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2004,
+    "mainClub": "c1777-1882",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 250,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 250,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 118,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2000", "club": "c0890-1938", "apps": 39, "goals": 35 },
+      { "season": "2001/02", "club": "c0502-1909", "apps": 29, "goals": 8 },
+      { "season": "2001", "club": "c0890-1938" },
+      { "season": "2002/03", "club": "c0502-1909", "apps": 26, "goals": 16 },
+      { "season": "2003/04", "club": "c1777-1882" },
+      { "season": "2004/05", "club": "c1777-1882" },
+      { "season": "2005/06", "club": "c1777-1882" },
+      { "season": "2006/07", "club": "c1777-1882" },
+      { "season": "2007/08", "club": "c1777-1882" },
+      { "season": "2008/09", "club": "c1777-1882" },
+      { "season": "2009/10", "club": "c1777-1882" }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "from": 2002, "to": 2002 },
+      { "team": "NOR", "from": 2003, "to": 2003 },
+      { "team": "NOR", "from": 2004, "to": 2004 },
+      { "team": "NOR", "from": 2005, "to": 2005 },
+      { "team": "NOR", "from": 2006, "to": 2006 },
+      { "team": "NOR", "from": 2007, "to": 2007 },
+      { "team": "NOR", "from": 2008, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MEU" }
+  }
+}

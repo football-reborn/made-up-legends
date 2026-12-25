@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Giuliano Spadaccini", "given": "Giuliano", "family": "Spadaccini" },
+  "born": "1984",
+  "nationality": "ARG",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2010,
+    "mainClub": "c0633-1897",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 137,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "c1444-1898", "apps": 1, "goals": 0 },
+      { "season": "2003/04", "club": "c0014-1913", "apps": 17, "goals": 0 },
+      { "season": "2004/05", "club": "c0014-1913", "apps": 36, "goals": 1 },
+      { "season": "2005/06", "club": "c0014-1913", "apps": 30, "goals": 3 },
+      { "season": "2006/07", "club": "c0633-1897", "apps": 24, "goals": 0 },
+      { "season": "2007/08", "club": "c0633-1897", "apps": 27, "goals": 2 },
+      { "season": "2008", "club": "c0633-1897", "apps": 12, "goals": 0 },
+      { "season": "2009", "club": "c0633-1897", "apps": 1, "goals": 0 },
+      { "season": "2010", "club": "c0633-1897" },
+      { "season": "2011", "club": "c0208-1994" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U17", "from": 2000, "to": 2000 },
+      { "team": "ARG", "squad": "U17", "from": 2001, "to": 2001 },
+      { "team": "ARG", "squad": "U20", "from": 2002, "to": 2002 },
+      { "team": "ARG", "squad": "U20", "from": 2003, "to": 2003 },
+      { "team": "ARG", "squad": "Olympic", "from": 2004, "to": 2004 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PRX" }
+  }
+}

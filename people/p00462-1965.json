@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Mauricio Chavarría", "given": "Mauricio", "family": "Chavarría" },
+  "born": "1965",
+  "nationality": "CRC",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1992,
+    "mainClub": "c1762-1888",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1982/83", "club": "c0632-2008", "apps": 0, "goals": 0 },
+      { "season": "1983/84", "club": "c0632-2008", "apps": 0, "goals": 0 },
+      { "season": "1984/85", "club": "c0632-2008", "apps": 10, "goals": 1 },
+      { "season": "1985/86", "club": "c0632-2008", "apps": 31, "goals": 3 },
+      { "season": "1986/87", "club": "c0632-2008", "apps": 34, "goals": 1 },
+      { "season": "1987/88", "club": "c0632-2008", "apps": 30, "goals": 1 },
+      { "season": "1988/89", "club": "c0632-2008", "apps": 31, "goals": 1 },
+      { "season": "1989/90", "club": "c1762-1888", "apps": 31, "goals": 2 },
+      { "season": "1990/91", "club": "c1762-1888", "apps": 31, "goals": 1 },
+      { "season": "1991/92", "club": "c0794-1905", "apps": 34, "goals": 2 },
+      { "season": "1992/93", "club": "c0978-1924", "apps": 35, "goals": 0 },
+      { "season": "1993/94", "club": "c0632-2008", "apps": 35, "goals": 3 },
+      { "season": "1994/95", "club": "c0632-2008", "apps": 29, "goals": 3 },
+      { "season": "1995/96", "club": "c0632-2008", "apps": 31, "goals": 0 },
+      { "season": "1996/97", "club": "c0632-2008", "apps": 33, "goals": 1 },
+      { "season": "1997/98", "club": "c0632-2008", "apps": 31, "goals": 2 },
+      { "season": "1998/99", "club": "c1647-1906", "apps": 5, "goals": 0 },
+      { "season": "1998/99", "clubName": "Karasu Gençlik", "apps": 14, "goals": 0 },
+      { "season": "1999/00", "clubName": "Karasu Gençlik", "apps": 19, "goals": 1 },
+      { "season": "2000/01", "clubName": "Virtus Corvarate" }
+    ],
+    "nationalTeam": [
+      { "team": "CRC", "from": 1988, "to": 1988, "caps": 8, "goals": 0 },
+      { "team": "CRC", "from": 1989, "to": 1989, "caps": 5, "goals": 2 },
+      { "team": "CRC", "from": 1990, "to": 1990, "caps": 7, "goals": 2 },
+      { "team": "CRC", "from": 1991, "to": 1991, "caps": 12, "goals": 1 },
+      { "team": "CRC", "from": 1992, "to": 1992, "caps": 8, "goals": 1 },
+      { "team": "CRC", "from": 1993, "to": 1993, "caps": 4, "goals": 0 },
+      { "team": "CRC", "from": 1994, "to": 1994, "caps": 7, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IIH" }
+  }
+}

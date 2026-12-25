@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Mikael Ghanmi", "given": "Mikael", "family": "Ghanmi" },
+  "born": "1953",
+  "nationality": "SWE",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1978,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1969/70", "clubName": "IK Skovik" },
+      { "season": "1970/71", "clubName": "IK Skovik" },
+      { "season": "1971/72", "clubName": "IK Skovik" },
+      { "season": "1972/73", "clubName": "IK Skovik" },
+      { "season": "1972/73", "clubName": "Stade Bir Nakhil" },
+      { "season": "1973/74", "club": "c0865-1887" },
+      { "season": "1974/75", "club": "c0865-1887" },
+      { "season": "1975/76", "club": "c0865-1887" },
+      { "season": "1976/77", "club": "c0865-1887" },
+      { "season": "1977/78", "club": "c0865-1887" },
+      { "season": "1978/79", "club": "c0865-1887" },
+      { "season": "1979/80", "club": "c0099-1891", "apps": 5, "goals": 0 },
+      { "season": "1979/80", "club": "c1354-1914", "apps": 19, "goals": 0 },
+      { "season": "1980/81", "club": "c1354-1914", "apps": 0, "goals": 0 },
+      { "season": "1980/81", "club": "c1455-1872", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "U21", "from": 1972, "to": 1972 },
+      { "team": "SWE", "squad": "U21", "from": 1973, "to": 1973 },
+      { "team": "SWE", "from": 1974, "to": 1974 },
+      { "team": "SWE", "from": 1975, "to": 1975 },
+      { "team": "SWE", "from": 1976, "to": 1976 },
+      { "team": "SWE", "from": 1977, "to": 1977 },
+      { "team": "SWE", "squad": "B", "from": 1980, "to": 1980 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "POJ" }
+  }
+}

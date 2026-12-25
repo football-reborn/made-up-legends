@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Alejandro Barrios", "given": "Alejandro", "family": "Barrios" },
+  "born": "1991",
+  "nationality": "URU",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2017,
+    "mainClub": "c1666-1899",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c1799-1910", "apps": 0, "goals": 0 },
+      { "season": "2010/11", "club": "c1799-1910", "apps": 0, "goals": 0 },
+      { "season": "2010/11", "club": "c0019-1899", "apps": 0, "goals": 0 },
+      { "season": "2011/12", "club": "c1796-1899", "apps": 16, "goals": 0 },
+      { "season": "2012/13", "club": "c1796-1899", "apps": 4, "goals": 0 },
+      { "season": "2013/14", "clubName": "Sport Club Ubecema", "apps": 24, "goals": 1 },
+      { "season": "2014/15", "club": "c1796-1899", "apps": 3, "goals": 0 },
+      { "season": "2015/16", "club": "c0345-1930", "apps": 30, "goals": 0 },
+      { "season": "2016/17", "club": "c0345-1930", "apps": 35, "goals": 6 },
+      { "season": "2017/18", "club": "c0345-1930", "apps": 35, "goals": 6 },
+      { "season": "2018/19", "club": "c1738-1907", "apps": 18, "goals": 1 },
+      { "season": "2019/20", "club": "c1666-1899", "apps": 25, "goals": 1 },
+      { "season": "2020/21", "club": "c1666-1899", "apps": 1, "goals": 0 },
+      { "season": "2020/21", "club": "c0254-1920", "apps": 14, "goals": 0 },
+      { "season": "2021/22", "club": "c0254-1920", "apps": 10, "goals": 0 },
+      { "season": "2022/23", "club": "c1666-1899", "apps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CNP" }
+  }
+}

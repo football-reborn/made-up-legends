@@ -1,0 +1,133 @@
+{
+  "name": { "known": "John Biel", "given": "John", "family": "Biel" },
+  "born": "2001",
+  "nationality": "NED",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2023,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 156,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2011/12", "club": "c1495-1888" },
+      { "season": "2011/12", "clubName": "Nagyháza VSC" },
+      { "season": "2012/13", "clubName": "Nagyháza VSC" },
+      { "season": "2013/14", "clubName": "Nagyháza VSC" },
+      { "season": "2014/15", "clubName": "Nagyháza VSC" },
+      { "season": "2015/16", "clubName": "Kızıldere SK" },
+      { "season": "2016/17", "clubName": "Kızıldere SK" },
+      { "season": "2017/18", "clubName": "Kızıldere SK" },
+      { "season": "2018/19", "clubName": "Kızıldere SK" },
+      { "season": "2019/20", "clubName": "Kızıldere SK" },
+      { "season": "2020/21", "clubName": "Kızıldere SK" },
+      { "season": "2021/22", "clubName": "Unión Albanera", "apps": 37, "goals": 12 },
+      { "season": "2022/23", "club": "c0472-1967", "apps": 1, "goals": 0 },
+      { "season": "2022/23", "club": "c0280-1902", "apps": 31, "goals": 8 },
+      { "season": "2023/24", "club": "c0280-1902", "apps": 28, "goals": 6 },
+      { "season": "2024/25", "club": "c0280-1902", "apps": 30, "goals": 6 },
+      { "season": "2025/26", "club": "c0280-1902", "apps": 6, "goals": 4 },
+      { "season": "2026/27", "club": "c0280-1902", "apps": 4, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U21", "from": 2022, "to": 2022 },
+      { "team": "NED", "squad": "U21", "from": 2023, "to": 2023 },
+      { "team": "NED", "squad": "U21", "from": 2024, "to": 2024 },
+      { "team": "NED", "squad": "U23", "from": 2023, "to": 2023 },
+      { "team": "NED", "from": 2023, "to": 2023, "caps": 1, "goals": 1 },
+      { "team": "NED", "from": 2024, "to": 2024, "caps": 2, "goals": 0 },
+      { "team": "NED", "from": 2025, "to": 2025, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CHP" }
+  }
+}

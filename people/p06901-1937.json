@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Momčilo Ristivojević", "given": "Momčilo", "family": "Ristivojević" },
+  "born": "1937",
+  "nationality": "YUG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1963,
+    "mainClub": "c0461-1918",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 232,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1955", "club": "c1840-1935" },
+      { "season": "1956", "club": "c0134-1898" },
+      { "season": "1957", "club": "c0134-1898" },
+      { "season": "1957", "club": "c1101-1911" },
+      { "season": "1958", "club": "c1101-1911" },
+      { "season": "1958", "club": "c0064-1903" },
+      { "season": "1959", "club": "c0064-1903" },
+      { "season": "1960", "club": "c0064-1903" },
+      { "season": "1961", "clubName": "Gimnasia Loralares" },
+      { "season": "1962", "clubName": "Gimnasia Loralares" },
+      { "season": "1963", "club": "c0461-1918" },
+      { "season": "1964", "club": "c1101-1911" },
+      { "season": "1965/66", "club": "c1587-1889", "apps": 26, "goals": 11 },
+      { "season": "1966/67", "club": "c1587-1889", "apps": 28, "goals": 9 },
+      { "season": "1967", "club": "c1101-1911" },
+      { "season": "1968/69", "club": "c0306-1916", "apps": 3, "goals": 2 },
+      { "season": "1969", "club": "c0221-1912" },
+      { "season": "1970", "club": "c0968-1989" },
+      { "season": "1971", "club": "c0826-1965", "apps": 17, "goals": 12 },
+      { "season": "1972", "club": "c0826-1965", "apps": 13, "goals": 2 },
+      { "season": "1973", "clubName": "Kata Wanderers" }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "from": 1965, "to": 1965 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WLW" }
+  }
+}

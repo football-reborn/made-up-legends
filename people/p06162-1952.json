@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Khaled Al-Fadhel", "given": "Khaled", "family": "Al-Fadhel" },
+  "born": "1952",
+  "nationality": "KSA",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1975,
+    "mainClub": "c0002-1898",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1971/72", "club": "c1785-1892" },
+      { "season": "1972/73", "club": "c1785-1892" },
+      { "season": "1973/74", "club": "c1785-1892" },
+      { "season": "1974/75", "club": "c1785-1892" },
+      { "season": "1975/76", "club": "c1785-1892" },
+      { "season": "1976/77", "club": "c1785-1892" },
+      { "season": "1977/78", "club": "c0002-1898" },
+      { "season": "1978/79", "club": "c0002-1898" },
+      { "season": "1979/80", "club": "c0002-1898" },
+      { "season": "1980/81", "club": "c0002-1898" },
+      { "season": "1981/82", "club": "c0002-1898" },
+      { "season": "1982/83", "club": "c0002-1898" },
+      { "season": "1983/84", "club": "c0002-1898" }
+    ],
+    "nationalTeam": [
+      { "team": "KSA", "squad": "B", "from": 1973, "to": 1973 },
+      { "team": "KSA", "squad": "B", "from": 1974, "to": 1974 },
+      { "team": "KSA", "squad": "B", "from": 1975, "to": 1975 },
+      { "team": "KSA", "squad": "B", "from": 1976, "to": 1976 },
+      { "team": "KSA", "squad": "B", "from": 1977, "to": 1977 },
+      { "team": "KSA", "squad": "B", "from": 1978, "to": 1978 },
+      { "team": "KSA", "squad": "B", "from": 1979, "to": 1979 },
+      { "team": "KSA", "from": 1979, "to": 1979 },
+      { "team": "KSA", "from": 1980, "to": 1980 },
+      { "team": "KSA", "from": 1981, "to": 1981 },
+      { "team": "KSA", "from": 1982, "to": 1982 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DIN" }
+  }
+}

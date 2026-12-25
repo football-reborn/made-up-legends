@@ -1,0 +1,17 @@
+{
+  "name": "CD Navaalta",
+  "shortName": "NAA",
+  "country": "PAR",
+  "founded": "1914",
+  "colours": { "primary": "#ec729c", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "arbor" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec729c", "shorts": "#1b1712", "socks": "#ec729c" },
+      "away": { "shirt": "#1b1712", "shorts": "#ec729c", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Falaria Montium", "cloneShortName": "FAA" }
+  }
+}

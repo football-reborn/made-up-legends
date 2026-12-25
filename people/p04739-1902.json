@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Vintilă Agachi", "given": "Vintilă", "family": "Agachi" },
+  "born": "1902",
+  "nationality": "ROU",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "CDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1932,
+    "mainClub": "c1717-1930",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 194,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 232,
+        "leadership": 250,
+        "flair": 156,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 250,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1922/23", "club": "c0504-1974", "apps": 27, "goals": 1 },
+      { "season": "1923/24", "club": "c0504-1974", "apps": 27, "goals": 2 },
+      { "season": "1924/25", "club": "c0441-1914", "apps": 27, "goals": 1 },
+      { "season": "1925/26", "club": "c0441-1914", "apps": 21, "goals": 1 },
+      { "season": "1925/26", "club": "c1717-1930", "apps": 15, "goals": 2 },
+      { "season": "1926/27", "club": "c1717-1930", "apps": 32, "goals": 2 },
+      { "season": "1927/28", "club": "c1717-1930", "apps": 30, "goals": 1 },
+      { "season": "1928/29", "club": "c1717-1930", "apps": 26, "goals": 3 },
+      { "season": "1929/30", "club": "c1717-1930", "apps": 33, "goals": 3 },
+      { "season": "1930/31", "club": "c1717-1930", "apps": 31, "goals": 2 },
+      { "season": "1931/32", "club": "c1717-1930", "apps": 23, "goals": 1 },
+      { "season": "1932/33", "club": "c1717-1930", "apps": 12, "goals": 0 },
+      { "season": "1933/34", "club": "c1717-1930", "apps": 8, "goals": 0 },
+      { "season": "1933/34", "club": "c0558-1871", "apps": 9, "goals": 0 },
+      { "season": "1934/35", "club": "c1796-1899", "apps": 26, "goals": 1 },
+      { "season": "1935/36", "club": "c0215-1900", "apps": 14, "goals": 0 },
+      { "season": "1935/36", "club": "c1452-1904", "apps": 16, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "squad": "U21", "from": 1925, "to": 1925 },
+      { "team": "ROU", "from": 1925, "to": 1925, "caps": 1, "goals": 0 },
+      { "team": "ROU", "from": 1926, "to": 1926, "caps": 6, "goals": 1 },
+      { "team": "ROU", "from": 1927, "to": 1927, "caps": 7, "goals": 1 },
+      { "team": "ROU", "from": 1928, "to": 1928, "caps": 7, "goals": 1 },
+      { "team": "ROU", "from": 1929, "to": 1929, "caps": 6, "goals": 0 },
+      { "team": "ROU", "from": 1930, "to": 1930, "caps": 7, "goals": 0 },
+      { "team": "ROU", "from": 1931, "to": 1931, "caps": 9, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NAR" }
+  }
+}

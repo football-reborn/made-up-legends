@@ -1,0 +1,17 @@
+{
+  "name": "Ypiranga de Tupapoã",
+  "shortName": "TUP",
+  "country": "BRA",
+  "founded": "1912",
+  "colours": { "primary": "#2e3d7a", "secondary": "#88282e" },
+  "crest": { "partition": "per-pale", "charge": "draco" },
+  "kits": [
+    {
+      "home": { "shirt": "#2e3d7a", "shorts": "#88282e", "socks": "#2e3d7a" },
+      "away": { "shirt": "#88282e", "shorts": "#2e3d7a", "socks": "#88282e" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Nervanum Taurorum", "cloneShortName": "NEM" }
+  }
+}

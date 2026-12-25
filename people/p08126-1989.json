@@ -1,0 +1,114 @@
+{
+  "name": { "known": "Diego Curbelo", "given": "Diego", "family": "Curbelo" },
+  "born": "1989",
+  "nationality": "URU",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2016,
+    "mainClub": "c1501-2018",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 99,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 61,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 99,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2009/10", "clubName": "Tiszaháza TE" },
+      { "season": "2010/11", "clubName": "Tiszaháza TE" },
+      { "season": "2011/12", "clubName": "Dinamo Bregava" },
+      { "season": "2012/13", "club": "c1120-1989" },
+      { "season": "2013/14", "club": "c1501-2018" },
+      { "season": "2014/15", "club": "c1501-2018" },
+      { "season": "2015/16", "club": "c1501-2018" },
+      { "season": "2016/17", "clubName": "Tsurugawa SC" },
+      { "season": "2017/18", "club": "c1501-2018" },
+      { "season": "2017/18", "clubName": "Tsurugawa SC" },
+      { "season": "2018/19", "club": "c1501-2018" },
+      { "season": "2019/20", "club": "c1501-2018" },
+      { "season": "2019/20", "club": "c0660-2005" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FNZ" }
+  }
+}

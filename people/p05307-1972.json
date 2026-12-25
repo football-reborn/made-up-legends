@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Fernand Verlooy", "given": "Fernand", "family": "Verlooy" },
+  "born": "1972",
+  "nationality": "BEL",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1998,
+    "mainClub": "c0851-1900",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 194,
+        "strength": 250,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1988/89", "club": "c0851-1900" },
+      { "season": "1989/90", "club": "c0851-1900" },
+      { "season": "1990/91", "club": "c0851-1900" },
+      { "season": "1991/92", "club": "c0851-1900" },
+      { "season": "1992/93", "club": "c0851-1900" },
+      { "season": "1993", "club": "c0851-1900" },
+      { "season": "1994", "club": "c0851-1900" },
+      { "season": "1995", "club": "c0851-1900" },
+      { "season": "1996", "club": "c0851-1900" },
+      { "season": "1997", "club": "c0851-1900" },
+      { "season": "1998", "club": "c0851-1900" },
+      { "season": "1999", "club": "c0956-1908" },
+      { "season": "2000/01", "club": "c0956-1908" },
+      { "season": "2001/02", "club": "c0956-1908" },
+      { "season": "2002/03", "club": "c0956-1908" },
+      { "season": "2003/04", "club": "c0956-1908" },
+      { "season": "2004/05", "club": "c0956-1908" },
+      { "season": "2005/06", "club": "c0956-1908" },
+      { "season": "2006", "club": "c0956-1908" },
+      { "season": "2007", "club": "c0956-1908" },
+      { "season": "2008", "club": "c0956-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1996, "to": 1996 },
+      { "team": "BEL", "from": 1997, "to": 1997 },
+      { "team": "BEL", "from": 1998, "to": 1998 },
+      { "team": "BEL", "from": 1999, "to": 1999 },
+      { "team": "BEL", "from": 2000, "to": 2000 },
+      { "team": "BEL", "from": 2001, "to": 2001 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CNR" }
+  }
+}

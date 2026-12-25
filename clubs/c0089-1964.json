@@ -1,0 +1,17 @@
+{
+  "name": "Asamoto United",
+  "shortName": "ASM",
+  "country": "JPN",
+  "founded": "1964",
+  "colours": { "primary": "#88282e", "secondary": "#1b1712" },
+  "crest": { "partition": "chief", "charge": "falco" },
+  "kits": [
+    {
+      "home": { "shirt": "#88282e", "shorts": "#1b1712", "socks": "#88282e" },
+      "away": { "shirt": "#1b1712", "shorts": "#88282e", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Doria Cervorum", "cloneShortName": "ACB" }
+  }
+}

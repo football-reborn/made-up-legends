@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Balázs Bencze", "given": "Balázs", "family": "Bencze" },
+  "born": "1998",
+  "nationality": "HUN",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2022,
+    "mainClub": "c1010-1937",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 61,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 118,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2019", "club": "c1361-1963", "apps": 11, "goals": 1 },
+      { "season": "2020", "club": "c1361-1963", "apps": 15, "goals": 1 },
+      { "season": "2020", "club": "c0888-1912" },
+      { "season": "2021", "club": "c0888-1912", "apps": 24, "goals": 2 },
+      { "season": "2022", "clubName": "Mosa Harriers", "apps": 8, "goals": 0 },
+      { "season": "2022", "club": "c0888-1912" },
+      { "season": "2022/23", "club": "c1689-1927" },
+      { "season": "2023/24", "club": "c1689-1927" },
+      { "season": "2024/25", "club": "c1689-1927" },
+      { "season": "2024/25", "club": "c0787-1907" },
+      { "season": "2025/26", "club": "c1010-1937" },
+      { "season": "2026/27", "club": "c1010-1937" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KZK" }
+  }
+}

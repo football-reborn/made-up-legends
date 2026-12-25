@@ -1,0 +1,121 @@
+{
+  "name": { "known": "William Hansen", "given": "William", "family": "Hansen" },
+  "born": "1984",
+  "nationality": "DEN",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2006,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2003/04", "club": "c0865-1887" },
+      { "season": "2004/05", "club": "c0865-1887" },
+      { "season": "2005/06", "club": "c0865-1887" },
+      { "season": "2006/07", "club": "c0865-1887" },
+      { "season": "2007/08", "club": "c0865-1887" },
+      { "season": "2008/09", "club": "c0865-1887" },
+      { "season": "2009/10", "club": "c0865-1887" },
+      { "season": "2009", "clubName": "Ypiranga de Jurulândia" },
+      { "season": "2010/11", "club": "c1647-1906" },
+      { "season": "2011/12", "club": "c1647-1906" },
+      { "season": "2012/13", "club": "c1811-1904" },
+      { "season": "2012/13", "club": "c0098-1892" },
+      { "season": "2013/14", "club": "c1091-1930" },
+      { "season": "2014/15", "club": "c1091-1930" },
+      { "season": "2015/16", "club": "c1091-1930" },
+      { "season": "2016/17", "club": "c0317-1880" },
+      { "season": "2017/18", "club": "c1571-1933", "apps": 4, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "squad": "U21", "from": 2003, "to": 2003 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GGO" }
+  }
+}

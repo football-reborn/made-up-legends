@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Ricardo Hernández", "given": "Ricardo", "family": "Hernández" },
+  "born": "2006",
+  "nationality": "ESP",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 61,
+        "flair": 99,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 175,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 137,
+        "tacticalDiscipline": 80,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 80,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2013/14", "clubName": "Kızıldere SK" },
+      { "season": "2014/15", "clubName": "Kızıldere SK" },
+      { "season": "2015/16", "clubName": "Kızıldere SK" },
+      { "season": "2016/17", "clubName": "Kızıldere SK" },
+      { "season": "2017/18", "clubName": "Kızıldere SK" },
+      { "season": "2018/19", "clubName": "Kızıldere SK" },
+      { "season": "2019/20", "clubName": "Kızıldere SK" },
+      { "season": "2020/21", "clubName": "Kızıldere SK" },
+      { "season": "2021/22", "club": "c0472-1967", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "club": "c0280-1902", "apps": 1, "goals": 0 },
+      { "season": "2022/23", "club": "c0280-1902", "apps": 37, "goals": 5 },
+      { "season": "2023/24", "club": "c0280-1902", "apps": 35, "goals": 9 },
+      { "season": "2024/25", "club": "c0280-1902", "apps": 28, "goals": 16 },
+      { "season": "2025/26", "club": "c0280-1902", "apps": 8, "goals": 7 },
+      { "season": "2026/27", "club": "c0280-1902", "apps": 3, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U16", "from": 2020, "to": 2020 },
+      { "team": "ESP", "squad": "U15", "from": 2020, "to": 2020 },
+      { "team": "ESP", "squad": "U15", "from": 2021, "to": 2021 },
+      { "team": "ESP", "squad": "U19", "from": 2021, "to": 2021 },
+      { "team": "ESP", "squad": "U17", "from": 2021, "to": 2021 },
+      { "team": "ESP", "squad": "U17", "from": 2022, "to": 2022 },
+      { "team": "ESP", "from": 2022, "to": 2022, "caps": 5, "goals": 3 },
+      { "team": "ESP", "from": 2023, "to": 2023, "caps": 13, "goals": 1 },
+      { "team": "ESP", "from": 2024, "to": 2024, "caps": 6, "goals": 4 },
+      { "team": "ESP", "from": 2025, "to": 2025, "caps": 14, "goals": 5 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JDF" }
+  }
+}

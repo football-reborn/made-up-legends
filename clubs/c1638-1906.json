@@ -1,0 +1,17 @@
+{
+  "name": "TSV Erlenbrück",
+  "shortName": "ERB",
+  "country": "GER",
+  "founded": "1906",
+  "colours": { "primary": "#ecc42a", "secondary": "#88282e" },
+  "crest": { "partition": "per-chevron", "charge": "spica" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#88282e", "socks": "#ecc42a" },
+      "away": { "shirt": "#88282e", "shorts": "#ecc42a", "socks": "#88282e" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Virium Coronarum", "cloneShortName": "VIM" }
+  }
+}

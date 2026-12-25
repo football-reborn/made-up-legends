@@ -1,0 +1,23 @@
+{
+  "name": { "known": "Masato Suzuki", "given": "Masato", "family": "Suzuki" },
+  "born": "1969",
+  "nationality": "JPN",
+  "coach": {
+    "stature": 61,
+    "formation": "4-4-2",
+    "otherFormations": ["5-3-2"],
+    "characteristics": { "mentality": 3, "developing": 0, "motivating": 0 },
+    "spells": [
+      { "team": "c0564-1893", "from": 2003, "to": 2007 },
+      { "team": "c1244-1895", "from": 2007, "to": 2007 },
+      { "team": "c1811-1904", "from": 2007, "to": 2009 },
+      { "team": "c0436-1891", "from": 2009, "to": 2011 },
+      { "team": "c0720-1879", "from": 2011, "to": 2020 },
+      { "team": "c0204-1878", "from": 2020, "to": 2024 },
+      { "team": "c0199-1874", "from": 2024, "to": 2025 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SUZ" }
+  }
+}

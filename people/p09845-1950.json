@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Facundo Iribarne", "given": "Facundo", "family": "Iribarne" },
+  "born": "1950",
+  "nationality": "URU",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1979,
+    "mainClub": "c0062-1903",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1970", "clubName": "Brackby Rangers" },
+      { "season": "1971", "clubName": "Brackby Rangers" },
+      { "season": "1972", "clubName": "Brackby Rangers" },
+      { "season": "1972", "clubName": "Albisano FC" },
+      { "season": "1973", "club": "c0633-1897" },
+      { "season": "1974", "club": "c0633-1897" },
+      { "season": "1974", "club": "c0064-1903" },
+      { "season": "1975", "club": "c0064-1903" },
+      { "season": "1976", "club": "c0064-1903" },
+      { "season": "1977", "club": "c0064-1903" },
+      { "season": "1978", "club": "c0064-1903" },
+      { "season": "1979", "club": "c0064-1903" },
+      { "season": "1980", "club": "c0064-1903" },
+      { "season": "1981", "club": "c1838-1912" },
+      { "season": "1981", "club": "c0064-1903" },
+      { "season": "1982", "club": "c0064-1903" },
+      { "season": "1983", "club": "c0064-1903" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1974, "to": 1974 },
+      { "team": "URU", "from": 1975, "to": 1975 },
+      { "team": "URU", "from": 1976, "to": 1976 },
+      { "team": "URU", "from": 1977, "to": 1977 },
+      { "team": "URU", "from": 1978, "to": 1978 },
+      { "team": "URU", "from": 1979, "to": 1979 },
+      { "team": "URU", "from": 1980, "to": 1980 },
+      { "team": "URU", "from": 1981, "to": 1981 },
+      { "team": "URU", "from": 1982, "to": 1982 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LBE" }
+  }
+}

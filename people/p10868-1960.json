@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Robson Rocha", "given": "Robson", "family": "Rocha" },
+  "born": "1960",
+  "nationality": "BRA",
+  "appearance": { "height": 165 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1986,
+    "mainClub": "c1085-1930",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1983/84", "club": "c1085-1930" },
+      { "season": "1984/85", "club": "c1085-1930" },
+      { "season": "1985/86", "club": "c1085-1930" },
+      { "season": "1986/87", "club": "c1085-1930" },
+      { "season": "1987/88", "club": "c1085-1930" },
+      { "season": "1988/89", "club": "c1085-1930" },
+      { "season": "1989/90", "club": "c0494-1906" },
+      { "season": "1990/91", "club": "c0494-1906" },
+      { "season": "1991/92", "club": "c0494-1906" },
+      { "season": "1992/93", "club": "c0494-1906" },
+      { "season": "1993/94", "club": "c0494-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1985, "to": 1985 },
+      { "team": "BRA", "from": 1986, "to": 1986 },
+      { "team": "BRA", "from": 1987, "to": 1987 },
+      { "team": "BRA", "from": 1988, "to": 1988 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OAO" }
+  }
+}

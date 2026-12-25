@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Daniil Pereslavski", "given": "Daniil", "family": "Pereslavski" },
+  "born": "1994",
+  "nationality": "RUS",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2020,
+    "mainClub": "c1483-1902",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c1154-1917", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c1154-1917", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c1483-1902", "apps": 33, "goals": 0 },
+      { "season": "2018/19", "club": "c1598-1915", "apps": 37, "goals": 5 },
+      { "season": "2019/20", "club": "c1155-1909", "apps": 37, "goals": 8 },
+      { "season": "2020/21", "club": "c1154-1917", "apps": 36, "goals": 4 },
+      { "season": "2021/22", "club": "c1154-1917", "apps": 36, "goals": 7 },
+      { "season": "2022/23", "club": "c1799-1910", "apps": 32, "goals": 6 },
+      { "season": "2023/24", "club": "c1799-1910", "apps": 28, "goals": 5 },
+      { "season": "2024/25", "club": "c1799-1910", "apps": 22, "goals": 0 },
+      { "season": "2025/26", "club": "c0019-1899", "apps": 5, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "squad": "U20", "from": 2017, "to": 2017 },
+      { "team": "RUS", "squad": "U20", "from": 2018, "to": 2018 },
+      { "team": "RUS", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "RUS", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "RUS", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "RUS", "from": 2021, "to": 2021, "caps": 5, "goals": 0 },
+      { "team": "RUS", "from": 2022, "to": 2022, "caps": 8, "goals": 3 },
+      { "team": "RUS", "from": 2023, "to": 2023, "caps": 15, "goals": 3 },
+      { "team": "RUS", "from": 2024, "to": 2024, "caps": 9, "goals": 0 },
+      { "team": "RUS", "from": 2025, "to": 2025, "caps": 4, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QUJ" }
+  }
+}

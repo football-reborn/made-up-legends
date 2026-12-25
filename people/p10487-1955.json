@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Matías Arguindegui", "given": "Matías", "family": "Arguindegui" },
+  "born": "1955",
+  "nationality": "ARG",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 4 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1981,
+    "mainClub": "c0645-1926",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1972/73", "clubName": "Doxa Anoos" },
+      { "season": "1973/74", "clubName": "Doxa Anoos" },
+      { "season": "1974/75", "club": "c1666-1899", "apps": 21, "goals": 4 },
+      { "season": "1975/76", "club": "c1666-1899", "apps": 22, "goals": 0 },
+      { "season": "1976/77", "club": "c1666-1899", "apps": 4, "goals": 0 },
+      { "season": "1977/78", "club": "c1666-1899", "apps": 23, "goals": 3 },
+      { "season": "1978/79", "club": "c1666-1899", "apps": 20, "goals": 0 },
+      { "season": "1979/80", "club": "c0645-1926", "apps": 34, "goals": 1 },
+      { "season": "1980/81", "club": "c0645-1926", "apps": 15, "goals": 0 },
+      { "season": "1981/82", "club": "c0645-1926", "apps": 39, "goals": 5 },
+      { "season": "1982/83", "club": "c1666-1899", "apps": 31, "goals": 2 },
+      { "season": "1983/84", "club": "c1666-1899", "apps": 36, "goals": 2 },
+      { "season": "1984/85", "club": "c1666-1899", "apps": 28, "goals": 1 },
+      { "season": "1985/86", "club": "c1666-1899", "apps": 29, "goals": 1 },
+      { "season": "1986/87", "club": "c1666-1899", "apps": 39, "goals": 6 },
+      { "season": "1987/88", "club": "c1666-1899", "apps": 39, "goals": 8 },
+      { "season": "1988/89", "club": "c1666-1899", "apps": 28, "goals": 2 },
+      { "season": "1989/90", "club": "c1666-1899", "apps": 24, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U21", "from": 1975, "to": 1975 },
+      { "team": "ARG", "squad": "U21", "from": 1976, "to": 1976 },
+      { "team": "ARG", "from": 1983, "to": 1983, "caps": 2, "goals": 1 },
+      { "team": "ARG", "from": 1984, "to": 1984, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TOD" }
+  }
+}

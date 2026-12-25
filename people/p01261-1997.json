@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Boaz Hughes", "given": "Boaz", "family": "Hughes" },
+  "born": "1997",
+  "nationality": "WAL",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2022,
+    "mainClub": "c0911-1905",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 194,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 99,
+        "crossing": 7,
+        "heading": 80,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 80,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 232,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 175,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2018/19", "clubName": "Vasegyház FC", "apps": 7, "goals": 0, "conceded": 4 },
+      { "season": "2019/20", "clubName": "Vasegyház FC", "apps": 17, "goals": 0, "conceded": 12 },
+      { "season": "2020/21", "clubName": "Vasegyház FC", "apps": 27, "goals": 0, "conceded": 38 },
+      { "season": "2021/22", "clubName": "Vasegyház FC", "apps": 6, "goals": 0, "conceded": 6 },
+      { "season": "2022/23", "clubName": "Vasegyház FC", "apps": 6, "goals": 0, "conceded": 5 },
+      { "season": "2022/23", "club": "c0911-1905", "apps": 23, "goals": 0 },
+      { "season": "2023/24", "club": "c0911-1905", "apps": 33, "goals": 0, "conceded": 32 },
+      { "season": "2024/25", "club": "c0911-1905", "apps": 34, "goals": 0, "conceded": 39 },
+      { "season": "2025/26", "club": "c0911-1905", "apps": 14, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "WAL", "from": 2023, "to": 2023, "caps": 3, "goals": 0, "conceded": 4 },
+      { "team": "WAL", "from": 2024, "to": 2024, "caps": 4, "goals": 0, "conceded": 8 },
+      { "team": "WAL", "from": 2025, "to": 2025, "caps": 16, "goals": 0, "conceded": 10 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SYU" }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Luis Vilcapoma", "given": "Luis", "family": "Vilcapoma" },
+  "born": "1992",
+  "nationality": "PER",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2016,
+    "mainClub": "c0542-1965",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 213,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c0077-1924", "apps": 2, "goals": 0 },
+      { "season": "2015/16", "club": "c0077-1924", "apps": 9, "goals": 0 },
+      { "season": "2016/17", "clubName": "FC Wesdam", "apps": 9, "goals": 4 },
+      { "season": "2017/18", "club": "c1038-1892", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "clubName": "FC Wesdam", "apps": 16, "goals": 10 },
+      { "season": "2018/19", "club": "c1038-1892", "apps": 8, "goals": 0 },
+      { "season": "2019/20", "club": "c0504-1974", "apps": 31, "goals": 10 },
+      { "season": "2020/21", "club": "c0542-1965", "apps": 3, "goals": 0 },
+      { "season": "2020/21", "club": "c0792-1908", "apps": 16, "goals": 11 },
+      { "season": "2021/22", "club": "c0792-1908", "apps": 10, "goals": 3 },
+      { "season": "2021/22", "club": "c0316-1877", "apps": 24, "goals": 4 },
+      { "season": "2022/23", "club": "c0316-1877", "apps": 39, "goals": 6 },
+      { "season": "2023/24", "club": "c1796-1899", "apps": 0, "goals": 0 },
+      { "season": "2023/24", "club": "c0316-1877", "apps": 41, "goals": 10 },
+      { "season": "2024/25", "club": "c1796-1899", "apps": 14, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 2017, "to": 2017, "caps": 2, "goals": 0 },
+      { "team": "PER", "from": 2023, "to": 2023, "caps": 1, "goals": 2 },
+      { "team": "PER", "from": 2024, "to": 2024, "caps": 6, "goals": 3 },
+      { "team": "PER", "from": 2025, "to": 2025, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VMD" }
+  }
+}

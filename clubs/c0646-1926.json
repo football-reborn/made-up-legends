@@ -1,0 +1,17 @@
+{
+  "name": "Gimnasia Oreverde",
+  "shortName": "ORV",
+  "country": "ESP",
+  "founded": "1926",
+  "colours": { "primary": "#2e3d7a", "secondary": "#a59c8c" },
+  "crest": { "partition": "per-saltire", "charge": "luna" },
+  "kits": [
+    {
+      "home": { "shirt": "#2e3d7a", "shorts": "#a59c8c", "socks": "#2e3d7a" },
+      "away": { "shirt": "#a59c8c", "shorts": "#2e3d7a", "socks": "#a59c8c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Cervacum Corvorum", "cloneShortName": "CEC" }
+  }
+}

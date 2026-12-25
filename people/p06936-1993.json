@@ -1,0 +1,114 @@
+{
+  "name": { "known": "Andrei Shubin", "given": "Andrei", "family": "Shubin" },
+  "born": "1993",
+  "nationality": "RUS",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "c1741-1949",
+    "categories": {
+      "technical": 42,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 194,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 175,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "c1741-1949", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "club": "c1741-1949", "apps": 9, "goals": 0 },
+      { "season": "2015/16", "club": "c1741-1949", "apps": 32, "goals": 0 },
+      { "season": "2016/17", "club": "c0177-1917", "apps": 1, "goals": 0, "conceded": 0 },
+      { "season": "2017/18", "club": "c0177-1917", "apps": 3, "goals": 0, "conceded": 4 },
+      { "season": "2018/19", "club": "c0177-1917", "apps": 3, "goals": 0, "conceded": 3 },
+      { "season": "2018/19", "club": "c0805-1985", "apps": 4, "goals": 0 },
+      { "season": "2019/20", "club": "c0177-1917", "apps": 1, "goals": 0, "conceded": 7 },
+      { "season": "2020/21", "club": "c0177-1917", "apps": 4, "goals": 0, "conceded": 4 },
+      { "season": "2021/22", "club": "c0177-1917", "apps": 41, "goals": 0, "conceded": 32 },
+      { "season": "2022/23", "club": "c0177-1917", "apps": 34, "goals": 0, "conceded": 38 },
+      { "season": "2023/24", "club": "c0177-1917", "apps": 32, "goals": 0 },
+      { "season": "2024/25", "club": "c0177-1917", "apps": 38, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SNC" }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Kevin Wragg", "given": "Kevin", "family": "Wragg" },
+  "born": "1907",
+  "nationality": "ENG",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1935,
+    "mainClub": "c1563-1898",
+    "categories": {
+      "technical": 42,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 213,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 213,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 250,
+        "flexibility": 232,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 175,
+        "leadership": 213,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 250,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 213,
+        "distribution": 194,
+        "sweeping": 156,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 232,
+        "versatility": 42,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1922/23", "club": "c1563-1898" },
+      { "season": "1923/24", "club": "c1563-1898" },
+      { "season": "1924/25", "club": "c1563-1898" },
+      { "season": "1925/26", "club": "c1563-1898" },
+      { "season": "1926", "club": "c1563-1898" },
+      { "season": "1927", "club": "c1563-1898" },
+      { "season": "1928", "club": "c1563-1898" },
+      { "season": "1929", "club": "c1563-1898" },
+      { "season": "1930", "club": "c1563-1898" },
+      { "season": "1931", "club": "c1563-1898" },
+      { "season": "1932", "club": "c1563-1898" },
+      { "season": "1933/34", "club": "c1563-1898" },
+      { "season": "1934/35", "club": "c1563-1898" },
+      { "season": "1935/36", "club": "c1563-1898" },
+      { "season": "1936/37", "club": "c1563-1898" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1927, "to": 1927 },
+      { "team": "ENG", "from": 1928, "to": 1928 },
+      { "team": "ENG", "from": 1929, "to": 1929 },
+      { "team": "ENG", "from": 1930, "to": 1930 },
+      { "team": "ENG", "from": 1931, "to": 1931 },
+      { "team": "ENG", "from": 1932, "to": 1932 },
+      { "team": "ENG", "from": 1933, "to": 1933 },
+      { "team": "ENG", "from": 1934, "to": 1934 },
+      { "team": "ENG", "from": 1935, "to": 1935 },
+      { "team": "ENG", "from": 1936, "to": 1936 },
+      { "team": "ENG", "from": 1937, "to": 1937 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IZS" }
+  }
+}

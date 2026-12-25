@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Juvenal Facchini", "given": "Juvenal", "family": "Facchini" },
+  "born": "1971",
+  "nationality": "BRA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 1997,
+    "mainClub": "c0895-1889",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 250,
+        "longPassing": 194,
+        "crossing": 213,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 250,
+        "elevation": 137,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 232,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 156,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1993/94", "club": "c0895-1889" },
+      { "season": "1994/95", "club": "c0895-1889" },
+      { "season": "1995/96", "club": "c0895-1889" },
+      { "season": "1996/97", "club": "c0895-1889" },
+      { "season": "1997/98", "club": "c0895-1889" },
+      { "season": "1998/99", "club": "c0895-1889" },
+      { "season": "1999/00", "club": "c0010-1909", "apps": 10, "goals": 0 },
+      { "season": "2000/01", "club": "c1774-1898", "apps": 5, "goals": 0 },
+      { "season": "2001/02", "club": "c0907-1944", "apps": 25, "goals": 0 },
+      { "season": "2002/03", "club": "c0907-1944", "apps": 22, "goals": 2 },
+      { "season": "2003/04", "clubName": "Thornwick United" },
+      { "season": "2004/05", "clubName": "Thornwick United" },
+      { "season": "2005/06", "clubName": "Thornwick United" },
+      { "season": "2007/08", "club": "c1856-1951" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1993, "to": 1993 },
+      { "team": "BRA", "from": 1994, "to": 1994 },
+      { "team": "BRA", "from": 1995, "to": 1995 },
+      { "team": "BRA", "from": 1996, "to": 1996 },
+      { "team": "BRA", "from": 1997, "to": 1997 },
+      { "team": "BRA", "from": 1998, "to": 1998 },
+      { "team": "BRA", "from": 1999, "to": 1999 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WAM" }
+  }
+}

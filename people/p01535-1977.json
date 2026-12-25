@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Martin Kotlar", "given": "Martin", "family": "Kotlar" },
+  "born": "1977",
+  "nationality": "CRO",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2003,
+    "mainClub": "c0467-1896",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1995", "club": "c0467-1896", "apps": 4, "goals": 2 },
+      { "season": "1996", "club": "c0467-1896", "apps": 14, "goals": 5 },
+      { "season": "1997", "club": "c0467-1896", "apps": 14, "goals": 5 },
+      { "season": "1998", "club": "c0467-1896", "apps": 25, "goals": 14 },
+      { "season": "1999", "club": "c0467-1896", "apps": 17, "goals": 10 },
+      { "season": "2000", "club": "c0467-1896", "apps": 25, "goals": 14 },
+      { "season": "2001", "club": "c0467-1896", "apps": 25, "goals": 7 },
+      { "season": "2002", "club": "c0257-1911", "apps": 16, "goals": 8 },
+      { "season": "2003", "club": "c0812-1900", "apps": 22, "goals": 8 },
+      { "season": "2004", "club": "c0812-1900", "apps": 15, "goals": 2 },
+      { "season": "2005", "club": "c0812-1900", "apps": 21, "goals": 3 },
+      { "season": "2006", "club": "c0812-1900", "apps": 14, "goals": 5 },
+      { "season": "2007", "club": "c0812-1900", "apps": 18, "goals": 2 },
+      { "season": "2008", "club": "c0812-1900", "apps": 8, "goals": 1 },
+      { "season": "2009", "club": "c1472-1908", "apps": 12, "goals": 1 },
+      { "season": "2010", "club": "c1486-1923" },
+      { "season": "2010", "club": "c0255-1916" },
+      { "season": "2011", "club": "c0255-1916" }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "from": 1998, "to": 1998 },
+      { "team": "CRO", "from": 1999, "to": 1999 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PCS" }
+  }
+}

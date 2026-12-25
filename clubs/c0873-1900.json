@@ -1,0 +1,17 @@
+{
+  "name": "Libertas Miraago",
+  "shortName": "MGO",
+  "country": "ITA",
+  "founded": "1900",
+  "colours": { "primary": "#ecc42a", "secondary": "#8054c0" },
+  "crest": { "partition": "per-bend-sinister", "charge": "serpens" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#8054c0", "socks": "#ecc42a" },
+      "away": { "shirt": "#8054c0", "shorts": "#ecc42a", "socks": "#8054c0" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Aurium Draconum", "cloneShortName": "ECH" }
+  }
+}

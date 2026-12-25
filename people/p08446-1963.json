@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Óscar Franco", "given": "Óscar", "family": "Franco" },
+  "born": "1963",
+  "nationality": "ESP",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1993,
+    "mainClub": "c1802-1917",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1981/82", "club": "c1802-1917" },
+      { "season": "1982/83", "club": "c1802-1917" },
+      { "season": "1983/84", "club": "c1802-1917" },
+      { "season": "1984/85", "club": "c1802-1917" },
+      { "season": "1985/86", "club": "c1802-1917" },
+      { "season": "1986/87", "club": "c1802-1917" },
+      { "season": "1987/88", "club": "c1802-1917" },
+      { "season": "1988/89", "club": "c1802-1917" },
+      { "season": "1989/90", "club": "c1802-1917" },
+      { "season": "1990/91", "club": "c1802-1917" },
+      { "season": "1991/92", "club": "c1802-1917" },
+      { "season": "1992/93", "club": "c0084-1900" },
+      { "season": "1993/94", "clubName": "Clube Atlético Corababa" },
+      { "season": "1994/95", "clubName": "Clube Atlético Corababa" },
+      { "season": "1995/96", "clubName": "Clube Atlético Corababa" },
+      { "season": "1996/97", "club": "c0029-1893", "apps": 28, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1987, "to": 1987 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MKM" }
+  }
+}

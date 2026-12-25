@@ -1,0 +1,21 @@
+{
+  "name": { "known": "Mohammed Sayed Ahmed", "given": "Mohammed", "family": "Sayed Ahmed" },
+  "born": "1968",
+  "nationality": "EGY",
+  "coach": {
+    "stature": 175,
+    "formation": "3-5-2",
+    "otherFormations": ["4-3-2-1", "4-4-1-1"],
+    "characteristics": { "mentality": 3, "discipline": -1, "reading": 0, "developing": 1, "motivating": 1 },
+    "spells": [
+      { "teamName": "Sporting Petago", "from": 2008, "to": 2011 },
+      { "team": "c0054-1920", "from": 2011, "to": 2013 },
+      { "teamName": "TSV Erlenhof", "from": 2013, "to": 2016 },
+      { "team": "c0760-1962", "from": 2016, "to": 2021 },
+      { "team": "c1860-1921", "from": 2021, "to": 2023 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AHD" }
+  }
+}

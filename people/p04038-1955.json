@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Patrizio Lenzini", "given": "Patrizio", "family": "Lenzini" },
+  "born": "1955",
+  "nationality": "ITA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "LDM", "level": 1 },
+      { "position": "CDM", "level": 1 },
+      { "position": "RDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1980,
+    "mainClub": "c0019-1899",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 250,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 213,
+        "tacticalDiscipline": 250,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1971/72", "clubName": "Dorbroek", "apps": 3, "goals": 0 },
+      { "season": "1972/73", "club": "c0868-1897" },
+      { "season": "1973/74", "club": "c0868-1897" },
+      { "season": "1974/75", "clubName": "Hegyháza SE", "apps": 19, "goals": 0 },
+      { "season": "1975/76", "club": "c1155-1909", "apps": 4, "goals": 0 },
+      { "season": "1975/76", "clubName": "Körpatak SE", "apps": 16, "goals": 0 },
+      { "season": "1976/77", "club": "c1794-1915", "apps": 20, "goals": 1 },
+      { "season": "1977/78", "club": "c1155-1909", "apps": 30, "goals": 4 },
+      { "season": "1978/79", "club": "c1477-1921", "apps": 36, "goals": 1 },
+      { "season": "1979/80", "club": "c0870-1906", "apps": 32, "goals": 4 },
+      { "season": "1980/81", "club": "c0870-1906", "apps": 32, "goals": 6 },
+      { "season": "1981/82", "club": "c0019-1899", "apps": 19, "goals": 0 },
+      { "season": "1982/83", "club": "c0019-1899", "apps": 31, "goals": 1 },
+      { "season": "1983/84", "club": "c0019-1899", "apps": 35, "goals": 4 },
+      { "season": "1984/85", "club": "c0019-1899", "apps": 35, "goals": 7 },
+      { "season": "1985/86", "club": "c0868-1897", "apps": 10, "goals": 1 },
+      { "season": "1985/86", "club": "c0019-1899", "apps": 15, "goals": 5 },
+      { "season": "1986/87", "club": "c0868-1897", "apps": 25, "goals": 1 },
+      { "season": "1987/88", "club": "c0002-1898", "apps": 18, "goals": 0 },
+      { "season": "1988/89", "club": "c0868-1897", "apps": 14, "goals": 0 },
+      { "season": "1989/90", "club": "c0868-1897", "apps": 7, "goals": 0 },
+      { "season": "1990/91", "club": "c1134-1909", "apps": 27, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1981, "to": 1981, "caps": 3, "goals": 1 },
+      { "team": "ITA", "from": 1982, "to": 1982, "caps": 8, "goals": 0 },
+      { "team": "ITA", "from": 1983, "to": 1983, "caps": 7, "goals": 0 },
+      { "team": "ITA", "from": 1984, "to": 1984, "caps": 1, "goals": 1 },
+      { "team": "ITA", "from": 1985, "to": 1985, "caps": 6, "goals": 2 },
+      { "team": "ITA", "from": 1986, "to": 1986, "caps": 9, "goals": 0 },
+      { "team": "ITA", "from": 1987, "to": 1987, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FRO" }
+  }
+}

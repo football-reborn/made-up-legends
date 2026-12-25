@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Robin Bengtsson", "given": "Robin", "family": "Bengtsson" },
+  "born": "1958",
+  "nationality": "SWE",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1984,
+    "mainClub": "c1131-1917",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 232,
+        "crossing": 156,
+        "heading": 250,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 232,
+        "strength": 250,
+        "stamina": 250,
+        "elevation": 250,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 250,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1978/79", "clubName": "Kızıltepe İdman Yurdu", "apps": 25, "goals": 1 },
+      { "season": "1978/79", "club": "c0868-1897", "apps": 0, "goals": 0 },
+      { "season": "1978/79", "club": "c1793-1898", "apps": 31, "goals": 0 },
+      { "season": "1979/80", "club": "c1131-1917", "apps": 10, "goals": 0 },
+      { "season": "1980/81", "club": "c1131-1917", "apps": 34, "goals": 2 },
+      { "season": "1981/82", "club": "c1131-1917", "apps": 36, "goals": 0 },
+      { "season": "1982/83", "club": "c1131-1917", "apps": 28, "goals": 1 },
+      { "season": "1983/84", "club": "c1131-1917", "apps": 32, "goals": 0 },
+      { "season": "1984/85", "club": "c1131-1917", "apps": 34, "goals": 0 },
+      { "season": "1985/86", "club": "c1717-1930", "apps": 24, "goals": 1 },
+      { "season": "1986/87", "club": "c0979-1927", "apps": 33, "goals": 0 },
+      { "season": "1987/88", "club": "c0979-1927", "apps": 33, "goals": 2 },
+      { "season": "1988/89", "club": "c0979-1927", "apps": 20, "goals": 1 },
+      { "season": "1989/90", "club": "c0979-1927", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "U18", "from": 1975, "to": 1975 },
+      { "team": "SWE", "squad": "U18", "from": 1976, "to": 1976 },
+      { "team": "SWE", "from": 1982, "to": 1982, "caps": 0, "goals": 0 },
+      { "team": "SWE", "from": 1983, "to": 1983, "caps": 1, "goals": 1 },
+      { "team": "SWE", "from": 1984, "to": 1984, "caps": 4, "goals": 0 },
+      { "team": "SWE", "from": 1985, "to": 1985, "caps": 2, "goals": 1 },
+      { "team": "SWE", "from": 1986, "to": 1986, "caps": 0, "goals": 0 },
+      { "team": "SWE", "from": 1987, "to": 1987, "caps": 3, "goals": 1 },
+      { "team": "SWE", "from": 1988, "to": 1988, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FUB" }
+  }
+}

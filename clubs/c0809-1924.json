@@ -1,0 +1,17 @@
+{
+  "name": "Juventud Navallana",
+  "shortName": "NVL",
+  "country": "ESP",
+  "founded": "1924",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "stella" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#3a72c8", "socks": "#dc3a2c" },
+      "away": { "shirt": "#3a72c8", "shorts": "#dc3a2c", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Valvanum Taurorum", "cloneShortName": "YOS" }
+  }
+}

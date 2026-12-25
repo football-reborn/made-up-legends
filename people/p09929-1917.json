@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Marco Cattaneo", "given": "Marco", "family": "Cattaneo" },
+  "born": "1917",
+  "nationality": "SUI",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1940,
+    "mainClub": "c0464-1924",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1932/33", "club": "c0467-1896", "apps": 1, "goals": 0 },
+      { "season": "1933/34", "club": "c0467-1896", "apps": 4, "goals": 0 },
+      { "season": "1934/35", "club": "c0467-1896", "apps": 1, "goals": 0 },
+      { "season": "1935/36", "club": "c0467-1896", "apps": 4, "goals": 0 },
+      { "season": "1936/37", "club": "c0467-1896", "apps": 0, "goals": 0 },
+      { "season": "1936/37", "club": "c1710-2003", "apps": 22, "goals": 3 },
+      { "season": "1936/37", "club": "c0464-1924", "apps": 7, "goals": 0 },
+      { "season": "1937/38", "club": "c0464-1924", "apps": 31, "goals": 0 },
+      { "season": "1938/39", "club": "c0464-1924", "apps": 30, "goals": 0 },
+      { "season": "1939/40", "club": "c0464-1924", "apps": 39, "goals": 2 },
+      { "season": "1940/41", "club": "c0464-1924", "apps": 32, "goals": 1 },
+      { "season": "1941/42", "club": "c0464-1924", "apps": 14, "goals": 3 },
+      { "season": "1942/43", "club": "c0464-1924", "apps": 13, "goals": 1 },
+      { "season": "1943/44", "club": "c0464-1924", "apps": 23, "goals": 0 },
+      { "season": "1944/45", "club": "c0868-1897", "apps": 15, "goals": 0 },
+      { "season": "1945/46", "club": "c0868-1897", "apps": 29, "goals": 1 },
+      { "season": "1946/47", "club": "c0868-1897", "apps": 18, "goals": 0 },
+      { "season": "1946/47", "club": "c0019-1899", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "squad": "U17", "from": 1933, "to": 1933 },
+      { "team": "SUI", "squad": "U17", "from": 1934, "to": 1934 },
+      { "team": "SUI", "squad": "U20", "from": 1935, "to": 1935 },
+      { "team": "SUI", "squad": "U20", "from": 1936, "to": 1936 },
+      { "team": "SUI", "squad": "U20", "from": 1937, "to": 1937 },
+      { "team": "SUI", "from": 1938, "to": 1938, "caps": 3, "goals": 0 },
+      { "team": "SUI", "from": 1942, "to": 1942, "caps": 2, "goals": 0 },
+      { "team": "SUI", "from": 1943, "to": 1943, "caps": 2, "goals": 0 },
+      { "team": "SUI", "from": 1944, "to": 1944, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AAR" }
+  }
+}

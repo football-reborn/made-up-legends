@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Riccardo Ferraris", "given": "Riccardo", "family": "Ferraris" },
+  "born": "2000",
+  "nationality": "ITA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2026,
+    "mainClub": "c0915-1938",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 232,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 213,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2018", "club": "c0915-1938" },
+      { "season": "2019", "club": "c0915-1938", "apps": 20, "goals": 0 },
+      { "season": "2020", "club": "c0915-1938", "apps": 16, "goals": 0 },
+      { "season": "2021", "club": "c0915-1938", "apps": 22, "goals": 1 },
+      { "season": "2022", "club": "c0915-1938", "apps": 27, "goals": 1 },
+      { "season": "2023", "club": "c1628-1900", "apps": 30, "goals": 0 },
+      { "season": "2024", "club": "c1628-1900", "apps": 14, "goals": 1 },
+      { "season": "2024/25", "club": "c1076-1956", "apps": 10, "goals": 0 },
+      { "season": "2025/26", "club": "c1076-1956", "apps": 29, "goals": 3 },
+      { "season": "2025/26", "club": "c1038-1892", "apps": 34, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2025, "to": 2025, "caps": 1, "goals": 0 },
+      { "team": "ITA", "from": 2026, "to": 2026, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NRC" }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "name": { "known": "David Agbese", "given": "David", "family": "Agbese" },
+  "born": "1985",
+  "nationality": "NGA",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2015,
+    "mainClub": "c0216-1939",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 42,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 118,
+        "strength": 80,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 80,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 42,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2007", "club": "c1101-1911", "apps": 5, "goals": 0 },
+      { "season": "2007", "club": "c1839-1925", "apps": 13, "goals": 0 },
+      { "season": "2007/08", "club": "c0216-1939", "apps": 20, "goals": 5 },
+      { "season": "2008/09", "club": "c0216-1939", "apps": 13, "goals": 1 },
+      { "season": "2009/10", "club": "c0216-1939", "apps": 23, "goals": 4 },
+      { "season": "2010", "club": "c1839-1925", "apps": 9, "goals": 1 },
+      { "season": "2011", "club": "c1839-1925", "apps": 6, "goals": 1 },
+      { "season": "2011/12", "club": "c0216-1939", "apps": 7, "goals": 1 },
+      { "season": "2011", "club": "c0685-1912", "apps": 11, "goals": 0 },
+      { "season": "2012/13", "club": "c0216-1939", "apps": 19, "goals": 6 },
+      { "season": "2013/14", "club": "c0216-1939", "apps": 13, "goals": 0 },
+      { "season": "2014/15", "club": "c0216-1939", "apps": 14, "goals": 0 },
+      { "season": "2016", "club": "c0841-2004", "apps": 25, "goals": 2 },
+      { "season": "2017", "club": "c0841-2004", "apps": 27, "goals": 6 },
+      { "season": "2018", "club": "c0841-2004", "apps": 23, "goals": 6 },
+      { "season": "2019", "club": "c0841-2004", "apps": 28, "goals": 5 },
+      { "season": "2020", "club": "c0841-2004", "apps": 19, "goals": 2 },
+      { "season": "2021", "club": "c0841-2004", "apps": 4, "goals": 0 },
+      { "season": "2022", "club": "c0841-2004", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "from": 2007, "to": 2007, "caps": 0, "goals": 0 },
+      { "team": "NGA", "squad": "U23", "from": 2008, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KSI" }
+  }
+}

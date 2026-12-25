@@ -1,0 +1,17 @@
+{
+  "name": "Étoile Vilange",
+  "shortName": "VIA",
+  "country": "FRA",
+  "founded": "1966",
+  "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#3a72c8", "socks": "#7fbcdc" },
+      "away": { "shirt": "#3a72c8", "shorts": "#7fbcdc", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Fontetum Aquilarum", "cloneShortName": "MTO" }
+  }
+}

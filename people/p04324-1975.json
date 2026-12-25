@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Roberto Calixto", "given": "Roberto", "family": "Calixto" },
+  "born": "1975",
+  "nationality": "BRA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 4 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2001,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1996/97", "club": "c0865-1887", "apps": 36, "goals": 21 },
+      { "season": "1997/98", "club": "c0865-1887", "apps": 32, "goals": 15 },
+      { "season": "1998/99", "club": "c0865-1887", "apps": 41, "goals": 41 },
+      { "season": "1999/00", "club": "c0865-1887", "apps": 42, "goals": 24 },
+      { "season": "2000/01", "club": "c0865-1887", "apps": 41, "goals": 31 },
+      { "season": "2001/02", "club": "c0865-1887", "apps": 40, "goals": 25 },
+      { "season": "2002/03", "club": "c0865-1887", "apps": 37, "goals": 29 },
+      { "season": "2003/04", "club": "c0865-1887", "apps": 39, "goals": 14 },
+      { "season": "2004/05", "club": "c0865-1887", "apps": 40, "goals": 25 },
+      { "season": "2005/06", "club": "c0865-1887", "apps": 38, "goals": 13 },
+      { "season": "2006/07", "club": "c0865-1887", "apps": 18, "goals": 6 },
+      { "season": "2006/07", "club": "c0558-1871", "apps": 17, "goals": 5 },
+      { "season": "2007/08", "club": "c0558-1871", "apps": 24, "goals": 8 },
+      { "season": "2008/09", "club": "c0558-1871", "apps": 21, "goals": 5 },
+      { "season": "2009/10", "club": "c0558-1871", "apps": 14, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1999, "to": 1999, "caps": 2, "goals": 0 },
+      { "team": "BRA", "from": 2000, "to": 2000, "caps": 1, "goals": 1 },
+      { "team": "BRA", "from": 2001, "to": 2001, "caps": 3, "goals": 6 },
+      { "team": "BRA", "from": 2002, "to": 2002, "caps": 1, "goals": 0 },
+      { "team": "BRA", "from": 2003, "to": 2003, "caps": 15, "goals": 9 },
+      { "team": "BRA", "from": 2004, "to": 2004, "caps": 6, "goals": 2 },
+      { "team": "BRA", "from": 2005, "to": 2005, "caps": 7, "goals": 2 },
+      { "team": "BRA", "from": 2006, "to": 2006, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MJR" }
+  }
+}

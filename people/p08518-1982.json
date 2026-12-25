@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Yannick Petit", "given": "Yannick", "family": "Petit" },
+  "born": "1982",
+  "nationality": "FRA",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "c1628-1900",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 232,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 175,
+        "strength": 250,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1998", "clubName": "Limkastro FC" },
+      { "season": "1999", "clubName": "Limkastro FC" },
+      { "season": "2000", "clubName": "Limkastro FC" },
+      { "season": "2001", "clubName": "Limkastro FC" },
+      { "season": "2002", "clubName": "Limkastro FC" },
+      { "season": "2003", "club": "c1543-1919", "apps": 22, "goals": 4 },
+      { "season": "2004", "club": "c1543-1919", "apps": 22, "goals": 2 },
+      { "season": "2005", "club": "c1628-1900", "apps": 22, "goals": 5 },
+      { "season": "2006", "club": "c1628-1900", "apps": 22, "goals": 1 },
+      { "season": "2007", "club": "c1628-1900", "apps": 22, "goals": 0 },
+      { "season": "2008", "club": "c1628-1900", "apps": 20, "goals": 2 },
+      { "season": "2008/09", "club": "c0173-1905", "apps": 15, "goals": 2 },
+      { "season": "2009/10", "club": "c0173-1905", "apps": 14, "goals": 1 },
+      { "season": "2010/11", "club": "c0173-1905", "apps": 26, "goals": 1 },
+      { "season": "2011/12", "club": "c0173-1905", "apps": 3, "goals": 0 },
+      { "season": "2012", "club": "c1364-1893" },
+      { "season": "2013", "club": "c1364-1893" },
+      { "season": "2014", "club": "c1364-1893" },
+      { "season": "2015", "clubName": "Independiente Loracillo" },
+      { "season": "2018", "clubName": "Progresul Târaşi" },
+      { "season": "2019", "clubName": "Progresul Târaşi" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 2004, "to": 2004, "caps": 2, "goals": 0 },
+      { "team": "FRA", "from": 2005, "to": 2005, "caps": 2, "goals": 1 },
+      { "team": "FRA", "from": 2006, "to": 2006, "caps": 3, "goals": 0 },
+      { "team": "FRA", "from": 2007, "to": 2007, "caps": 8, "goals": 0 },
+      { "team": "FRA", "from": 2008, "to": 2008, "caps": 9, "goals": 2 },
+      { "team": "FRA", "from": 2009, "to": 2009, "caps": 6, "goals": 1 },
+      { "team": "FRA", "from": 2010, "to": 2010, "caps": 3, "goals": 1 },
+      { "team": "FRA", "from": 2011, "to": 2011, "caps": 9, "goals": 0 },
+      { "team": "FRA", "from": 2012, "to": 2012, "caps": 6, "goals": 1 },
+      { "team": "FRA", "from": 2013, "to": 2013, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VCC" }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Pitso Klaasen", "given": "Pitso", "family": "Klaasen" },
+  "born": "1973",
+  "nationality": "RSA",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1999,
+    "mainClub": "c1586-1899",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 250,
+        "tackling": 232,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 232,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 213,
+        "adaptability": 250,
+        "injuryResistance": 232,
+        "sportsmanship": 175,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1990/91", "club": "c0454-1963", "apps": 6, "goals": 0 },
+      { "season": "1991/92", "club": "c0454-1963", "apps": 6, "goals": 2 },
+      { "season": "1992/93", "clubName": "IK Alsholm", "apps": 29, "goals": 2 },
+      { "season": "1993/94", "clubName": "IK Alsholm", "apps": 25, "goals": 3 },
+      { "season": "1994/95", "clubName": "IK Alsholm", "apps": 26, "goals": 4 },
+      { "season": "1995/96", "club": "c1586-1899", "apps": 2, "goals": 0 },
+      { "season": "1996/97", "club": "c1829-1972", "apps": 29, "goals": 1 },
+      { "season": "1997/98", "club": "c1586-1899", "apps": 11, "goals": 0 },
+      { "season": "1998/99", "club": "c1586-1899", "apps": 24, "goals": 3 },
+      { "season": "1999/00", "club": "c1586-1899", "apps": 20, "goals": 0 },
+      { "season": "2000/01", "club": "c1586-1899", "apps": 19, "goals": 1 },
+      { "season": "2001/02", "club": "c1827-1901", "apps": 9, "goals": 0 },
+      { "season": "2002/03", "club": "c1827-1901", "apps": 15, "goals": 1 },
+      { "season": "2003/04", "club": "c1827-1901", "apps": 12, "goals": 2 },
+      { "season": "2004/05", "club": "c1827-1901", "apps": 10, "goals": 0 },
+      { "season": "2005/06", "club": "c1827-1901", "apps": 9, "goals": 0 },
+      { "season": "2006/07", "club": "c1827-1901", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "RSA", "squad": "U19", "from": 1992, "to": 1992 },
+      { "team": "RSA", "squad": "U21", "from": 1994, "to": 1994 },
+      { "team": "RSA", "squad": "U21", "from": 1995, "to": 1995 },
+      { "team": "RSA", "from": 1997, "to": 1997 },
+      { "team": "RSA", "from": 1998, "to": 1998, "caps": 11, "goals": 0 },
+      { "team": "RSA", "from": 1999, "to": 1999, "caps": 7, "goals": 0 },
+      { "team": "RSA", "from": 2000, "to": 2000, "caps": 11, "goals": 0 },
+      { "team": "RSA", "from": 2001, "to": 2001, "caps": 4, "goals": 0 },
+      { "team": "RSA", "from": 2002, "to": 2002, "caps": 1, "goals": 1 },
+      { "team": "RSA", "from": 2003, "to": 2003, "caps": 2, "goals": 1 },
+      { "team": "RSA", "from": 2004, "to": 2004, "caps": 0, "goals": 0 },
+      { "team": "RSA", "from": 2005, "to": 2005, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BDD" }
+  }
+}

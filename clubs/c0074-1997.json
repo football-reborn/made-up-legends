@@ -1,0 +1,17 @@
+{
+  "name": "AS Boisfort",
+  "shortName": "BOF",
+  "country": "FRA",
+  "founded": "1997",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend-sinister", "charge": "ursus" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Tarvum Taurorum", "cloneShortName": "TVM" }
+  }
+}

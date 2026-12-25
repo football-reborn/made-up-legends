@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Ryuji Shinagawa", "given": "Ryuji", "family": "Shinagawa" },
+  "born": "1982",
+  "nationality": "JPN",
+  "appearance": { "height": 196 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2009,
+    "mainClub": "c1717-1930",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 118,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1999/00", "club": "c1712-1908", "apps": 0, "conceded": 0 },
+      { "season": "2000/01", "club": "c1712-1908", "apps": 0, "conceded": 0 },
+      { "season": "2001/02", "club": "c0020-1923", "apps": 23, "conceded": 24 },
+      { "season": "2002/03", "club": "c1712-1908", "apps": 30, "conceded": 31 },
+      { "season": "2003/04", "club": "c1717-1930", "apps": 5, "conceded": 4 },
+      { "season": "2004/05", "club": "c1717-1930", "apps": 19, "conceded": 22 },
+      { "season": "2005/06", "club": "c1717-1930", "apps": 31, "conceded": 14 },
+      { "season": "2006/07", "club": "c1717-1930", "apps": 17, "conceded": 30 },
+      { "season": "2007/08", "club": "c0119-1909", "apps": 20, "conceded": 41 },
+      { "season": "2008/09", "club": "c0119-1909", "apps": 21, "conceded": 28 },
+      { "season": "2009", "club": "c1533-1918", "apps": 12, "conceded": 14 },
+      { "season": "2010", "club": "c1533-1918", "apps": 8, "conceded": 14 },
+      { "season": "2011", "club": "c1533-1918", "apps": 0, "conceded": 0 },
+      { "season": "2011/12", "club": "c0874-1993", "apps": 23, "conceded": 25 },
+      { "season": "2012/13", "club": "c1131-1917", "apps": 1, "conceded": 0 },
+      { "season": "2013/14", "club": "c1443-1915", "apps": 17, "conceded": 17 },
+      { "season": "2014/15", "club": "c1443-1915", "apps": 1, "conceded": 1 },
+      { "season": "2014/15", "club": "c1716-1934", "apps": 11, "conceded": 18 },
+      { "season": "2015/16", "club": "c1716-1934", "apps": 20, "conceded": 24 },
+      { "season": "2016/17", "club": "c1439-1909", "apps": 11, "conceded": 15 },
+      { "season": "2017/18", "club": "c1439-1909", "apps": 1, "conceded": 0 },
+      { "season": "2019", "clubName": "Okri City", "apps": 0, "conceded": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "squad": "U17", "from": 2000, "to": 2000 },
+      { "team": "JPN", "squad": "U21", "from": 2002, "to": 2002 },
+      { "team": "JPN", "squad": "U21", "from": 2003, "to": 2003 },
+      { "team": "JPN", "squad": "U21", "from": 2004, "to": 2004 },
+      { "team": "JPN", "from": 2005, "to": 2005, "caps": 0, "goals": 0 },
+      { "team": "JPN", "from": 2006, "to": 2006, "caps": 1, "goals": 0 },
+      { "team": "JPN", "squad": "U23", "from": 2006, "to": 2006 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PKK" }
+  }
+}

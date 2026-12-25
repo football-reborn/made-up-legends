@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Henrique Facchini", "given": "Henrique", "family": "Facchini" },
+  "born": "1954",
+  "nationality": "BRA",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1977,
+    "mainClub": "c1563-1898",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1973", "club": "c1563-1898" },
+      { "season": "1974", "club": "c1563-1898" },
+      { "season": "1975", "club": "c1563-1898" },
+      { "season": "1976", "club": "c1563-1898" },
+      { "season": "1977", "club": "c1563-1898" },
+      { "season": "1978", "club": "c1563-1898" },
+      { "season": "1979/80", "club": "c1563-1898" },
+      { "season": "1980/81", "club": "c1563-1898" },
+      { "season": "1981/82", "club": "c1563-1898" },
+      { "season": "1982/83", "club": "c1563-1898" },
+      { "season": "1983/84", "club": "c1563-1898" },
+      { "season": "1984/85", "club": "c1563-1898" },
+      { "season": "1985", "club": "c1563-1898" },
+      { "season": "1986", "club": "c1563-1898" },
+      { "season": "1987", "club": "c1563-1898" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1974, "to": 1974 },
+      { "team": "BRA", "from": 1975, "to": 1975 },
+      { "team": "BRA", "from": 1976, "to": 1976 },
+      { "team": "BRA", "from": 1977, "to": 1977 },
+      { "team": "BRA", "from": 1978, "to": 1978 },
+      { "team": "BRA", "from": 1979, "to": 1979 },
+      { "team": "BRA", "from": 1980, "to": 1980 },
+      { "team": "BRA", "from": 1981, "to": 1981 },
+      { "team": "BRA", "from": 1982, "to": 1982 },
+      { "team": "BRA", "from": 1983, "to": 1983 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CUH" }
+  }
+}

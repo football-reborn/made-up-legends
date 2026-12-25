@@ -1,0 +1,17 @@
+{
+  "name": "Union Hagenwald",
+  "shortName": "HGW",
+  "country": "AUT",
+  "founded": "1899",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-chevron", "charge": "falco" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#ecc42a", "socks": "#dc3a2c" },
+      "away": { "shirt": "#ecc42a", "shorts": "#dc3a2c", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Teria Pontium", "cloneShortName": "SXA" }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Roberto Lago", "given": "Roberto", "family": "Lago" },
+  "born": "1963",
+  "nationality": "BRA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1986,
+    "mainClub": "c1479-1920",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1982", "clubName": "Olimpija Starino" },
+      { "season": "1983", "clubName": "Olimpija Starino" },
+      { "season": "1984", "clubName": "Olimpija Starino" },
+      { "season": "1984", "club": "c1479-1920" },
+      { "season": "1985", "club": "c1479-1920" },
+      { "season": "1986", "club": "c1479-1920" },
+      { "season": "1987", "club": "c1479-1920" },
+      { "season": "1988", "club": "c1479-1920" },
+      { "season": "1989", "club": "c1479-1920" },
+      { "season": "1990", "club": "c1479-1920" },
+      { "season": "1991", "club": "c1479-1920" },
+      { "season": "1992", "club": "c1479-1920" },
+      { "season": "1993", "club": "c1479-1920" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1989, "to": 1989 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SZI" }
+  }
+}

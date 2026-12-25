@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Zoltán Nádasdi", "given": "Zoltán", "family": "Nádasdi" },
+  "born": "1994",
+  "nationality": "HUN",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2020,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2010/11", "club": "c0376-1907" },
+      { "season": "2011/12", "club": "c0376-1907" },
+      { "season": "2012/13", "club": "c0376-1907" },
+      { "season": "2013/14", "clubName": "Olympique Belleières", "apps": 14, "goals": 2 },
+      { "season": "2014/15", "club": "c0772-1931", "apps": 23, "goals": 4 },
+      { "season": "2015/16", "club": "c0772-1931", "apps": 26, "goals": 3 },
+      { "season": "2016/17", "club": "c0772-1931", "apps": 40, "goals": 8 },
+      { "season": "2017/18", "club": "c0132-1895", "apps": 33, "goals": 3 },
+      { "season": "2018/19", "club": "c0376-1907", "apps": 25, "goals": 4 },
+      { "season": "2019/20", "club": "c0376-1907", "apps": 33, "goals": 2 },
+      { "season": "2020/21", "club": "c0376-1907", "apps": 33, "goals": 4 },
+      { "season": "2021/22", "club": "c0376-1907", "apps": 31, "goals": 1 },
+      { "season": "2022/23", "club": "c0376-1907", "apps": 18, "goals": 2 },
+      { "season": "2023/24", "club": "c0376-1907", "apps": 24, "goals": 2 },
+      { "season": "2024/25", "club": "c0376-1907", "apps": 29, "goals": 3 },
+      { "season": "2025/26", "club": "c0376-1907", "apps": 23, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 2019, "to": 2019, "caps": 3, "goals": 0 },
+      { "team": "HUN", "from": 2020, "to": 2020, "caps": 1, "goals": 1 },
+      { "team": "HUN", "from": 2021, "to": 2021, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QGE" }
+  }
+}

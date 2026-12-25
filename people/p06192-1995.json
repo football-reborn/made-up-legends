@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Rolando Lima Silva Machado", "given": "Rolando", "family": "Lima Silva Machado" },
+  "born": "1995",
+  "nationality": "POR",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "RFW", "level": 4 },
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "c1028-1947",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "c1151-1954", "apps": 19, "goals": 0 },
+      { "season": "2013/14", "club": "c1151-1954", "apps": 24, "goals": 2 },
+      { "season": "2014/15", "club": "c1151-1954", "apps": 7, "goals": 3 },
+      { "season": "2014/15", "club": "c1028-1947", "apps": 14, "goals": 5 },
+      { "season": "2015/16", "club": "c1028-1947", "apps": 25, "goals": 2 },
+      { "season": "2016/17", "club": "c1028-1947", "apps": 1, "goals": 1 },
+      { "season": "2016/17", "club": "c0026-1915", "apps": 11, "goals": 2 },
+      { "season": "2017/18", "club": "c0026-1915" },
+      { "season": "2018/19", "club": "c0026-1915" },
+      { "season": "2019/20", "club": "c0589-1932" },
+      { "season": "2019/20", "club": "c0854-1967" },
+      { "season": "2020/21", "club": "c0050-1969" },
+      { "season": "2020/21", "club": "c0396-1944" },
+      { "season": "2021/22", "clubName": "Sandnäs AIF" },
+      { "season": "2022/23", "club": "c1071-1924" },
+      { "season": "2023", "club": "c0920-1944" },
+      { "season": "2024", "club": "c0920-1944" }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "squad": "U17", "from": 2011, "to": 2011 },
+      { "team": "POR", "squad": "U17", "from": 2012, "to": 2012 },
+      { "team": "POR", "squad": "U19", "from": 2013, "to": 2013 },
+      { "team": "POR", "squad": "U19", "from": 2014, "to": 2014 },
+      { "team": "POR", "squad": "U21", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SDI" }
+  }
+}

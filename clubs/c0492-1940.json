@@ -1,0 +1,17 @@
+{
+  "name": "Étoile Duveli",
+  "shortName": "DUE",
+  "country": "CIV",
+  "founded": "1940",
+  "colours": { "primary": "#ec7820", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend-sinister", "charge": "navis" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#dc3a2c", "socks": "#ec7820" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#ec7820", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Virium Montium", "cloneShortName": "PGS" }
+  }
+}

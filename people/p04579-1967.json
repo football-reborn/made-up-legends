@@ -1,0 +1,126 @@
+{
+  "name": { "known": "José Toribio", "given": "José", "family": "Toribio" },
+  "born": "1967",
+  "nationality": "ESP",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1992,
+    "mainClub": "c1441-1944",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 23,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 99,
+        "strength": 194,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 213,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 61,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 80,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1986", "club": "c1441-1944", "apps": 15, "goals": 0 },
+      { "season": "1987", "club": "c1441-1944", "apps": 22, "goals": 2 },
+      { "season": "1988", "club": "c1441-1944", "apps": 30, "goals": 2 },
+      { "season": "1989", "club": "c1441-1944", "apps": 19, "goals": 2 },
+      { "season": "1989/90", "club": "c1586-1899", "apps": 18, "goals": 1 },
+      { "season": "1990/91", "club": "c1586-1899", "apps": 21, "goals": 0 },
+      { "season": "1991/92", "club": "c1586-1899", "apps": 0, "goals": 0 },
+      { "season": "1992", "club": "c1441-1944", "apps": 11, "goals": 1 },
+      { "season": "1992", "club": "c0140-1904", "apps": 3, "goals": 0 },
+      { "season": "1993", "club": "c1441-1944", "apps": 24, "goals": 0 },
+      { "season": "1993/94", "club": "c0854-1967", "apps": 10, "goals": 0 },
+      { "season": "1994", "club": "c1677-1931", "apps": 17, "goals": 0 },
+      { "season": "1995", "club": "c1677-1931", "apps": 21, "goals": 2 },
+      { "season": "1996", "club": "c1677-1931", "apps": 2, "goals": 1 },
+      { "season": "1997", "clubName": "Tiszaszeg Vasutas", "apps": 4, "goals": 0 },
+      { "season": "1997", "clubName": "Sporting Nusake", "apps": 16, "goals": 0 },
+      { "season": "1998", "clubName": "Sporting Nusake", "apps": 39, "goals": 1 },
+      { "season": "1999", "club": "c1173-1987", "apps": 12, "goals": 1 },
+      { "season": "2000", "club": "c1173-1987", "apps": 14, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U20", "from": 1985, "to": 1985 },
+      { "team": "ESP", "squad": "U20", "from": 1986, "to": 1986 },
+      { "team": "ESP", "squad": "U20", "from": 1987, "to": 1987 },
+      { "team": "ESP", "from": 1989, "to": 1989 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BCG" }
+  }
+}

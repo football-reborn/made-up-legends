@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Aleksei Nedorezov", "given": "Aleksei", "family": "Nedorezov" },
+  "born": "1948",
+  "nationality": "URS",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1973,
+    "mainClub": "c0901-1915",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1967/68", "club": "c0901-1915" },
+      { "season": "1968/69", "club": "c0901-1915" },
+      { "season": "1969/70", "club": "c0901-1915" },
+      { "season": "1970/71", "club": "c0901-1915" },
+      { "season": "1971/72", "club": "c0901-1915" },
+      { "season": "1972/73", "club": "c0901-1915" },
+      { "season": "1978/79", "clubName": "Racing Calaverde" },
+      { "season": "1979/80", "clubName": "Racing Calaverde" },
+      { "season": "1980/81", "clubName": "Racing Calaverde" }
+    ],
+    "nationalTeam": [
+      { "team": "URS", "from": 1972, "to": 1972 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HTI" }
+  }
+}

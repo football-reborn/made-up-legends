@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Andrea Borsani", "given": "Andrea", "family": "Borsani" },
+  "born": "1965",
+  "nationality": "ITA",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1991,
+    "mainClub": "c0691-1900",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 118,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1982", "clubName": "Sporting Changling" },
+      { "season": "1983", "clubName": "Sporting Changling" },
+      { "season": "1984", "clubName": "Sporting Changling" },
+      { "season": "1985", "clubName": "Sporting Changling" },
+      { "season": "1985", "clubName": "Quick Zandhoven" },
+      { "season": "1986", "clubName": "Quick Zandhoven" },
+      { "season": "1987", "clubName": "Quick Zandhoven" },
+      { "season": "1988", "clubName": "Quick Zandhoven" },
+      { "season": "1988", "club": "c0691-1900" },
+      { "season": "1989", "club": "c0691-1900" },
+      { "season": "1990", "club": "c0691-1900" },
+      { "season": "1991", "club": "c0691-1900" },
+      { "season": "1992", "club": "c0691-1900" },
+      { "season": "1993", "club": "c0691-1900" },
+      { "season": "1994", "club": "c0691-1900" },
+      { "season": "1995", "club": "c0691-1900" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1988, "to": 1988 },
+      { "team": "ITA", "from": 1989, "to": 1989 },
+      { "team": "ITA", "from": 1990, "to": 1990 },
+      { "team": "ITA", "from": 1991, "to": 1991 },
+      { "team": "ITA", "from": 1992, "to": 1992 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KLK" }
+  }
+}

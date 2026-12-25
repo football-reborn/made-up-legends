@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Raul Abílio", "given": "Raul", "family": "Abílio" },
+  "born": "1947",
+  "nationality": "POR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1977,
+    "mainClub": "c0062-1903",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1965", "club": "c0461-1918" },
+      { "season": "1966", "club": "c0461-1918" },
+      { "season": "1967", "club": "c0461-1918" },
+      { "season": "1968", "club": "c0461-1918" },
+      { "season": "1969", "club": "c0461-1918" },
+      { "season": "1970", "club": "c0461-1918" },
+      { "season": "1971", "club": "c0461-1918" },
+      { "season": "1972", "club": "c0461-1918" },
+      { "season": "1973", "club": "c0062-1903" },
+      { "season": "1974", "club": "c0062-1903" },
+      { "season": "1975", "club": "c0062-1903" },
+      { "season": "1976", "club": "c0062-1903" },
+      { "season": "1977", "club": "c0062-1903" },
+      { "season": "1978", "club": "c0062-1903" },
+      { "season": "1979", "club": "c0062-1903" }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 1976, "to": 1976 },
+      { "team": "POR", "from": 1977, "to": 1977 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YGN" }
+  }
+}

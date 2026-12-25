@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Sayed Fathy", "given": "Sayed", "family": "Fathy" },
+  "born": "1994",
+  "nationality": "EGY",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2020,
+    "mainClub": "c0781-1915",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "c0789-2003" },
+      { "season": "2012/13", "club": "c0489-1930", "apps": 3, "goals": 1 },
+      { "season": "2013/14", "club": "c0489-1930", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "club": "c0489-1930", "apps": 21, "goals": 3 },
+      { "season": "2015/16", "club": "c0489-1930", "apps": 10, "goals": 6 },
+      { "season": "2016/17", "club": "c0489-1930", "apps": 26, "goals": 3 },
+      { "season": "2017/18", "club": "c0489-1930", "apps": 13, "goals": 2 },
+      { "season": "2017/18", "club": "c0781-1915", "apps": 16, "goals": 2 },
+      { "season": "2018/19", "club": "c0781-1915", "apps": 30, "goals": 0 },
+      { "season": "2019/20", "clubName": "Yangryeong FC", "apps": 1, "goals": 0 },
+      { "season": "2019/20", "club": "c0781-1915" },
+      { "season": "2020/21", "club": "c0781-1915" }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "squad": "U20", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OWJ" }
+  }
+}

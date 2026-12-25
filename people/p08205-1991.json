@@ -1,0 +1,125 @@
+{
+  "name": { "known": "José Fernandes", "given": "José", "family": "Fernandes" },
+  "born": "1991",
+  "nationality": "POR",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2017,
+    "mainClub": "c0630-1886",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 194,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 61,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c0630-1886" },
+      { "season": "2010/11", "club": "c0630-1886" },
+      { "season": "2011/12", "club": "c0630-1886" },
+      { "season": "2012/13", "club": "c0630-1886" },
+      { "season": "2013/14", "club": "c0630-1886" },
+      { "season": "2014/15", "club": "c0630-1886" },
+      { "season": "2015/16", "club": "c0630-1886" },
+      { "season": "2016/17", "club": "c0630-1886" },
+      { "season": "2017/18", "club": "c0630-1886" },
+      { "season": "2018/19", "club": "c0630-1886" },
+      { "season": "2019/20", "club": "c0630-1886" },
+      { "season": "2020/21", "club": "c0630-1886" },
+      { "season": "2020/21", "club": "c0627-1899" },
+      { "season": "2021/22", "club": "c0630-1886" },
+      { "season": "2021/22", "club": "c0627-1899" }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 2012, "to": 2012 },
+      { "team": "POR", "from": 2013, "to": 2013 },
+      { "team": "POR", "from": 2014, "to": 2014 },
+      { "team": "POR", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NRM" }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": { "known": "Mattéo Le Bihan", "given": "Mattéo", "family": "Le Bihan" },
+  "born": "1976",
+  "nationality": "FRA",
+  "coach": {
+    "stature": 137,
+    "formation": "4-4-1-1",
+    "otherFormations": ["4-3-3", "4-2-2-2"],
+    "characteristics": { "mentality": 4, "developing": 0, "motivating": 0 },
+    "spells": [
+      { "team": "c1064-1927", "from": 2013, "to": 2013, "caretaker": true },
+      { "teamName": "Torpedo Krasnik", "from": 2016, "to": 2017 },
+      { "team": "c1064-1927", "from": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GUH" }
+  }
+}

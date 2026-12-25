@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Pedro Cassinelli", "given": "Pedro", "family": "Cassinelli" },
+  "born": "1968",
+  "nationality": "ARG",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1999,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 213,
+      "physical": 232,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 250,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 250,
+        "balance": 250,
+        "strength": 213,
+        "stamina": 250,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 232,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 232,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 232,
+        "stability": 250,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 250,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 232,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 250,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1986", "clubName": "Sarike City" },
+      { "season": "1987", "club": "c0221-1912", "apps": 2, "goals": 0 },
+      { "season": "1988", "clubName": "Hamseong City", "apps": 0, "goals": 0 },
+      { "season": "1988/89", "club": "c1466-1937", "apps": 32, "goals": 12 },
+      { "season": "1989/90", "club": "c0304-1906", "apps": 12, "goals": 2 },
+      { "season": "1989/90", "club": "c0106-1891", "apps": 6, "goals": 0 },
+      { "season": "1990/91", "club": "c0106-1891", "apps": 23, "goals": 1 },
+      { "season": "1991/92", "club": "c0106-1891", "apps": 31, "goals": 6 },
+      { "season": "1992/93", "club": "c0106-1891", "apps": 30, "goals": 13 },
+      { "season": "1993/94", "club": "c0106-1891", "apps": 30, "goals": 10 },
+      { "season": "1994/95", "club": "c0106-1891", "apps": 28, "goals": 2 },
+      { "season": "1995/96", "club": "c0280-1902", "apps": 35, "goals": 7 },
+      { "season": "1996/97", "club": "c0280-1902", "apps": 29, "goals": 2 },
+      { "season": "1997/98", "club": "c0280-1902", "apps": 31, "goals": 1 },
+      { "season": "1998/99", "club": "c0280-1902", "apps": 18, "goals": 1 },
+      { "season": "1999/00", "club": "c0886-1910", "apps": 24, "goals": 3 },
+      { "season": "2000/01", "club": "c0886-1910", "apps": 19, "goals": 2 },
+      { "season": "2001", "club": "c0062-1903", "apps": 16, "goals": 1 },
+      { "season": "2002", "club": "c0062-1903", "apps": 18, "goals": 0 },
+      { "season": "2003", "club": "c0062-1903", "apps": 17, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1994, "to": 1994, "caps": 9, "goals": 1 },
+      { "team": "ARG", "from": 1995, "to": 1995, "caps": 16, "goals": 0 },
+      { "team": "ARG", "from": 1996, "to": 1996, "caps": 9, "goals": 1 },
+      { "team": "ARG", "from": 1997, "to": 1997, "caps": 12, "goals": 0 },
+      { "team": "ARG", "from": 1998, "to": 1998, "caps": 7, "goals": 0 },
+      { "team": "ARG", "from": 1999, "to": 1999, "caps": 9, "goals": 2 },
+      { "team": "ARG", "from": 2000, "to": 2000, "caps": 12, "goals": 0 },
+      { "team": "ARG", "from": 2001, "to": 2001, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZBF" }
+  }
+}

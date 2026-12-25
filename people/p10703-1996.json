@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Stelios Fragoulis", "given": "Stelios", "family": "Fragoulis" },
+  "born": "1996",
+  "nationality": "GRE",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2022,
+    "mainClub": "c1619-1928",
+    "categories": {
+      "technical": 61,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 213,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 232,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 232,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 80,
+        "offTheBall": 42,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 232,
+        "gkPositioning": 250,
+        "distribution": 175,
+        "sweeping": 175,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 99,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c1619-1928", "apps": 11, "goals": 0, "conceded": 10 },
+      { "season": "2018/19", "club": "c1619-1928", "apps": 10, "goals": 0, "conceded": 16 },
+      { "season": "2019/20", "club": "c1619-1928", "apps": 34, "goals": 0, "conceded": 29 },
+      { "season": "2020/21", "club": "c1619-1928", "apps": 23, "goals": 0, "conceded": 20 },
+      { "season": "2021", "club": "c1235-1999", "apps": 21, "goals": 0, "conceded": 4 },
+      { "season": "2022", "club": "c1235-1999", "apps": 22, "goals": 0, "conceded": 27 },
+      { "season": "2022/23", "club": "c0886-1910", "apps": 23, "goals": 0, "conceded": 38 },
+      { "season": "2023/24", "club": "c0790-1904", "apps": 31, "goals": 0, "conceded": 38 },
+      { "season": "2024/25", "club": "c0312-1895", "apps": 38, "goals": 0, "conceded": 54 },
+      { "season": "2025/26", "club": "c0312-1895", "apps": 6, "goals": 0, "conceded": 7 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 2020, "to": 2020, "caps": 1, "goals": 0, "conceded": 0 },
+      { "team": "GRE", "from": 2021, "to": 2021, "caps": 0, "goals": 0 },
+      { "team": "GRE", "from": 2022, "to": 2022, "caps": 1, "goals": 0, "conceded": 0 },
+      { "team": "GRE", "from": 2023, "to": 2023, "caps": 2, "goals": 0, "conceded": 6 },
+      { "team": "GRE", "from": 2024, "to": 2024, "caps": 5, "goals": 0, "conceded": 8 },
+      { "team": "GRE", "from": 2025, "to": 2025, "caps": 1, "goals": 0, "conceded": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EES" }
+  }
+}

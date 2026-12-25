@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Irfan Šahinović", "given": "Irfan", "family": "Šahinović" },
+  "born": "1984",
+  "nationality": "BIH",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2012,
+    "mainClub": "c1666-1899",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "c0173-1905" },
+      { "season": "2003/04", "club": "c0173-1905" },
+      { "season": "2004/05", "club": "c1692-1879" },
+      { "season": "2005/06", "club": "c1692-1879" },
+      { "season": "2006/07", "club": "c0283-1908" },
+      { "season": "2007/08", "club": "c0283-1908" },
+      { "season": "2008/09", "club": "c0283-1908" },
+      { "season": "2009/10", "club": "c0283-1908" },
+      { "season": "2010/11", "club": "c1666-1899" },
+      { "season": "2011/12", "club": "c1666-1899" },
+      { "season": "2012/13", "club": "c0436-1891" },
+      { "season": "2013/14", "club": "c1825-1972", "apps": 14, "goals": 0 },
+      { "season": "2014/15", "club": "c0722-1966", "apps": 5, "goals": 0 },
+      { "season": "2015", "club": "c1340-1984" },
+      { "season": "2015/16", "club": "c0178-1893", "apps": 6, "goals": 0 },
+      { "season": "2016", "club": "c1340-1984" }
+    ],
+    "nationalTeam": [
+      { "team": "BIH", "squad": "U17", "from": 1999, "to": 1999 },
+      { "team": "BIH", "squad": "U19", "from": 2001, "to": 2001 },
+      { "team": "BIH", "squad": "U19", "from": 2002, "to": 2002 },
+      { "team": "BIH", "squad": "U21", "from": 2003, "to": 2003 },
+      { "team": "BIH", "squad": "U21", "from": 2004, "to": 2004 },
+      { "team": "BIH", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "BIH", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "BIH", "squad": "U21", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FBH" }
+  }
+}

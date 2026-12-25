@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Andrea Brugnoli", "given": "Andrea", "family": "Brugnoli" },
+  "born": "1927",
+  "nationality": "ITA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1953,
+    "mainClub": "c1827-1901",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1945/46", "club": "c0489-1930", "apps": 4, "goals": 0 },
+      { "season": "1946/47", "club": "c0489-1930", "apps": 9, "goals": 0 },
+      { "season": "1947/48", "clubName": "Sarıdere FK", "apps": 8, "goals": 1 },
+      { "season": "1948/49", "clubName": "Sarıdere FK", "apps": 8, "goals": 2 },
+      { "season": "1949/50", "club": "c1328-1955", "apps": 24, "goals": 0 },
+      { "season": "1950/51", "club": "c0504-1974", "apps": 17, "goals": 0 },
+      { "season": "1951/52", "club": "c1829-1972", "apps": 17, "goals": 0 },
+      { "season": "1952/53", "club": "c1829-1972", "apps": 29, "goals": 0 },
+      { "season": "1953/54", "club": "c1827-1901", "apps": 25, "goals": 0 },
+      { "season": "1954/55", "club": "c1827-1901", "apps": 5, "goals": 0 },
+      { "season": "1955/56", "club": "c1827-1901", "apps": 0, "goals": 0 },
+      { "season": "1955/56", "club": "c1586-1899" },
+      { "season": "1955/56", "club": "c0345-1930", "apps": 0, "goals": 0 },
+      { "season": "1956/57", "club": "c1525-2010" },
+      { "season": "1956/57", "club": "c0357-1966" },
+      { "season": "1957/58", "club": "c0357-1966" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U17", "from": 1941, "to": 1941 },
+      { "team": "ITA", "squad": "U17", "from": 1942, "to": 1942 },
+      { "team": "ITA", "squad": "U17", "from": 1943, "to": 1943 },
+      { "team": "ITA", "squad": "U17", "from": 1944, "to": 1944 },
+      { "team": "ITA", "squad": "U20", "from": 1944, "to": 1944 },
+      { "team": "ITA", "squad": "U20", "from": 1945, "to": 1945 },
+      { "team": "ITA", "squad": "U20", "from": 1946, "to": 1946 },
+      { "team": "ITA", "squad": "U20", "from": 1947, "to": 1947 },
+      { "team": "ITA", "squad": "U20", "from": 1948, "to": 1948 },
+      { "team": "ITA", "from": 1951, "to": 1951 },
+      { "team": "ITA", "from": 1952, "to": 1952 },
+      { "team": "ITA", "from": 1953, "to": 1953 },
+      { "team": "ITA", "from": 1954, "to": 1954 },
+      { "team": "ITA", "from": 1955, "to": 1955 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AZD" }
+  }
+}

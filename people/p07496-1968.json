@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Alberto Zanardo", "given": "Alberto", "family": "Zanardo" },
+  "born": "1968",
+  "nationality": "ITA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1990,
+    "mainClub": "c0314-1874",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 194,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1987/88", "club": "c0755-1908" },
+      { "season": "1988/89", "clubName": "Sporting Namryeong" },
+      { "season": "1989/90", "clubName": "Sporting Namryeong" },
+      { "season": "1990/91", "clubName": "Sporting Namryeong" },
+      { "season": "1991/92", "club": "c0314-1874", "apps": 25, "goals": 5 },
+      { "season": "1992/93", "club": "c0314-1874", "apps": 39, "goals": 14 },
+      { "season": "1993/94", "club": "c0314-1874", "apps": 27, "goals": 5 },
+      { "season": "1994/95", "club": "c0435-1886" },
+      { "season": "1994/95", "club": "c0430-1860" },
+      { "season": "1995/96", "club": "c0434-1878" },
+      { "season": "1995/96", "club": "c1544-1890" },
+      { "season": "1995/96", "club": "c0457-1947" },
+      { "season": "1996/97", "club": "c0457-1947" },
+      { "season": "1997/98", "club": "c1544-1890" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U21", "from": 1988, "to": 1988 },
+      { "team": "ITA", "squad": "U21", "from": 1989, "to": 1989 },
+      { "team": "ITA", "squad": "U21", "from": 1990, "to": 1990 },
+      { "team": "ITA", "from": 1990, "to": 1990 },
+      { "team": "ITA", "from": 1991, "to": 1991 },
+      { "team": "ITA", "from": 1992, "to": 1992 },
+      { "team": "ITA", "from": 1993, "to": 1993 },
+      { "team": "ITA", "from": 1994, "to": 1994 },
+      { "team": "ITA", "from": 1995, "to": 1995 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KMK" }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Luis del Real", "given": "Luis", "family": "del Real" },
+  "born": "1938",
+  "nationality": "MEX",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1964,
+    "mainClub": "c0622-1990",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1959", "club": "c0208-1994" },
+      { "season": "1960", "club": "c0208-1994" },
+      { "season": "1961", "club": "c0208-1994" },
+      { "season": "1962", "club": "c0208-1994" },
+      { "season": "1962", "club": "c0622-1990" },
+      { "season": "1963", "club": "c0622-1990" },
+      { "season": "1964", "club": "c0622-1990" },
+      { "season": "1965", "club": "c0622-1990" },
+      { "season": "1966/67", "club": "c1294-1891" },
+      { "season": "1967", "club": "c1300-2001", "apps": 27, "goals": 3 },
+      { "season": "1968", "club": "c0201-1999" },
+      { "season": "1969", "club": "c0622-1990", "apps": 26, "goals": 6 },
+      { "season": "1970", "club": "c1300-2001", "apps": 11, "goals": 0 },
+      { "season": "1970/71", "clubName": "Krasnik", "apps": 8, "goals": 1 },
+      { "season": "1971", "club": "c1300-2001", "apps": 28, "goals": 2 },
+      { "season": "1972", "club": "c0208-1994", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1960, "to": 1960, "caps": 2, "goals": 0 },
+      { "team": "MEX", "from": 1961, "to": 1961, "caps": 1, "goals": 0 },
+      { "team": "MEX", "from": 1962, "to": 1962, "caps": 3, "goals": 2 },
+      { "team": "MEX", "from": 1963, "to": 1963, "caps": 5, "goals": 1 },
+      { "team": "MEX", "from": 1964, "to": 1964, "caps": 15, "goals": 6 },
+      { "team": "MEX", "from": 1965, "to": 1965, "caps": 12, "goals": 1 },
+      { "team": "MEX", "from": 1966, "to": 1966, "caps": 6, "goals": 0 },
+      { "team": "MEX", "from": 1967, "to": 1967, "caps": 1, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KGQ" }
+  }
+}

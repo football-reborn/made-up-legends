@@ -1,0 +1,120 @@
+{
+  "name": { "known": "John Ellwood", "given": "John", "family": "Ellwood" },
+  "born": "1984",
+  "nationality": "ENG",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2008,
+    "mainClub": "c1028-1947",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 99
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 80,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 61,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 80,
+        "flair": 99,
+        "determination": 99,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 99,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 99,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 80,
+        "versatility": 99,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 80,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "c1028-1947", "apps": 14, "goals": 1 },
+      { "season": "2003/04", "club": "c1028-1947", "apps": 12, "goals": 5 },
+      { "season": "2004/05", "club": "c1028-1947", "apps": 12, "goals": 2 },
+      { "season": "2005/06", "club": "c1028-1947", "apps": 16, "goals": 2 },
+      { "season": "2006/07", "club": "c1028-1947", "apps": 0, "goals": 0 },
+      { "season": "2007/08", "club": "c1028-1947", "apps": 0, "goals": 0 },
+      { "season": "2008/09", "club": "c1028-1947", "apps": 19, "goals": 0 },
+      { "season": "2009/10", "club": "c1028-1947", "apps": 19, "goals": 0 },
+      { "season": "2010/11", "club": "c1028-1947", "apps": 12, "goals": 0 },
+      { "season": "2011/12", "club": "c1640-1904", "apps": 4, "goals": 0 },
+      { "season": "2012/13", "club": "c1640-1904", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 2004, "to": 2004 },
+      { "team": "ENG", "from": 2005, "to": 2005 },
+      { "team": "ENG", "from": 2006, "to": 2006 },
+      { "team": "ENG", "from": 2007, "to": 2007 },
+      { "team": "ENG", "from": 2008, "to": 2008 },
+      { "team": "ENG", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VYV" }
+  }
+}

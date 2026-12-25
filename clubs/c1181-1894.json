@@ -1,0 +1,17 @@
+{
+  "name": "Racing Club Belleières",
+  "shortName": "BLR",
+  "country": "BEL",
+  "founded": "1894",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "hasta" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" },
+      "away": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Tarvina Turrium", "cloneShortName": "NVL" }
+  }
+}

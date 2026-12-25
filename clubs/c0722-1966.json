@@ -1,0 +1,17 @@
+{
+  "name": "Hilwijk",
+  "shortName": "HIL",
+  "country": "NED",
+  "founded": "1966",
+  "colours": { "primary": "#efe6d4", "secondary": "#50b04a" },
+  "crest": { "partition": "bordure", "charge": "mons" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#50b04a", "socks": "#efe6d4" },
+      "away": { "shirt": "#50b04a", "shorts": "#efe6d4", "socks": "#50b04a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Velium Equorum", "cloneShortName": "LJX" }
+  }
+}

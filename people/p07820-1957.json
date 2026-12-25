@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Tim Lee", "given": "Tim", "family": "Lee" },
+  "born": "1957",
+  "nationality": "ENG",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1981,
+    "mainClub": "c1240-1880",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1975/76", "club": "c0095-1906" },
+      { "season": "1975/76", "club": "c1036-1989", "apps": 19, "goals": 0 },
+      { "season": "1976/77", "clubName": "Aranema FC" },
+      { "season": "1977/78", "clubName": "Aranema FC" },
+      { "season": "1978/79", "club": "c1277-1930" },
+      { "season": "1979/80", "club": "c1277-1930" },
+      { "season": "1980/81", "club": "c0204-1878" },
+      { "season": "1981/82", "club": "c1240-1880" },
+      { "season": "1982/83", "club": "c1240-1880" },
+      { "season": "1983/84", "club": "c1240-1880" },
+      { "season": "1984/85", "club": "c1240-1880" },
+      { "season": "1985/86", "club": "c1240-1880" },
+      { "season": "1986/87", "club": "c0212-1894" },
+      { "season": "1987/88", "club": "c1033-1876", "apps": 32, "goals": 4 },
+      { "season": "1988/89", "club": "c1033-1876", "apps": 40, "goals": 2 },
+      { "season": "1989/90", "club": "c1033-1876", "apps": 33, "goals": 1 },
+      { "season": "1990/91", "club": "c0566-1878", "apps": 40, "goals": 1 },
+      { "season": "1991/92", "club": "c0566-1878", "apps": 18, "goals": 0 },
+      { "season": "1992/93", "club": "c0718-1885", "apps": 22, "goals": 0 },
+      { "season": "1993/94", "club": "c0718-1885", "apps": 25, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1980, "to": 1980, "caps": 8, "goals": 2 },
+      { "team": "ENG", "from": 1981, "to": 1981, "caps": 4, "goals": 0 },
+      { "team": "ENG", "from": 1982, "to": 1982, "caps": 5, "goals": 3 },
+      { "team": "ENG", "from": 1983, "to": 1983, "caps": 8, "goals": 0 },
+      { "team": "ENG", "from": 1984, "to": 1984, "caps": 9, "goals": 1 },
+      { "team": "ENG", "from": 1985, "to": 1985, "caps": 6, "goals": 2 },
+      { "team": "ENG", "from": 1986, "to": 1986, "caps": 8, "goals": 0 },
+      { "team": "ENG", "from": 1987, "to": 1987, "caps": 9, "goals": 0 },
+      { "team": "ENG", "from": 1988, "to": 1988, "caps": 3, "goals": 0 },
+      { "team": "ENG", "from": 1989, "to": 1989 },
+      { "team": "ENG", "from": 1990, "to": 1990, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GVS" }
+  }
+}

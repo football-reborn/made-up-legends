@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Tarcisio Saccani", "given": "Tarcisio", "family": "Saccani" },
+  "born": "1964",
+  "nationality": "ITA",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1990,
+    "mainClub": "c1060-1912",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1984/85", "clubName": "União Espar" },
+      { "season": "1985/86", "clubName": "União Espar" },
+      { "season": "1986/87", "clubName": "Balsu SK" },
+      { "season": "1987/88", "clubName": "Balsu SK" },
+      { "season": "1988/89", "club": "c1060-1912" },
+      { "season": "1989/90", "club": "c1060-1912" },
+      { "season": "1990/91", "club": "c1060-1912" },
+      { "season": "1991/92", "club": "c1060-1912" },
+      { "season": "1992/93", "club": "c1060-1912" },
+      { "season": "1993/94", "club": "c1060-1912" },
+      { "season": "1994/95", "club": "c1060-1912" },
+      { "season": "1995/96", "club": "c1060-1912" },
+      { "season": "1996/97", "club": "c1060-1912" },
+      { "season": "1997/98", "club": "c1060-1912" },
+      { "season": "1998/99", "club": "c1060-1912" },
+      { "season": "1999/00", "club": "c1060-1912" },
+      { "season": "2000/01", "club": "c1060-1912" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1986, "to": 1986 },
+      { "team": "ITA", "from": 1987, "to": 1987 },
+      { "team": "ITA", "from": 1988, "to": 1988 },
+      { "team": "ITA", "from": 1989, "to": 1989 },
+      { "team": "ITA", "from": 1990, "to": 1990 },
+      { "team": "ITA", "from": 1991, "to": 1991 },
+      { "team": "ITA", "from": 1992, "to": 1992 },
+      { "team": "ITA", "from": 1993, "to": 1993 },
+      { "team": "ITA", "from": 1994, "to": 1994 },
+      { "team": "ITA", "from": 1995, "to": 1995 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BRQ" }
+  }
+}

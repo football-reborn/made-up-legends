@@ -1,0 +1,17 @@
+{
+  "name": "Normore",
+  "shortName": "NOM",
+  "country": "ENG",
+  "founded": "1989",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "gallus" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#efe6d4", "socks": "#7fbcdc" },
+      "away": { "shirt": "#efe6d4", "shorts": "#7fbcdc", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Galvanum Stellarum", "cloneShortName": "GLN" }
+  }
+}

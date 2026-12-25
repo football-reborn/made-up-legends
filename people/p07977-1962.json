@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Vicente Toribio", "given": "Vicente", "family": "Toribio" },
+  "born": "1962",
+  "nationality": "ESP",
+  "appearance": { "height": 167 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1986,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1979", "club": "c1837-1919" },
+      { "season": "1980", "club": "c1837-1919" },
+      { "season": "1981", "club": "c1837-1919" },
+      { "season": "1982", "club": "c1432-1893" },
+      { "season": "1983", "club": "c1432-1893" },
+      { "season": "1984", "club": "c1432-1893" },
+      { "season": "1985", "club": "c1432-1893" },
+      { "season": "1986/87", "club": "c0280-1902", "apps": 24, "goals": 13 },
+      { "season": "1987/88", "club": "c0280-1902", "apps": 23, "goals": 20 },
+      { "season": "1988/89", "club": "c0280-1902", "apps": 24, "goals": 14 },
+      { "season": "1989/90", "club": "c0280-1902", "apps": 21, "goals": 11 },
+      { "season": "1990/91", "club": "c0280-1902", "apps": 22, "goals": 20 },
+      { "season": "1991/92", "club": "c0376-1907", "apps": 7, "goals": 3 },
+      { "season": "1992/93", "club": "c0376-1907", "apps": 10, "goals": 1 },
+      { "season": "1993/94", "club": "c0376-1907" },
+      { "season": "1994", "club": "c1432-1893" },
+      { "season": "1995", "club": "c1432-1893" },
+      { "season": "1996", "club": "c1432-1893" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1984, "to": 1984 },
+      { "team": "ESP", "from": 1985, "to": 1985 },
+      { "team": "ESP", "from": 1986, "to": 1986 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AQF" }
+  }
+}

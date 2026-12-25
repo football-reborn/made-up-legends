@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Valentino Sorbo", "given": "Valentino", "family": "Sorbo" },
+  "born": "1967",
+  "nationality": "ITA",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1993,
+    "mainClub": "c1354-1914",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1988/89", "club": "c1822-1986" },
+      { "season": "1989/90", "club": "c0931-1973" },
+      { "season": "1990/91", "club": "c0931-1973" },
+      { "season": "1991/92", "club": "c0931-1973" },
+      { "season": "1992/93", "club": "c1354-1914", "apps": 22, "goals": 5 },
+      { "season": "1993/94", "club": "c1354-1914", "apps": 9, "goals": 0 },
+      { "season": "1994/95", "club": "c1777-1882", "apps": 10, "goals": 0 },
+      { "season": "1994/95", "club": "c1728-1916", "apps": 16, "goals": 4 },
+      { "season": "1995/96", "club": "c0014-1913", "apps": 21, "goals": 9 },
+      { "season": "1996/97", "club": "c0014-1913", "apps": 27, "goals": 11 },
+      { "season": "1997/98", "club": "c0014-1913", "apps": 11, "goals": 1 },
+      { "season": "1998/99", "club": "c0014-1913", "apps": 16, "goals": 3 },
+      { "season": "1999/00", "club": "c1168-1975" },
+      { "season": "2000/01", "club": "c1168-1975" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1990, "to": 1990, "caps": 7, "goals": 2 },
+      { "team": "ITA", "from": 1991, "to": 1991, "caps": 1, "goals": 1 },
+      { "team": "ITA", "from": 1992, "to": 1992, "caps": 8, "goals": 4 },
+      { "team": "ITA", "from": 1993, "to": 1993, "caps": 2, "goals": 1 },
+      { "team": "ITA", "from": 1994, "to": 1994, "caps": 9, "goals": 3 },
+      { "team": "ITA", "from": 1995, "to": 1995, "caps": 11, "goals": 3 },
+      { "team": "ITA", "from": 1996, "to": 1996, "caps": 10, "goals": 2 },
+      { "team": "ITA", "from": 1997, "to": 1997, "caps": 5, "goals": 1 },
+      { "team": "ITA", "from": 1998, "to": 1998, "caps": 1, "goals": 2 },
+      { "team": "ITA", "from": 1999, "to": 1999, "caps": 5, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TMZ" }
+  }
+}

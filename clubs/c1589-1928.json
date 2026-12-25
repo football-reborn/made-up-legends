@@ -1,0 +1,17 @@
+{
+  "name": "Thornbury Wanderers",
+  "shortName": "THB",
+  "country": "USA",
+  "founded": "1928",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "apis" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#50b04a", "socks": "#ecc42a" },
+      "away": { "shirt": "#50b04a", "shorts": "#ecc42a", "socks": "#50b04a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Castina Equorum", "cloneShortName": "DMO" }
+  }
+}

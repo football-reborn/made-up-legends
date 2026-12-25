@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Alexandru Moldovan", "given": "Alexandru", "family": "Moldovan" },
+  "born": "1935",
+  "nationality": "ROU",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1961,
+    "mainClub": "c0210-1888",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 42,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 42,
+        "offTheBall": 61,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 80,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 61,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1953/54", "clubName": "Sloboda Radoino" },
+      { "season": "1954/55", "club": "c1075-1908" },
+      { "season": "1955/56", "club": "c1075-1908" },
+      { "season": "1956/57", "club": "c1075-1908" },
+      { "season": "1957/58", "club": "c1075-1908" },
+      { "season": "1958/59", "club": "c1075-1908" },
+      { "season": "1959/60", "club": "c1075-1908" },
+      { "season": "1960/61", "club": "c1075-1908" },
+      { "season": "1961/62", "club": "c1075-1908" },
+      { "season": "1962/63", "club": "c1075-1908" },
+      { "season": "1964/65", "club": "c0210-1888" },
+      { "season": "1965/66", "club": "c0210-1888" },
+      { "season": "1966/67", "club": "c1075-1908" },
+      { "season": "1967/68", "club": "c1075-1908" },
+      { "season": "1968/69", "club": "c1075-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1961, "to": 1961, "caps": 11, "goals": 0, "conceded": 19 },
+      { "team": "ROU", "from": 1962, "to": 1962, "caps": 1, "goals": 0, "conceded": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ODP" }
+  }
+}

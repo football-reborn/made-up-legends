@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Tasos Mpelias", "given": "Tasos", "family": "Mpelias" },
+  "born": "1951",
+  "nationality": "GRE",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 },
+      { "position": "CDM", "level": 1 },
+      { "position": "RDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1981,
+    "mainClub": "c0895-1889",
+    "categories": {
+      "technical": 42,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 213,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 42,
+        "shortPassing": 42,
+        "longPassing": 99,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 232,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 137,
+        "offTheBall": 80,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 156,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 232,
+        "aerialCommand": 232,
+        "oneOnOnes": 232,
+        "gkPositioning": 232,
+        "distribution": 137,
+        "sweeping": 175,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1962/63", "club": "c1230-1914" },
+      { "season": "1963/64", "club": "c1230-1914" },
+      { "season": "1964/65", "club": "c1230-1914" },
+      { "season": "1965/66", "club": "c1230-1914" },
+      { "season": "1966/67", "club": "c1230-1914" },
+      { "season": "1967/68", "club": "c1230-1914" },
+      { "season": "1968/69", "club": "c1230-1914" },
+      { "season": "1969/70", "club": "c1230-1914" },
+      { "season": "1970/71", "club": "c0940-2000" },
+      { "season": "1971/72", "club": "c0940-2000", "apps": 22, "goals": 0 },
+      { "season": "1972/73", "club": "c0895-1889", "apps": 14, "goals": 0 },
+      { "season": "1973/74", "club": "c0895-1889", "apps": 22, "goals": 0 },
+      { "season": "1974/75", "club": "c0895-1889", "apps": 29, "goals": 0 },
+      { "season": "1975/76", "club": "c0895-1889", "apps": 30, "goals": 0 },
+      { "season": "1976/77", "club": "c0895-1889", "apps": 29, "goals": 0 },
+      { "season": "1977/78", "club": "c0895-1889", "apps": 29, "goals": 0 },
+      { "season": "1978/79", "club": "c0895-1889", "apps": 30, "goals": 0 },
+      { "season": "1979/80", "club": "c0434-1878", "apps": 26, "goals": 0 },
+      { "season": "1980/81", "club": "c0434-1878", "apps": 41, "goals": 0 },
+      { "season": "1981/82", "club": "c0434-1878", "apps": 15, "goals": 0 },
+      { "season": "1982/83", "club": "c0434-1878", "apps": 26, "goals": 0 },
+      { "season": "1983/84", "club": "c0601-1897", "apps": 30, "goals": 0 },
+      { "season": "1984/85", "club": "c0601-1897", "apps": 23, "goals": 0 },
+      { "season": "1985/86", "club": "c0601-1897", "apps": 23, "goals": 0 },
+      { "season": "1986/87", "club": "c0601-1897", "apps": 24, "goals": 0 },
+      { "season": "1987/88", "club": "c0601-1897", "apps": 4, "goals": 0 },
+      { "season": "1987/88", "club": "c1414-1905", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 1975, "to": 1975 },
+      { "team": "GRE", "from": 1976, "to": 1976 },
+      { "team": "GRE", "from": 1977, "to": 1977 },
+      { "team": "GRE", "from": 1978, "to": 1978 },
+      { "team": "GRE", "from": 1979, "to": 1979 },
+      { "team": "GRE", "from": 1980, "to": 1980 },
+      { "team": "GRE", "from": 1981, "to": 1981 },
+      { "team": "GRE", "from": 1983, "to": 1983 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ISW" }
+  }
+}

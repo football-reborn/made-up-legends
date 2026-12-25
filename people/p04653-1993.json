@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Juan Ortellado", "given": "Juan", "family": "Ortellado" },
+  "born": "1993",
+  "nationality": "PAR",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "CDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2019,
+    "mainClub": "c1149-1908",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 175,
+        "strength": 250,
+        "stamina": 232,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 213,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c0547-1943" },
+      { "season": "2010/11", "club": "c0547-1943" },
+      { "season": "2011/12", "club": "c0547-1943" },
+      { "season": "2013/14", "clubName": "Nahda Wadi Jadid" },
+      { "season": "2014", "clubName": "FC Yunquan", "apps": 23, "goals": 1 },
+      { "season": "2014", "clubName": "Zorya Slavnik", "apps": 3, "goals": 0 },
+      { "season": "2015", "clubName": "FC Yunquan", "apps": 29, "goals": 2 },
+      { "season": "2015/16", "club": "c1028-1947", "apps": 8, "goals": 1 },
+      { "season": "2016/17", "club": "c1028-1947", "apps": 3, "goals": 0 },
+      { "season": "2017", "clubName": "Grupo Desportivo Gouães", "apps": 0, "goals": 0 },
+      { "season": "2017", "club": "c1315-1953", "apps": 7, "goals": 1 },
+      { "season": "2018", "club": "c1315-1953", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "clubName": "VfB Rautenbrück", "apps": 5, "goals": 2 },
+      { "season": "2019/20", "club": "c1149-1908", "apps": 4, "goals": 1 },
+      { "season": "2020/21", "club": "c1149-1908", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c1068-1931", "apps": 22, "goals": 0 },
+      { "season": "2021/22", "club": "c1149-1908" },
+      { "season": "2022", "clubName": "Pro Bresate" },
+      { "season": "2023", "club": "c1295-2012", "apps": 14, "goals": 0 },
+      { "season": "2023/24", "clubName": "Pyeonggol United", "apps": 11, "goals": 0 },
+      { "season": "2024/25", "club": "c0938-1997", "apps": 3, "goals": 0 },
+      { "season": "2024/25", "clubName": "Pyeonggol United", "apps": 5, "goals": 1 },
+      { "season": "2024/25", "clubName": "FC Gokhwa", "apps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GRS" }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Jonathan Sunday", "given": "Jonathan", "family": "Sunday" },
+  "born": "1997",
+  "nationality": "GHA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "c0170-1959",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "c0170-1959", "apps": 36, "goals": 4 },
+      { "season": "2021/22", "club": "c1747-1907", "apps": 34, "goals": 4 },
+      { "season": "2022/23", "club": "c0489-1930", "apps": 3, "goals": 0 },
+      { "season": "2023", "club": "c0841-2004", "apps": 26, "goals": 4 },
+      { "season": "2024", "club": "c0841-2004", "apps": 22, "goals": 3 },
+      { "season": "2025", "club": "c0841-2004", "apps": 27, "goals": 2 },
+      { "season": "2025", "club": "c1817-1992", "apps": 31, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "GHA", "from": 2020, "to": 2020, "caps": 4, "goals": 0 },
+      { "team": "GHA", "from": 2021, "to": 2021, "caps": 1, "goals": 0 },
+      { "team": "GHA", "from": 2022, "to": 2022, "caps": 0, "goals": 0 },
+      { "team": "GHA", "from": 2023, "to": 2023, "caps": 1, "goals": 0 },
+      { "team": "GHA", "from": 2024, "to": 2024, "caps": 1, "goals": 0 },
+      { "team": "GHA", "from": 2025, "to": 2025, "caps": 6, "goals": 0 },
+      { "team": "GHA", "from": 2026, "to": 2026, "caps": 10, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IYD" }
+  }
+}

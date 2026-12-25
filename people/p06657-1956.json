@@ -1,0 +1,129 @@
+{
+  "name": { "known": "John Hjelmeland", "given": "John", "family": "Hjelmeland" },
+  "born": "1956",
+  "nationality": "NOR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1981,
+    "mainClub": "c1477-1921",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1974/75", "clubName": "Sporting Jingol", "apps": 10, "goals": 4 },
+      { "season": "1975/76", "clubName": "Sporting Jingol", "apps": 20, "goals": 5 },
+      { "season": "1976/77", "clubName": "Sporting Jingol", "apps": 31, "goals": 14 },
+      { "season": "1977/78", "club": "c0150-1903", "apps": 27, "goals": 5 },
+      { "season": "1978/79", "club": "c0150-1903", "apps": 28, "goals": 8 },
+      { "season": "1979/80", "club": "c0150-1903", "apps": 25, "goals": 6 },
+      { "season": "1980/81", "club": "c0150-1903", "apps": 29, "goals": 5 },
+      { "season": "1981/82", "club": "c1799-1910", "apps": 27, "goals": 5 },
+      { "season": "1982/83", "club": "c1799-1910", "apps": 28, "goals": 5 },
+      { "season": "1983/84", "club": "c1799-1910", "apps": 27, "goals": 2 },
+      { "season": "1984/85", "club": "c1477-1921", "apps": 25, "goals": 0 },
+      { "season": "1985/86", "club": "c1477-1921", "apps": 27, "goals": 4 },
+      { "season": "1986/87", "club": "c1477-1921", "apps": 28, "goals": 4 },
+      { "season": "1987/88", "club": "c1477-1921", "apps": 26, "goals": 4 },
+      { "season": "1988/89", "club": "c1729-1910", "apps": 14, "goals": 2 },
+      { "season": "1989/90", "club": "c1729-1910", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "squad": "U21", "from": 1978, "to": 1978 },
+      { "team": "NOR", "squad": "U21", "from": 1979, "to": 1979 },
+      { "team": "NOR", "squad": "U21", "from": 1980, "to": 1980 },
+      { "team": "NOR", "from": 1981, "to": 1981, "caps": 4, "goals": 1 },
+      { "team": "NOR", "from": 1982, "to": 1982 },
+      { "team": "NOR", "from": 1983, "to": 1983, "caps": 3, "goals": 0 },
+      { "team": "NOR", "from": 1984, "to": 1984, "caps": 10, "goals": 4 },
+      { "team": "NOR", "from": 1985, "to": 1985, "caps": 7, "goals": 2 },
+      { "team": "NOR", "from": 1986, "to": 1986, "caps": 10, "goals": 1 },
+      { "team": "NOR", "from": 1987, "to": 1987, "caps": 7, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SAS" }
+  }
+}

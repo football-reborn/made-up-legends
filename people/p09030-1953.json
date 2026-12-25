@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Atanas Kovachev", "given": "Atanas", "family": "Kovachev" },
+  "born": "1953",
+  "nationality": "BUL",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1980,
+    "mainClub": "c1156-1909",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1971/72", "club": "c1156-1909" },
+      { "season": "1972/73", "club": "c1156-1909" },
+      { "season": "1973/74", "clubName": "Stade Montmont" },
+      { "season": "1974/75", "club": "c1155-1909", "apps": 31, "goals": 0 },
+      { "season": "1975/76", "club": "c1443-1915", "apps": 21, "goals": 0 },
+      { "season": "1976/77", "club": "c0870-1906" },
+      { "season": "1977/78", "club": "c0870-1906" },
+      { "season": "1978/79", "club": "c1156-1909" },
+      { "season": "1979/80", "club": "c1156-1909" },
+      { "season": "1980/81", "club": "c1156-1909" },
+      { "season": "1980/81", "club": "c1712-1908", "apps": 10, "goals": 0 },
+      { "season": "1980/81", "club": "c0119-1909", "apps": 25, "goals": 0 },
+      { "season": "1981/82", "club": "c1156-1909" },
+      { "season": "1981/82", "club": "c0119-1909", "apps": 28, "goals": 0 },
+      { "season": "1982/83", "club": "c0215-1900" },
+      { "season": "1983/84", "club": "c0215-1900" },
+      { "season": "1984/85", "club": "c1158-1903", "apps": 5, "goals": 0 },
+      { "season": "1986/87", "club": "c1443-1915", "apps": 25, "goals": 0 },
+      { "season": "1986/87", "club": "c0152-1927", "apps": 5, "goals": 0 },
+      { "season": "1988/89", "clubName": "Tiszaháza TE", "apps": 6, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HGO" }
+  }
+}

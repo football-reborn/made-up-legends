@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Rafael Llabrés", "given": "Rafael", "family": "Llabrés" },
+  "born": "1987",
+  "nationality": "ESP",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2014,
+    "mainClub": "c1796-1899",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c1799-1910", "apps": 7, "goals": 0 },
+      { "season": "2007/08", "club": "c1799-1910", "apps": 11, "goals": 0 },
+      { "season": "2008/09", "club": "c1799-1910", "apps": 14, "goals": 0 },
+      { "season": "2009/10", "club": "c1799-1910", "apps": 4, "goals": 0 },
+      { "season": "2009/10", "club": "c0215-1900", "apps": 14, "goals": 0 },
+      { "season": "2010/11", "club": "c1156-1909", "apps": 22, "goals": 0 },
+      { "season": "2011/12", "club": "c1797-1917", "apps": 32, "goals": 0 },
+      { "season": "2012/13", "club": "c1797-1917", "apps": 35, "goals": 0 },
+      { "season": "2013/14", "club": "c1796-1899", "apps": 28, "goals": 3 },
+      { "season": "2014/15", "club": "c1796-1899", "apps": 22, "goals": 0 },
+      { "season": "2015/16", "club": "c1796-1899", "apps": 17, "goals": 0 },
+      { "season": "2016/17", "club": "c1796-1899", "apps": 21, "goals": 0 },
+      { "season": "2017/18", "club": "c1796-1899", "apps": 18, "goals": 1 },
+      { "season": "2018/19", "club": "c1796-1899", "apps": 1, "goals": 0 },
+      { "season": "2018/19", "club": "c0122-2004", "apps": 13, "goals": 0 },
+      { "season": "2019/20", "club": "c1796-1899", "apps": 21, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "ESP", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "ESP", "squad": "U21", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HSR" }
+  }
+}

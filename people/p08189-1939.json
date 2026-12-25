@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Gianni Suárez", "given": "Gianni", "family": "Suárez" },
+  "born": "1939",
+  "nationality": "URU",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "LMF", "level": 1 },
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 1 },
+      { "position": "LAM", "level": 1 },
+      { "position": "CAM", "level": 2 },
+      { "position": "RAM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1965,
+    "mainClub": "c1510-1894",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 232,
+        "tackling": 213,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 250,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1956/57", "club": "c1139-1904", "apps": 2, "goals": 0 },
+      { "season": "1957/58", "club": "c1139-1904", "apps": 6, "goals": 0 },
+      { "season": "1958/59", "club": "c1139-1904", "apps": 14, "goals": 0 },
+      { "season": "1959/60", "club": "c1139-1904", "apps": 26, "goals": 1 },
+      { "season": "1960/61", "club": "c1139-1904", "apps": 25, "goals": 4 },
+      { "season": "1961/62", "club": "c1139-1904", "apps": 18, "goals": 0 },
+      { "season": "1961/62", "club": "c1510-1894", "apps": 4, "goals": 0 },
+      { "season": "1962/63", "club": "c1563-1898", "apps": 9, "goals": 1 },
+      { "season": "1962/63", "clubName": "FC Dutunu", "apps": 12, "goals": 1 },
+      { "season": "1963/64", "club": "c1563-1898", "apps": 18, "goals": 1 },
+      { "season": "1964/65", "clubName": "FC Dutunu", "apps": 4, "goals": 0 },
+      { "season": "1965/66", "club": "c0781-1915", "apps": 2, "goals": 0 },
+      { "season": "1966/67", "club": "c0781-1915", "apps": 24, "goals": 2 },
+      { "season": "1967/68", "club": "c0781-1915", "apps": 30, "goals": 2 },
+      { "season": "1968/69", "club": "c0781-1915", "apps": 11, "goals": 0 },
+      { "season": "1969/70", "club": "c0781-1915", "apps": 14, "goals": 0 },
+      { "season": "1970/71", "club": "c1695-1898", "apps": 25, "goals": 2 },
+      { "season": "1970/71", "club": "c1385-1945", "apps": 13, "goals": 0 },
+      { "season": "1970/71", "club": "c0978-1924", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "squad": "U17", "from": 1956, "to": 1956 },
+      { "team": "URU", "squad": "U17", "from": 1957, "to": 1957 },
+      { "team": "URU", "squad": "U19", "from": 1957, "to": 1957 },
+      { "team": "URU", "squad": "U20", "from": 1959, "to": 1959 },
+      { "team": "URU", "squad": "U21", "from": 1959, "to": 1959 },
+      { "team": "URU", "squad": "U21", "from": 1960, "to": 1960 },
+      { "team": "URU", "squad": "U21", "from": 1961, "to": 1961 },
+      { "team": "URU", "squad": "U21", "from": 1962, "to": 1962 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HET" }
+  }
+}

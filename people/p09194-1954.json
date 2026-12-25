@@ -1,0 +1,30 @@
+{
+  "name": { "known": "Samuel Neves", "given": "Samuel", "family": "Neves" },
+  "born": "1954",
+  "nationality": "BRA",
+  "coach": {
+    "stature": 137,
+    "formation": "3-4-1-2",
+    "otherFormations": ["4-6-0", "3-4-3", "4-1-4-1"],
+    "characteristics": { "mentality": 3, "developing": -1, "motivating": -1 },
+    "spells": [
+      { "team": "c1551-1865", "from": 1997, "to": 1998 },
+      { "teamName": "Union Sportive Courange", "from": 1998, "to": 1999 },
+      { "teamName": "Dongshan City", "from": 1999, "to": 2001 },
+      { "team": "c1326-1901", "from": 2001, "to": 2005 },
+      { "team": "c0193-2008", "from": 2005, "to": 2006 },
+      { "teamName": "Dongshan City", "from": 2006, "to": 2007 },
+      { "teamName": "Ashton Borough", "from": 2009, "to": 2011 },
+      { "teamName": "Associação Cerelo", "from": 2011, "to": 2011 },
+      { "teamName": "Unirea Peliani", "from": 2013, "to": 2013 },
+      { "teamName": "FC Mokbong", "from": 2013, "to": 2013 },
+      { "teamName": "Dunavár VSC", "from": 2014, "to": 2014 },
+      { "teamName": "Oakley Athletic", "from": 2014, "to": 2015 },
+      { "teamName": "Velocitas Rijnburg", "from": 2016, "to": 2019 },
+      { "teamName": "Sporting Seonae", "from": 2019, "to": 2021 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QOP" }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "name": { "known": "Dino de Albuquerque", "given": "Dino", "family": "de Albuquerque" },
+  "born": "1968",
+  "nationality": "BRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "CFW", "level": 2 },
+      { "position": "CAM", "level": 1 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 1994,
+    "mainClub": "c0621-1886",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 213,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 80,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 156,
+        "offTheBall": 80,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 232,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 213,
+        "gkPositioning": 213,
+        "distribution": 194,
+        "sweeping": 194,
+        "penaltySaving": 232
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 80,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1986/87", "club": "c0436-1891", "apps": 0, "goals": 0 },
+      { "season": "1987/88", "club": "c0436-1891", "apps": 0, "goals": 0 },
+      { "season": "1987/88", "club": "c0702-1880", "apps": 4, "goals": 0, "conceded": 1 },
+      { "season": "1987/88", "club": "c1302-1886", "apps": 15, "goals": 0 },
+      { "season": "1988/89", "club": "c0436-1891", "apps": 0, "goals": 0 },
+      { "season": "1988/89", "club": "c1302-1886", "apps": 14, "goals": 0, "conceded": 27 },
+      { "season": "1988/89", "clubName": "Entente Dar Zahra", "apps": 15, "goals": 0, "conceded": 12 },
+      { "season": "1989/90", "club": "c0436-1891", "apps": 7, "goals": 0, "conceded": 5 },
+      { "season": "1989/90", "club": "c0310-1896", "apps": 14, "goals": 0, "conceded": 14 },
+      { "season": "1989/90", "club": "c1240-1880", "apps": 9, "goals": 0, "conceded": 12 },
+      { "season": "1990/91", "club": "c0436-1891", "apps": 1, "goals": 0, "conceded": 1 },
+      { "season": "1991/92", "club": "c0309-1857", "apps": 43, "goals": 0, "conceded": 29 },
+      { "season": "1992/93", "club": "c1354-1914", "apps": 37, "goals": 0, "conceded": 51 },
+      { "season": "1993/94", "club": "c0621-1886", "apps": 46, "goals": 0, "conceded": 54 },
+      { "season": "1994/95", "club": "c0621-1886", "apps": 46, "goals": 0, "conceded": 48 },
+      { "season": "1995/96", "club": "c0621-1886", "apps": 46, "goals": 0, "conceded": 43 },
+      { "season": "1996/97", "club": "c0621-1886", "apps": 24, "goals": 0, "conceded": 37 },
+      { "season": "1997/98", "club": "c0621-1886", "apps": 38, "goals": 0, "conceded": 36 },
+      { "season": "1998/99", "club": "c0621-1886", "apps": 30, "goals": 0, "conceded": 47 },
+      { "season": "1999/00", "club": "c0621-1886", "apps": 33, "goals": 0, "conceded": 47 },
+      { "season": "2000/01", "club": "c0621-1886", "apps": 38, "goals": 0, "conceded": 48 },
+      { "season": "2001/02", "club": "c0621-1886", "apps": 38, "goals": 0, "conceded": 41 },
+      { "season": "2002/03", "club": "c0621-1886", "apps": 38, "goals": 0, "conceded": 50 },
+      { "season": "2003/04", "club": "c0621-1886", "apps": 37, "goals": 0, "conceded": 58 },
+      { "season": "2004/05", "club": "c0494-1906", "apps": 36, "goals": 0, "conceded": 35 },
+      { "season": "2005/06", "club": "c0495-1913", "apps": 31, "goals": 0, "conceded": 31 },
+      { "season": "2006/07", "club": "c1038-1892", "apps": 32, "goals": 0, "conceded": 20 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U19", "from": 1986, "to": 1986 },
+      { "team": "BRA", "squad": "U19", "from": 1987, "to": 1987 },
+      { "team": "BRA", "squad": "U20", "from": 1988, "to": 1988 },
+      { "team": "BRA", "squad": "U21", "from": 1989, "to": 1989 },
+      { "team": "BRA", "squad": "U21", "from": 1990, "to": 1990 },
+      { "team": "BRA", "from": 1995, "to": 1995, "caps": 3, "goals": 0, "conceded": 2 },
+      { "team": "BRA", "from": 1996, "to": 1996, "caps": 8, "goals": 0, "conceded": 6 },
+      { "team": "BRA", "from": 1997, "to": 1997, "caps": 9, "goals": 0, "conceded": 10 },
+      { "team": "BRA", "from": 1998, "to": 1998, "caps": 7, "goals": 0, "conceded": 8 },
+      { "team": "BRA", "from": 1999, "to": 1999, "caps": 8, "goals": 0, "conceded": 4 },
+      { "team": "BRA", "from": 2000, "to": 2000, "caps": 12, "goals": 0, "conceded": 3 },
+      { "team": "BRA", "from": 2001, "to": 2001, "caps": 9, "goals": 0, "conceded": 9 },
+      { "team": "BRA", "from": 2002, "to": 2002, "caps": 6, "goals": 0, "conceded": 7 },
+      { "team": "BRA", "from": 2003, "to": 2003, "caps": 19, "goals": 0, "conceded": 12 },
+      { "team": "BRA", "from": 2004, "to": 2004, "caps": 12, "goals": 0, "conceded": 11 },
+      { "team": "BRA", "from": 2005, "to": 2005, "caps": 11, "goals": 0, "conceded": 9 },
+      { "team": "BRA", "from": 2006, "to": 2006, "caps": 11, "goals": 0, "conceded": 9 },
+      { "team": "BRA", "from": 2007, "to": 2007, "caps": 10, "goals": 0, "conceded": 13 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CRP" }
+  }
+}

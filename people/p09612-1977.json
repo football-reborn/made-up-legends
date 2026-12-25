@@ -1,0 +1,150 @@
+{
+  "name": { "known": "Valeri Lopatkin", "given": "Valeri", "family": "Lopatkin" },
+  "born": "1977",
+  "nationality": "RUS",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2003,
+    "mainClub": "c0630-1886",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 213,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1996", "club": "c1488-1974", "apps": 20, "goals": 5 },
+      { "season": "1997", "club": "c1488-1974", "apps": 21, "goals": 9 },
+      { "season": "1998", "club": "c1488-1974", "apps": 24, "goals": 10 },
+      { "season": "1999", "club": "c1488-1974", "apps": 13, "goals": 8 },
+      { "season": "1999/00", "club": "c0812-1900", "apps": 6, "goals": 1 },
+      { "season": "2000", "club": "c1488-1974", "apps": 27, "goals": 26 },
+      { "season": "2000/01", "club": "c0630-1886", "apps": 16, "goals": 3 },
+      { "season": "2001/02", "club": "c0630-1886", "apps": 29, "goals": 2 },
+      { "season": "2002/03", "club": "c0630-1886", "apps": 31, "goals": 7 },
+      { "season": "2003/04", "club": "c0630-1886", "apps": 21, "goals": 1 },
+      { "season": "2004/05", "club": "c1512-1898", "apps": 30, "goals": 11 },
+      { "season": "2005/06", "club": "c1512-1898", "apps": 8, "goals": 1 },
+      { "season": "2006", "club": "c0518-1953", "apps": 27, "goals": 6 },
+      { "season": "2007", "club": "c0518-1953", "apps": 32, "goals": 4 },
+      { "season": "2008", "club": "c0518-1953", "apps": 4, "goals": 0 },
+      { "season": "2008", "club": "c0735-1997", "apps": 12, "goals": 4 },
+      { "season": "2009", "club": "c0968-1989", "apps": 28, "goals": 8 },
+      { "season": "2010", "club": "c0968-1989", "apps": 18, "goals": 1 },
+      { "season": "2011", "club": "c0552-1965", "apps": 41, "goals": 11 },
+      { "season": "2012", "club": "c0552-1965", "apps": 0, "goals": 0 },
+      { "season": "2012", "clubName": "Radnik Volets", "apps": 21, "goals": 5 },
+      { "season": "2013", "clubName": "Radnik Volets", "apps": 33, "goals": 6 },
+      { "season": "2014", "clubName": "CF Navamonte" },
+      { "season": "2015", "clubName": "CF Navamonte" },
+      { "season": "2016", "clubName": "CF Navamonte", "apps": 17, "goals": 11 },
+      { "season": "2017", "clubName": "CF Navamonte", "apps": 11, "goals": 7 },
+      { "season": "2018", "clubName": "CF Navamonte", "apps": 4, "goals": 5 },
+      { "season": "2019", "clubName": "CF Navamonte", "apps": 15, "goals": 5 },
+      { "season": "2020", "clubName": "CF Navamonte", "apps": 13, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "squad": "U20", "from": 1996, "to": 1996 },
+      { "team": "RUS", "squad": "U20", "from": 1997, "to": 1997 },
+      { "team": "RUS", "squad": "U23", "from": 1996, "to": 1996 },
+      { "team": "RUS", "squad": "U23", "from": 1997, "to": 1997 },
+      { "team": "RUS", "squad": "U23", "from": 1998, "to": 1998 },
+      { "team": "RUS", "from": 1996, "to": 1996, "caps": 3, "goals": 0 },
+      { "team": "RUS", "from": 1998, "to": 1998, "caps": 12, "goals": 8 },
+      { "team": "RUS", "from": 1999, "to": 1999, "caps": 5, "goals": 0 },
+      { "team": "RUS", "from": 2000, "to": 2000, "caps": 5, "goals": 1 },
+      { "team": "RUS", "from": 2001, "to": 2001, "caps": 7, "goals": 1 },
+      { "team": "RUS", "from": 2002, "to": 2002, "caps": 4, "goals": 1 },
+      { "team": "RUS", "from": 2003, "to": 2003, "caps": 7, "goals": 3 },
+      { "team": "RUS", "from": 2004, "to": 2004, "caps": 5, "goals": 4 },
+      { "team": "RUS", "from": 2005, "to": 2005, "caps": 9, "goals": 6 },
+      { "team": "RUS", "from": 2006, "to": 2006, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WQN" }
+  }
+}

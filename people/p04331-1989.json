@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Juan Trujillo", "given": "Juan", "family": "Trujillo" },
+  "born": "1989",
+  "nationality": "ESP",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2015,
+    "mainClub": "c0630-1886",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 80,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 99,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c0630-1886" },
+      { "season": "2010/11", "club": "c0630-1886" },
+      { "season": "2011/12", "club": "c0630-1886" },
+      { "season": "2012/13", "club": "c0630-1886" },
+      { "season": "2013/14", "club": "c0630-1886" },
+      { "season": "2014/15", "club": "c0630-1886" },
+      { "season": "2015/16", "club": "c0630-1886" },
+      { "season": "2016/17", "club": "c0630-1886" },
+      { "season": "2017/18", "club": "c0630-1886" },
+      { "season": "2018/19", "club": "c0630-1886" },
+      { "season": "2019/20", "club": "c0630-1886" },
+      { "season": "2020/21", "club": "c0630-1886" },
+      { "season": "2021/22", "club": "c0630-1886" },
+      { "season": "2022/23", "clubName": "VfL Schöntal" },
+      { "season": "2023/24", "clubName": "VfL Schöntal" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "ESP", "squad": "U21", "from": 2010, "to": 2010 },
+      { "team": "ESP", "squad": "U21", "from": 2011, "to": 2011 },
+      { "team": "ESP", "squad": "U21", "from": 2012, "to": 2012 },
+      { "team": "ESP", "squad": "U21", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SBL" }
+  }
+}

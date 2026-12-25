@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Denys Burlak", "given": "Denys", "family": "Burlak" },
+  "born": "2003",
+  "nationality": "UKR",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2026,
+    "mainClub": "c0886-1910",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 232,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 250,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 250,
+        "vision": 232,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0436-1891" },
+      { "season": "2020/21", "club": "c0436-1891" },
+      { "season": "2021/22", "club": "c0436-1891", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "club": "c0436-1891", "apps": 4, "goals": 0 },
+      { "season": "2023/24", "club": "c0436-1891", "apps": 14, "goals": 0 },
+      { "season": "2024/25", "club": "c0436-1891", "apps": 1, "goals": 0 },
+      { "season": "2024/25", "club": "c0886-1910", "apps": 33, "goals": 22 },
+      { "season": "2025/26", "club": "c0886-1910", "apps": 37, "goals": 15 },
+      { "season": "2026/27", "club": "c0886-1910", "apps": 26, "goals": 10 }
+    ],
+    "nationalTeam": [
+      { "team": "UKR", "squad": "U16", "from": 2018, "to": 2018 },
+      { "team": "UKR", "squad": "U18", "from": 2020, "to": 2020 },
+      { "team": "UKR", "squad": "U17", "from": 2020, "to": 2020 },
+      { "team": "UKR", "squad": "U21", "from": 2022, "to": 2022 },
+      { "team": "UKR", "squad": "U21", "from": 2023, "to": 2023 },
+      { "team": "UKR", "squad": "U21", "from": 2024, "to": 2024 },
+      { "team": "UKR", "from": 2024, "to": 2024, "caps": 2, "goals": 1 },
+      { "team": "UKR", "from": 2025, "to": 2025, "caps": 9, "goals": 1 },
+      { "team": "UKR", "from": 2026, "to": 2026, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LDO" }
+  }
+}

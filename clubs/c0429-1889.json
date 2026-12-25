@@ -1,0 +1,17 @@
+{
+  "name": "Elmbridge Athletic",
+  "shortName": "ELM",
+  "country": "ENG",
+  "founded": "1889",
+  "colours": { "primary": "#50b04a", "secondary": "#88282e" },
+  "crest": { "partition": "per-fess", "charge": "lupa" },
+  "kits": [
+    {
+      "home": { "shirt": "#50b04a", "shorts": "#88282e", "socks": "#50b04a" },
+      "away": { "shirt": "#88282e", "shorts": "#50b04a", "socks": "#88282e" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Clarona Liliorum", "cloneShortName": "CLA" }
+  }
+}

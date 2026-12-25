@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Johan Kleijn", "given": "Johan", "family": "Kleijn" },
+  "born": "1973",
+  "nationality": "NED",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2004,
+    "mainClub": "c1774-1898",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 23,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 232,
+        "heading": 194,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 250,
+        "balance": 232,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 232,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 250,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 232,
+        "roleLearning": 232,
+        "consistency": 250,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1990/91", "club": "c0391-1945" },
+      { "season": "1991/92", "club": "c0391-1945" },
+      { "season": "1992/93", "club": "c0391-1945" },
+      { "season": "1993/94", "club": "c0391-1945" },
+      { "season": "1994/95", "club": "c1377-1953" },
+      { "season": "1995/96", "club": "c1377-1953" },
+      { "season": "1996/97", "club": "c1377-1953" },
+      { "season": "1997/98", "club": "c1377-1953" },
+      { "season": "1998/99", "club": "c1774-1898" },
+      { "season": "1999/00", "club": "c1774-1898" },
+      { "season": "2000/01", "club": "c1774-1898" },
+      { "season": "2001/02", "club": "c1553-1901" },
+      { "season": "2002/03", "club": "c1553-1901" },
+      { "season": "2003/04", "club": "c1553-1901" },
+      { "season": "2004/05", "club": "c1553-1901" },
+      { "season": "2005/06", "club": "c1640-1904" },
+      { "season": "2006/07", "club": "c0210-1888" },
+      { "season": "2007/08", "club": "c0435-1886" },
+      { "season": "2007/08", "club": "c1411-1913", "apps": 27, "goals": 1 },
+      { "season": "2008/09", "club": "c1377-1953", "apps": 15, "goals": 1 },
+      { "season": "2010/11", "club": "c1411-1913", "apps": 20, "goals": 2 },
+      { "season": "2011/12", "club": "c1411-1913", "apps": 13, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1997, "to": 1997, "caps": 3, "goals": 0 },
+      { "team": "NED", "from": 1998, "to": 1998, "caps": 5, "goals": 0 },
+      { "team": "NED", "from": 1999, "to": 1999, "caps": 7, "goals": 2 },
+      { "team": "NED", "from": 2000, "to": 2000, "caps": 11, "goals": 3 },
+      { "team": "NED", "from": 2001, "to": 2001, "caps": 4, "goals": 0 },
+      { "team": "NED", "from": 2002, "to": 2002, "caps": 9, "goals": 2 },
+      { "team": "NED", "from": 2003, "to": 2003, "caps": 7, "goals": 0 },
+      { "team": "NED", "from": 2004, "to": 2004, "caps": 7, "goals": 0 },
+      { "team": "NED", "from": 2005, "to": 2005, "caps": 7, "goals": 0 },
+      { "team": "NED", "from": 2006, "to": 2006, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PFJ" }
+  }
+}

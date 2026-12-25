@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Steven Haegel", "given": "Steven", "family": "Haegel" },
+  "born": "1980",
+  "nationality": "FRA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2006,
+    "mainClub": "c0553-1971",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1997/98", "club": "c1738-1907" },
+      { "season": "1998/99", "club": "c1738-1907" },
+      { "season": "1999/00", "club": "c1738-1907" },
+      { "season": "2000/01", "club": "c1738-1907" },
+      { "season": "2001/02", "club": "c1738-1907" },
+      { "season": "2002/03", "club": "c1738-1907" },
+      { "season": "2003/04", "club": "c1738-1907" },
+      { "season": "2004/05", "club": "c1738-1907" },
+      { "season": "2005/06", "club": "c0553-1971", "apps": 33, "goals": 6 },
+      { "season": "2006/07", "club": "c0553-1971", "apps": 9, "goals": 1 },
+      { "season": "2007/08", "club": "c1738-1907" },
+      { "season": "2007", "clubName": "Zorya Lugograd", "apps": 22, "goals": 3 },
+      { "season": "2007", "clubName": "Jeunesse Montcourt" },
+      { "season": "2008/09", "club": "c1738-1907" },
+      { "season": "2009/10", "club": "c1738-1907" },
+      { "season": "2010/11", "club": "c1738-1907" },
+      { "season": "2011/12", "club": "c1738-1907" },
+      { "season": "2012/13", "club": "c1738-1907" },
+      { "season": "2013/14", "club": "c1738-1907" },
+      { "season": "2014/15", "club": "c1738-1907" },
+      { "season": "2015/16", "club": "c1738-1907" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1998, "to": 1998 },
+      { "team": "FRA", "from": 1999, "to": 1999 },
+      { "team": "FRA", "from": 2000, "to": 2000 },
+      { "team": "FRA", "from": 2001, "to": 2001 },
+      { "team": "FRA", "from": 2002, "to": 2002 },
+      { "team": "FRA", "from": 2003, "to": 2003 },
+      { "team": "FRA", "from": 2004, "to": 2004 },
+      { "team": "FRA", "from": 2005, "to": 2005 },
+      { "team": "FRA", "from": 2006, "to": 2006 },
+      { "team": "FRA", "from": 2007, "to": 2007 },
+      { "team": "FRA", "from": 2008, "to": 2008 },
+      { "team": "FRA", "from": 2009, "to": 2009 },
+      { "team": "FRA", "from": 2010, "to": 2010 },
+      { "team": "FRA", "from": 2011, "to": 2011 },
+      { "team": "FRA", "from": 2012, "to": 2012 },
+      { "team": "FRA", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SIZ" }
+  }
+}

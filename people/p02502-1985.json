@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Didier Doumbia", "given": "Didier", "family": "Doumbia" },
+  "born": "1985",
+  "nationality": "CIV",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LFW", "level": 3 },
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2011,
+    "mainClub": "c1326-1901",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2001/02", "clubName": "Associação Alvaedo", "apps": 5, "goals": 0 },
+      { "season": "2002/03", "clubName": "Associação Alvaedo", "apps": 23, "goals": 3 },
+      { "season": "2003/04", "clubName": "Associação Alvaedo", "apps": 15, "goals": 1 },
+      { "season": "2004/05", "club": "c1283-1915", "apps": 28, "goals": 6 },
+      { "season": "2005/06", "club": "c1283-1915", "apps": 32, "goals": 14 },
+      { "season": "2006/07", "club": "c1326-1901" },
+      { "season": "2007/08", "club": "c1326-1901" },
+      { "season": "2008/09", "club": "c1326-1901" },
+      { "season": "2009/10", "club": "c1326-1901" },
+      { "season": "2010/11", "club": "c1326-1901" },
+      { "season": "2011/12", "club": "c0192-1906" },
+      { "season": "2012/13", "club": "c0192-1906" },
+      { "season": "2013/14", "club": "c1326-1901" },
+      { "season": "2014/15", "club": "c1018-1917" },
+      { "season": "2014/15", "club": "c1326-1901" },
+      { "season": "2015/16", "club": "c1326-1901" },
+      { "season": "2016/17", "club": "c1788-2004" },
+      { "season": "2017/18", "club": "c0627-1899" },
+      { "season": "2018/19", "clubName": "Associação Alvaedo" },
+      { "season": "2019/20", "club": "c1709-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "squad": "U21", "from": 2004, "to": 2004 },
+      { "team": "CIV", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "CIV", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "CIV", "squad": "U21", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NOB" }
+  }
+}

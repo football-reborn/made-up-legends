@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Antônio Vázquez", "given": "Antônio", "family": "Vázquez" },
+  "born": "1963",
+  "nationality": "MEX",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1989,
+    "mainClub": "c1057-1949",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1979/80", "club": "c0656-1928" },
+      { "season": "1980/81", "club": "c0656-1928" },
+      { "season": "1981/82", "club": "c0656-1928" },
+      { "season": "1982/83", "club": "c0656-1928" },
+      { "season": "1983/84", "club": "c0656-1928" },
+      { "season": "1984/85", "club": "c0656-1928" },
+      { "season": "1985/86", "club": "c1057-1949" },
+      { "season": "1986/87", "club": "c1057-1949" },
+      { "season": "1987/88", "club": "c1057-1949" },
+      { "season": "1988/89", "club": "c1057-1949" },
+      { "season": "1989/90", "club": "c1057-1949" },
+      { "season": "1990/91", "club": "c1057-1949" },
+      { "season": "1991/92", "club": "c1057-1949" },
+      { "season": "1992/93", "club": "c1057-1949" },
+      { "season": "1993/94", "club": "c1059-1922", "apps": 22, "goals": 1 },
+      { "season": "1994/95", "club": "c1059-1922", "apps": 24, "goals": 1 },
+      { "season": "1995/96", "club": "c1120-1989", "apps": 4, "goals": 0 },
+      { "season": "1996/97", "clubName": "Desportivo Gouoso" },
+      { "season": "1997/98", "club": "c1059-1922" },
+      { "season": "1998/99", "club": "c0656-1928", "apps": 17, "goals": 2 },
+      { "season": "1999/00", "club": "c0656-1928", "apps": 13, "goals": 1 },
+      { "season": "2000/01", "club": "c0656-1928", "apps": 7, "goals": 0 },
+      { "season": "2000/01", "clubName": "Club Rivenueva" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1983, "to": 1983, "caps": 9, "goals": 1 },
+      { "team": "MEX", "from": 1984, "to": 1984, "caps": 3, "goals": 1 },
+      { "team": "MEX", "from": 1985, "to": 1985, "caps": 6, "goals": 1 },
+      { "team": "MEX", "from": 1986, "to": 1986, "caps": 5, "goals": 1 },
+      { "team": "MEX", "from": 1987, "to": 1987, "caps": 3, "goals": 2 },
+      { "team": "MEX", "from": 1988, "to": 1988, "caps": 7, "goals": 1 },
+      { "team": "MEX", "from": 1989, "to": 1989, "caps": 2, "goals": 0 },
+      { "team": "MEX", "from": 1990, "to": 1990, "caps": 9, "goals": 6 },
+      { "team": "MEX", "from": 1991, "to": 1991, "caps": 0, "goals": 0 },
+      { "team": "MEX", "from": 1992, "to": 1992, "caps": 2, "goals": 0 },
+      { "team": "MEX", "from": 1993, "to": 1993, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PLO" }
+  }
+}

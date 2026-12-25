@@ -1,0 +1,109 @@
+{
+  "name": { "known": "Hans van der Hulst", "given": "Hans", "family": "van der Hulst" },
+  "born": "1995",
+  "nationality": "NED",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "c1116-1915",
+    "categories": {
+      "technical": 80,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 194,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 118,
+        "crossing": 61,
+        "heading": 99,
+        "tackling": 42,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 175,
+        "distribution": 175,
+        "sweeping": 213,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 99,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c1116-1915" },
+      { "season": "2020/21", "club": "c1116-1915" },
+      { "season": "2021/22", "club": "c1116-1915" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2020, "to": 2020 },
+      { "team": "NED", "from": 2021, "to": 2021 },
+      { "team": "NED", "from": 2022, "to": 2022 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NYL" }
+  }
+}

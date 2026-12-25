@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Angelo Orlandi", "given": "Angelo", "family": "Orlandi" },
+  "born": "1966",
+  "nationality": "ITA",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1992,
+    "mainClub": "c1666-1899",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 232,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1984/85", "clubName": "Csoregyház TE" },
+      { "season": "1985/86", "clubName": "Csoregyház TE" },
+      { "season": "1985/86", "club": "c0379-1922", "apps": 9, "goals": 0 },
+      { "season": "1986/87", "club": "c0379-1922", "apps": 35, "goals": 3 },
+      { "season": "1987/88", "club": "c1666-1899" },
+      { "season": "1988/89", "club": "c1666-1899" },
+      { "season": "1989/90", "club": "c1666-1899" },
+      { "season": "1990/91", "club": "c1666-1899" },
+      { "season": "1990/91", "club": "c0371-1915", "apps": 25, "goals": 2 },
+      { "season": "1991/92", "club": "c1666-1899" },
+      { "season": "1992/93", "club": "c1666-1899" },
+      { "season": "1993/94", "club": "c0367-1979" },
+      { "season": "1994/95", "club": "c0367-1979" },
+      { "season": "1995/96", "club": "c0367-1979" },
+      { "season": "1996/97", "club": "c0367-1979" },
+      { "season": "1997/98", "club": "c0367-1979" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U23", "from": 1987, "to": 1987 },
+      { "team": "ITA", "squad": "U21", "from": 1988, "to": 1988 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DOS" }
+  }
+}

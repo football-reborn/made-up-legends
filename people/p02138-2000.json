@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Seny Bassène", "given": "Seny", "family": "Bassène" },
+  "born": "2000",
+  "nationality": "SEN",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2026,
+    "mainClub": "c1814-1892",
+    "categories": {
+      "technical": 213,
+      "physical": 232,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 250,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 232,
+        "anticipation": 250,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 250,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c1852-1925", "apps": 3, "goals": 0 },
+      { "season": "2018/19", "club": "c1852-1925", "apps": 5, "goals": 0 },
+      { "season": "2019/20", "club": "c1852-1925", "apps": 18, "goals": 1 },
+      { "season": "2020/21", "club": "c1852-1925", "apps": 0, "goals": 0 },
+      { "season": "2021/22", "club": "c1852-1925", "apps": 20, "goals": 0 },
+      { "season": "2022/23", "club": "c0950-1901", "apps": 32, "goals": 8 },
+      { "season": "2023/24", "club": "c0950-1901", "apps": 32, "goals": 0 },
+      { "season": "2024/25", "club": "c0950-1901", "apps": 23, "goals": 1 },
+      { "season": "2025/26", "club": "c0950-1901", "apps": 1, "goals": 0 },
+      { "season": "2025/26", "club": "c1814-1892", "apps": 43, "goals": 5 },
+      { "season": "2026/27", "club": "c1814-1892", "apps": 38, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "from": 2026, "to": 2026, "caps": 8, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NKP" }
+  }
+}

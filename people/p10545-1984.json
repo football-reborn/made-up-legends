@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Dariusz Urban", "given": "Dariusz", "family": "Urban" },
+  "born": "1984",
+  "nationality": "POL",
+  "appearance": { "height": 196 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "c0691-1900",
+    "categories": {
+      "technical": 23,
+      "physical": 80,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 23,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 23,
+        "acceleration": 42,
+        "agility": 80,
+        "balance": 61,
+        "strength": 61,
+        "stamina": 80,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 23,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 80,
+        "sweeping": 80,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 42,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2005", "club": "c0691-1900", "apps": 4, "goals": 0 },
+      { "season": "2006", "club": "c0691-1900", "apps": 1, "goals": 0 },
+      { "season": "2007", "club": "c0691-1900", "apps": 12, "goals": 0 },
+      { "season": "2008", "club": "c0691-1900", "apps": 20, "goals": 0 },
+      { "season": "2009", "club": "c0691-1900", "apps": 21, "goals": 0 },
+      { "season": "2010", "club": "c0691-1900", "apps": 13, "goals": 0 },
+      { "season": "2011", "club": "c0691-1900", "apps": 14, "goals": 0 },
+      { "season": "2012", "club": "c0691-1900", "apps": 15, "goals": 0 },
+      { "season": "2013", "club": "c0691-1900", "apps": 20, "goals": 0 },
+      { "season": "2014", "club": "c0690-1915", "apps": 11, "goals": 0 },
+      { "season": "2015", "club": "c0461-1918", "apps": 20, "goals": 0 },
+      { "season": "2016", "club": "c0685-1912" },
+      { "season": "2016", "club": "c0064-1903", "apps": 24, "goals": 0 },
+      { "season": "2017", "clubName": "Sarıtepe İdman Yurdu" },
+      { "season": "2018", "club": "c0691-1900" },
+      { "season": "2018", "club": "c1430-1905" },
+      { "season": "2019", "club": "c1837-1919" },
+      { "season": "2019/20", "clubName": "CD Rivedor" }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "squad": "U17", "from": 2001, "to": 2001 },
+      { "team": "POL", "squad": "U20", "from": 2002, "to": 2002 },
+      { "team": "POL", "squad": "U20", "from": 2003, "to": 2003 },
+      { "team": "POL", "from": 2009, "to": 2009 },
+      { "team": "POL", "from": 2010, "to": 2010 },
+      { "team": "POL", "from": 2011, "to": 2011 },
+      { "team": "POL", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SAD" }
+  }
+}

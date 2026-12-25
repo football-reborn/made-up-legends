@@ -1,0 +1,17 @@
+{
+  "name": "Lokomotiv Slavsk",
+  "shortName": "SLK",
+  "country": "BLR",
+  "founded": "1960",
+  "colours": { "primary": "#3a72c8", "secondary": "#88282e" },
+  "crest": { "partition": "per-pale", "charge": "gladius" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#88282e", "socks": "#3a72c8" },
+      "away": { "shirt": "#88282e", "shorts": "#3a72c8", "socks": "#88282e" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Valventum Portuum", "cloneShortName": "YZT" }
+  }
+}

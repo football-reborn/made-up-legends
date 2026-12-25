@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Aurelio Cáceres", "given": "Aurelio", "family": "Cáceres" },
+  "born": "1896",
+  "nationality": "PAR",
+  "appearance": { "height": 169 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1922,
+    "mainClub": "c1738-1907",
+    "categories": {
+      "technical": 99,
+      "physical": 156,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 194,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 23,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 80,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 61,
+        "decisions": 99,
+        "communication": 61,
+        "gameReading": 137,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1915", "club": "c1654-1906" },
+      { "season": "1916", "club": "c1654-1906" },
+      { "season": "1917", "club": "c1654-1906" },
+      { "season": "1918", "club": "c1654-1906" },
+      { "season": "1918/19", "club": "c1762-1888", "apps": 22, "goals": 14 },
+      { "season": "1919", "club": "c1654-1906", "apps": 8, "goals": 2 },
+      { "season": "1920", "club": "c1654-1906", "apps": 17, "goals": 12 },
+      { "season": "1920/21", "club": "c1738-1907", "apps": 26, "goals": 13 },
+      { "season": "1921/22", "club": "c1738-1907", "apps": 27, "goals": 6 },
+      { "season": "1922/23", "club": "c1738-1907", "apps": 32, "goals": 33 },
+      { "season": "1923/24", "club": "c1738-1907", "apps": 14, "goals": 3 },
+      { "season": "1924/25", "club": "c1738-1907", "apps": 22, "goals": 9 },
+      { "season": "1925", "club": "c1360-1910" },
+      { "season": "1926", "club": "c1360-1910" },
+      { "season": "1927", "club": "c1360-1910" },
+      { "season": "1928", "club": "c1360-1910" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1917, "to": 1917, "caps": 2, "goals": 1 },
+      { "team": "PAR", "from": 1918, "to": 1918, "caps": 4, "goals": 1 },
+      { "team": "PAR", "from": 1919, "to": 1919, "caps": 5, "goals": 1 },
+      { "team": "PAR", "from": 1920, "to": 1920, "caps": 6, "goals": 2 },
+      { "team": "PAR", "from": 1921, "to": 1921, "caps": 1, "goals": 2 },
+      { "team": "PAR", "from": 1922, "to": 1922, "caps": 9, "goals": 2 },
+      { "team": "PAR", "from": 1923, "to": 1923, "caps": 4, "goals": 1 },
+      { "team": "PAR", "from": 1924, "to": 1924 },
+      { "team": "PAR", "from": 1925, "to": 1925 }
+    ]
+  },
+  "coach": {
+    "stature": 99,
+    "formation": "2-3-5",
+    "characteristics": { "mentality": 5, "developing": -1, "motivating": -1 },
+    "spells": [
+      { "team": "c0865-1887", "from": 1930, "to": 1935 },
+      { "team": "c1455-1872", "from": 1935, "to": 1939 },
+      { "team": "c1587-1889", "from": 1941, "to": 1943 },
+      { "team": "c1038-1892", "from": 1945, "to": 1946 },
+      { "team": "c0865-1887", "from": 1956, "to": 1956 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KHN" }
+  }
+}

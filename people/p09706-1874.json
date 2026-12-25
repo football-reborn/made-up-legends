@@ -1,0 +1,21 @@
+{
+  "name": { "known": "Steve McCann", "given": "Steve", "family": "McCann" },
+  "born": "1874",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "formation": "2-3-5",
+    "otherFormations": ["2-3-2-3", "3-2-2-3"],
+    "characteristics": { "mentality": 5, "developing": 1, "motivating": 2 },
+    "spells": [
+      { "team": "c1326-1901", "from": 1907, "to": 1915 },
+      { "teamName": "Racing Club Nuzo", "from": 1915, "to": 1916 },
+      { "team": "c1326-1901", "from": 1919, "to": 1920 },
+      { "team": "c1326-1901", "from": 1922, "to": 1922 },
+      { "team": "c1326-1901", "from": 1925, "to": 1925 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IMN" }
+  }
+}

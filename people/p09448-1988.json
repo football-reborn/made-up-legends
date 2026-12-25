@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Alan Tambovtsev", "given": "Alan", "family": "Tambovtsev" },
+  "born": "1988",
+  "nationality": "RUS",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "RDM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "CDF", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2014,
+    "mainClub": "c1251-1930",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 23,
+        "heading": 118,
+        "tackling": 232,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 137,
+        "decisions": 99,
+        "communication": 137,
+        "gameReading": 99,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2008", "club": "c1677-1931" },
+      { "season": "2009", "club": "c1677-1931" },
+      { "season": "2010", "club": "c1677-1931" },
+      { "season": "2011", "club": "c1101-1911" },
+      { "season": "2011/12", "club": "c0637-1911" },
+      { "season": "2012/13", "club": "c1251-1930", "apps": 22, "goals": 1 },
+      { "season": "2013/14", "club": "c1251-1930", "apps": 26, "goals": 1 },
+      { "season": "2014/15", "club": "c1251-1930", "apps": 19, "goals": 1 },
+      { "season": "2015/16", "club": "c1251-1930", "apps": 21, "goals": 0 },
+      { "season": "2016/17", "club": "c1251-1930", "apps": 5, "goals": 0 },
+      { "season": "2017/18", "club": "c1251-1930", "apps": 13, "goals": 0 },
+      { "season": "2018/19", "club": "c0766-1920", "apps": 29, "goals": 2 },
+      { "season": "2019/20", "club": "c0912-1900" },
+      { "season": "2020/21", "club": "c0912-1900" }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "from": 2009, "to": 2009 },
+      { "team": "RUS", "from": 2010, "to": 2010 },
+      { "team": "RUS", "from": 2011, "to": 2011 },
+      { "team": "RUS", "from": 2012, "to": 2012 },
+      { "team": "RUS", "from": 2013, "to": 2013 },
+      { "team": "RUS", "from": 2014, "to": 2014 },
+      { "team": "RUS", "from": 2015, "to": 2015 },
+      { "team": "RUS", "from": 2016, "to": 2016 },
+      { "team": "RUS", "from": 2017, "to": 2017 },
+      { "team": "RUS", "from": 2018, "to": 2018 },
+      { "team": "RUS", "from": 2019, "to": 2019 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HZH" }
+  }
+}

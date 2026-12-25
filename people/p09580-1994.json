@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Abdul Edeki", "given": "Abdul", "family": "Edeki" },
+  "born": "1994",
+  "nationality": "NGA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2019,
+    "mainClub": "c0982-2011",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "c0981-1927", "apps": 7, "goals": 0 },
+      { "season": "2014/15", "club": "c0981-1927", "apps": 10, "goals": 2 },
+      { "season": "2014/15", "club": "c0999-1908" },
+      { "season": "2015/16", "club": "c0999-1908", "apps": 0, "goals": 0 },
+      { "season": "2015/16", "club": "c0985-1997", "apps": 20, "goals": 1 },
+      { "season": "2015/16", "clubName": "Olympique Lanoux" },
+      { "season": "2016/17", "club": "c0999-1908", "apps": 19, "goals": 1 },
+      { "season": "2017/18", "club": "c0999-1908", "apps": 9, "goals": 1 },
+      { "season": "2018/19", "club": "c0999-1908", "apps": 17, "goals": 2 },
+      { "season": "2019/20", "club": "c0999-1908", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c0999-1908", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "clubName": "Atlético Itacema", "apps": 31, "goals": 4 },
+      { "season": "2021/22", "club": "c0999-1908" },
+      { "season": "2022/23", "clubName": "Atlético Itacema", "apps": 18, "goals": 1 },
+      { "season": "2022/23", "club": "c0999-1908" },
+      { "season": "2023/24", "club": "c0999-1908", "apps": 13, "goals": 0 },
+      { "season": "2024/25", "club": "c0999-1908", "apps": 0, "goals": 0 },
+      { "season": "2024/25", "club": "c0982-2011" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SJC" }
+  }
+}

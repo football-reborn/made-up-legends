@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Luis Gandolfo", "given": "Luis", "family": "Gandolfo" },
+  "born": "1987",
+  "nationality": "ARG",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2013,
+    "mainClub": "c0161-1906",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 232,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2007/08", "club": "c0452-1960", "apps": 29, "goals": 6 },
+      { "season": "2008/09", "club": "c0452-1960", "apps": 0, "goals": 0 },
+      { "season": "2009/10", "club": "c0452-1960", "apps": 30, "goals": 16 },
+      { "season": "2010/11", "club": "c0161-1906", "apps": 34, "goals": 29 },
+      { "season": "2011/12", "club": "c0161-1906", "apps": 31, "goals": 10 },
+      { "season": "2012/13", "club": "c0161-1906", "apps": 19, "goals": 13 },
+      { "season": "2013/14", "club": "c0161-1906", "apps": 25, "goals": 25 },
+      { "season": "2014/15", "club": "c0161-1906", "apps": 18, "goals": 14 },
+      { "season": "2015/16", "club": "c0161-1906", "apps": 17, "goals": 14 },
+      { "season": "2016/17", "club": "c0161-1906", "apps": 34, "goals": 27 },
+      { "season": "2017/18", "club": "c0161-1906", "apps": 32, "goals": 8 },
+      { "season": "2018/19", "club": "c0058-1930", "apps": 22, "goals": 9 },
+      { "season": "2019/20", "club": "c0058-1930", "apps": 25, "goals": 16 },
+      { "season": "2020/21", "club": "c0058-1930", "apps": 16, "goals": 7 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2014, "to": 2014, "caps": 7, "goals": 0 },
+      { "team": "ARG", "from": 2015, "to": 2015, "caps": 1, "goals": 0 },
+      { "team": "ARG", "from": 2016, "to": 2016, "caps": 4, "goals": 1 },
+      { "team": "ARG", "from": 2017, "to": 2017, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EBN" }
+  }
+}

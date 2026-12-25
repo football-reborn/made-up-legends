@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Denis Baah", "given": "Denis", "family": "Baah" },
+  "born": "1985",
+  "nationality": "GHA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2011,
+    "mainClub": "c0003-1911",
+    "categories": {
+      "technical": 42,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 61,
+        "heading": 23,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 42,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 232,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 232,
+        "distribution": 118,
+        "sweeping": 80,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2005/06", "club": "c1506-1881" },
+      { "season": "2006/07", "club": "c1506-1881" },
+      { "season": "2007/08", "club": "c1506-1881" },
+      { "season": "2008/09", "club": "c1506-1881" },
+      { "season": "2009/10", "club": "c0003-1911" },
+      { "season": "2010/11", "club": "c0003-1911" },
+      { "season": "2011/12", "club": "c0003-1911" },
+      { "season": "2012/13", "club": "c0003-1911" },
+      { "season": "2013/14", "club": "c0003-1911" },
+      { "season": "2014/15", "club": "c0003-1911" },
+      { "season": "2015/16", "club": "c0003-1911" }
+    ],
+    "nationalTeam": [
+      { "team": "GHA", "from": 2010, "to": 2010 },
+      { "team": "GHA", "from": 2011, "to": 2011 },
+      { "team": "GHA", "from": 2012, "to": 2012 },
+      { "team": "GHA", "from": 2013, "to": 2013 },
+      { "team": "GHA", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BIU" }
+  }
+}

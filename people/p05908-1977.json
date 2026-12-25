@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Marcos Grinberg", "given": "Marcos", "family": "Grinberg" },
+  "born": "1977",
+  "nationality": "ARG",
+  "appearance": { "height": 196 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2010,
+    "mainClub": "c0874-1993",
+    "categories": {
+      "technical": 80,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 194,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 42,
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 194,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 232,
+        "oneOnOnes": 213,
+        "gkPositioning": 194,
+        "distribution": 175,
+        "sweeping": 156,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1996/97", "clubName": "Achilles Sluismeer", "apps": 34, "conceded": 52 },
+      { "season": "1997/98", "club": "c1845-1918", "apps": 0, "conceded": 0 },
+      { "season": "1997/98", "club": "c0869-1908", "apps": 0, "conceded": 0 },
+      { "season": "1998/99", "club": "c0122-2004", "apps": 1, "conceded": 1 },
+      { "season": "1999", "clubName": "Achilles Sluismeer", "apps": 13, "conceded": 17 },
+      { "season": "1999/00", "clubName": "CS Cornţa", "apps": 28, "conceded": 39 },
+      { "season": "2000/01", "club": "c0874-1993", "apps": 13, "conceded": 20 },
+      { "season": "2001/02", "club": "c0874-1993", "apps": 32, "conceded": 28 },
+      { "season": "2002/03", "club": "c1131-1917", "apps": 35, "conceded": 41 },
+      { "season": "2003/04", "club": "c1131-1917", "apps": 33, "conceded": 48 },
+      { "season": "2004/05", "club": "c1131-1917", "apps": 0, "conceded": 0 },
+      { "season": "2005/06", "club": "c0019-1899", "apps": 31, "conceded": 37 },
+      { "season": "2006/07", "club": "c0019-1899", "apps": 33, "conceded": 32 },
+      { "season": "2007/08", "club": "c0019-1899", "apps": 21, "conceded": 29 },
+      { "season": "2008/09", "club": "c0019-1899", "apps": 30, "conceded": 29 },
+      { "season": "2009/10", "club": "c0019-1899", "apps": 29, "conceded": 39 },
+      { "season": "2010/11", "club": "c0019-1899", "apps": 17, "conceded": 22 },
+      { "season": "2011/12", "club": "c0019-1899", "apps": 0, "conceded": 0 },
+      { "season": "2012/13", "club": "c1444-1898", "apps": 4, "conceded": 10 },
+      { "season": "2013/14", "club": "c1444-1898", "apps": 0, "conceded": 0 },
+      { "season": "2014/15", "club": "c1444-1898", "apps": 4, "conceded": 11 },
+      { "season": "2015/16", "club": "c1444-1898", "apps": 0, "conceded": 0 },
+      { "season": "2016/17", "club": "c1737-1909", "apps": 1, "conceded": 2 },
+      { "season": "2017/18", "clubName": "Sasa County", "apps": 10, "conceded": 6 },
+      { "season": "2017/18", "clubName": "Tiszapatak FC", "apps": 2, "conceded": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2003, "to": 2003, "caps": 4, "goals": 0, "conceded": 2 },
+      { "team": "ARG", "from": 2004, "to": 2004, "caps": 4, "goals": 0, "conceded": 6 },
+      { "team": "ARG", "from": 2005, "to": 2005 },
+      { "team": "ARG", "from": 2006, "to": 2006 },
+      { "team": "ARG", "from": 2007, "to": 2007, "caps": 3, "goals": 0, "conceded": 5 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YHM" }
+  }
+}

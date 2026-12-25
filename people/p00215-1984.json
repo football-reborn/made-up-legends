@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Heraldo Urkizu", "given": "Heraldo", "family": "Urkizu" },
+  "born": "1984",
+  "nationality": "ESP",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2010,
+    "mainClub": "c0528-1902",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 250,
+        "shortPassing": 213,
+        "longPassing": 232,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 250,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "c1555-1909" },
+      { "season": "2003/04", "club": "c1555-1909" },
+      { "season": "2004/05", "club": "c1555-1909" },
+      { "season": "2005/06", "club": "c1555-1909" },
+      { "season": "2006/07", "club": "c1555-1909" },
+      { "season": "2007/08", "club": "c1555-1909" },
+      { "season": "2008/09", "club": "c0528-1902", "apps": 28, "goals": 6 },
+      { "season": "2009/10", "club": "c0528-1902", "apps": 26, "goals": 7 },
+      { "season": "2010/11", "club": "c0528-1902", "apps": 30, "goals": 8 },
+      { "season": "2011/12", "club": "c0528-1902", "apps": 34, "goals": 7 },
+      { "season": "2012/13", "club": "c0530-1891", "apps": 32, "goals": 0 },
+      { "season": "2013/14", "club": "c0530-1891", "apps": 27, "goals": 5 },
+      { "season": "2014/15", "club": "c0004-1913", "apps": 26, "goals": 3 },
+      { "season": "2015/16", "club": "c0004-1913", "apps": 9, "goals": 3 },
+      { "season": "2016/17", "club": "c1326-1901", "apps": 27, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2004, "to": 2004 },
+      { "team": "ESP", "from": 2005, "to": 2005 },
+      { "team": "ESP", "from": 2006, "to": 2006 },
+      { "team": "ESP", "from": 2007, "to": 2007 },
+      { "team": "ESP", "from": 2008, "to": 2008 },
+      { "team": "ESP", "from": 2009, "to": 2009 },
+      { "team": "ESP", "from": 2010, "to": 2010 },
+      { "team": "ESP", "from": 2011, "to": 2011 },
+      { "team": "ESP", "from": 2012, "to": 2012 },
+      { "team": "ESP", "from": 2013, "to": 2013 },
+      { "team": "ESP", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AEH" }
+  }
+}

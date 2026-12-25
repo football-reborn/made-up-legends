@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Oleksandr Bortnyk", "given": "Oleksandr", "family": "Bortnyk" },
+  "born": "1975",
+  "nationality": "UKR",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2001,
+    "mainClub": "c0238-1929",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 232,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 194,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 99,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1995", "club": "c0238-1929", "apps": 23, "goals": 1 },
+      { "season": "1996", "club": "c0238-1929", "apps": 23, "goals": 0 },
+      { "season": "1997", "club": "c0238-1929", "apps": 27, "goals": 0 },
+      { "season": "1998", "club": "c0238-1929", "apps": 31, "goals": 0 },
+      { "season": "1999", "club": "c0238-1929", "apps": 24, "goals": 0 },
+      { "season": "2000", "club": "c0238-1929", "apps": 30, "goals": 1 },
+      { "season": "2001", "club": "c0238-1929", "apps": 24, "goals": 0 },
+      { "season": "2002", "club": "c0238-1929", "apps": 15, "goals": 0 },
+      { "season": "2003", "club": "c0238-1929", "apps": 21, "goals": 1 },
+      { "season": "2004", "club": "c0250-1951" },
+      { "season": "2005", "club": "c0250-1951" },
+      { "season": "2006", "club": "c0250-1951" },
+      { "season": "2007", "club": "c0250-1951" },
+      { "season": "2008", "clubName": "Balahely FC" },
+      { "season": "2009", "clubName": "Balahely FC" }
+    ],
+    "nationalTeam": [
+      { "team": "UKR", "from": 1995, "to": 1995 },
+      { "team": "UKR", "from": 1996, "to": 1996 },
+      { "team": "UKR", "from": 1997, "to": 1997 },
+      { "team": "UKR", "from": 1998, "to": 1998 },
+      { "team": "UKR", "from": 1999, "to": 1999 },
+      { "team": "UKR", "from": 2000, "to": 2000 },
+      { "team": "UKR", "from": 2001, "to": 2001 },
+      { "team": "UKR", "from": 2002, "to": 2002 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GSE" }
+  }
+}

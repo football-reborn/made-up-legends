@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Sergio Battaglini", "given": "Sergio", "family": "Battaglini" },
+  "born": "1962",
+  "nationality": "ARG",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1993,
+    "mainClub": "c1057-1949",
+    "categories": {
+      "technical": 42,
+      "physical": 137,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 213,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 61,
+        "offTheBall": 61,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 232,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 194,
+        "sweeping": 194,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1982/83", "clubName": "RKSV Dordam", "apps": 7, "goals": 0 },
+      { "season": "1983/84", "clubName": "RKSV Dordam", "apps": 15, "goals": 0 },
+      { "season": "1984/85", "clubName": "RKSV Dordam", "apps": 29, "goals": 0 },
+      { "season": "1985/86", "clubName": "RKSV Dordam", "apps": 27, "goals": 0 },
+      { "season": "1986/87", "clubName": "RKSV Dordam", "apps": 21, "goals": 0 },
+      { "season": "1987/88", "clubName": "RKSV Dordam", "apps": 18, "goals": 0 },
+      { "season": "1988/89", "club": "c1057-1949", "apps": 5, "goals": 0 },
+      { "season": "1989/90", "club": "c1057-1949", "apps": 3, "goals": 0 },
+      { "season": "1990/91", "club": "c1057-1949", "apps": 29, "goals": 0 },
+      { "season": "1991/92", "club": "c1057-1949", "apps": 29, "goals": 0 },
+      { "season": "1992/93", "club": "c1057-1949", "apps": 21, "goals": 0 },
+      { "season": "1992/93", "club": "c0895-1889", "apps": 14, "goals": 0 },
+      { "season": "1993/94", "club": "c0895-1889", "apps": 26, "goals": 0 },
+      { "season": "1994/95", "club": "c0895-1889", "apps": 11, "goals": 0 },
+      { "season": "1995/96", "club": "c0895-1889", "apps": 26, "goals": 0 },
+      { "season": "1996/97", "club": "c0895-1889", "apps": 15, "goals": 0 },
+      { "season": "1997/98", "clubName": "Apollon Agiakastro", "apps": 17, "goals": 0 },
+      { "season": "1998/99", "club": "c0160-1993", "apps": 34, "goals": 0 },
+      { "season": "1998/99", "clubName": "Racing Club Tell Nur", "apps": 31, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1992, "to": 1992, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "ARG", "from": 1993, "to": 1993, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "ARG", "from": 1994, "to": 1994 },
+      { "team": "ARG", "from": 1995, "to": 1995 },
+      { "team": "ARG", "from": 1996, "to": 1996, "caps": 11, "goals": 0, "conceded": 8 },
+      { "team": "ARG", "from": 1997, "to": 1997, "caps": 6, "goals": 0, "conceded": 8 },
+      { "team": "ARG", "from": 1998, "to": 1998 },
+      { "team": "ARG", "from": 1999, "to": 1999, "caps": 10, "goals": 0, "conceded": 8 },
+      { "team": "ARG", "from": 2000, "to": 2000, "caps": 1, "goals": 0, "conceded": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AYL" }
+  }
+}

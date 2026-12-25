@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Javier Ferrero Llamas", "given": "Javier", "family": "Ferrero Llamas" },
+  "born": "1988",
+  "nationality": "ESP",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2014,
+    "mainClub": "c1738-1907",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2005/06", "club": "c0384-1941" },
+      { "season": "2006/07", "club": "c0384-1941" },
+      { "season": "2007/08", "club": "c0384-1941" },
+      { "season": "2008/09", "club": "c0125-1907" },
+      { "season": "2009/10", "club": "c1738-1907" },
+      { "season": "2010/11", "club": "c1738-1907" },
+      { "season": "2011/12", "club": "c1738-1907" },
+      { "season": "2012/13", "club": "c1738-1907" },
+      { "season": "2013/14", "club": "c1738-1907" },
+      { "season": "2014/15", "club": "c1738-1907" },
+      { "season": "2015/16", "club": "c1738-1907" },
+      { "season": "2016/17", "club": "c1738-1907" },
+      { "season": "2017/18", "club": "c0606-1913" },
+      { "season": "2018/19", "club": "c0606-1913" },
+      { "season": "2018/19", "club": "c0676-1901" },
+      { "season": "2019/20", "club": "c0676-1901" },
+      { "season": "2020/21", "club": "c0100-1898" },
+      { "season": "2021/22", "club": "c0100-1898" },
+      { "season": "2022/23", "club": "c1661-1938" },
+      { "season": "2023/24", "club": "c1661-1938" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 2010, "to": 2010 },
+      { "team": "ESP", "from": 2011, "to": 2011 },
+      { "team": "ESP", "from": 2012, "to": 2012 },
+      { "team": "ESP", "from": 2013, "to": 2013 },
+      { "team": "ESP", "from": 2014, "to": 2014 },
+      { "team": "ESP", "from": 2015, "to": 2015 },
+      { "team": "ESP", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TTQ" }
+  }
+}

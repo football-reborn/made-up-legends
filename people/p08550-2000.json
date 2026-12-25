@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Dennis Jörgensen", "given": "Dennis", "family": "Jörgensen" },
+  "born": "2000",
+  "nationality": "DEN",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LMF", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2026,
+    "mainClub": "c0509-1919",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 232,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 137,
+        "offTheBall": 250,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c0019-1899", "apps": 14, "goals": 1 },
+      { "season": "2018/19", "club": "c0019-1899", "apps": 11, "goals": 4 },
+      { "season": "2019/20", "club": "c0019-1899", "apps": 23, "goals": 1 },
+      { "season": "2020/21", "club": "c0019-1899", "apps": 31, "goals": 4 },
+      { "season": "2021/22", "club": "c0019-1899", "apps": 31, "goals": 16 },
+      { "season": "2022/23", "club": "c0509-1919", "apps": 23, "goals": 8 },
+      { "season": "2023/24", "club": "c0509-1919", "apps": 0, "goals": 0 },
+      { "season": "2023/24", "club": "c1799-1910", "apps": 24, "goals": 5 },
+      { "season": "2024/25", "club": "c0509-1919", "apps": 21, "goals": 4 },
+      { "season": "2025/26", "club": "c0018-1943", "apps": 25, "goals": 7 },
+      { "season": "2025/26", "club": "c1131-1917", "apps": 26, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 2021, "to": 2021, "caps": 6, "goals": 1 },
+      { "team": "DEN", "from": 2022, "to": 2022, "caps": 9, "goals": 0 },
+      { "team": "DEN", "from": 2023, "to": 2023, "caps": 6, "goals": 0 },
+      { "team": "DEN", "from": 2024, "to": 2024, "caps": 7, "goals": 2 },
+      { "team": "DEN", "from": 2025, "to": 2025, "caps": 1, "goals": 0 },
+      { "team": "DEN", "from": 2026, "to": 2026, "caps": 6, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MUA" }
+  }
+}

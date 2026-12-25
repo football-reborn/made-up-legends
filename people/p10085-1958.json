@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Hugo Garza", "given": "Hugo", "family": "Garza" },
+  "born": "1958",
+  "nationality": "MEX",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1983,
+    "mainClub": "c1636-1961",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1976/77", "club": "c1636-1961" },
+      { "season": "1977/78", "club": "c1636-1961" },
+      { "season": "1978/79", "club": "c1636-1961" },
+      { "season": "1979/80", "club": "c1636-1961" },
+      { "season": "1980/81", "club": "c1636-1961" },
+      { "season": "1981/82", "club": "c1636-1961" },
+      { "season": "1982/83", "club": "c1636-1961" },
+      { "season": "1983/84", "club": "c1636-1961" },
+      { "season": "1984/85", "club": "c1636-1961" },
+      { "season": "1985/86", "club": "c1636-1961" },
+      { "season": "1986/87", "club": "c1636-1961" },
+      { "season": "1987/88", "club": "c1636-1961" },
+      { "season": "1988/89", "club": "c1636-1961" },
+      { "season": "1989/90", "club": "c1636-1961" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1981, "to": 1981, "caps": 1, "goals": 0 },
+      { "team": "MEX", "from": 1982, "to": 1982 },
+      { "team": "MEX", "from": 1983, "to": 1983 },
+      { "team": "MEX", "from": 1984, "to": 1984, "caps": 6, "goals": 1 },
+      { "team": "MEX", "from": 1985, "to": 1985, "caps": 5, "goals": 0 },
+      { "team": "MEX", "from": 1986, "to": 1986, "caps": 2, "goals": 0 },
+      { "team": "MEX", "from": 1987, "to": 1987, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HIJ" }
+  }
+}

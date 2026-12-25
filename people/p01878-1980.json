@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Jaroslav Kropáč", "given": "Jaroslav", "family": "Kropáč" },
+  "born": "1980",
+  "nationality": "CZE",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2006,
+    "mainClub": "c0256-1888",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 99
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 118,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1996", "clubName": "Spartak Gorsk" },
+      { "season": "1997", "club": "c0256-1888" },
+      { "season": "1998", "club": "c0256-1888" },
+      { "season": "1999", "club": "c0287-1911" },
+      { "season": "2000", "club": "c0287-1911" },
+      { "season": "2001", "clubName": "Club Calarosa" },
+      { "season": "2001", "club": "c1486-1923" },
+      { "season": "2002", "club": "c1486-1923" },
+      { "season": "2003", "club": "c1486-1923" },
+      { "season": "2004", "club": "c0366-1891", "apps": 21, "goals": 2 },
+      { "season": "2005", "club": "c0256-1888" },
+      { "season": "2006", "club": "c0256-1888" },
+      { "season": "2007", "club": "c0256-1888" },
+      { "season": "2008", "club": "c0256-1888" },
+      { "season": "2009", "club": "c0256-1888" },
+      { "season": "2010", "club": "c0256-1888" },
+      { "season": "2011/12", "club": "c1485-1917" },
+      { "season": "2012/13", "club": "c0383-1955" },
+      { "season": "2013", "clubName": "Étoile Yajunu", "apps": 19, "goals": 1 },
+      { "season": "2013/14", "clubName": "Gimnasia Albanera" },
+      { "season": "2013/14", "clubName": "1. FC Tanndorf" },
+      { "season": "2015/16", "clubName": "Clube Alvaais" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2001, "to": 2001 },
+      { "team": "CZE", "from": 2002, "to": 2002 },
+      { "team": "CZE", "from": 2003, "to": 2003 },
+      { "team": "CZE", "from": 2004, "to": 2004 },
+      { "team": "CZE", "from": 2005, "to": 2005 },
+      { "team": "CZE", "from": 2006, "to": 2006 },
+      { "team": "CZE", "from": 2007, "to": 2007 },
+      { "team": "CZE", "from": 2008, "to": 2008 },
+      { "team": "CZE", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NOM" }
+  }
+}

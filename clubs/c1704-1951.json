@@ -1,0 +1,17 @@
+{
+  "name": "Union Sportive Verville",
+  "shortName": "VRI",
+  "country": "FRA",
+  "founded": "1951",
+  "colours": { "primary": "#ecc42a", "secondary": "#50b04a" },
+  "crest": { "partition": "per-pale", "charge": "lupa" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#50b04a", "socks": "#ecc42a" },
+      "away": { "shirt": "#50b04a", "shorts": "#ecc42a", "socks": "#50b04a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Arvium Delphinorum", "cloneShortName": "VZS" }
+  }
+}

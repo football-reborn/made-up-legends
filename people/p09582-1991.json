@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Kasper Vestergaard", "given": "Kasper", "family": "Vestergaard" },
+  "born": "1991",
+  "nationality": "DEN",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2014,
+    "mainClub": "c0760-1962",
+    "categories": {
+      "technical": 156,
+      "physical": 213,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 250,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 213,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2010", "club": "c0684-1895", "apps": 0, "goals": 0 },
+      { "season": "2011", "club": "c0684-1895", "apps": 0, "goals": 0 },
+      { "season": "2012", "club": "c0684-1895", "apps": 15, "goals": 1 },
+      { "season": "2013", "club": "c0684-1895", "apps": 28, "goals": 1 },
+      { "season": "2014", "club": "c0684-1895", "apps": 30, "goals": 1 },
+      { "season": "2014/15", "club": "c0024-1966", "apps": 17, "goals": 1 },
+      { "season": "2015/16", "club": "c0024-1966", "apps": 31, "goals": 0 },
+      { "season": "2016/17", "club": "c0024-1966", "apps": 26, "goals": 1 },
+      { "season": "2017/18", "club": "c0760-1962", "apps": 30, "goals": 3 },
+      { "season": "2018/19", "club": "c0760-1962", "apps": 36, "goals": 5 },
+      { "season": "2019/20", "club": "c0760-1962", "apps": 24, "goals": 1 },
+      { "season": "2020/21", "club": "c1803-1926", "apps": 15, "goals": 0 },
+      { "season": "2021/22", "club": "c0740-2001", "apps": 26, "goals": 0 },
+      { "season": "2022", "club": "c1041-2000", "apps": 14, "goals": 2 },
+      { "season": "2022/23", "club": "c0740-2001", "apps": 0, "goals": 0 },
+      { "season": "2023", "club": "c1041-2000", "apps": 26, "goals": 1 },
+      { "season": "2024", "club": "c1041-2000", "apps": 5, "goals": 0 },
+      { "season": "2025", "clubName": "Libertas Corvasano", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "squad": "U17", "from": 2009, "to": 2009 },
+      { "team": "DEN", "squad": "U17", "from": 2010, "to": 2010 },
+      { "team": "DEN", "squad": "U17", "from": 2011, "to": 2011 },
+      { "team": "DEN", "squad": "U19", "from": 2012, "to": 2012 },
+      { "team": "DEN", "squad": "U19", "from": 2013, "to": 2013 },
+      { "team": "DEN", "squad": "U21", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LVD" }
+  }
+}

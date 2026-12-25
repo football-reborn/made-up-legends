@@ -1,0 +1,146 @@
+{
+  "name": { "known": "Mahmoud Ihle", "given": "Mahmoud", "family": "Ihle" },
+  "born": "1975",
+  "nationality": "GER",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2001,
+    "mainClub": "c1134-1909",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 213,
+        "tackling": 137,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1993/94", "clubName": "VV Hilwijk", "apps": 33, "goals": 17 },
+      { "season": "1994/95", "clubName": "VV Hilwijk", "apps": 27, "goals": 8 },
+      { "season": "1995/96", "clubName": "VV Hilwijk", "apps": 31, "goals": 17 },
+      { "season": "1996/97", "clubName": "VV Hilwijk", "apps": 27, "goals": 13 },
+      { "season": "1997/98", "club": "c1825-1972", "apps": 30, "goals": 12 },
+      { "season": "1998/99", "club": "c1825-1972", "apps": 28, "goals": 12 },
+      { "season": "1999/00", "club": "c1825-1972", "apps": 27, "goals": 5 },
+      { "season": "2000/01", "club": "c1134-1909", "apps": 34, "goals": 11 },
+      { "season": "2001/02", "club": "c1134-1909", "apps": 29, "goals": 7 },
+      { "season": "2002/03", "club": "c1134-1909", "apps": 8, "goals": 1 },
+      { "season": "2002/03", "club": "c1712-1908", "apps": 15, "goals": 0 },
+      { "season": "2003/04", "club": "c1712-1908", "apps": 15, "goals": 0 },
+      { "season": "2004/05", "club": "c1158-1903", "apps": 20, "goals": 2 },
+      { "season": "2005/06", "club": "c1385-1945", "apps": 24, "goals": 15 },
+      { "season": "2006/07", "club": "c0672-1916", "apps": 21, "goals": 12 },
+      { "season": "2007/08", "club": "c0672-1916", "apps": 13, "goals": 4 },
+      { "season": "2008/09", "club": "c1139-1904", "apps": 29, "goals": 11 },
+      { "season": "2009/10", "club": "c1139-1904", "apps": 26, "goals": 18 },
+      { "season": "2010/11", "clubName": "VV Hilwijk", "apps": 24, "goals": 6 },
+      { "season": "2011/12", "clubName": "VV Hilwijk", "apps": 16, "goals": 2 },
+      { "season": "2011/12", "club": "c1620-1906", "apps": 7, "goals": 4 },
+      { "season": "2012/13", "club": "c1620-1906", "apps": 19, "goals": 8 },
+      { "season": "2013/14", "club": "c1620-1906", "apps": 21, "goals": 8 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "U21", "from": 1994, "to": 1994 },
+      { "team": "GER", "squad": "U21", "from": 1995, "to": 1995 },
+      { "team": "GER", "squad": "U21", "from": 1996, "to": 1996 },
+      { "team": "GER", "squad": "U21", "from": 1997, "to": 1997 },
+      { "team": "GER", "squad": "U20", "from": 1995, "to": 1995 },
+      { "team": "GER", "from": 1996, "to": 1996, "caps": 1, "goals": 0 },
+      { "team": "GER", "from": 1997, "to": 1997, "caps": 1, "goals": 1 },
+      { "team": "GER", "from": 1998, "to": 1998, "caps": 1, "goals": 1 },
+      { "team": "GER", "from": 1999, "to": 1999, "caps": 5, "goals": 1 },
+      { "team": "GER", "from": 2000, "to": 2000, "caps": 4, "goals": 0 },
+      { "team": "GER", "from": 2001, "to": 2001, "caps": 7, "goals": 4 },
+      { "team": "GER", "from": 2002, "to": 2002, "caps": 9, "goals": 0 },
+      { "team": "GER", "from": 2003, "to": 2003, "caps": 1, "goals": 1 },
+      { "team": "GER", "from": 2004, "to": 2004, "caps": 1, "goals": 0 },
+      { "team": "GER", "from": 2005, "to": 2005, "caps": 1, "goals": 1 },
+      { "team": "GER", "from": 2006, "to": 2006, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MIL" }
+  }
+}

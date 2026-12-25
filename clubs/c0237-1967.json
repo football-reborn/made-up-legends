@@ -1,0 +1,17 @@
+{
+  "name": "CD Certejo",
+  "shortName": "CET",
+  "country": "ESP",
+  "founded": "1967",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "lupa" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" },
+      "away": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Valventum Equorum", "cloneShortName": "VAN" }
+  }
+}

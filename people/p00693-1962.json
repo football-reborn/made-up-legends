@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Jovan Lovrenski", "given": "Jovan", "family": "Lovrenski" },
+  "born": "1962",
+  "nationality": "YUG",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1990,
+    "mainClub": "c1432-1893",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1981", "club": "c1839-1925" },
+      { "season": "1982", "club": "c1839-1925" },
+      { "season": "1983", "club": "c1839-1925" },
+      { "season": "1983", "club": "c0064-1903" },
+      { "season": "1984", "club": "c0140-1904" },
+      { "season": "1985", "club": "c0140-1904" },
+      { "season": "1986", "club": "c1432-1893" },
+      { "season": "1987", "club": "c1432-1893" },
+      { "season": "1988", "club": "c0140-1904" },
+      { "season": "1988", "club": "c1432-1893" },
+      { "season": "1989", "club": "c0140-1904" },
+      { "season": "1990", "club": "c1839-1925" },
+      { "season": "1991", "club": "c1839-1925" },
+      { "season": "1992", "club": "c0062-1903" },
+      { "season": "1993", "club": "c0461-1918", "apps": 8, "goals": 5 },
+      { "season": "1994", "club": "c1101-1911" },
+      { "season": "1994", "clubName": "Quick Zandhoven", "apps": 6, "goals": 5 }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "from": 1983, "to": 1983 },
+      { "team": "YUG", "from": 1984, "to": 1984 },
+      { "team": "YUG", "from": 1985, "to": 1985 },
+      { "team": "YUG", "from": 1986, "to": 1986 },
+      { "team": "YUG", "from": 1987, "to": 1987 },
+      { "team": "YUG", "from": 1988, "to": 1988 },
+      { "team": "YUG", "from": 1989, "to": 1989 },
+      { "team": "YUG", "from": 1990, "to": 1990 },
+      { "team": "YUG", "from": 1991, "to": 1991 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZOA" }
+  }
+}

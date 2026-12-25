@@ -1,0 +1,113 @@
+{
+  "name": { "known": "André Kruisinga", "given": "André", "family": "Kruisinga" },
+  "born": "1994",
+  "nationality": "NED",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c0537-1967",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 80,
+        "crossing": 23,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 156,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 175,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 118,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c0537-1967" },
+      { "season": "2019/20", "club": "c0537-1967" },
+      { "season": "2020/21", "club": "c0537-1967" },
+      { "season": "2021/22", "club": "c0537-1967" },
+      { "season": "2022/23", "club": "c0537-1967" },
+      { "season": "2023/24", "clubName": "Kawazawa FC" },
+      { "season": "2024/25", "clubName": "Kawazawa FC" },
+      { "season": "2025/26", "clubName": "Kawazawa FC" },
+      { "season": "2026/27", "club": "c1093-1953" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2026, "to": 2026, "caps": 1, "goals": 0, "conceded": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZSO" }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Dušan Vuković", "given": "Dušan", "family": "Vuković" },
+  "born": "1984",
+  "nationality": "SRB",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2010,
+    "mainClub": "c1717-1930",
+    "categories": {
+      "technical": 213,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 194,
+        "shortPassing": 250,
+        "longPassing": 213,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 250,
+        "stamina": 250,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 232,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "c1717-1930", "apps": 8, "goals": 1 },
+      { "season": "2003/04", "club": "c1717-1930", "apps": 13, "goals": 0 },
+      { "season": "2004/05", "club": "c1752-1900", "apps": 33, "goals": 4 },
+      { "season": "2005/06", "club": "c1717-1930", "apps": 29, "goals": 8 },
+      { "season": "2006/07", "club": "c1717-1930", "apps": 26, "goals": 10 },
+      { "season": "2007/08", "club": "c1717-1930", "apps": 28, "goals": 5 },
+      { "season": "2008/09", "club": "c1717-1930", "apps": 23, "goals": 5 },
+      { "season": "2009/10", "club": "c1717-1930", "apps": 30, "goals": 6 },
+      { "season": "2010/11", "club": "c1717-1930", "apps": 22, "goals": 3 },
+      { "season": "2011/12", "club": "c1717-1930", "apps": 28, "goals": 7 },
+      { "season": "2012/13", "club": "c1717-1930", "apps": 28, "goals": 5 },
+      { "season": "2013/14", "club": "c0868-1897", "apps": 29, "goals": 6 },
+      { "season": "2014/15", "club": "c0868-1897", "apps": 29, "goals": 2 },
+      { "season": "2015/16", "club": "c0868-1897", "apps": 30, "goals": 1 },
+      { "season": "2016/17", "club": "c1846-2022", "apps": 25, "goals": 4 },
+      { "season": "2017/18", "club": "c1728-1916", "apps": 22, "goals": 7 },
+      { "season": "2018/19", "club": "c1728-1916", "apps": 30, "goals": 9 }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "SRB", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "SRB", "squad": "U21", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UOJ" }
+  }
+}

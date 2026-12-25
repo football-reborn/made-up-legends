@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Vegar Lapshin", "given": "Vegar", "family": "Lapshin" },
+  "born": "1993",
+  "nationality": "NOR",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2019,
+    "mainClub": "c0367-1979",
+    "categories": {
+      "technical": 23,
+      "physical": 99,
+      "mental": 80,
+      "tactical": 99,
+      "goalkeeping": 156,
+      "intangibles": 99
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 7,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 99,
+        "strength": 80,
+        "stamina": 61,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 80,
+        "leadership": 99,
+        "flair": 7,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 80,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 156,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 175,
+        "distribution": 61,
+        "sweeping": 80,
+        "penaltySaving": 118
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 80,
+        "sportsmanship": 80,
+        "roleLearning": 61,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "c1563-1898", "apps": 24, "goals": 0 },
+      { "season": "2013/14", "club": "c0852-1928", "apps": 3, "goals": 0 },
+      { "season": "2014/15", "club": "c0852-1928", "apps": 22, "goals": 0 },
+      { "season": "2015/16", "club": "c0852-1928", "apps": 14, "goals": 0 },
+      { "season": "2016/17", "club": "c0852-1928", "apps": 2, "goals": 0 },
+      { "season": "2017/18", "club": "c0852-1928", "apps": 4, "goals": 0 },
+      { "season": "2018/19", "club": "c0367-1979", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "club": "c1638-1906", "apps": 32, "goals": 0 },
+      { "season": "2020/21", "club": "c1638-1906", "apps": 9, "goals": 0 },
+      { "season": "2021/22", "club": "c0070-1921", "apps": 26, "goals": 0 },
+      { "season": "2022/23", "club": "c0070-1921", "apps": 19, "goals": 0 },
+      { "season": "2023/24", "club": "c1585-1928", "apps": 2, "goals": 0 },
+      { "season": "2024/25", "club": "c1585-1928", "apps": 0, "goals": 0 },
+      { "season": "2024/25", "clubName": "AC Bredora", "apps": 15, "goals": 0 },
+      { "season": "2025/26", "club": "c0955-1905", "apps": 19, "goals": 0 },
+      { "season": "2026/27", "club": "c0955-1905", "apps": 30, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "squad": "U21", "from": 2012, "to": 2012 },
+      { "team": "NOR", "squad": "U21", "from": 2013, "to": 2013 },
+      { "team": "NOR", "squad": "U21", "from": 2014, "to": 2014 },
+      { "team": "NOR", "from": 2013, "to": 2013 },
+      { "team": "NOR", "from": 2016, "to": 2016, "caps": 0, "goals": 0 },
+      { "team": "NOR", "from": 2017, "to": 2017, "caps": 0, "goals": 0 },
+      { "team": "NOR", "from": 2018, "to": 2018, "caps": 0, "goals": 0 },
+      { "team": "NOR", "from": 2019, "to": 2019, "caps": 0, "goals": 0 },
+      { "team": "NOR", "from": 2020, "to": 2020, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KFI" }
+  }
+}

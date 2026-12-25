@@ -1,0 +1,17 @@
+{
+  "name": "Vikby AIF",
+  "shortName": "VIY",
+  "country": "NOR",
+  "founded": "1891",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "rota" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" },
+      "away": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Castona Ursorum", "cloneShortName": "MLM" }
+  }
+}

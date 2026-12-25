@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Hans Delhaise", "given": "Hans", "family": "Delhaise" },
+  "born": "1948",
+  "nationality": "BEL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1975,
+    "mainClub": "c0248-1927",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1964/65", "club": "c0772-1931" },
+      { "season": "1965/66", "club": "c0772-1931" },
+      { "season": "1966/67", "club": "c0772-1931" },
+      { "season": "1967/68", "club": "c0772-1931" },
+      { "season": "1967/68", "club": "c0376-1907" },
+      { "season": "1968/69", "club": "c0376-1907" },
+      { "season": "1968/69", "club": "c0248-1927", "apps": 26, "goals": 5 },
+      { "season": "1969/70", "club": "c0376-1907" },
+      { "season": "1970/71", "club": "c0248-1927", "apps": 28, "goals": 11 },
+      { "season": "1971/72", "club": "c0248-1927", "apps": 20, "goals": 4 },
+      { "season": "1972/73", "club": "c0248-1927", "apps": 37, "goals": 15 },
+      { "season": "1973/74", "club": "c0248-1927", "apps": 37, "goals": 13 },
+      { "season": "1974/75", "club": "c0248-1927", "apps": 22, "goals": 6 },
+      { "season": "1975/76", "club": "c0248-1927", "apps": 33, "goals": 4 },
+      { "season": "1976/77", "club": "c0248-1927", "apps": 26, "goals": 5 },
+      { "season": "1977/78", "club": "c0248-1927", "apps": 34, "goals": 11 },
+      { "season": "1978/79", "club": "c0248-1927", "apps": 26, "goals": 2 },
+      { "season": "1979/80", "club": "c0248-1927", "apps": 8, "goals": 0 },
+      { "season": "1980/81", "club": "c0476-1948" },
+      { "season": "1981/82", "club": "c0476-1948" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "squad": "U16", "from": 1963, "to": 1963 },
+      { "team": "BEL", "squad": "U16", "from": 1964, "to": 1964 },
+      { "team": "BEL", "squad": "U18", "from": 1965, "to": 1965 },
+      { "team": "BEL", "squad": "U18", "from": 1966, "to": 1966 },
+      { "team": "BEL", "squad": "U21", "from": 1969, "to": 1969 },
+      { "team": "BEL", "squad": "U23", "from": 1970, "to": 1970 },
+      { "team": "BEL", "squad": "U23", "from": 1971, "to": 1971 },
+      { "team": "BEL", "from": 1972, "to": 1972, "caps": 2, "goals": 1 },
+      { "team": "BEL", "from": 1973, "to": 1973, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DUS" }
+  }
+}

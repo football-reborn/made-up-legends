@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Stig Torvund", "given": "Stig", "family": "Torvund" },
+  "born": "1966",
+  "nationality": "NOR",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 1998,
+    "mainClub": "c0051-1897",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 213,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1987/88", "club": "c0051-1897" },
+      { "season": "1988/89", "club": "c0051-1897" },
+      { "season": "1989/90", "club": "c0051-1897" },
+      { "season": "1990/91", "club": "c0051-1897" },
+      { "season": "1991/92", "club": "c0051-1897" },
+      { "season": "1992/93", "club": "c0051-1897" },
+      { "season": "1993/94", "club": "c0051-1897" },
+      { "season": "1994/95", "club": "c0051-1897" },
+      { "season": "1995/96", "club": "c0051-1897" },
+      { "season": "1996/97", "club": "c0051-1897" },
+      { "season": "1997/98", "club": "c0051-1897" },
+      { "season": "1998/99", "club": "c0051-1897" },
+      { "season": "1999/00", "club": "c0051-1897" },
+      { "season": "2000/01", "club": "c0051-1897" },
+      { "season": "2001/02", "club": "c0051-1897" },
+      { "season": "2002/03", "club": "c0051-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "from": 1987, "to": 1987 },
+      { "team": "NOR", "from": 1988, "to": 1988 },
+      { "team": "NOR", "from": 1989, "to": 1989 },
+      { "team": "NOR", "from": 1990, "to": 1990 },
+      { "team": "NOR", "from": 1991, "to": 1991 },
+      { "team": "NOR", "from": 1992, "to": 1992 },
+      { "team": "NOR", "from": 1993, "to": 1993 },
+      { "team": "NOR", "from": 1994, "to": 1994 },
+      { "team": "NOR", "from": 1995, "to": 1995 },
+      { "team": "NOR", "from": 1996, "to": 1996 },
+      { "team": "NOR", "from": 1997, "to": 1997 },
+      { "team": "NOR", "from": 1998, "to": 1998 },
+      { "team": "NOR", "from": 1999, "to": 1999 },
+      { "team": "NOR", "from": 2000, "to": 2000 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OTS" }
+  }
+}

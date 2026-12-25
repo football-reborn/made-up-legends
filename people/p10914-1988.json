@@ -1,0 +1,110 @@
+{
+  "name": { "known": "Leonardo Kalpakidis", "given": "Leonardo", "family": "Kalpakidis" },
+  "born": "1988",
+  "nationality": "GRE",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2013,
+    "mainClub": "c1202-1922",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 99,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 80,
+        "flair": 118,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 99,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 80,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2006", "club": "c1202-1922" },
+      { "season": "2007", "club": "c1202-1922" },
+      { "season": "2008", "club": "c1202-1922" },
+      { "season": "2009", "club": "c1202-1922" },
+      { "season": "2010", "club": "c1202-1922" },
+      { "season": "2011", "club": "c1202-1922" },
+      { "season": "2012", "club": "c1202-1922" },
+      { "season": "2013", "club": "c1202-1922" },
+      { "season": "2014", "club": "c1202-1922" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HAJ" }
+  }
+}

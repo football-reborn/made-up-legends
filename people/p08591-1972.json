@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Aleksandar Stefanov", "given": "Aleksandar", "family": "Stefanov" },
+  "born": "1972",
+  "nationality": "BUL",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1998,
+    "mainClub": "c0808-1906",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1992", "club": "c0287-1911" },
+      { "season": "1993", "club": "c0287-1911" },
+      { "season": "1994", "club": "c0287-1911" },
+      { "season": "1995", "club": "c0808-1906" },
+      { "season": "1996", "club": "c0808-1906" },
+      { "season": "1997", "club": "c0808-1906" },
+      { "season": "1998", "club": "c0808-1906" },
+      { "season": "1998", "club": "c0467-1896" },
+      { "season": "1999", "club": "c0467-1896" },
+      { "season": "1999", "club": "c0633-1897" },
+      { "season": "1999/00", "club": "c0648-1970", "apps": 17, "goals": 2 },
+      { "season": "2001/02", "club": "c0467-1896" },
+      { "season": "2001", "club": "c0256-1888" },
+      { "season": "2002/03", "club": "c0467-1896" },
+      { "season": "2004/05", "club": "c0218-1937", "apps": 33, "goals": 9 },
+      { "season": "2005/06", "club": "c0218-1937", "apps": 29, "goals": 6 },
+      { "season": "2006/07", "club": "c1669-2001" },
+      { "season": "2009", "club": "c0231-1909", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 1994, "to": 1994 },
+      { "team": "BUL", "from": 1995, "to": 1995 },
+      { "team": "BUL", "from": 1996, "to": 1996 },
+      { "team": "BUL", "from": 1997, "to": 1997 },
+      { "team": "BUL", "from": 1998, "to": 1998 },
+      { "team": "BUL", "from": 1999, "to": 1999 },
+      { "team": "BUL", "from": 2000, "to": 2000 },
+      { "team": "BUL", "from": 2001, "to": 2001 },
+      { "team": "BUL", "from": 2002, "to": 2002 },
+      { "team": "BUL", "from": 2003, "to": 2003 },
+      { "team": "BUL", "from": 2004, "to": 2004 },
+      { "team": "BUL", "from": 2005, "to": 2005 },
+      { "team": "BUL", "from": 2006, "to": 2006 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KDD" }
+  }
+}

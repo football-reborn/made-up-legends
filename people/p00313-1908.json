@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Clint O'Brien", "given": "Clint", "family": "O'Brien" },
+  "born": "1908",
+  "nationality": "USA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1931,
+    "mainClub": "c0251-1913",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1930/31", "club": "c0254-1920" },
+      { "season": "1931/32", "club": "c0254-1920" },
+      { "season": "1932/33", "club": "c0254-1920" },
+      { "season": "1933/34", "club": "c0254-1920" },
+      { "season": "1934/35", "club": "c0254-1920" },
+      { "season": "1935/36", "club": "c0254-1920" },
+      { "season": "1936/37", "club": "c0254-1920" },
+      { "season": "1937/38", "club": "c0254-1920" },
+      { "season": "1938/39", "club": "c0251-1913" },
+      { "season": "1939/40", "club": "c0251-1913" },
+      { "season": "1940/41", "club": "c0251-1913" },
+      { "season": "1941/42", "club": "c0251-1913" },
+      { "season": "1942/43", "club": "c0251-1913" },
+      { "season": "1943/44", "club": "c0251-1913" },
+      { "season": "1943/44", "club": "c0345-1930" }
+    ],
+    "nationalTeam": [
+      { "team": "USA", "from": 1937, "to": 1937 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ALN" }
+  }
+}

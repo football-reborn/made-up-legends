@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Josip Rochat", "given": "Josip", "family": "Rochat" },
+  "born": "1997",
+  "nationality": "SUI",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2023,
+    "mainClub": "c0010-1909",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c0717-1877", "apps": 4, "goals": 0 },
+      { "season": "2016/17", "club": "c0717-1877", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c1305-1901", "apps": 21, "goals": 0 },
+      { "season": "2017/18", "club": "c0717-1877", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c1815-1882", "apps": 12, "goals": 0 },
+      { "season": "2018/19", "club": "c0717-1877", "apps": 3, "goals": 0 },
+      { "season": "2019/20", "club": "c0717-1877", "apps": 1, "goals": 0 },
+      { "season": "2019/20", "club": "c0010-1909", "apps": 6, "goals": 0 },
+      { "season": "2020/21", "club": "c0010-1909", "apps": 6, "goals": 0 },
+      { "season": "2021/22", "club": "c0010-1909", "apps": 11, "goals": 0 },
+      { "season": "2022/23", "club": "c0010-1909", "apps": 0, "goals": 0 },
+      { "season": "2023/24", "club": "c0010-1909", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "squad": "U17", "from": 2013, "to": 2013 },
+      { "team": "SUI", "squad": "U17", "from": 2014, "to": 2014 },
+      { "team": "SUI", "squad": "U19", "from": 2014, "to": 2014 },
+      { "team": "SUI", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "SUI", "squad": "U21", "from": 2015, "to": 2015 },
+      { "team": "SUI", "squad": "U21", "from": 2016, "to": 2016 },
+      { "team": "SUI", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "SUI", "from": 2016, "to": 2016, "caps": 2, "goals": 0 },
+      { "team": "SUI", "from": 2017, "to": 2017, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BAZ" }
+  }
+}

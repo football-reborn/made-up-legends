@@ -1,0 +1,23 @@
+{
+  "name": { "known": "Paulo Batista", "given": "Paulo", "family": "Batista" },
+  "born": "1958",
+  "nationality": "BRA",
+  "coach": {
+    "stature": 99,
+    "formation": "4-1-4-1",
+    "characteristics": { "mentality": 2, "developing": -1, "motivating": -1 },
+    "spells": [
+      { "team": "c1785-1892", "from": 1991, "to": 2001 },
+      { "teamName": "Alkale FK", "from": 2001, "to": 2004 },
+      { "team": "c0630-1886", "from": 2004, "to": 2007 },
+      { "team": "c0002-1898", "from": 2007, "to": 2008 },
+      { "team": "c1761-1897", "from": 2010, "to": 2013 },
+      { "team": "c1510-1894", "from": 2013, "to": 2017 },
+      { "team": "c1782-1950", "from": 2017, "to": 2020 },
+      { "team": "c0630-1886", "from": 2023, "to": 2025 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BTI" }
+  }
+}

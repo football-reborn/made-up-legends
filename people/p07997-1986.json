@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Marcin Jastrzębowski", "given": "Marcin", "family": "Jastrzębowski" },
+  "born": "1986",
+  "nationality": "POL",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2013,
+    "mainClub": "c1477-1921",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c1729-1910", "apps": 4, "goals": 0 },
+      { "season": "2005/06", "club": "c1729-1910", "apps": 29, "goals": 1 },
+      { "season": "2006/07", "club": "c1477-1921", "apps": 33, "goals": 4 },
+      { "season": "2007/08", "club": "c1477-1921", "apps": 32, "goals": 2 },
+      { "season": "2008/09", "club": "c1477-1921", "apps": 28, "goals": 4 },
+      { "season": "2009/10", "club": "c1477-1921", "apps": 32, "goals": 5 },
+      { "season": "2010/11", "club": "c0873-1900", "apps": 21, "goals": 1 },
+      { "season": "2011/12", "club": "c0873-1900", "apps": 0, "goals": 0 },
+      { "season": "2011/12", "club": "c0018-1943", "apps": 26, "goals": 1 },
+      { "season": "2012/13", "club": "c0122-2004", "apps": 22, "goals": 1 },
+      { "season": "2013/14", "club": "c1477-1921", "apps": 27, "goals": 6 },
+      { "season": "2014/15", "club": "c1265-1905", "apps": 33, "goals": 5 },
+      { "season": "2015/16", "club": "c1133-1909", "apps": 27, "goals": 6 },
+      { "season": "2016/17", "club": "c1265-1905", "apps": 27, "goals": 4 },
+      { "season": "2017/18", "club": "c0215-1900", "apps": 23, "goals": 2 },
+      { "season": "2018/19", "club": "c1265-1905", "apps": 32, "goals": 3 },
+      { "season": "2019/20", "club": "c1483-1902", "apps": 6, "goals": 0 },
+      { "season": "2019/20", "club": "c1127-1925", "apps": 14, "goals": 4 },
+      { "season": "2020/21", "club": "c0867-1927", "apps": 28, "goals": 1 },
+      { "season": "2021/22", "club": "c1127-1925", "apps": 10, "goals": 1 },
+      { "season": "2022/23", "club": "c1127-1925", "apps": 14, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "POL", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "POL", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "POL", "squad": "U21", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KBD" }
+  }
+}

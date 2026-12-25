@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Kara Ba", "given": "Kara", "family": "Ba" },
+  "born": "1999",
+  "nationality": "SEN",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2025,
+    "mainClub": "c1505-1895",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2019/20", "clubName": "Sportul Mierani", "apps": 6, "goals": 1 },
+      { "season": "2019/20", "club": "c1551-1865", "apps": 12, "goals": 0 },
+      { "season": "2019/20", "club": "c0530-1891", "apps": 27, "goals": 6 },
+      { "season": "2019/20", "club": "c1505-1895", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c1505-1895", "apps": 32, "goals": 3 },
+      { "season": "2021/22", "club": "c1505-1895", "apps": 30, "goals": 4 },
+      { "season": "2022/23", "club": "c1505-1895", "apps": 33, "goals": 6 },
+      { "season": "2023/24", "club": "c1505-1895", "apps": 29, "goals": 4 },
+      { "season": "2024/25", "club": "c1505-1895", "apps": 23, "goals": 1 },
+      { "season": "2025/26", "club": "c1505-1895", "apps": 25, "goals": 3 },
+      { "season": "2026/27", "club": "c1505-1895", "apps": 18, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "squad": "U20", "from": 2018, "to": 2018 },
+      { "team": "SEN", "squad": "U20", "from": 2019, "to": 2019 },
+      { "team": "SEN", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "SEN", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "SEN", "squad": "U21", "from": 2021, "to": 2021 },
+      { "team": "SEN", "from": 2022, "to": 2022, "caps": 3, "goals": 2 },
+      { "team": "SEN", "from": 2023, "to": 2023, "caps": 5, "goals": 1 },
+      { "team": "SEN", "from": 2024, "to": 2024, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ESM" }
+  }
+}

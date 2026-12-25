@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Willi Gabler", "given": "Willi", "family": "Gabler" },
+  "born": "1915",
+  "nationality": "GER",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1939,
+    "mainClub": "c1251-1930",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 80,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 99,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1931/32", "club": "c0672-1916" },
+      { "season": "1932/33", "club": "c0672-1916" },
+      { "season": "1933/34", "club": "c0672-1916" },
+      { "season": "1934/35", "club": "c0672-1916" },
+      { "season": "1935/36", "club": "c0672-1916" },
+      { "season": "1936/37", "club": "c0672-1916" },
+      { "season": "1936/37", "clubName": "Sporting Louoso" },
+      { "season": "1937/38", "club": "c0672-1916" },
+      { "season": "1938/39", "club": "c1251-1930" },
+      { "season": "1939/40", "club": "c1251-1930" },
+      { "season": "1940/41", "club": "c1251-1930" },
+      { "season": "1941/42", "club": "c1251-1930" },
+      { "season": "1942/43", "club": "c1251-1930" },
+      { "season": "1943/44", "club": "c0248-1927" },
+      { "season": "1944/45", "club": "c0248-1927" },
+      { "season": "1944/45", "club": "c0379-1922", "apps": 21, "goals": 2 },
+      { "season": "1945/46", "club": "c0248-1927" },
+      { "season": "1946/47", "club": "c0248-1927" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1942, "to": 1942, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DEZ" }
+  }
+}

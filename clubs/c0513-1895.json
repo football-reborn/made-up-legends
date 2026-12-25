@@ -1,0 +1,17 @@
+{
+  "name": "FC Falkenau",
+  "shortName": "FAL",
+  "country": "GER",
+  "founded": "1895",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "noctua" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" },
+      "away": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Dorum Undarum", "cloneShortName": "DRM" }
+  }
+}

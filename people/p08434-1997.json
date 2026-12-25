@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Lars Rasmussen", "given": "Lars", "family": "Rasmussen" },
+  "born": "1997",
+  "nationality": "DEN",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2025,
+    "mainClub": "c1815-1882",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c1815-1882" },
+      { "season": "2018/19", "clubName": "Fiyape", "apps": 21, "goals": 0 },
+      { "season": "2019/20", "club": "c0099-1891", "apps": 33, "goals": 1 },
+      { "season": "2020/21", "club": "c0580-1895", "apps": 20, "goals": 0 },
+      { "season": "2021/22", "clubName": "Balakút AC", "apps": 24, "goals": 0 },
+      { "season": "2022/23", "clubName": "Balakút AC", "apps": 2, "goals": 0 },
+      { "season": "2022/23", "club": "c0821-2019", "apps": 28, "goals": 4 },
+      { "season": "2023/24", "club": "c0821-2019", "apps": 33, "goals": 3 },
+      { "season": "2024/25", "club": "c0821-2019", "apps": 32, "goals": 0 },
+      { "season": "2025/26", "club": "c0821-2019", "apps": 3, "goals": 0 },
+      { "season": "2026/27", "club": "c0821-2019", "apps": 2, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 2022, "to": 2022, "caps": 1, "goals": 0 },
+      { "team": "DEN", "from": 2023, "to": 2023, "caps": 1, "goals": 1 },
+      { "team": "DEN", "from": 2024, "to": 2024, "caps": 6, "goals": 0 },
+      { "team": "DEN", "from": 2025, "to": 2025, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NJF" }
+  }
+}

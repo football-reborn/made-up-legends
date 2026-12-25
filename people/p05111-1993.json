@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Andreas Oyebanji", "given": "Andreas", "family": "Oyebanji" },
+  "born": "1993",
+  "nationality": "GER",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2019,
+    "mainClub": "c0439-1951",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2017", "club": "c1043-1908", "apps": 6, "goals": 0 },
+      { "season": "2017", "clubName": "Nihago Rangers" },
+      { "season": "2018/19", "club": "c0439-1951", "apps": 18, "goals": 3 },
+      { "season": "2018", "club": "c1043-1908", "apps": 5, "goals": 0 },
+      { "season": "2018", "clubName": "Nihago Rangers" },
+      { "season": "2018/19", "clubName": "Petrolul Caraova" },
+      { "season": "2019/20", "club": "c0484-1939", "apps": 19, "goals": 3 },
+      { "season": "2021", "clubName": "Yangri City", "apps": 24, "goals": 6 },
+      { "season": "2022", "clubName": "Yangri City", "apps": 15, "goals": 2 },
+      { "season": "2023", "clubName": "Yangri City" },
+      { "season": "2023/24", "club": "c0740-2001" },
+      { "season": "2024/25", "club": "c0740-2001" },
+      { "season": "2024/25", "clubName": "VfB Dornburg" },
+      { "season": "2025/26", "club": "c0740-2001" },
+      { "season": "2025", "clubName": "Yangri City" },
+      { "season": "2026", "clubName": "Yangri City" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OPO" }
+  }
+}

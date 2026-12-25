@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Marco Persico", "given": "Marco", "family": "Persico" },
+  "born": "1948",
+  "nationality": "ITA",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1974,
+    "mainClub": "c0787-1907",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1965/66", "club": "c1544-1890" },
+      { "season": "1966/67", "club": "c1544-1890" },
+      { "season": "1967/68", "club": "c1544-1890" },
+      { "season": "1968/69", "club": "c1544-1890" },
+      { "season": "1969/70", "club": "c1544-1890" },
+      { "season": "1970/71", "club": "c0024-1966" },
+      { "season": "1971/72", "club": "c0024-1966" },
+      { "season": "1972/73", "club": "c0024-1966" },
+      { "season": "1973/74", "club": "c0787-1907" },
+      { "season": "1974/75", "club": "c0787-1907" },
+      { "season": "1975/76", "club": "c1544-1890", "apps": 29, "goals": 4 },
+      { "season": "1975/76", "club": "c0787-1907" },
+      { "season": "1976/77", "club": "c0787-1907" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U18", "from": 1965, "to": 1965 },
+      { "team": "ITA", "squad": "U18", "from": 1966, "to": 1966 },
+      { "team": "ITA", "squad": "U19", "from": 1966, "to": 1966 },
+      { "team": "ITA", "squad": "U19", "from": 1967, "to": 1967 },
+      { "team": "ITA", "squad": "U20", "from": 1967, "to": 1967 },
+      { "team": "ITA", "squad": "U21", "from": 1968, "to": 1968 },
+      { "team": "ITA", "squad": "U21", "from": 1969, "to": 1969 },
+      { "team": "ITA", "from": 1970, "to": 1970 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XLM" }
+  }
+}

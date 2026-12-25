@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Laureano N'Kam", "given": "Laureano", "family": "N'Kam" },
+  "born": "1994",
+  "nationality": "CMR",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c1005-1985",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2020", "club": "c1005-1985", "apps": 31, "goals": 2 },
+      { "season": "2021", "club": "c1005-1985", "apps": 34, "goals": 0 },
+      { "season": "2022", "club": "c1005-1985", "apps": 32, "goals": 3 },
+      { "season": "2023", "club": "c1005-1985", "apps": 9, "goals": 0 },
+      { "season": "2023/24", "club": "c1373-1943", "apps": 30, "goals": 6 },
+      { "season": "2024/25", "club": "c1373-1943", "apps": 31, "goals": 2 },
+      { "season": "2025/26", "club": "c1373-1943", "apps": 3, "goals": 0 },
+      { "season": "2025/26", "club": "c1754-1902", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "squad": "U23", "from": 2020, "to": 2020 },
+      { "team": "CMR", "squad": "U23", "from": 2021, "to": 2021 },
+      { "team": "CMR", "squad": "U23", "from": 2022, "to": 2022 },
+      { "team": "CMR", "from": 2022, "to": 2022, "caps": 6, "goals": 1 },
+      { "team": "CMR", "from": 2023, "to": 2023, "caps": 16, "goals": 1 },
+      { "team": "CMR", "from": 2024, "to": 2024, "caps": 8, "goals": 0 },
+      { "team": "CMR", "from": 2025, "to": 2025, "caps": 9, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KIE" }
+  }
+}

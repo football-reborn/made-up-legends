@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Ladislav Hnilica", "given": "Ladislav", "family": "Hnilica" },
+  "born": "1901",
+  "nationality": "TCH",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1927,
+    "mainClub": "c1125-1912",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1917/18", "club": "c1125-1912" },
+      { "season": "1918/19", "club": "c1125-1912" },
+      { "season": "1919/20", "club": "c1125-1912" },
+      { "season": "1920/21", "club": "c1125-1912" },
+      { "season": "1921/22", "club": "c1125-1912" },
+      { "season": "1922/23", "club": "c1125-1912" },
+      { "season": "1923/24", "clubName": "Takayama SC" },
+      { "season": "1923/24", "club": "c1125-1912" },
+      { "season": "1924/25", "club": "c1125-1912" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1920, "to": 1920 },
+      { "team": "TCH", "from": 1921, "to": 1921 },
+      { "team": "TCH", "from": 1922, "to": 1922 },
+      { "team": "TCH", "from": 1923, "to": 1923 },
+      { "team": "TCH", "from": 1924, "to": 1924 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JAN" }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Alessandro Gherardini", "given": "Alessandro", "family": "Gherardini" },
+  "born": "1972",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "LFW", "level": 3 },
+      { "position": "RFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1998,
+    "mainClub": "c0303-1927",
+    "categories": {
+      "technical": 137,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 232,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 250,
+        "balance": 232,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 250,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 250,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 99,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1993", "club": "c0071-1916", "apps": 32, "goals": 18 },
+      { "season": "1993/94", "club": "c1717-1930", "apps": 7, "goals": 3 },
+      { "season": "1994/95", "club": "c1717-1930", "apps": 9, "goals": 1 },
+      { "season": "1995", "club": "c0071-1916", "apps": 18, "goals": 7 },
+      { "season": "1996", "club": "c1101-1911", "apps": 20, "goals": 3 },
+      { "season": "1997", "club": "c0071-1916", "apps": 25, "goals": 12 },
+      { "season": "1997/98", "club": "c0303-1927", "apps": 4, "goals": 0 },
+      { "season": "1998", "club": "c1838-1912", "apps": 34, "goals": 14 },
+      { "season": "1999", "club": "c1437-1948", "apps": 13, "goals": 1 },
+      { "season": "2000", "club": "c1838-1912", "apps": 15, "goals": 3 },
+      { "season": "2000/01", "club": "c1168-1975", "apps": 0, "goals": 0 },
+      { "season": "2000/01", "club": "c1678-1943", "apps": 15, "goals": 1 },
+      { "season": "2001/02", "club": "c1678-1943", "apps": 16, "goals": 2 },
+      { "season": "2002/03", "club": "c1049-1922", "apps": 33, "goals": 7 },
+      { "season": "2003", "club": "c0462-1929", "apps": 0, "goals": 0 },
+      { "season": "2004", "club": "c1835-2005", "apps": 23, "goals": 10 },
+      { "season": "2005", "clubName": "Sporting Mokdong", "apps": 34, "goals": 19 },
+      { "season": "2006", "clubName": "Sporting Mokdong" },
+      { "season": "2007", "clubName": "Sporting Mokdong" },
+      { "season": "2008", "clubName": "Sporting Mokdong" },
+      { "season": "2009", "club": "c0105-1943" },
+      { "season": "2011", "club": "c0155-1913" },
+      { "season": "2012", "club": "c0155-1913" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1993, "to": 1993, "caps": 2, "goals": 1 },
+      { "team": "ITA", "from": 1994, "to": 1994, "caps": 3, "goals": 1 },
+      { "team": "ITA", "squad": "U23", "from": 1994, "to": 1994 },
+      { "team": "ITA", "squad": "U23", "from": 1995, "to": 1995 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SJP" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Tadton Harriers",
+  "shortName": "TDT",
+  "country": "ENG",
+  "founded": "1881",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "lilium" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#efe6d4", "socks": "#3a72c8" },
+      "away": { "shirt": "#efe6d4", "shorts": "#3a72c8", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Solum Corvorum", "cloneShortName": "HRI" }
+  }
+}

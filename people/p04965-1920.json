@@ -1,0 +1,28 @@
+{
+  "name": { "known": "Joachim Hassoun", "given": "Joachim", "family": "Hassoun" },
+  "born": "1920",
+  "nationality": "SWE",
+  "coach": {
+    "stature": 175,
+    "formation": "1-2-5-2",
+    "otherFormations": ["4-2-4", "4-1-4-1", "3-3-1-3", "4-3-2-1", "4-4-2", "4-2-3-1", "4-3-3"],
+    "characteristics": {
+      "lineHeight": 1,
+      "mentality": 3,
+      "discipline": 2,
+      "reading": 1,
+      "developing": -1,
+      "motivating": 2
+    },
+    "spells": [
+      { "teamName": "Hanamura City", "from": 1966, "to": 1966 },
+      { "teamName": "Hanamura City", "from": 1970, "to": 1970 },
+      { "teamName": "Gokdong SC", "from": 1979, "to": 1980 },
+      { "team": "c1457-1954", "from": 1984, "to": 1984 },
+      { "teamName": "Hanamura City", "from": 1985, "to": 1985 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BAH" }
+  }
+}

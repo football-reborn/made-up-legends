@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Carlos Pierantoni", "given": "Carlos", "family": "Pierantoni" },
+  "born": "1995",
+  "nationality": "ARG",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "c1506-1881",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 213,
+        "consistency": 156,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "c1506-1881", "apps": 14, "goals": 1 },
+      { "season": "2013/14", "club": "c1506-1881", "apps": 17, "goals": 8 },
+      { "season": "2014/15", "club": "c1506-1881", "apps": 19, "goals": 1 },
+      { "season": "2015/16", "club": "c1506-1881", "apps": 33, "goals": 11 },
+      { "season": "2016/17", "club": "c1567-1883", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c1512-1898" },
+      { "season": "2018/19", "club": "c1506-1881" },
+      { "season": "2020/21", "club": "c1688-1900" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U17", "from": 2011, "to": 2011 },
+      { "team": "ARG", "squad": "U17", "from": 2012, "to": 2012 },
+      { "team": "ARG", "squad": "U18", "from": 2012, "to": 2012 },
+      { "team": "ARG", "squad": "U20", "from": 2013, "to": 2013 },
+      { "team": "ARG", "squad": "U20", "from": 2014, "to": 2014 },
+      { "team": "ARG", "squad": "U20", "from": 2015, "to": 2015 },
+      { "team": "ARG", "squad": "U19", "from": 2013, "to": 2013 },
+      { "team": "ARG", "squad": "U19", "from": 2014, "to": 2014 },
+      { "team": "ARG", "squad": "U21", "from": 2014, "to": 2014 },
+      { "team": "ARG", "squad": "U21", "from": 2015, "to": 2015 },
+      { "team": "ARG", "from": 2016, "to": 2016, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CZJ" }
+  }
+}

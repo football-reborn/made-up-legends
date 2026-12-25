@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Marek Mikuš", "given": "Marek", "family": "Mikuš" },
+  "born": "1981",
+  "nationality": "SVK",
+  "appearance": { "height": 198 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2007,
+    "mainClub": "c1684-1940",
+    "categories": {
+      "technical": 42,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 61,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 23,
+        "acceleration": 42,
+        "agility": 194,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 23,
+        "offTheBall": 61,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 213,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 175,
+        "oneOnOnes": 156,
+        "gkPositioning": 175,
+        "distribution": 156,
+        "sweeping": 118,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2002/03", "clubName": "SC Ain Khadra" },
+      { "season": "2002/03", "club": "c0912-1900" },
+      { "season": "2003/04", "club": "c1684-1940", "apps": 0, "conceded": 0 },
+      { "season": "2004/05", "club": "c1684-1940", "apps": 9, "conceded": 6 },
+      { "season": "2005/06", "club": "c1684-1940", "apps": 17, "conceded": 14 },
+      { "season": "2006/07", "club": "c1684-1940", "apps": 22, "conceded": 41 },
+      { "season": "2007/08", "club": "c1684-1940", "apps": 24, "conceded": 29 },
+      { "season": "2008/09", "club": "c1684-1940", "apps": 38, "conceded": 54 },
+      { "season": "2009/10", "club": "c1684-1940", "apps": 18, "conceded": 26 },
+      { "season": "2010/11", "clubName": "Velocitas Veenhorst" },
+      { "season": "2011/12", "clubName": "Velocitas Veenhorst" }
+    ],
+    "nationalTeam": [
+      { "team": "SVK", "squad": "U20", "from": 1999, "to": 1999 },
+      { "team": "SVK", "from": 2007, "to": 2007, "caps": 3, "goals": 0, "conceded": 2 },
+      { "team": "SVK", "from": 2008, "to": 2008, "caps": 1, "goals": 0, "conceded": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VXL" }
+  }
+}

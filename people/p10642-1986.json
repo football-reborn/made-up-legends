@@ -1,0 +1,122 @@
+{
+  "name": { "known": "David Sorrell", "given": "David", "family": "Sorrell" },
+  "born": "1986",
+  "nationality": "ENG",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "RDF", "level": 1 },
+      { "position": "LDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2012,
+    "mainClub": "c1020-1907",
+    "categories": {
+      "technical": 80,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 213,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 232,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 80,
+        "anticipation": 213,
+        "vision": 99,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 232,
+        "aerialCommand": 232,
+        "oneOnOnes": 213,
+        "gkPositioning": 213,
+        "distribution": 194,
+        "sweeping": 194,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2006/07", "clubName": "SC Ain Fajr", "apps": 33, "goals": 0 },
+      { "season": "2007/08", "clubName": "SC Ain Fajr", "apps": 34, "goals": 0 },
+      { "season": "2008/09", "club": "c1020-1907", "apps": 1, "goals": 0 },
+      { "season": "2009/10", "club": "c1020-1907", "apps": 1, "goals": 0 },
+      { "season": "2010/11", "club": "c1020-1907", "apps": 18, "goals": 0 },
+      { "season": "2011/12", "club": "c1020-1907", "apps": 28, "goals": 0 },
+      { "season": "2012/13", "club": "c1020-1907", "apps": 31, "goals": 0 },
+      { "season": "2013/14", "club": "c1020-1907", "apps": 33, "goals": 0 },
+      { "season": "2014/15", "club": "c1020-1907", "apps": 29, "goals": 0 },
+      { "season": "2015/16", "club": "c0022-1967", "apps": 26, "goals": 0 },
+      { "season": "2016/17", "club": "c0022-1967", "apps": 1, "goals": 0 },
+      { "season": "2018/19", "clubName": "Sárfalva TE" },
+      { "season": "2019/20", "club": "c0664-1923", "apps": 10, "goals": 0 },
+      { "season": "2019/20", "clubName": "Hartham Rangers" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 2016, "to": 2016, "caps": 3, "goals": 0, "conceded": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KGA" }
+  }
+}

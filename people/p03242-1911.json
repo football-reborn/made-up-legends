@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Igor de Jesus", "given": "Igor", "family": "de Jesus" },
+  "born": "1911",
+  "nationality": "BRA",
+  "appearance": { "height": 166 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1931,
+    "mainClub": "c0994-1908",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 250,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1929/30", "club": "c0994-1908" },
+      { "season": "1930/31", "club": "c0994-1908" },
+      { "season": "1931/32", "club": "c0994-1908" },
+      { "season": "1932/33", "club": "c0994-1908" },
+      { "season": "1933/34", "club": "c0994-1908" },
+      { "season": "1934/35", "club": "c0994-1908" },
+      { "season": "1935/36", "club": "c0994-1908" },
+      { "season": "1936/37", "club": "c0994-1908" },
+      { "season": "1937/38", "club": "c0994-1908" },
+      { "season": "1938/39", "club": "c0994-1908" },
+      { "season": "1939/40", "club": "c0994-1908" },
+      { "season": "1940/41", "club": "c0994-1908" },
+      { "season": "1941/42", "club": "c0994-1908" },
+      { "season": "1942/43", "club": "c0994-1908" },
+      { "season": "1943/44", "club": "c0994-1908" },
+      { "season": "1944/45", "club": "c0994-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1935, "to": 1935 },
+      { "team": "BRA", "from": 1936, "to": 1936 },
+      { "team": "BRA", "from": 1937, "to": 1937 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LYZ" }
+  }
+}

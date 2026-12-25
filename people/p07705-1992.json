@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Faris Ngouné", "given": "Faris", "family": "Ngouné" },
+  "born": "1992",
+  "nationality": "CMR",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2019,
+    "mainClub": "c0644-1903",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2010/11", "club": "c0644-1903" },
+      { "season": "2011/12", "club": "c0644-1903", "apps": 22, "goals": 0 },
+      { "season": "2012/13", "club": "c0644-1903", "apps": 23, "goals": 1 },
+      { "season": "2013/14", "club": "c0644-1903", "apps": 23, "goals": 0 },
+      { "season": "2014/15", "club": "c0644-1903", "apps": 26, "goals": 1 },
+      { "season": "2015/16", "club": "c0644-1903", "apps": 19, "goals": 1 },
+      { "season": "2016/17", "club": "c0644-1903", "apps": 30, "goals": 4 },
+      { "season": "2017/18", "club": "c0644-1903", "apps": 32, "goals": 1 },
+      { "season": "2017/18", "club": "c1680-1921" },
+      { "season": "2018/19", "club": "c1680-1921" },
+      { "season": "2018/19", "club": "c1579-1915" },
+      { "season": "2019/20", "club": "c1579-1915" }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "squad": "U20", "from": 2011, "to": 2011 },
+      { "team": "CMR", "squad": "U20", "from": 2012, "to": 2012 },
+      { "team": "CMR", "squad": "Olympic", "from": 2014, "to": 2014 },
+      { "team": "CMR", "from": 2016, "to": 2016 },
+      { "team": "CMR", "from": 2017, "to": 2017 },
+      { "team": "CMR", "from": 2018, "to": 2018 },
+      { "team": "CMR", "from": 2019, "to": 2019 },
+      { "team": "CMR", "from": 2020, "to": 2020 },
+      { "team": "CMR", "from": 2021, "to": 2021 },
+      { "team": "CMR", "from": 2022, "to": 2022 },
+      { "team": "CMR", "from": 2023, "to": 2023 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RNG" }
+  }
+}

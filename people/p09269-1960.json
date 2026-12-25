@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Eusebio Lazcoz", "given": "Eusebio", "family": "Lazcoz" },
+  "born": "1960",
+  "nationality": "ESP",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1986,
+    "mainClub": "c0256-1888",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 213,
+        "heading": 213,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 250,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1975", "club": "c0288-1918" },
+      { "season": "1976", "club": "c0288-1918" },
+      { "season": "1977", "clubName": "União Espide" },
+      { "season": "1978", "clubName": "União Espide" },
+      { "season": "1979", "clubName": "União Espide" },
+      { "season": "1980", "clubName": "União Espide" },
+      { "season": "1981", "club": "c0256-1888" },
+      { "season": "1982", "club": "c0256-1888" },
+      { "season": "1983", "club": "c0256-1888" },
+      { "season": "1984", "club": "c0256-1888" },
+      { "season": "1985", "club": "c0256-1888" },
+      { "season": "1986", "club": "c0256-1888" },
+      { "season": "1987", "club": "c0256-1888" },
+      { "season": "1987/88", "club": "c0764-1922", "apps": 34, "goals": 21 },
+      { "season": "1988/89", "club": "c0254-1920", "apps": 31, "goals": 16 },
+      { "season": "1989", "club": "c0256-1888" },
+      { "season": "1990", "club": "c0256-1888" },
+      { "season": "1991", "club": "c0256-1888" },
+      { "season": "1991", "club": "c1432-1893" },
+      { "season": "1992", "club": "c0812-1900", "apps": 7, "goals": 1 },
+      { "season": "1992", "club": "c0256-1888", "apps": 6, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1979, "to": 1979, "caps": 1, "goals": 1 },
+      { "team": "ESP", "from": 1980, "to": 1980, "caps": 6, "goals": 1 },
+      { "team": "ESP", "from": 1981, "to": 1981, "caps": 8, "goals": 6 },
+      { "team": "ESP", "from": 1982, "to": 1982, "caps": 10, "goals": 6 },
+      { "team": "ESP", "from": 1983, "to": 1983, "caps": 5, "goals": 3 },
+      { "team": "ESP", "from": 1984, "to": 1984, "caps": 9, "goals": 1 },
+      { "team": "ESP", "from": 1985, "to": 1985, "caps": 5, "goals": 3 },
+      { "team": "ESP", "from": 1986, "to": 1986, "caps": 3, "goals": 2 },
+      { "team": "ESP", "from": 1987, "to": 1987, "caps": 1, "goals": 1 },
+      { "team": "ESP", "from": 1988, "to": 1988, "caps": 1, "goals": 1 },
+      { "team": "ESP", "from": 1989, "to": 1989, "caps": 0, "goals": 0 },
+      { "team": "ESP", "from": 1990, "to": 1990, "caps": 0, "goals": 0 },
+      { "team": "ESP", "from": 1991, "to": 1991, "caps": 6, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SEW" }
+  }
+}

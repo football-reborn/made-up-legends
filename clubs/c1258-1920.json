@@ -1,0 +1,17 @@
+{
+  "name": "Real Oredilla",
+  "shortName": "ORI",
+  "country": "PAR",
+  "founded": "1920",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "sol" },
+  "kits": [
+    {
+      "home": { "shirt": "#8054c0", "shorts": "#efe6d4", "socks": "#8054c0" },
+      "away": { "shirt": "#efe6d4", "shorts": "#8054c0", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Galvium Liliorum", "cloneShortName": "NAQ" }
+  }
+}

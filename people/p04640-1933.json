@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Fabricio Dalla Pozza", "given": "Fabricio", "family": "Dalla Pozza" },
+  "born": "1933",
+  "nationality": "ARG",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1958,
+    "mainClub": "c0868-1897",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 213,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1951/52", "clubName": "Sporting Changshan", "apps": 22, "goals": 0 },
+      { "season": "1952/53", "clubName": "Sporting Changshan", "apps": 28, "goals": 0 },
+      { "season": "1953/54", "clubName": "Sporting Changshan", "apps": 28, "goals": 0 },
+      { "season": "1954", "clubName": "Sporting Changshan", "apps": 5, "goals": 0 },
+      { "season": "1954/55", "club": "c1156-1909", "apps": 16, "goals": 0 },
+      { "season": "1955/56", "club": "c1156-1909", "apps": 34, "goals": 0 },
+      { "season": "1956/57", "club": "c1156-1909", "apps": 38, "goals": 0 },
+      { "season": "1957/58", "club": "c0868-1897", "apps": 11, "goals": 0 },
+      { "season": "1958/59", "club": "c0868-1897", "apps": 19, "goals": 0 },
+      { "season": "1959/60", "club": "c0122-2004", "apps": 34, "goals": 2 },
+      { "season": "1960/61", "club": "c0122-2004", "apps": 18, "goals": 0 },
+      { "season": "1961/62", "club": "c0122-2004", "apps": 25, "goals": 1 },
+      { "season": "1962/63", "club": "c0122-2004", "apps": 29, "goals": 2 },
+      { "season": "1963/64", "club": "c0122-2004", "apps": 23, "goals": 0 },
+      { "season": "1964/65", "club": "c1156-1909", "apps": 28, "goals": 0 },
+      { "season": "1965/66", "club": "c1156-1909", "apps": 32, "goals": 2 },
+      { "season": "1966/67", "club": "c1156-1909", "apps": 28, "goals": 0 },
+      { "season": "1967/68", "club": "c1156-1909", "apps": 20, "goals": 0 },
+      { "season": "1968/69", "club": "c1156-1909", "apps": 17, "goals": 0 },
+      { "season": "1980/81", "clubName": "Sporting Changshan", "comeback": true }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1963, "to": 1963, "caps": 0, "goals": 0 },
+      { "team": "ARG", "from": 1964, "to": 1964, "caps": 5, "goals": 0 },
+      { "team": "ARG", "from": 1965, "to": 1965, "caps": 1, "goals": 0 },
+      { "team": "ARG", "from": 1966, "to": 1966, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AYA" }
+  }
+}

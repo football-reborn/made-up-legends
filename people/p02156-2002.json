@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Darío Calvo", "given": "Darío", "family": "Calvo" },
+  "born": "2002",
+  "nationality": "URU",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2026,
+    "mainClub": "c0193-2008",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 137,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 175,
+        "ambition": 232,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0544-1952", "apps": 3, "goals": 0 },
+      { "season": "2020/21", "club": "c0544-1952", "apps": 23, "goals": 3 },
+      { "season": "2021/22", "club": "c0544-1952", "apps": 11, "goals": 2 },
+      { "season": "2021/22", "club": "c1767-1931", "apps": 15, "goals": 0 },
+      { "season": "2022/23", "club": "c1767-1931", "apps": 32, "goals": 0 },
+      { "season": "2023/24", "club": "c1767-1931", "apps": 31, "goals": 3 },
+      { "season": "2024/25", "club": "c0193-2008", "apps": 21, "goals": 0 },
+      { "season": "2025/26", "club": "c0193-2008", "apps": 30, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "squad": "U21", "from": 2022, "to": 2022 },
+      { "team": "URU", "from": 2022, "to": 2022, "caps": 3, "goals": 0 },
+      { "team": "URU", "from": 2023, "to": 2023, "caps": 9, "goals": 1 },
+      { "team": "URU", "from": 2024, "to": 2024, "caps": 10, "goals": 0 },
+      { "team": "URU", "from": 2025, "to": 2025, "caps": 14, "goals": 1 },
+      { "team": "URU", "from": 2026, "to": 2026, "caps": 10, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NVA" }
+  }
+}

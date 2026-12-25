@@ -1,0 +1,150 @@
+{
+  "name": { "known": "Nuno Morais", "given": "Nuno", "family": "Morais" },
+  "born": "1956",
+  "nationality": "POR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "RFW", "level": 2 },
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 1982,
+    "mainClub": "c0791-1896",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 61,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 175,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1972", "clubName": "Sportul Cornoara" },
+      { "season": "1973", "clubName": "Sportul Cornoara" },
+      { "season": "1974", "clubName": "Sportul Cornoara" },
+      { "season": "1975", "clubName": "Sportul Cornoara" },
+      { "season": "1975", "club": "c0580-1895" },
+      { "season": "1976", "club": "c0580-1895" },
+      { "season": "1976/77", "club": "c0495-1913", "apps": 10, "goals": 1 },
+      { "season": "1977/78", "club": "c0495-1913", "apps": 30, "goals": 22 },
+      { "season": "1978/79", "club": "c0495-1913", "apps": 30, "goals": 10 },
+      { "season": "1979/80", "club": "c0495-1913", "apps": 30, "goals": 13 },
+      { "season": "1980/81", "club": "c0495-1913", "apps": 22, "goals": 4 },
+      { "season": "1981/82", "club": "c1802-1917", "apps": 31, "goals": 17 },
+      { "season": "1982/83", "club": "c0791-1896", "apps": 35, "goals": 6 },
+      { "season": "1983/84", "club": "c1104-1901", "apps": 8, "goals": 2 },
+      { "season": "1983/84", "club": "c0080-1889", "apps": 20, "goals": 4 },
+      { "season": "1984/85", "club": "c0080-1889", "apps": 25, "goals": 17 },
+      { "season": "1985/86", "club": "c0080-1889", "apps": 26, "goals": 8 },
+      { "season": "1986/87", "club": "c0084-1900", "apps": 15, "goals": 6 },
+      { "season": "1986/87", "clubName": "Entente Walodor" },
+      { "season": "1987/88", "club": "c0084-1900", "apps": 28, "goals": 4 },
+      { "season": "1987/88", "clubName": "Entente Walodor" },
+      { "season": "1988/89", "clubName": "Entente Walodor" },
+      { "season": "1988/89", "club": "c0444-1910", "apps": 12, "goals": 1 },
+      { "season": "1989/90", "clubName": "Minahama SC" },
+      { "season": "1990/91", "clubName": "Minahama SC" }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "squad": "U19", "from": 1973, "to": 1973 },
+      { "team": "POR", "squad": "U19", "from": 1974, "to": 1974 },
+      { "team": "POR", "squad": "U21", "from": 1976, "to": 1976 },
+      { "team": "POR", "squad": "U21", "from": 1977, "to": 1977 },
+      { "team": "POR", "squad": "U21", "from": 1978, "to": 1978 },
+      { "team": "POR", "squad": "U21", "from": 1979, "to": 1979 },
+      { "team": "POR", "squad": "U21", "from": 1980, "to": 1980 },
+      { "team": "POR", "from": 1977, "to": 1977 },
+      { "team": "POR", "from": 1978, "to": 1978 },
+      { "team": "POR", "from": 1979, "to": 1979 },
+      { "team": "POR", "from": 1980, "to": 1980 },
+      { "team": "POR", "from": 1981, "to": 1981 },
+      { "team": "POR", "from": 1982, "to": 1982 },
+      { "team": "POR", "from": 1983, "to": 1983 },
+      { "team": "POR", "from": 1984, "to": 1984 },
+      { "team": "POR", "from": 1985, "to": 1985 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OSN" }
+  }
+}

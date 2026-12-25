@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Kári Kjartansson", "given": "Kári", "family": "Kjartansson" },
+  "born": "1976",
+  "nationality": "ISL",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2000,
+    "mainClub": "c0204-1878",
+    "categories": {
+      "technical": 42,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 194,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 80,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 42,
+        "agility": 80,
+        "balance": 80,
+        "strength": 137,
+        "stamina": 80,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 194,
+        "flair": 7,
+        "determination": 194,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 23,
+        "anticipation": 137,
+        "vision": 42,
+        "decisions": 118,
+        "communication": 194,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 232,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 118,
+        "sweeping": 61,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1994/95", "club": "c0204-1878" },
+      { "season": "1995/96", "club": "c0204-1878" },
+      { "season": "1996/97", "club": "c0204-1878" },
+      { "season": "1997/98", "club": "c0204-1878" },
+      { "season": "1998/99", "club": "c0204-1878" },
+      { "season": "1999/00", "club": "c0204-1878" },
+      { "season": "2000/01", "club": "c0204-1878" },
+      { "season": "2001/02", "club": "c0204-1878" },
+      { "season": "2002/03", "club": "c0204-1878" },
+      { "season": "2003/04", "club": "c0204-1878" },
+      { "season": "2004/05", "club": "c0204-1878" },
+      { "season": "2005/06", "club": "c0204-1878" },
+      { "season": "2006/07", "club": "c0204-1878" },
+      { "season": "2007/08", "club": "c0204-1878" },
+      { "season": "2008/09", "club": "c0204-1878" },
+      { "season": "2009/10", "club": "c0204-1878" },
+      { "season": "2010/11", "club": "c0204-1878" },
+      { "season": "2011/12", "club": "c0204-1878" },
+      { "season": "2012/13", "club": "c0204-1878" }
+    ],
+    "nationalTeam": [
+      { "team": "ISL", "from": 2005, "to": 2005, "caps": 2, "goals": 0, "conceded": 3 },
+      { "team": "ISL", "from": 2006, "to": 2006, "caps": 8, "goals": 0, "conceded": 8 },
+      { "team": "ISL", "from": 2007, "to": 2007, "caps": 8, "goals": 0, "conceded": 18 },
+      { "team": "ISL", "from": 2008, "to": 2008, "caps": 8, "goals": 0, "conceded": 17 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WFF" }
+  }
+}

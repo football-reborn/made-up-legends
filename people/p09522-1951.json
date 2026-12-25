@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Jon Lizaso Urkiola", "given": "Jon", "family": "Lizaso Urkiola" },
+  "born": "1951",
+  "nationality": "ESP",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1977,
+    "mainClub": "c0791-1896",
+    "categories": {
+      "technical": 137,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1969/70", "club": "c1519-1907", "apps": 7, "goals": 0 },
+      { "season": "1970/71", "club": "c1519-1907", "apps": 21, "goals": 2 },
+      { "season": "1972/73", "club": "c0791-1896" },
+      { "season": "1973/74", "club": "c0791-1896" },
+      { "season": "1974/75", "club": "c0791-1896" },
+      { "season": "1975/76", "club": "c0791-1896" },
+      { "season": "1976/77", "club": "c0791-1896" },
+      { "season": "1976/77", "club": "c0886-1910", "apps": 0, "goals": 0 },
+      { "season": "1977/78", "club": "c0316-1877", "apps": 15, "goals": 1 },
+      { "season": "1978/79", "clubName": "Jeunesse Tukeltu" },
+      { "season": "1979/80", "clubName": "Jeunesse Tukeltu" },
+      { "season": "1980/81", "clubName": "Jeunesse Tukeltu" },
+      { "season": "1980/81", "clubName": "Unión Zaralejo", "apps": 15, "goals": 1 },
+      { "season": "1981/82", "club": "c0483-1930", "apps": 10, "goals": 2 },
+      { "season": "1982/83", "club": "c0483-1930", "apps": 24, "goals": 1 },
+      { "season": "1983/84", "club": "c0483-1930", "apps": 23, "goals": 1 },
+      { "season": "1984/85", "club": "c0483-1930", "apps": 13, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1973, "to": 1973, "caps": 2, "goals": 1 },
+      { "team": "ESP", "from": 1974, "to": 1974, "caps": 7, "goals": 1 },
+      { "team": "ESP", "from": 1975, "to": 1975, "caps": 6, "goals": 0 },
+      { "team": "ESP", "from": 1976, "to": 1976, "caps": 14, "goals": 0 },
+      { "team": "ESP", "from": 1977, "to": 1977, "caps": 7, "goals": 1 },
+      { "team": "ESP", "from": 1978, "to": 1978, "caps": 9, "goals": 1 },
+      { "team": "ESP", "from": 1979, "to": 1979 },
+      { "team": "ESP", "from": 1980, "to": 1980 },
+      { "team": "ESP", "from": 1981, "to": 1981 },
+      { "team": "ESP", "from": 1982, "to": 1982, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GSC" }
+  }
+}

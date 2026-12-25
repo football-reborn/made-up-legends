@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Pedro Andrés Fonseca", "given": "Pedro", "family": "Andrés Fonseca" },
+  "born": "1908",
+  "nationality": "CUB",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1934,
+    "mainClub": "c0812-1900",
+    "categories": {
+      "technical": 23,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 213,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 175,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 23,
+        "offTheBall": 61,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 213,
+        "handling": 232,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 232,
+        "gkPositioning": 213,
+        "distribution": 175,
+        "sweeping": 156,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 232,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1928/29", "club": "c0140-1904" },
+      { "season": "1929/30", "club": "c0140-1904" },
+      { "season": "1930/31", "club": "c0140-1904", "apps": 0, "conceded": 0 },
+      { "season": "1931/32", "club": "c0140-1904", "apps": 13, "conceded": 15 },
+      { "season": "1932/33", "club": "c0140-1904", "apps": 5, "conceded": 2 },
+      { "season": "1933/34", "club": "c0140-1904", "apps": 20, "conceded": 17 },
+      { "season": "1934/35", "club": "c0140-1904", "apps": 35, "conceded": 43 },
+      { "season": "1935/36", "club": "c0140-1904", "apps": 25, "conceded": 27 },
+      { "season": "1936/37", "club": "c0140-1904", "apps": 0, "conceded": 0 },
+      { "season": "1936/37", "club": "c0369-1902", "apps": 17, "conceded": 11 },
+      { "season": "1938/39", "club": "c0812-1900", "apps": 35, "conceded": 17 },
+      { "season": "1939/40", "club": "c0812-1900", "apps": 0, "conceded": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CUB", "from": 1938, "to": 1938, "caps": 3, "goals": 0, "conceded": 1 },
+      { "team": "CUB", "from": 1939, "to": 1939, "caps": 1, "goals": 0, "conceded": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KDL" }
+  }
+}

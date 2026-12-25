@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Ahmed Tawfik", "given": "Ahmed", "family": "Tawfik" },
+  "born": "1983",
+  "nationality": "EGY",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2009,
+    "mainClub": "c0617-1988",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2007/08", "club": "c1651-1929" },
+      { "season": "2008/09", "club": "c1651-1929" },
+      { "season": "2009/10", "club": "c1651-1929" },
+      { "season": "2010/11", "club": "c1651-1929" },
+      { "season": "2011/12", "clubName": "FC Seori" },
+      { "season": "2012", "clubName": "FC Jinbong" },
+      { "season": "2012/13", "clubName": "Najm Umm Khadra", "apps": 6, "goals": 0 },
+      { "season": "2013", "club": "c0864-1998", "apps": 23, "goals": 0 },
+      { "season": "2014", "clubName": "Fjellås Boldklub", "apps": 13, "goals": 0 },
+      { "season": "2014", "club": "c0617-1988" },
+      { "season": "2015", "club": "c0617-1988" },
+      { "season": "2016", "club": "c0617-1988" },
+      { "season": "2017", "club": "c0617-1988" },
+      { "season": "2018", "club": "c0617-1988" },
+      { "season": "2020", "clubName": "AS Litu" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DOQ" }
+  }
+}

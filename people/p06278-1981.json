@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Liam O'Connell", "given": "Liam", "family": "O'Connell" },
+  "born": "1981",
+  "nationality": "IRL",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2007,
+    "mainClub": "c0575-1893",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 232,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 194,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2001", "club": "c0575-1893" },
+      { "season": "2002", "club": "c0575-1893" },
+      { "season": "2003/04", "club": "c0575-1893" },
+      { "season": "2004/05", "club": "c0575-1893" },
+      { "season": "2005/06", "club": "c0575-1893" },
+      { "season": "2006/07", "club": "c0575-1893" },
+      { "season": "2007/08", "club": "c0575-1893" },
+      { "season": "2008/09", "club": "c0575-1893" },
+      { "season": "2009/10", "club": "c0575-1893" },
+      { "season": "2010/11", "club": "c0575-1893" },
+      { "season": "2011/12", "club": "c0109-1909", "apps": 28, "goals": 0 },
+      { "season": "2012/13", "club": "c0109-1909", "apps": 27, "goals": 0 },
+      { "season": "2013/14", "club": "c0109-1909", "apps": 25, "goals": 0 },
+      { "season": "2014/15", "club": "c0109-1909", "apps": 27, "goals": 2 },
+      { "season": "2015/16", "club": "c0109-1909", "apps": 19, "goals": 0 },
+      { "season": "2016/17", "club": "c0109-1909", "apps": 10, "goals": 0 },
+      { "season": "2016/17", "club": "c0575-1893", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "IRL", "from": 2010, "to": 2010, "caps": 3, "goals": 0 },
+      { "team": "IRL", "from": 2011, "to": 2011, "caps": 13, "goals": 0 },
+      { "team": "IRL", "from": 2012, "to": 2012, "caps": 12, "goals": 1 },
+      { "team": "IRL", "from": 2013, "to": 2013, "caps": 10, "goals": 0 },
+      { "team": "IRL", "from": 2014, "to": 2014, "caps": 13, "goals": 0 },
+      { "team": "IRL", "from": 2015, "to": 2015, "caps": 11, "goals": 1 },
+      { "team": "IRL", "from": 2016, "to": 2016, "caps": 9, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HHV" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Harald Hagemeister", "given": "Harald", "family": "Hagemeister" },
+  "born": "1961",
+  "nationality": "GER",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1987,
+    "mainClub": "c0060-1910",
+    "categories": {
+      "technical": 175,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 232,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 250,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 232,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1979/80", "club": "c1697-1978" },
+      { "season": "1980/81", "club": "c1697-1978" },
+      { "season": "1981/82", "club": "c1697-1978" },
+      { "season": "1982/83", "club": "c1697-1978" },
+      { "season": "1983/84", "club": "c1697-1978" },
+      { "season": "1984/85", "club": "c1697-1978" },
+      { "season": "1985/86", "clubName": "Sárpatak FC" },
+      { "season": "1986/87", "clubName": "TSV Rautenau" },
+      { "season": "1987/88", "club": "c0303-1927", "apps": 10, "goals": 0 },
+      { "season": "1988/89", "club": "c0060-1910" },
+      { "season": "1989/90", "club": "c0060-1910" },
+      { "season": "1990/91", "club": "c0060-1910" },
+      { "season": "1991/92", "clubName": "Clube Louar", "apps": 22, "goals": 3 },
+      { "season": "1992/93", "clubName": "Atlético Orezal" },
+      { "season": "1993/94", "clubName": "Linnäs Boldklub" },
+      { "season": "1994/95", "clubName": "Linnäs Boldklub" },
+      { "season": "1995/96", "clubName": "VfB Dornstadt" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1980, "to": 1980, "caps": 3, "goals": 1 },
+      { "team": "GER", "from": 1981, "to": 1981, "caps": 1, "goals": 0 },
+      { "team": "GER", "from": 1982, "to": 1982, "caps": 3, "goals": 3 },
+      { "team": "GER", "from": 1983, "to": 1983, "caps": 11, "goals": 2 },
+      { "team": "GER", "from": 1984, "to": 1984, "caps": 1, "goals": 0 },
+      { "team": "GER", "from": 1985, "to": 1985, "caps": 6, "goals": 0 },
+      { "team": "GER", "from": 1988, "to": 1988, "caps": 4, "goals": 0 },
+      { "team": "GER", "from": 1989, "to": 1989, "caps": 6, "goals": 2 },
+      { "team": "GER", "from": 1991, "to": 1991, "caps": 3, "goals": 1 },
+      { "team": "GER", "from": 1992, "to": 1992, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DJP" }
+  }
+}

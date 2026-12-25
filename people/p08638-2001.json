@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Konstantinos Lekkas", "given": "Konstantinos", "family": "Lekkas" },
+  "born": "2001",
+  "nationality": "GRE",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 2 },
+      { "position": "CDM", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2024,
+    "mainClub": "c0964-1884",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2019/20", "clubName": "Shabab Bir Sabah", "apps": 14, "goals": 1 },
+      { "season": "2020/21", "clubName": "Shabab Bir Sabah", "apps": 2, "goals": 0 },
+      { "season": "2020/21", "club": "c1224-1907", "apps": 4, "goals": 0 },
+      { "season": "2021/22", "club": "c1224-1907", "apps": 3, "goals": 0 },
+      { "season": "2022/23", "club": "c1224-1907", "apps": 3, "goals": 1 },
+      { "season": "2022/23", "club": "c1737-1909", "apps": 22, "goals": 0 },
+      { "season": "2023/24", "club": "c1737-1909", "apps": 17, "goals": 0 },
+      { "season": "2023/24", "club": "c0964-1884", "apps": 7, "goals": 1 },
+      { "season": "2024/25", "club": "c0964-1884", "apps": 20, "goals": 1 },
+      { "season": "2025/26", "club": "c0964-1884", "apps": 17, "goals": 1 },
+      { "season": "2026/27", "club": "c0106-1891", "apps": 26, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 2023, "to": 2023, "caps": 9, "goals": 0 },
+      { "team": "GRE", "from": 2024, "to": 2024, "caps": 9, "goals": 1 },
+      { "team": "GRE", "from": 2025, "to": 2025, "caps": 12, "goals": 0 },
+      { "team": "GRE", "from": 2026, "to": 2026, "caps": 10, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YCO" }
+  }
+}

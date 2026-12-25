@@ -1,0 +1,17 @@
+{
+  "name": "Csorvár SC",
+  "shortName": "CSV",
+  "country": "HUN",
+  "founded": "1949",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "leo" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#1b1712", "socks": "#3a72c8" },
+      "away": { "shirt": "#1b1712", "shorts": "#3a72c8", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Virina Silvarum", "cloneShortName": "CYB" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Lucas Villamil", "given": "Lucas", "family": "Villamil" },
+  "born": "1960",
+  "nationality": "URU",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1984,
+    "mainClub": "c1131-1917",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1978/79", "club": "c1131-1917", "apps": 13, "goals": 0 },
+      { "season": "1979/80", "club": "c1131-1917", "apps": 24, "goals": 0 },
+      { "season": "1980/81", "club": "c1131-1917", "apps": 23, "goals": 0 },
+      { "season": "1981/82", "club": "c1131-1917", "apps": 17, "goals": 0 },
+      { "season": "1982/83", "club": "c1131-1917", "apps": 29, "goals": 0 },
+      { "season": "1983/84", "club": "c1131-1917", "apps": 9, "goals": 0 },
+      { "season": "1984/85", "club": "c1131-1917", "apps": 18, "goals": 0 },
+      { "season": "1985/86", "club": "c1131-1917", "apps": 34, "goals": 0 },
+      { "season": "1986/87", "club": "c1131-1917", "apps": 28, "goals": 1 },
+      { "season": "1987/88", "club": "c1131-1917", "apps": 23, "goals": 0 },
+      { "season": "1988/89", "club": "c1131-1917", "apps": 13, "goals": 0 },
+      { "season": "1989/90", "club": "c0558-1871", "apps": 3, "goals": 0 },
+      { "season": "1989/90", "club": "c1729-1910", "apps": 13, "goals": 0 },
+      { "season": "1990/91", "clubName": "Yeniköyspor", "apps": 23, "goals": 1 },
+      { "season": "1991/92", "clubName": "Yeniköyspor", "apps": 23, "goals": 1 },
+      { "season": "1992/93", "clubName": "Yeniköyspor", "apps": 20, "goals": 1 },
+      { "season": "1993/94", "clubName": "Yeniköyspor", "apps": 26, "goals": 1 },
+      { "season": "1994/95", "clubName": "Yeniköyspor", "apps": 14, "goals": 1 },
+      { "season": "1995/96", "clubName": "Yeniköyspor", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "squad": "U19", "from": 1978, "to": 1978 },
+      { "team": "URU", "squad": "U21", "from": 1980, "to": 1980 },
+      { "team": "URU", "squad": "U21", "from": 1981, "to": 1981 },
+      { "team": "URU", "squad": "U21", "from": 1982, "to": 1982 },
+      { "team": "URU", "squad": "U21", "from": 1983, "to": 1983 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UJP" }
+  }
+}

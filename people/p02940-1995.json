@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Tomo Lukenda", "given": "Tomo", "family": "Lukenda" },
+  "born": "1995",
+  "nationality": "CRO",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "c1479-1920",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2015", "club": "c1479-1920" },
+      { "season": "2016", "club": "c1479-1920" },
+      { "season": "2017", "club": "c1479-1920" },
+      { "season": "2018", "club": "c0286-1921", "apps": 14, "goals": 0 },
+      { "season": "2018", "clubName": "Holwick Wanderers" },
+      { "season": "2018", "clubName": "Sluishoven" },
+      { "season": "2019", "club": "c1479-1920" },
+      { "season": "2019", "clubName": "Ersu FK", "apps": 31, "goals": 3 },
+      { "season": "2019", "clubName": "Germania Hasseltal" },
+      { "season": "2020", "club": "c1479-1920" },
+      { "season": "2021", "clubName": "Germania Hasseltal" },
+      { "season": "2022", "clubName": "Independiente Vegaalta" },
+      { "season": "2023", "clubName": "Sporting Rivellana" },
+      { "season": "2024", "clubName": "Sporting Rivellana" },
+      { "season": "2025", "clubName": "Sporting Rivellana" },
+      { "season": "2025", "club": "c0335-1936" },
+      { "season": "2026", "club": "c0335-1936" }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "squad": "U20", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YOG" }
+  }
+}

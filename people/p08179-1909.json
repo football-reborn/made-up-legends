@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Erik Wiesenhofer", "given": "Erik", "family": "Wiesenhofer" },
+  "born": "1909",
+  "nationality": "GER",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1937,
+    "mainClub": "c1589-1928",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 250,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1927", "clubName": "Nadi Wadi Tawil" },
+      { "season": "1928", "clubName": "Nadi Wadi Tawil" },
+      { "season": "1929", "clubName": "Nadi Wadi Tawil" },
+      { "season": "1930", "clubName": "Nadi Wadi Tawil" },
+      { "season": "1930", "clubName": "Viknäs FF" },
+      { "season": "1931", "clubName": "Viknäs FF" },
+      { "season": "1932", "clubName": "Viknäs FF" },
+      { "season": "1933", "clubName": "Viknäs FF" },
+      { "season": "1934", "club": "c1589-1928" },
+      { "season": "1935", "club": "c1589-1928" },
+      { "season": "1936", "club": "c1589-1928" },
+      { "season": "1937", "club": "c1589-1928" },
+      { "season": "1938", "club": "c1589-1928" },
+      { "season": "1939", "clubName": "Dynamo Yasa" },
+      { "season": "1942", "club": "c1468-1894" },
+      { "season": "1943", "club": "c1468-1894" },
+      { "season": "1943", "club": "c0835-1924" },
+      { "season": "1944", "club": "c0835-1924" },
+      { "season": "1945", "club": "c0835-1924" },
+      { "season": "1946", "club": "c0835-1924" },
+      { "season": "1947", "club": "c0835-1924" },
+      { "season": "1948", "club": "c0835-1924" },
+      { "season": "1949", "club": "c0835-1924" },
+      { "season": "1949", "clubName": "Dynamo Dumo" },
+      { "season": "1950", "clubName": "Dynamo Dumo" },
+      { "season": "1951", "clubName": "Dynamo Dumo" },
+      { "season": "1952", "clubName": "Dynamo Dumo" },
+      { "season": "1953", "clubName": "Dynamo Dumo" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1931, "to": 1931, "caps": 4, "goals": 1 },
+      { "team": "GER", "from": 1932, "to": 1932 },
+      { "team": "GER", "from": 1933, "to": 1933 },
+      { "team": "GER", "from": 1934, "to": 1934 },
+      { "team": "GER", "from": 1935, "to": 1935, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PYQ" }
+  }
+}

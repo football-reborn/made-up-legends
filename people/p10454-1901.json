@@ -1,0 +1,145 @@
+{
+  "name": { "known": "Guglielmo Fontanesi", "given": "Guglielmo", "family": "Fontanesi" },
+  "born": "1901",
+  "nationality": "ITA",
+  "appearance": { "height": 165 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDM",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "LDF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1927,
+    "mainClub": "c1839-1925",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 250,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 250,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 232,
+        "roleLearning": 194,
+        "consistency": 250,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1919", "club": "c0256-1888" },
+      { "season": "1920", "club": "c0256-1888" },
+      { "season": "1921", "club": "c0256-1888" },
+      { "season": "1922", "club": "c0256-1888" },
+      { "season": "1923", "club": "c0256-1888" },
+      { "season": "1924", "club": "c0256-1888" },
+      { "season": "1925", "club": "c0256-1888" },
+      { "season": "1926", "club": "c0256-1888" },
+      { "season": "1926", "club": "c1839-1925" },
+      { "season": "1927", "club": "c1839-1925" },
+      { "season": "1928", "club": "c1839-1925" },
+      { "season": "1929", "club": "c1839-1925" },
+      { "season": "1930", "club": "c1839-1925" },
+      { "season": "1931", "club": "c1839-1925" },
+      { "season": "1932", "club": "c0256-1888" },
+      { "season": "1932", "club": "c1839-1925" },
+      { "season": "1933", "club": "c0071-1916" },
+      { "season": "1933", "club": "c0633-1897" },
+      { "season": "1934", "club": "c0633-1897" },
+      { "season": "1934", "club": "c0287-1911" },
+      { "season": "1935", "club": "c0255-1916" },
+      { "season": "1936", "club": "c0255-1916" },
+      { "season": "1937", "club": "c0255-1916" },
+      { "season": "1938", "club": "c0255-1916" },
+      { "season": "1939", "club": "c0255-1916" },
+      { "season": "1940", "club": "c0255-1916" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1922, "to": 1922 },
+      { "team": "ITA", "from": 1923, "to": 1923 },
+      { "team": "ITA", "from": 1924, "to": 1924 },
+      { "team": "ITA", "from": 1925, "to": 1925 },
+      { "team": "ITA", "from": 1926, "to": 1926 },
+      { "team": "ITA", "from": 1927, "to": 1927 },
+      { "team": "ITA", "from": 1928, "to": 1928 },
+      { "team": "ITA", "from": 1929, "to": 1929 },
+      { "team": "ITA", "from": 1930, "to": 1930 },
+      { "team": "ITA", "from": 1931, "to": 1931 },
+      { "team": "ITA", "from": 1932, "to": 1932 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DCA" }
+  }
+}

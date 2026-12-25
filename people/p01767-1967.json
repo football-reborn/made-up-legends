@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Bum-kun Lee", "given": "Bum-kun", "family": "Lee" },
+  "born": "1967",
+  "nationality": "KOR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1993,
+    "mainClub": "c1075-1908",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1985/86", "clubName": "América de Guarababa" },
+      { "season": "1986/87", "clubName": "América de Guarababa" },
+      { "season": "1987/88", "club": "c0929-1936", "apps": 32, "goals": 0 },
+      { "season": "1988/89", "club": "c0929-1936", "apps": 29, "goals": 2 },
+      { "season": "1989/90", "club": "c0929-1936", "apps": 23, "goals": 0 },
+      { "season": "1990/91", "club": "c1075-1908", "apps": 6, "goals": 0 },
+      { "season": "1991/92", "club": "c1075-1908", "apps": 12, "goals": 0 },
+      { "season": "1992/93", "club": "c1075-1908", "apps": 16, "goals": 0 },
+      { "season": "1993/94", "club": "c1075-1908", "apps": 16, "goals": 2 },
+      { "season": "1994/95", "club": "c1075-1908", "apps": 28, "goals": 2 },
+      { "season": "1995/96", "club": "c1075-1908", "apps": 23, "goals": 3 },
+      { "season": "1996/97", "club": "c1075-1908", "apps": 1, "goals": 1 },
+      { "season": "1996/97", "club": "c1413-1947", "apps": 10, "goals": 0 },
+      { "season": "1997/98", "club": "c1413-1947", "apps": 21, "goals": 0 },
+      { "season": "1998/99", "club": "c1413-1947", "apps": 24, "goals": 0 },
+      { "season": "1999/00", "club": "c1413-1947", "apps": 20, "goals": 0 },
+      { "season": "2000/01", "club": "c1413-1947", "apps": 11, "goals": 0 },
+      { "season": "2002", "clubName": "FC Takahama", "apps": 17, "goals": 0 },
+      { "season": "2002/03", "club": "c0946-1928", "apps": 4, "goals": 0 },
+      { "season": "2003/04", "clubName": "Nambong United", "apps": 14, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "KOR", "from": 1995, "to": 1995, "caps": 2, "goals": 0 },
+      { "team": "KOR", "from": 1996, "to": 1996, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RTE" }
+  }
+}

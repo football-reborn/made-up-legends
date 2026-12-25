@@ -1,0 +1,132 @@
+{
+  "name": { "known": "José Aldecoa Carreras", "given": "José", "family": "Aldecoa Carreras" },
+  "born": "1929",
+  "nationality": "ESP",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1954,
+    "mainClub": "c1856-1951",
+    "categories": {
+      "technical": 7,
+      "physical": 80,
+      "mental": 99,
+      "tactical": 99,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 7,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 7,
+        "acceleration": 42,
+        "agility": 42,
+        "balance": 61,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 80,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 42,
+        "determination": 99,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 156,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 156,
+        "parrying": 175,
+        "aerialCommand": 156,
+        "oneOnOnes": 156,
+        "gkPositioning": 194,
+        "distribution": 80,
+        "sweeping": 42,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1948/49", "club": "c1855-1901" },
+      { "season": "1948/49", "clubName": "CF Benallana" },
+      { "season": "1949/50", "club": "c1230-1914", "apps": 6, "goals": 0 },
+      { "season": "1950/51", "club": "c1856-1951", "apps": 2, "goals": 0 },
+      { "season": "1951/52", "club": "c1856-1951", "apps": 5, "goals": 0 },
+      { "season": "1952/53", "club": "c1856-1951", "apps": 26, "goals": 0 },
+      { "season": "1953/54", "club": "c1856-1951", "apps": 25, "goals": 0 },
+      { "season": "1954/55", "club": "c1856-1951", "apps": 26, "goals": 0 },
+      { "season": "1955/56", "club": "c1856-1951", "apps": 21, "goals": 0 },
+      { "season": "1956/57", "club": "c1856-1951", "apps": 29, "goals": 0 },
+      { "season": "1957/58", "club": "c1856-1951", "apps": 29, "goals": 0 },
+      { "season": "1958/59", "club": "c1856-1951", "apps": 30, "goals": 0 },
+      { "season": "1959/60", "club": "c1856-1951", "apps": 30, "goals": 0 },
+      { "season": "1960/61", "club": "c1856-1951", "apps": 30, "goals": 0 },
+      { "season": "1961/62", "club": "c1856-1951", "apps": 29, "goals": 0 },
+      { "season": "1962/63", "club": "c1856-1951", "apps": 28, "goals": 0 },
+      { "season": "1963/64", "club": "c1856-1951", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1953, "to": 1953 },
+      { "team": "ESP", "from": 1954, "to": 1954 },
+      { "team": "ESP", "from": 1955, "to": 1955 },
+      { "team": "ESP", "from": 1956, "to": 1956 },
+      { "team": "ESP", "from": 1957, "to": 1957 },
+      { "team": "ESP", "from": 1958, "to": 1958 },
+      { "team": "ESP", "from": 1959, "to": 1959 },
+      { "team": "ESP", "from": 1960, "to": 1960 },
+      { "team": "ESP", "from": 1961, "to": 1961 },
+      { "team": "ESP", "from": 1962, "to": 1962 },
+      { "team": "ESP", "from": 1963, "to": 1963 },
+      { "team": "ESP", "from": 1964, "to": 1964 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NGY" }
+  }
+}

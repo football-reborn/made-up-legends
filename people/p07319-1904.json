@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Valère Blouin", "given": "Valère", "family": "Blouin" },
+  "born": "1904",
+  "nationality": "FRA",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1930,
+    "mainClub": "c0532-1937",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1923", "clubName": "Rot-Weiss Eichburg" },
+      { "season": "1924", "clubName": "Rot-Weiss Eichburg" },
+      { "season": "1925", "clubName": "Rot-Weiss Eichburg" },
+      { "season": "1926", "clubName": "Rot-Weiss Eichburg" },
+      { "season": "1927", "clubName": "Rot-Weiss Eichburg" },
+      { "season": "1928", "clubName": "Rot-Weiss Eichburg" },
+      { "season": "1929", "clubName": "Rot-Weiss Eichburg" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1928, "to": 1928, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OKA" }
+  }
+}

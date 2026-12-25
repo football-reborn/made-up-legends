@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Mikael Ekström", "given": "Mikael", "family": "Ekström" },
+  "born": "1997",
+  "nationality": "SWE",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 4 },
+      { "position": "CDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2023,
+    "mainClub": "c0886-1910",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 250,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2016/17", "clubName": "Ras Tawil FC" },
+      { "season": "2017/18", "club": "c1571-1933", "apps": 45, "goals": 3 },
+      { "season": "2017/18", "club": "c0886-1910", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c0886-1910", "apps": 24, "goals": 0 },
+      { "season": "2019/20", "club": "c0886-1910", "apps": 32, "goals": 1 },
+      { "season": "2020/21", "club": "c0886-1910", "apps": 26, "goals": 5 },
+      { "season": "2021/22", "club": "c0886-1910", "apps": 16, "goals": 1 },
+      { "season": "2022/23", "club": "c0886-1910", "apps": 10, "goals": 0 },
+      { "season": "2023/24", "club": "c0886-1910", "apps": 19, "goals": 1 },
+      { "season": "2024/25", "club": "c0886-1910", "apps": 29, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "U18", "from": 2016, "to": 2016 },
+      { "team": "SWE", "squad": "U19", "from": 2016, "to": 2016 },
+      { "team": "SWE", "squad": "U19", "from": 2017, "to": 2017 },
+      { "team": "SWE", "squad": "U20", "from": 2016, "to": 2016 },
+      { "team": "SWE", "squad": "U20", "from": 2017, "to": 2017 },
+      { "team": "SWE", "squad": "U20", "from": 2018, "to": 2018 },
+      { "team": "SWE", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "SWE", "from": 2019, "to": 2019, "caps": 3, "goals": 1 },
+      { "team": "SWE", "from": 2020, "to": 2020, "caps": 7, "goals": 0 },
+      { "team": "SWE", "from": 2021, "to": 2021, "caps": 5, "goals": 1 },
+      { "team": "SWE", "from": 2022, "to": 2022, "caps": 0, "goals": 0 },
+      { "team": "SWE", "from": 2023, "to": 2023, "caps": 0, "goals": 0 },
+      { "team": "SWE", "from": 2024, "to": 2024, "caps": 6, "goals": 2 },
+      { "team": "SWE", "from": 2025, "to": 2025, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WST" }
+  }
+}

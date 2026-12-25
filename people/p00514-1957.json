@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Oscar Barbeito", "given": "Oscar", "family": "Barbeito" },
+  "born": "1957",
+  "nationality": "ARG",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1982,
+    "mainClub": "c0119-1909",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 80,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1976/77", "club": "c0791-1896", "apps": 9, "goals": 0 },
+      { "season": "1977/78", "club": "c0791-1896", "apps": 14, "goals": 1 },
+      { "season": "1978/79", "club": "c1728-1916", "apps": 23, "goals": 1 },
+      { "season": "1979/80", "club": "c0872-1907", "apps": 28, "goals": 1 },
+      { "season": "1980/81", "club": "c1444-1898", "apps": 28, "goals": 0 },
+      { "season": "1981/82", "club": "c0119-1909", "apps": 0, "goals": 0 },
+      { "season": "1981/82", "club": "c1128-1926", "apps": 11, "goals": 1 },
+      { "season": "1982/83", "club": "c0119-1909", "apps": 34, "goals": 1 },
+      { "season": "1983/84", "club": "c0119-1909", "apps": 28, "goals": 0 },
+      { "season": "1984/85", "club": "c0119-1909", "apps": 29, "goals": 0 },
+      { "season": "1985/86", "club": "c0119-1909", "apps": 34, "goals": 3 },
+      { "season": "1986/87", "club": "c0119-1909", "apps": 30, "goals": 1 },
+      { "season": "1987/88", "club": "c0122-2004", "apps": 30, "goals": 1 },
+      { "season": "1988/89", "club": "c0122-2004", "apps": 1, "goals": 0 },
+      { "season": "1989/90", "club": "c0122-2004", "apps": 9, "goals": 2 },
+      { "season": "1990/91", "club": "c1846-2022", "apps": 13, "goals": 0 },
+      { "season": "1991/92", "clubName": "Atletico Rakelso", "apps": 17, "goals": 0 },
+      { "season": "1992/93", "clubName": "Chimia Roşiina", "apps": 29, "goals": 3 },
+      { "season": "1993/94", "clubName": "Chimia Roşiina", "apps": 20, "goals": 1 },
+      { "season": "1994/95", "clubName": "Chimia Roşiina", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U18", "from": 1975, "to": 1975 },
+      { "team": "ARG", "squad": "U21", "from": 1977, "to": 1977 },
+      { "team": "ARG", "squad": "U21", "from": 1978, "to": 1978 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IYZ" }
+  }
+}

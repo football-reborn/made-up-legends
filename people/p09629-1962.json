@@ -1,0 +1,126 @@
+{
+  "name": { "known": "José Comas", "given": "José", "family": "Comas" },
+  "born": "1962",
+  "nationality": "ESP",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1987,
+    "mainClub": "c1269-1909",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 118,
+        "strength": 232,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1977", "club": "c1364-1893" },
+      { "season": "1978", "club": "c1364-1893" },
+      { "season": "1979", "club": "c1364-1893" },
+      { "season": "1980", "club": "c1364-1893" },
+      { "season": "1981", "club": "c0915-1938" },
+      { "season": "1982", "club": "c1364-1893" },
+      { "season": "1982/83", "club": "c0303-1927" },
+      { "season": "1983", "club": "c0917-1900" },
+      { "season": "1984", "club": "c0917-1900" },
+      { "season": "1985", "club": "c0917-1900" },
+      { "season": "1986", "club": "c0917-1900" },
+      { "season": "1987", "club": "c0888-1912" },
+      { "season": "1988", "club": "c0888-1912" },
+      { "season": "1988/89", "club": "c1269-1909", "apps": 16, "goals": 0 },
+      { "season": "1989/90", "club": "c1269-1909", "apps": 17, "goals": 0 },
+      { "season": "1990/91", "club": "c0210-1888" },
+      { "season": "1991/92", "club": "c0210-1888" },
+      { "season": "1992/93", "club": "c0054-1920" },
+      { "season": "1993/94", "club": "c0054-1920" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1987, "to": 1987, "caps": 0, "goals": 0 },
+      { "team": "ESP", "from": 1988, "to": 1988, "caps": 10, "goals": 0 },
+      { "team": "ESP", "from": 1989, "to": 1989, "caps": 8, "goals": 0 },
+      { "team": "ESP", "from": 1990, "to": 1990, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MHY" }
+  }
+}

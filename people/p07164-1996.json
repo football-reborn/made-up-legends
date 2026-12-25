@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Marin Žura", "given": "Marin", "family": "Žura" },
+  "born": "1996",
+  "nationality": "CRO",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "c1463-2000",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 156,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c1193-2004" },
+      { "season": "2017/18", "club": "c1193-2004" },
+      { "season": "2018/19", "club": "c1193-2004" },
+      { "season": "2019/20", "clubName": "AC Dornanone" },
+      { "season": "2020/21", "clubName": "AC Dornanone" },
+      { "season": "2021/22", "club": "c1555-1909" },
+      { "season": "2023", "clubName": "Sakuhara FC" },
+      { "season": "2024", "clubName": "Sakuhara FC" },
+      { "season": "2024/25", "club": "c1463-2000" }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "from": 2018, "to": 2018, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RMD" }
+  }
+}

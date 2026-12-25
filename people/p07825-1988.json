@@ -1,0 +1,142 @@
+{
+  "name": { "known": "Matthew Ndjel", "given": "Matthew", "family": "Ndjel" },
+  "born": "1988",
+  "nationality": "CMR",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2014,
+    "mainClub": "c0895-1889",
+    "categories": {
+      "technical": 194,
+      "physical": 175,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c0601-1897" },
+      { "season": "2005/06", "club": "c0601-1897" },
+      { "season": "2006/07", "club": "c0601-1897" },
+      { "season": "2006/07", "club": "c1231-1943", "apps": 10, "goals": 0 },
+      { "season": "2007/08", "club": "c0601-1897" },
+      { "season": "2007/08", "club": "c1393-1956", "apps": 0, "goals": 0 },
+      { "season": "2008/09", "club": "c1393-1956", "apps": 25, "goals": 1 },
+      { "season": "2008/09", "club": "c0937-1927", "apps": 8, "goals": 0 },
+      { "season": "2009/10", "club": "c1393-1956", "apps": 27, "goals": 1 },
+      { "season": "2010/11", "club": "c1393-1956", "apps": 27, "goals": 2 },
+      { "season": "2012/13", "club": "c0895-1889" },
+      { "season": "2013/14", "club": "c0895-1889" },
+      { "season": "2014/15", "club": "c0895-1889" },
+      { "season": "2015/16", "club": "c0895-1889" },
+      { "season": "2016/17", "club": "c0895-1889" },
+      { "season": "2016/17", "club": "c1393-1956" },
+      { "season": "2017/18", "club": "c0895-1889" },
+      { "season": "2018/19", "clubName": "AE Neoissa" },
+      { "season": "2019/20", "clubName": "AE Neoissa" },
+      { "season": "2020/21", "clubName": "AE Neoissa" },
+      { "season": "2021/22", "clubName": "AE Neoissa" },
+      { "season": "2022/23", "clubName": "AE Neoissa" }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "squad": "U17", "from": 2004, "to": 2004 },
+      { "team": "CMR", "squad": "U17", "from": 2005, "to": 2005 },
+      { "team": "CMR", "squad": "U19", "from": 2005, "to": 2005 },
+      { "team": "CMR", "squad": "U19", "from": 2006, "to": 2006 },
+      { "team": "CMR", "squad": "U20", "from": 2008, "to": 2008 },
+      { "team": "CMR", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "CMR", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "CMR", "squad": "U21", "from": 2010, "to": 2010 },
+      { "team": "CMR", "from": 2013, "to": 2013 },
+      { "team": "CMR", "from": 2013, "to": 2013, "caps": 7, "goals": 1 },
+      { "team": "CMR", "from": 2014, "to": 2014, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ECY" }
+  }
+}

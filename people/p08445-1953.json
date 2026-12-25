@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Razak Tossou", "given": "Razak", "family": "Tossou" },
+  "born": "1953",
+  "nationality": "BEN",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1981,
+    "mainClub": "c0808-1906",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 156,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 80,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 23,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 175,
+        "handling": 156,
+        "parrying": 156,
+        "aerialCommand": 194,
+        "oneOnOnes": 156,
+        "gkPositioning": 175,
+        "distribution": 99,
+        "sweeping": 61,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 42,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1974", "club": "c0808-1906", "apps": 12, "goals": 0 },
+      { "season": "1975", "club": "c0808-1906", "apps": 18, "goals": 0 },
+      { "season": "1976", "club": "c0808-1906", "apps": 32, "goals": 0 },
+      { "season": "1977", "club": "c0808-1906", "apps": 22, "goals": 0 },
+      { "season": "1978", "club": "c0808-1906", "apps": 38, "goals": 0 },
+      { "season": "1979", "club": "c0808-1906", "apps": 19, "goals": 0 },
+      { "season": "1980", "club": "c0808-1906", "apps": 37, "goals": 0 },
+      { "season": "1981", "club": "c0808-1906", "apps": 40, "goals": 0 },
+      { "season": "1982", "club": "c0808-1906", "apps": 35, "goals": 0 },
+      { "season": "1983", "club": "c0808-1906", "apps": 33, "goals": 0 },
+      { "season": "1984", "club": "c0808-1906", "apps": 39, "goals": 0 },
+      { "season": "1985", "club": "c0808-1906", "apps": 15, "goals": 0 },
+      { "season": "1985/86", "club": "c0344-1921", "apps": 20, "goals": 0 },
+      { "season": "1986/87", "club": "c0344-1921", "apps": 14, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BEN", "from": 1976, "to": 1976 },
+      { "team": "BEN", "from": 1977, "to": 1977 },
+      { "team": "BEN", "from": 1978, "to": 1978 },
+      { "team": "BEN", "from": 1979, "to": 1979 },
+      { "team": "BEN", "from": 1980, "to": 1980 },
+      { "team": "BEN", "from": 1981, "to": 1981 },
+      { "team": "BEN", "from": 1982, "to": 1982 },
+      { "team": "BEN", "from": 1983, "to": 1983 },
+      { "team": "BEN", "from": 1984, "to": 1984 },
+      { "team": "BEN", "from": 1985, "to": 1985 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WDW" }
+  }
+}

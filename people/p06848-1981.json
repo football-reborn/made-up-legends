@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Zlatomir Tumbev", "given": "Zlatomir", "family": "Tumbev" },
+  "born": "1981",
+  "nationality": "BUL",
+  "appearance": { "height": 195 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2007,
+    "mainClub": "c0202-1880",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 23,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 250,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 250,
+        "vision": 175,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 250,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2003/04", "club": "c0210-1888" },
+      { "season": "2004/05", "club": "c0210-1888" },
+      { "season": "2005/06", "club": "c0210-1888" },
+      { "season": "2006/07", "club": "c0210-1888" },
+      { "season": "2007/08", "club": "c0210-1888", "apps": 23, "goals": 1 },
+      { "season": "2008/09", "club": "c0210-1888", "apps": 42, "goals": 5 },
+      { "season": "2009/10", "club": "c0210-1888", "apps": 25, "goals": 2 },
+      { "season": "2010/11", "club": "c0202-1880", "apps": 41, "goals": 4 },
+      { "season": "2011/12", "club": "c0202-1880", "apps": 40, "goals": 4 },
+      { "season": "2012/13", "club": "c0202-1880", "apps": 38, "goals": 5 },
+      { "season": "2013/14", "club": "c0202-1880", "apps": 37, "goals": 6 },
+      { "season": "2014/15", "club": "c0202-1880", "apps": 37, "goals": 2 },
+      { "season": "2015/16", "club": "c0202-1880", "apps": 33, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "squad": "B", "from": 2009, "to": 2009 },
+      { "team": "BUL", "from": 2009, "to": 2009, "caps": 2, "goals": 1 },
+      { "team": "BUL", "from": 2010, "to": 2010, "caps": 0, "goals": 0 },
+      { "team": "BUL", "from": 2011, "to": 2011, "caps": 8, "goals": 1 },
+      { "team": "BUL", "from": 2012, "to": 2012, "caps": 6, "goals": 0 },
+      { "team": "BUL", "from": 2013, "to": 2013, "caps": 6, "goals": 0 },
+      { "team": "BUL", "from": 2014, "to": 2014, "caps": 7, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZFM" }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Dejan Hamzić", "given": "Dejan", "family": "Hamzić" },
+  "born": "1992",
+  "nationality": "SRB",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2018,
+    "mainClub": "c1393-1956",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2013/14", "clubName": "FC Montignac" },
+      { "season": "2014/15", "club": "c0895-1889", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "club": "c0952-1902", "apps": 12, "goals": 0 },
+      { "season": "2015/16", "club": "c0952-1902", "apps": 25, "goals": 3 },
+      { "season": "2016/17", "club": "c0952-1902", "apps": 29, "goals": 3 },
+      { "season": "2017/18", "club": "c0952-1902", "apps": 28, "goals": 6 },
+      { "season": "2018/19", "club": "c1393-1956", "apps": 27, "goals": 2 },
+      { "season": "2019/20", "club": "c1393-1956", "apps": 34, "goals": 7 },
+      { "season": "2020/21", "club": "c1393-1956", "apps": 31, "goals": 6 },
+      { "season": "2021/22", "club": "c0895-1889", "apps": 32, "goals": 7 },
+      { "season": "2022/23", "club": "c0895-1889", "apps": 3, "goals": 0 },
+      { "season": "2023/24", "club": "c0895-1889", "apps": 20, "goals": 2 },
+      { "season": "2024/25", "club": "c0895-1889", "apps": 6, "goals": 0 },
+      { "season": "2024/25", "clubName": "Linwick Harriers", "apps": 12, "goals": 0 },
+      { "season": "2025/26", "clubName": "Linwick Harriers", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "from": 2020, "to": 2020 },
+      { "team": "SRB", "from": 2020, "to": 2020, "caps": 1, "goals": 2 },
+      { "team": "SRB", "from": 2021, "to": 2021, "caps": 7, "goals": 4 },
+      { "team": "SRB", "from": 2022, "to": 2022, "caps": 4, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RZA" }
+  }
+}

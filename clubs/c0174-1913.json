@@ -1,0 +1,17 @@
+{
+  "name": "Be Quick Zandloo",
+  "shortName": "ZAO",
+  "country": "NED",
+  "founded": "1913",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" },
+      "away": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Velanum Gladiorum", "cloneShortName": "NGZ" }
+  }
+}

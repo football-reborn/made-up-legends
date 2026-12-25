@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Denis Semyonov", "given": "Denis", "family": "Semyonov" },
+  "born": "1987",
+  "nationality": "RUS",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2013,
+    "mainClub": "c0015-1912",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2005/06", "clubName": "Yunning SC", "apps": 12, "goals": 0 },
+      { "season": "2006/07", "club": "c0122-2004", "apps": 0, "goals": 0 },
+      { "season": "2007/08", "club": "c0013-1926", "apps": 30, "goals": 0 },
+      { "season": "2008/09", "club": "c0013-1926", "apps": 20, "goals": 0 },
+      { "season": "2009/10", "club": "c0150-1903", "apps": 9, "goals": 0 },
+      { "season": "2010/11", "club": "c0150-1903", "apps": 27, "goals": 0 },
+      { "season": "2011/12", "club": "c0150-1903", "apps": 27, "goals": 1 },
+      { "season": "2012/13", "club": "c0150-1903", "apps": 0, "goals": 0 },
+      { "season": "2012/13", "club": "c0119-1909", "apps": 24, "goals": 0 },
+      { "season": "2013/14", "club": "c0015-1912", "apps": 14, "goals": 1 },
+      { "season": "2014/15", "club": "c0015-1912", "apps": 33, "goals": 2 },
+      { "season": "2015/16", "club": "c0015-1912", "apps": 34, "goals": 4 },
+      { "season": "2016/17", "club": "c0015-1912", "apps": 29, "goals": 0 },
+      { "season": "2017/18", "club": "c1598-1915", "apps": 23, "goals": 2 },
+      { "season": "2018/19", "club": "c1598-1915", "apps": 12, "goals": 1 },
+      { "season": "2019/20", "club": "c1795-1897", "apps": 17, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ERM" }
+  }
+}

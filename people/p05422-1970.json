@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Heinz van der Graft", "given": "Heinz", "family": "van der Graft" },
+  "born": "1970",
+  "nationality": "NED",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1996,
+    "mainClub": "c0794-1905",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 232,
+        "longShots": 232,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1985/86", "club": "c0606-1913" },
+      { "season": "1986/87", "club": "c0606-1913" },
+      { "season": "1987/88", "club": "c0606-1913" },
+      { "season": "1988/89", "clubName": "Jeunesse Firaso", "apps": 11, "goals": 1 },
+      { "season": "1989/90", "club": "c1781-1903", "apps": 34, "goals": 7 },
+      { "season": "1990/91", "clubName": "US Sarratino", "apps": 32, "goals": 13 },
+      { "season": "1991", "clubName": "US Sarratino", "apps": 21, "goals": 4 },
+      { "season": "1991/92", "club": "c1762-1888", "apps": 12, "goals": 6 },
+      { "season": "1993/94", "club": "c1762-1888", "apps": 19, "goals": 13 },
+      { "season": "1994/95", "club": "c0794-1905", "apps": 28, "goals": 20 },
+      { "season": "1995/96", "club": "c0794-1905", "apps": 36, "goals": 20 },
+      { "season": "1996/97", "club": "c0794-1905", "apps": 23, "goals": 7 },
+      { "season": "1997/98", "club": "c1286-1914", "apps": 32, "goals": 16 },
+      { "season": "1998/99", "club": "c1286-1914", "apps": 13, "goals": 6 },
+      { "season": "1999/00", "club": "c1286-1914", "apps": 29, "goals": 12 },
+      { "season": "2000/01", "club": "c0625-1890", "apps": 19, "goals": 15 },
+      { "season": "2001/02", "club": "c0625-1890", "apps": 35, "goals": 27 },
+      { "season": "2002/03", "club": "c0625-1890", "apps": 31, "goals": 24 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U19", "from": 1987, "to": 1987 },
+      { "team": "NED", "squad": "U19", "from": 1988, "to": 1988 },
+      { "team": "NED", "squad": "U21", "from": 1990, "to": 1990 },
+      { "team": "NED", "squad": "U21", "from": 1991, "to": 1991 },
+      { "team": "NED", "from": 1992, "to": 1992, "caps": 7, "goals": 5 },
+      { "team": "NED", "from": 1993, "to": 1993, "caps": 6, "goals": 1 },
+      { "team": "NED", "from": 1994, "to": 1994, "caps": 8, "goals": 8 },
+      { "team": "NED", "from": 1995, "to": 1995, "caps": 8, "goals": 1 },
+      { "team": "NED", "from": 1996, "to": 1996, "caps": 11, "goals": 8 },
+      { "team": "NED", "from": 1997, "to": 1997, "caps": 12, "goals": 8 },
+      { "team": "NED", "from": 1998, "to": 1998, "caps": 3, "goals": 1 },
+      { "team": "NED", "from": 1999, "to": 1999, "caps": 8, "goals": 6 },
+      { "team": "NED", "from": 2000, "to": 2000, "caps": 9, "goals": 2 },
+      { "team": "NED", "from": 2001, "to": 2001, "caps": 8, "goals": 3 },
+      { "team": "NED", "from": 2002, "to": 2002, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VVS" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Miguel Vallés", "given": "Miguel", "family": "Vallés" },
+  "born": "1968",
+  "nationality": "ESP",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1994,
+    "mainClub": "c0806-1910",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 23,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 232,
+        "finishing": 232,
+        "longShots": 250,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 232,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 213,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 250,
+        "concentration": 232,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 232,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1986", "clubName": "FC Gokryeong" },
+      { "season": "1987", "club": "c0819-1973" },
+      { "season": "1988", "club": "c1821-1975" },
+      { "season": "1989", "club": "c1821-1975" },
+      { "season": "1990/91", "club": "c0173-1905", "apps": 27, "goals": 4 },
+      { "season": "1991/92", "club": "c0173-1905", "apps": 30, "goals": 8 },
+      { "season": "1992/93", "club": "c0173-1905", "apps": 29, "goals": 6 },
+      { "season": "1993/94", "club": "c0806-1910", "apps": 36, "goals": 10 },
+      { "season": "1994/95", "club": "c0806-1910", "apps": 34, "goals": 9 },
+      { "season": "1995/96", "club": "c0806-1910", "apps": 36, "goals": 11 },
+      { "season": "1996/97", "club": "c0806-1910", "apps": 24, "goals": 8 },
+      { "season": "1997/98", "club": "c0766-1920", "apps": 31, "goals": 5 },
+      { "season": "1998/99", "club": "c1809-1876", "apps": 25, "goals": 6 },
+      { "season": "1999/00", "club": "c1809-1876", "apps": 10, "goals": 1 },
+      { "season": "1999/00", "club": "c0766-1920", "apps": 14, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1988, "to": 1988, "caps": 2, "goals": 1 },
+      { "team": "ESP", "from": 1989, "to": 1989, "caps": 8, "goals": 1 },
+      { "team": "ESP", "from": 1990, "to": 1990, "caps": 6, "goals": 2 },
+      { "team": "ESP", "from": 1991, "to": 1991, "caps": 12, "goals": 2 },
+      { "team": "ESP", "from": 1992, "to": 1992, "caps": 2, "goals": 0 },
+      { "team": "ESP", "from": 1993, "to": 1993, "caps": 0, "goals": 0 },
+      { "team": "ESP", "from": 1994, "to": 1994, "caps": 2, "goals": 0 },
+      { "team": "ESP", "from": 1995, "to": 1995, "caps": 8, "goals": 0 },
+      { "team": "ESP", "from": 1996, "to": 1996, "caps": 1, "goals": 1 },
+      { "team": "ESP", "from": 1997, "to": 1997, "caps": 6, "goals": 1 },
+      { "team": "ESP", "from": 1998, "to": 1998, "caps": 8, "goals": 1 },
+      { "team": "ESP", "from": 1999, "to": 1999, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PIO" }
+  }
+}

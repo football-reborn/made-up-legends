@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Miguel Esteve", "given": "Miguel", "family": "Esteve" },
+  "born": "1994",
+  "nationality": "ESP",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2020,
+    "mainClub": "c0031-1920",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 156,
+        "balance": 118,
+        "strength": 99,
+        "stamina": 80,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 118,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 175,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 213,
+        "aerialCommand": 175,
+        "oneOnOnes": 156,
+        "gkPositioning": 213,
+        "distribution": 156,
+        "sweeping": 99,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 42,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c0482-1889", "apps": 0, "goals": 0 },
+      { "season": "2015/16", "club": "c0482-1889", "apps": 1, "goals": 0, "conceded": 2 },
+      { "season": "2016/17", "club": "c0482-1889", "apps": 16, "goals": 0, "conceded": 21 },
+      { "season": "2017/18", "club": "c0031-1920", "apps": 23, "goals": 0, "conceded": 13 },
+      { "season": "2018/19", "club": "c0031-1920", "apps": 11, "goals": 0, "conceded": 8 },
+      { "season": "2019/20", "club": "c0031-1920", "apps": 15, "goals": 0, "conceded": 10 },
+      { "season": "2020/21", "club": "c0031-1920", "apps": 10, "goals": 0, "conceded": 5 },
+      { "season": "2021/22", "club": "c1263-1947", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2022", "club": "c1628-1900", "apps": 30, "goals": 0, "conceded": 31 },
+      { "season": "2023", "club": "c1628-1900", "apps": 30, "goals": 0, "conceded": 41 },
+      { "season": "2024", "club": "c1628-1900", "apps": 28, "goals": 0, "conceded": 38 },
+      { "season": "2024/25", "club": "c0479-1929", "apps": 13, "goals": 0 },
+      { "season": "2025/26", "club": "c0479-1929", "apps": 21, "goals": 0, "conceded": 13 },
+      { "season": "2025/26", "clubName": "Fontadora Calcio", "apps": 13, "goals": 0, "conceded": 24 },
+      { "season": "2025/26", "clubName": "AC Bredora", "apps": 12, "goals": 0, "conceded": 16 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NJH" }
+  }
+}

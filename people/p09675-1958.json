@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Blaise Delmotte", "given": "Blaise", "family": "Delmotte" },
+  "born": "1958",
+  "nationality": "FRA",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 1984,
+    "mainClub": "c0791-1896",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1974/75", "club": "c0784-1991" },
+      { "season": "1975/76", "club": "c0794-1905", "apps": 19, "goals": 3 },
+      { "season": "1976/77", "club": "c0794-1905", "apps": 1, "goals": 0 },
+      { "season": "1977/78", "club": "c0794-1905", "apps": 22, "goals": 0 },
+      { "season": "1978/79", "club": "c0794-1905", "apps": 30, "goals": 1 },
+      { "season": "1979/80", "club": "c0794-1905", "apps": 25, "goals": 3 },
+      { "season": "1980/81", "club": "c0794-1905", "apps": 27, "goals": 0 },
+      { "season": "1981/82", "club": "c0791-1896", "apps": 27, "goals": 2 },
+      { "season": "1982/83", "club": "c0791-1896", "apps": 26, "goals": 1 },
+      { "season": "1983/84", "club": "c0791-1896", "apps": 15, "goals": 2 },
+      { "season": "1984/85", "club": "c0791-1896", "apps": 1, "goals": 0 },
+      { "season": "1984/85", "club": "c0434-1878", "apps": 29, "goals": 0 },
+      { "season": "1985/86", "club": "c0378-1895", "apps": 20, "goals": 3 },
+      { "season": "1986/87", "club": "c0378-1895", "apps": 23, "goals": 4 },
+      { "season": "1987/88", "club": "c1825-1972", "apps": 17, "goals": 2 },
+      { "season": "1988", "club": "c0733-2005", "apps": 26, "goals": 6 },
+      { "season": "1989", "club": "c0733-2005", "apps": 13, "goals": 3 },
+      { "season": "1990/91", "club": "c0504-1974", "apps": 5, "goals": 0 },
+      { "season": "1991", "clubName": "Mizuoka FC", "apps": 24, "goals": 0 },
+      { "season": "1992", "clubName": "US Boisignac", "apps": 12, "goals": 0 },
+      { "season": "1993", "clubName": "Mizuoka FC", "apps": 5, "goals": 1 },
+      { "season": "1993/94", "club": "c0235-1980", "apps": 10, "goals": 0 },
+      { "season": "1993/94", "clubName": "Union Sportive Liban", "apps": 0, "goals": 0 },
+      { "season": "1995/96", "club": "c1184-1885", "apps": 8, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "U17", "from": 1975, "to": 1975 },
+      { "team": "FRA", "from": 1977, "to": 1977, "caps": 1, "goals": 0 },
+      { "team": "FRA", "from": 1978, "to": 1978, "caps": 4, "goals": 0 },
+      { "team": "FRA", "from": 1979, "to": 1979, "caps": 7, "goals": 2 },
+      { "team": "FRA", "from": 1980, "to": 1980, "caps": 9, "goals": 2 },
+      { "team": "FRA", "from": 1981, "to": 1981, "caps": 9, "goals": 0 },
+      { "team": "FRA", "from": 1982, "to": 1982, "caps": 9, "goals": 0 },
+      { "team": "FRA", "from": 1983, "to": 1983, "caps": 5, "goals": 1 },
+      { "team": "FRA", "from": 1984, "to": 1984, "caps": 3, "goals": 0 },
+      { "team": "FRA", "from": 1985, "to": 1985, "caps": 7, "goals": 0 },
+      { "team": "FRA", "from": 1986, "to": 1986, "caps": 11, "goals": 2 },
+      { "team": "FRA", "from": 1987, "to": 1987, "caps": 8, "goals": 2 },
+      { "team": "FRA", "from": 1988, "to": 1988, "caps": 2, "goals": 0 },
+      { "team": "FRA", "squad": "U23", "from": 1980, "to": 1980 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WID" }
+  }
+}

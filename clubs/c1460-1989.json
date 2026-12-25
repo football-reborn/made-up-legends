@@ -1,0 +1,17 @@
+{
+  "name": "Sporting Jinryeong",
+  "shortName": "JIR",
+  "country": "KOR",
+  "founded": "1989",
+  "colours": { "primary": "#1b1712", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#dc3a2c", "socks": "#1b1712" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#1b1712", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Galvia Silvarum", "cloneShortName": "DUX" }
+  }
+}

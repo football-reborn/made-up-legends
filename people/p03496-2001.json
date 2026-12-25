@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Didier Diaby", "given": "Didier", "family": "Diaby" },
+  "born": "2001",
+  "nationality": "CIV",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "c0873-1900",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 80,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2017", "club": "c0690-1915", "apps": 1, "goals": 0 },
+      { "season": "2018", "club": "c0690-1915", "apps": 3, "goals": 0 },
+      { "season": "2019", "club": "c0690-1915", "apps": 28, "goals": 4 },
+      { "season": "2020", "club": "c0690-1915", "apps": 10, "goals": 1 },
+      { "season": "2020/21", "club": "c0873-1900", "apps": 2, "goals": 1 },
+      { "season": "2021/22", "club": "c0873-1900", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "club": "c0867-1927", "apps": 20, "goals": 3 },
+      { "season": "2023", "club": "c0071-1916", "apps": 16, "goals": 2 },
+      { "season": "2024", "club": "c0071-1916", "apps": 33, "goals": 21 },
+      { "season": "2025", "club": "c0071-1916", "apps": 26, "goals": 12 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "squad": "U17", "from": 2017, "to": 2017 },
+      { "team": "CIV", "from": 2024, "to": 2024, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GOQ" }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Jan Rosenqvist", "given": "Jan", "family": "Rosenqvist" },
+  "born": "1990",
+  "nationality": "SWE",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2018,
+    "mainClub": "c0630-1886",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 118,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2009/10", "clubName": "Polonia Krasovo" },
+      { "season": "2010/11", "clubName": "Polonia Krasovo" },
+      { "season": "2011/12", "clubName": "Polonia Krasovo" },
+      { "season": "2012/13", "clubName": "Polonia Krasovo" },
+      { "season": "2013/14", "clubName": "Polonia Krasovo" },
+      { "season": "2014/15", "clubName": "Polonia Krasovo" },
+      { "season": "2015/16", "clubName": "Polonia Krasovo" },
+      { "season": "2016/17", "clubName": "Polonia Krasovo" },
+      { "season": "2017/18", "clubName": "Polonia Krasovo" },
+      { "season": "2018/19", "clubName": "Polonia Krasovo" },
+      { "season": "2019/20", "clubName": "Polonia Krasovo" },
+      { "season": "2020/21", "clubName": "Polonia Krasovo" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZHI" }
+  }
+}

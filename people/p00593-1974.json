@@ -1,0 +1,152 @@
+{
+  "name": { "known": "Vitor Severino", "given": "Vitor", "family": "Severino" },
+  "born": "1974",
+  "nationality": "BRA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RFW", "level": 3 },
+      { "position": "LFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2000,
+    "mainClub": "c1555-1909",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 250,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 250,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 250,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 250,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1993", "club": "c0751-1919", "apps": 14, "goals": 3 },
+      { "season": "1994", "club": "c0751-1919", "apps": 15, "goals": 5 },
+      { "season": "1995", "club": "c0744-1913" },
+      { "season": "1996", "club": "c0744-1913" },
+      { "season": "1997", "club": "c0744-1913" },
+      { "season": "1997/98", "club": "c1354-1914" },
+      { "season": "1998", "club": "c0744-1913" },
+      { "season": "1999", "club": "c0744-1913" },
+      { "season": "1999/00", "club": "c1555-1909" },
+      { "season": "2000/01", "club": "c1555-1909" },
+      { "season": "2001", "club": "c0883-1916" },
+      { "season": "2002", "club": "c0883-1916" },
+      { "season": "2003", "club": "c0744-1913" },
+      { "season": "2003", "club": "c0883-1916" },
+      { "season": "2004", "club": "c0744-1913" },
+      { "season": "2005", "club": "c0744-1913" },
+      { "season": "2005/06", "club": "c1725-1989" },
+      { "season": "2006/07", "club": "c1725-1989" },
+      { "season": "2007/08", "club": "c1725-1989" },
+      { "season": "2008/09", "club": "c0509-1919" },
+      { "season": "2009", "club": "c1545-1922" },
+      { "season": "2010", "club": "c1545-1922" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U15", "from": 1989, "to": 1989 },
+      { "team": "BRA", "squad": "U16", "from": 1990, "to": 1990 },
+      { "team": "BRA", "squad": "U17", "from": 1991, "to": 1991 },
+      { "team": "BRA", "squad": "U18", "from": 1992, "to": 1992 },
+      { "team": "BRA", "squad": "U20", "from": 1993, "to": 1993 },
+      { "team": "BRA", "squad": "U20", "from": 1994, "to": 1994 },
+      { "team": "BRA", "squad": "U21", "from": 1993, "to": 1993 },
+      { "team": "BRA", "squad": "U21", "from": 1994, "to": 1994 },
+      { "team": "BRA", "squad": "U21", "from": 1995, "to": 1995 },
+      { "team": "BRA", "squad": "U21", "from": 1996, "to": 1996 },
+      { "team": "BRA", "from": 1997, "to": 1997 },
+      { "team": "BRA", "from": 1998, "to": 1998 },
+      { "team": "BRA", "from": 1999, "to": 1999 },
+      { "team": "BRA", "from": 2000, "to": 2000 },
+      { "team": "BRA", "from": 2001, "to": 2001 },
+      { "team": "BRA", "from": 2002, "to": 2002 },
+      { "team": "BRA", "from": 2003, "to": 2003 },
+      { "team": "BRA", "from": 2004, "to": 2004 },
+      { "team": "BRA", "from": 2005, "to": 2005 },
+      { "team": "BRA", "from": 2006, "to": 2006 },
+      { "team": "BRA", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JAH" }
+  }
+}

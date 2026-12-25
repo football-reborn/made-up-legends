@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Massimo Cattani", "given": "Massimo", "family": "Cattani" },
+  "born": "1957",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1983,
+    "mainClub": "c1809-1876",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1975/76", "club": "c1267-1972", "apps": 7, "goals": 0 },
+      { "season": "1976/77", "club": "c1267-1972", "apps": 19, "goals": 2 },
+      { "season": "1977/78", "club": "c0173-1905" },
+      { "season": "1978/79", "club": "c0173-1905" },
+      { "season": "1979/80", "club": "c0173-1905" },
+      { "season": "1980/81", "club": "c1801-1961" },
+      { "season": "1981/82", "club": "c1801-1961" },
+      { "season": "1982/83", "club": "c1801-1961" },
+      { "season": "1983/84", "club": "c1801-1961" },
+      { "season": "1984/85", "club": "c1809-1876", "apps": 41, "goals": 8 },
+      { "season": "1985/86", "club": "c1809-1876", "apps": 37, "goals": 4 },
+      { "season": "1986/87", "club": "c1809-1876", "apps": 41, "goals": 5 },
+      { "season": "1987/88", "club": "c1809-1876", "apps": 42, "goals": 4 },
+      { "season": "1988/89", "club": "c0717-1877", "apps": 32, "goals": 5 },
+      { "season": "1989/90", "club": "c0717-1877", "apps": 26, "goals": 8 },
+      { "season": "1990/91", "club": "c0717-1877", "apps": 12, "goals": 0 },
+      { "season": "1991/92", "club": "c0173-1905", "apps": 30, "goals": 6 },
+      { "season": "1992/93", "club": "c0173-1905", "apps": 24, "goals": 3 },
+      { "season": "1993/94", "club": "c0173-1905", "apps": 26, "goals": 1 },
+      { "season": "1994/95", "club": "c0173-1905", "apps": 19, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1984, "to": 1984, "caps": 1, "goals": 0 },
+      { "team": "ITA", "from": 1985, "to": 1985, "caps": 0, "goals": 0 },
+      { "team": "ITA", "from": 1986, "to": 1986, "caps": 1, "goals": 1 },
+      { "team": "ITA", "from": 1987, "to": 1987, "caps": 6, "goals": 3 },
+      { "team": "ITA", "from": 1988, "to": 1988, "caps": 1, "goals": 0 },
+      { "team": "ITA", "from": 1989, "to": 1989, "caps": 1, "goals": 1 },
+      { "team": "ITA", "from": 1990, "to": 1990, "caps": 1, "goals": 1 },
+      { "team": "ITA", "from": 1991, "to": 1991, "caps": 0, "goals": 0 },
+      { "team": "ITA", "from": 1992, "to": 1992, "caps": 1, "goals": 1 },
+      { "team": "ITA", "from": 1993, "to": 1993, "caps": 6, "goals": 0 },
+      { "team": "ITA", "from": 1994, "to": 1994, "caps": 9, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DCO" }
+  }
+}

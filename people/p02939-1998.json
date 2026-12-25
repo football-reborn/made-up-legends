@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Aaron Lennie", "given": "Aaron", "family": "Lennie" },
+  "born": "1998",
+  "nationality": "AUS",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2023,
+    "mainClub": "c0792-1908",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2019/20", "clubName": "Atromitos Limaki", "apps": 3, "goals": 0 },
+      { "season": "2020/21", "clubName": "Be Quick Veenhorst", "apps": 26, "goals": 4 },
+      { "season": "2021/22", "club": "c1010-1937", "apps": 28, "goals": 5 },
+      { "season": "2022/23", "clubName": "Atromitos Limaki", "apps": 32, "goals": 4 },
+      { "season": "2023/24", "club": "c0792-1908", "apps": 0, "goals": 0 },
+      { "season": "2024/25", "club": "c0792-1908", "apps": 26, "goals": 5 },
+      { "season": "2025/26", "club": "c0792-1908", "apps": 17, "goals": 6 }
+    ],
+    "nationalTeam": [
+      { "team": "AUS", "from": 2025, "to": 2025, "caps": 5, "goals": 1 },
+      { "team": "AUS", "from": 2026, "to": 2026, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SDJ" }
+  }
+}

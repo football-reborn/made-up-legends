@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Paul Tidd", "given": "Paul", "family": "Tidd" },
+  "born": "1991",
+  "nationality": "ENG",
+  "appearance": { "height": 196 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2017,
+    "mainClub": "c1610-1964",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 175,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 80,
+        "crossing": 23,
+        "heading": 80,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 213,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 42,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 194,
+        "aerialCommand": 156,
+        "oneOnOnes": 213,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 137,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2014/15", "clubName": "Körpatak SE", "apps": 11, "goals": 0, "conceded": 15 },
+      { "season": "2015/16", "club": "c1610-1964", "apps": 5, "goals": 0, "conceded": 8 },
+      { "season": "2016/17", "club": "c1610-1964", "apps": 22, "goals": 0, "conceded": 33 },
+      { "season": "2017/18", "club": "c1610-1964", "apps": 15, "goals": 0, "conceded": 20 },
+      { "season": "2017/18", "club": "c0852-1928", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2018/19", "club": "c1861-1942", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2019/20", "club": "c1861-1942", "apps": 36, "goals": 0, "conceded": 29 },
+      { "season": "2020/21", "club": "c1861-1942", "apps": 36, "goals": 0, "conceded": 25 },
+      { "season": "2021/22", "club": "c1861-1942", "apps": 26, "goals": 0, "conceded": 24 },
+      { "season": "2022/23", "club": "c1861-1942", "apps": 16, "goals": 0, "conceded": 21 },
+      { "season": "2022/23", "clubName": "Halmouth Town", "apps": 16, "goals": 0 },
+      { "season": "2023/24", "clubName": "Halmouth Town", "apps": 36, "goals": 0, "conceded": 6 },
+      { "season": "2024/25", "clubName": "Halmouth Town", "apps": 27, "goals": 0, "conceded": 5 },
+      { "season": "2024/25", "club": "c1075-1908", "apps": 15, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U17", "from": 2010, "to": 2010 },
+      { "team": "ENG", "squad": "U17", "from": 2011, "to": 2011 },
+      { "team": "ENG", "squad": "U19", "from": 2013, "to": 2013 },
+      { "team": "ENG", "squad": "U20", "from": 2015, "to": 2015 },
+      { "team": "ENG", "from": 2021, "to": 2021, "caps": 2, "goals": 0, "conceded": 0 },
+      { "team": "ENG", "from": 2022, "to": 2022, "caps": 4, "goals": 0, "conceded": 4 },
+      { "team": "ENG", "from": 2023, "to": 2023, "caps": 1, "goals": 0 },
+      { "team": "ENG", "from": 2024, "to": 2024, "caps": 1, "goals": 0, "conceded": 0 },
+      { "team": "ENG", "from": 2025, "to": 2025, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TAU" }
+  }
+}

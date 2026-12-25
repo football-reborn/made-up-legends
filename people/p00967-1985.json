@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Jesper Magnusson", "given": "Jesper", "family": "Magnusson" },
+  "born": "1985",
+  "nationality": "SWE",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2011,
+    "mainClub": "c0347-1901",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 156,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2004", "club": "c1258-1920" },
+      { "season": "2005", "club": "c1258-1920" },
+      { "season": "2006", "club": "c1258-1920" },
+      { "season": "2007", "club": "c1258-1920" },
+      { "season": "2008", "club": "c1258-1920" },
+      { "season": "2009", "club": "c1258-1920" },
+      { "season": "2010", "club": "c1258-1920" },
+      { "season": "2010", "club": "c0340-2016" },
+      { "season": "2011", "club": "c0340-2016" },
+      { "season": "2012", "club": "c0340-2016" },
+      { "season": "2013", "club": "c0340-2016" },
+      { "season": "2014", "club": "c0340-2016" },
+      { "season": "2015", "club": "c0340-2016" },
+      { "season": "2016", "club": "c0340-2016" },
+      { "season": "2017", "club": "c0340-2016" },
+      { "season": "2018", "club": "c0340-2016" },
+      { "season": "2019", "club": "c0340-2016" },
+      { "season": "2020", "club": "c0340-2016" },
+      { "season": "2021", "club": "c0347-1901" },
+      { "season": "2022", "club": "c1258-1920" },
+      { "season": "2023", "club": "c1258-1920" },
+      { "season": "2024", "club": "c1258-1920" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 2008, "to": 2008 },
+      { "team": "SWE", "from": 2009, "to": 2009 },
+      { "team": "SWE", "from": 2010, "to": 2010 },
+      { "team": "SWE", "from": 2011, "to": 2011 },
+      { "team": "SWE", "from": 2012, "to": 2012 },
+      { "team": "SWE", "from": 2013, "to": 2013 },
+      { "team": "SWE", "from": 2014, "to": 2014 },
+      { "team": "SWE", "from": 2015, "to": 2015 },
+      { "team": "SWE", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WWI" }
+  }
+}

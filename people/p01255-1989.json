@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Benoît Jacquet", "given": "Benoît", "family": "Jacquet" },
+  "born": "1989",
+  "nationality": "FRA",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2015,
+    "mainClub": "c0634-1911",
+    "categories": {
+      "technical": 42,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 80,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 61,
+        "agility": 194,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 99,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2007", "club": "c1202-1922" },
+      { "season": "2008", "club": "c1202-1922" },
+      { "season": "2009", "club": "c1202-1922" },
+      { "season": "2010", "club": "c1202-1922" },
+      { "season": "2011", "club": "c1202-1922" },
+      { "season": "2011", "club": "c1174-1956", "apps": 16, "goals": 0 },
+      { "season": "2011", "club": "c1276-1998" },
+      { "season": "2012", "club": "c1202-1922" },
+      { "season": "2012", "club": "c1174-1956" },
+      { "season": "2013", "club": "c1174-1956" },
+      { "season": "2014", "club": "c0634-1911" },
+      { "season": "2015", "club": "c0634-1911" },
+      { "season": "2015", "club": "c1202-1922" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 2010, "to": 2010, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "FRA", "from": 2015, "to": 2015, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "FRA", "from": 2016, "to": 2016, "caps": 2, "goals": 0, "conceded": 2 },
+      { "team": "FRA", "from": 2020, "to": 2020, "caps": 0, "goals": 0, "conceded": 0 },
+      { "team": "FRA", "from": 2021, "to": 2021, "caps": 1, "goals": 0, "conceded": 2 },
+      { "team": "FRA", "from": 2025, "to": 2025, "caps": 1, "goals": 0, "conceded": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EGD" }
+  }
+}

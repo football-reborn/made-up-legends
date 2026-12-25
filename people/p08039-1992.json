@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Samuel Ndanga-Ndanga", "given": "Samuel", "family": "Ndanga-Ndanga" },
+  "born": "1992",
+  "nationality": "CMR",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2019,
+    "mainClub": "c1705-1964",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 118,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 175,
+        "gkPositioning": 175,
+        "distribution": 99,
+        "sweeping": 118,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2011/12", "club": "c0597-1997", "apps": 1, "goals": 0, "conceded": 1 },
+      { "season": "2012/13", "club": "c0597-1997", "apps": 3, "goals": 0, "conceded": 7 },
+      { "season": "2013/14", "club": "c1274-1990", "apps": 17, "goals": 0, "conceded": 22 },
+      { "season": "2014", "club": "c0592-1918", "apps": 14, "goals": 0, "conceded": 32 },
+      { "season": "2014/15", "club": "c1705-1964", "apps": 14, "goals": 0 },
+      { "season": "2015/16", "club": "c1705-1964", "apps": 22, "goals": 0, "conceded": 0 },
+      { "season": "2016/17", "club": "c1705-1964", "apps": 20, "goals": 0 },
+      { "season": "2017/18", "club": "c1705-1964", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c1705-1964", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "club": "c1705-1964", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c1705-1964", "apps": 0, "goals": 0 },
+      { "season": "2021/22", "club": "c1705-1964", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "club": "c1705-1964", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "club": "c0598-2005", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "squad": "U18", "from": 2010, "to": 2010 },
+      { "team": "CMR", "squad": "U19", "from": 2010, "to": 2010 },
+      { "team": "CMR", "squad": "U19", "from": 2011, "to": 2011 },
+      { "team": "CMR", "squad": "U20", "from": 2010, "to": 2010 },
+      { "team": "CMR", "squad": "U20", "from": 2011, "to": 2011 },
+      { "team": "CMR", "squad": "U21", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DBL" }
+  }
+}

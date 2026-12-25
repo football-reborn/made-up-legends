@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Fabián Gadea", "given": "Fabián", "family": "Gadea" },
+  "born": "1985",
+  "nationality": "URU",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2012,
+    "mainClub": "c0378-1895",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 175,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2001/02", "club": "c0378-1895" },
+      { "season": "2002/03", "club": "c0378-1895" },
+      { "season": "2003/04", "club": "c0378-1895" },
+      { "season": "2004/05", "club": "c0378-1895" },
+      { "season": "2005/06", "club": "c0378-1895" },
+      { "season": "2006/07", "club": "c0378-1895" },
+      { "season": "2007/08", "club": "c0378-1895" },
+      { "season": "2008/09", "club": "c0378-1895" },
+      { "season": "2009/10", "club": "c0378-1895" },
+      { "season": "2010/11", "club": "c0378-1895" },
+      { "season": "2011/12", "club": "c0378-1895" },
+      { "season": "2012/13", "club": "c0378-1895" },
+      { "season": "2013/14", "club": "c0378-1895" },
+      { "season": "2014/15", "club": "c0378-1895" },
+      { "season": "2015/16", "club": "c0378-1895" },
+      { "season": "2016/17", "club": "c0378-1895" },
+      { "season": "2017/18", "club": "c0378-1895" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 2007, "to": 2007 },
+      { "team": "URU", "from": 2008, "to": 2008 },
+      { "team": "URU", "from": 2009, "to": 2009 },
+      { "team": "URU", "from": 2010, "to": 2010 },
+      { "team": "URU", "from": 2011, "to": 2011 },
+      { "team": "URU", "from": 2012, "to": 2012 },
+      { "team": "URU", "from": 2013, "to": 2013 },
+      { "team": "URU", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TZL" }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "name": { "known": "David Klampfl", "given": "David", "family": "Klampfl" },
+  "born": "1985",
+  "nationality": "AUT",
+  "appearance": { "height": 166 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2011,
+    "mainClub": "c0192-1906",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 232,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "c1183-1888" },
+      { "season": "2003/04", "club": "c1183-1888" },
+      { "season": "2004/05", "club": "c1183-1888" },
+      { "season": "2005/06", "club": "c1183-1888" },
+      { "season": "2006/07", "clubName": "Hegytelek Vasutas", "apps": 27, "goals": 7 },
+      { "season": "2007/08", "club": "c1526-1940", "apps": 28, "goals": 3 },
+      { "season": "2008/09", "club": "c0494-1906", "apps": 28, "goals": 1 },
+      { "season": "2009/10", "club": "c0192-1906", "apps": 14, "goals": 1 },
+      { "season": "2010/11", "club": "c0192-1906", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MEM" }
+  }
+}

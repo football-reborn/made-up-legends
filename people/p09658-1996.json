@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Éric Sende", "given": "Éric", "family": "Sende" },
+  "born": "1996",
+  "nationality": "CMR",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "c0640-1924",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c0544-1952", "apps": 28, "goals": 2 },
+      { "season": "2019/20", "club": "c0544-1952", "apps": 23, "goals": 3 },
+      { "season": "2019/20", "club": "c1767-1931", "apps": 5, "goals": 0 },
+      { "season": "2020/21", "club": "c0192-1906", "apps": 30, "goals": 1 },
+      { "season": "2021/22", "club": "c0192-1906", "apps": 27, "goals": 4 },
+      { "season": "2022/23", "club": "c0192-1906", "apps": 28, "goals": 2 },
+      { "season": "2023/24", "club": "c0640-1924", "apps": 40, "goals": 0 },
+      { "season": "2024/25", "club": "c0640-1924", "apps": 36, "goals": 1 },
+      { "season": "2024/25", "club": "c1815-1882", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "squad": "U19", "from": 2018, "to": 2018 },
+      { "team": "CMR", "squad": "U19", "from": 2019, "to": 2019 },
+      { "team": "CMR", "squad": "U19", "from": 2020, "to": 2020 },
+      { "team": "CMR", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "CMR", "squad": "U21", "from": 2021, "to": 2021 },
+      { "team": "CMR", "from": 2025, "to": 2025, "caps": 4, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HSK" }
+  }
+}

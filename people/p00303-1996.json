@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Christoph Rosenhagen", "given": "Christoph", "family": "Rosenhagen" },
+  "born": "1996",
+  "nationality": "GER",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "RDF", "level": 3 },
+      { "position": "LMF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2020,
+    "mainClub": "c1305-1901",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 250,
+        "elevation": 213,
+        "reactions": 250,
+        "flexibility": 213,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 250,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 250,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 232,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 250,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c0434-1878", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c0434-1878", "apps": 16, "goals": 2 },
+      { "season": "2016/17", "club": "c0093-1888", "apps": 20, "goals": 5 },
+      { "season": "2017/18", "club": "c0434-1878", "apps": 42, "goals": 4 },
+      { "season": "2018/19", "club": "c0434-1878", "apps": 46, "goals": 14 },
+      { "season": "2019/20", "club": "c1305-1901", "apps": 34, "goals": 4 },
+      { "season": "2020/21", "club": "c1305-1901", "apps": 13, "goals": 1 },
+      { "season": "2021/22", "club": "c1305-1901", "apps": 38, "goals": 10 },
+      { "season": "2022/23", "club": "c1305-1901", "apps": 27, "goals": 11 },
+      { "season": "2023/24", "club": "c1305-1901", "apps": 34, "goals": 8 },
+      { "season": "2024/25", "club": "c1305-1901", "apps": 1, "goals": 0 },
+      { "season": "2024/25", "club": "c0964-1884", "apps": 32, "goals": 7 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "U20", "from": 2017, "to": 2017 },
+      { "team": "GER", "squad": "U20", "from": 2018, "to": 2018 },
+      { "team": "GER", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "GER", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "GER", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "GER", "from": 2022, "to": 2022, "caps": 1, "goals": 0 },
+      { "team": "GER", "from": 2023, "to": 2023, "caps": 6, "goals": 1 },
+      { "team": "GER", "from": 2024, "to": 2024, "caps": 8, "goals": 4 },
+      { "team": "GER", "from": 2025, "to": 2025, "caps": 9, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CDC" }
+  }
+}

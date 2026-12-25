@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Hassan Latif", "given": "Hassan", "family": "Latif" },
+  "born": "1916",
+  "nationality": "EGY",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1940,
+    "mainClub": "c1512-1898",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1935/36", "club": "c0081-1950" },
+      { "season": "1936", "club": "c0706-1925" },
+      { "season": "1937", "club": "c0706-1925" },
+      { "season": "1937/38", "club": "c1498-1957", "apps": 28, "goals": 2 },
+      { "season": "1938/39", "club": "c0010-1909" },
+      { "season": "1939/40", "club": "c0010-1909" },
+      { "season": "1939/40", "club": "c1294-1891", "apps": 24, "goals": 0 },
+      { "season": "1940/41", "club": "c0010-1909" },
+      { "season": "1940/41", "club": "c1294-1891", "apps": 14, "goals": 0 },
+      { "season": "1941/42", "club": "c1512-1898", "apps": 26, "goals": 0 },
+      { "season": "1942/43", "club": "c1512-1898", "apps": 2, "goals": 0 },
+      { "season": "1942/43", "clubName": "Ethnikos Neochori", "apps": 2, "goals": 0 },
+      { "season": "1943/44", "club": "c1512-1898", "apps": 22, "goals": 0 },
+      { "season": "1944/45", "club": "c1512-1898", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "from": 1937, "to": 1937 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PTW" }
+  }
+}

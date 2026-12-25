@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Carlos Pastene", "given": "Carlos", "family": "Pastene" },
+  "born": "1983",
+  "nationality": "ARG",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2011,
+    "mainClub": "c0960-1974",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1998", "club": "c0236-1937" },
+      { "season": "1999", "club": "c0236-1937" },
+      { "season": "2000", "club": "c0236-1937" },
+      { "season": "2001", "club": "c0232-1927" },
+      { "season": "2002", "club": "c1174-1956" },
+      { "season": "2003", "club": "c1174-1956" },
+      { "season": "2004", "club": "c1174-1956" },
+      { "season": "2005", "club": "c1174-1956" },
+      { "season": "2006", "club": "c1174-1956" },
+      { "season": "2007", "club": "c1174-1956" },
+      { "season": "2008", "club": "c1174-1956" },
+      { "season": "2009", "club": "c1174-1956" },
+      { "season": "2009", "club": "c0382-1901" },
+      { "season": "2010", "club": "c0382-1901" },
+      { "season": "2010", "club": "c0690-1915" },
+      { "season": "2011", "club": "c0690-1915" },
+      { "season": "2011", "clubName": "Jinseong City" },
+      { "season": "2012", "clubName": "Jinseong City" },
+      { "season": "2013", "clubName": "Jinseong City" },
+      { "season": "2014", "clubName": "Étoile Yajunu", "apps": 6, "goals": 0 },
+      { "season": "2014", "club": "c0960-1974", "apps": 18, "goals": 0 },
+      { "season": "2015", "club": "c1174-1956" },
+      { "season": "2016", "club": "c1174-1956" },
+      { "season": "2016", "clubName": "Huneia", "apps": 11, "goals": 0 },
+      { "season": "2017", "club": "c1174-1956" },
+      { "season": "2018", "club": "c1174-1956" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2002, "to": 2002 },
+      { "team": "ARG", "from": 2003, "to": 2003 },
+      { "team": "ARG", "from": 2004, "to": 2004 },
+      { "team": "ARG", "from": 2005, "to": 2005 },
+      { "team": "ARG", "from": 2006, "to": 2006 },
+      { "team": "ARG", "from": 2007, "to": 2007 },
+      { "team": "ARG", "from": 2008, "to": 2008 },
+      { "team": "ARG", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NNU" }
+  }
+}

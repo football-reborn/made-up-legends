@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Joyskim Tchoua", "given": "Joyskim", "family": "Tchoua" },
+  "born": "1974",
+  "nationality": "CMR",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2000,
+    "mainClub": "c0446-1910",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1992/93", "clubName": "FK Radoava", "apps": 5, "goals": 2 },
+      { "season": "1993/94", "clubName": "FK Radoava", "apps": 11, "goals": 6 },
+      { "season": "1993/94", "clubName": "Fenwell City", "apps": 11, "goals": 6 },
+      { "season": "1994/95", "clubName": "Fenwell City", "apps": 29, "goals": 16 },
+      { "season": "1995/96", "club": "c0953-1943", "apps": 26, "goals": 8 },
+      { "season": "1996/97", "club": "c0953-1943", "apps": 26, "goals": 18 },
+      { "season": "1997/98", "club": "c0953-1943", "apps": 23, "goals": 12 },
+      { "season": "1998/99", "club": "c0953-1943", "apps": 25, "goals": 7 },
+      { "season": "1999/00", "club": "c0446-1910", "apps": 32, "goals": 10 },
+      { "season": "2000/01", "club": "c0446-1910", "apps": 32, "goals": 5 },
+      { "season": "2001/02", "club": "c0446-1910", "apps": 26, "goals": 14 },
+      { "season": "2002/03", "club": "c0446-1910", "apps": 29, "goals": 14 },
+      { "season": "2003/04", "club": "c0446-1910", "apps": 21, "goals": 5 },
+      { "season": "2004/05", "club": "c0457-1947", "apps": 13, "goals": 1 },
+      { "season": "2005/06", "club": "c1017-1905", "apps": 7, "goals": 0 },
+      { "season": "2005/06", "club": "c1377-1953", "apps": 12, "goals": 2 },
+      { "season": "2006/07", "clubName": "FK Radoava", "apps": 4, "goals": 6 },
+      { "season": "2012/13", "clubName": "Hwadong FC", "apps": 6, "goals": 13 },
+      { "season": "2013/14", "clubName": "Hwadong FC", "apps": 25, "goals": 47 },
+      { "season": "2014/15", "clubName": "Hwadong FC", "apps": 30, "goals": 32 },
+      { "season": "2015/16", "clubName": "Hwadong FC", "apps": 20, "goals": 14 },
+      { "season": "2016/17", "clubName": "Hwadong FC", "apps": 30, "goals": 26 },
+      { "season": "2017/18", "clubName": "Hwadong FC", "apps": 26, "goals": 32 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "squad": "U21", "from": 1995, "to": 1995 },
+      { "team": "CMR", "squad": "U21", "from": 1996, "to": 1996 },
+      { "team": "CMR", "from": 1996, "to": 1996, "caps": 2, "goals": 2 },
+      { "team": "CMR", "from": 1997, "to": 1997, "caps": 2, "goals": 1 },
+      { "team": "CMR", "from": 1998, "to": 1998, "caps": 0, "goals": 0 },
+      { "team": "CMR", "from": 1999, "to": 1999, "caps": 9, "goals": 1 },
+      { "team": "CMR", "from": 2000, "to": 2000, "caps": 3, "goals": 0 },
+      { "team": "CMR", "from": 2001, "to": 2001, "caps": 1, "goals": 1 },
+      { "team": "CMR", "from": 2002, "to": 2002, "caps": 4, "goals": 3 },
+      { "team": "CMR", "from": 2003, "to": 2003, "caps": 4, "goals": 1 },
+      { "team": "CMR", "from": 2004, "to": 2004, "caps": 1, "goals": 1 },
+      { "team": "CMR", "from": 2005, "to": 2005, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MEE" }
+  }
+}

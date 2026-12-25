@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Héctor Perea Mosquera", "given": "Héctor", "family": "Perea Mosquera" },
+  "born": "1992",
+  "nationality": "COL",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LDF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2018,
+    "mainClub": "c0567-1871",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2013/14", "clubName": "Gloria Florina", "apps": 14, "goals": 2 },
+      { "season": "2014/15", "clubName": "Gloria Florina", "apps": 15, "goals": 0 },
+      { "season": "2014/15", "club": "c1620-1906", "apps": 1, "goals": 0 },
+      { "season": "2015/16", "club": "c1620-1906", "apps": 29, "goals": 1 },
+      { "season": "2016/17", "club": "c1620-1906", "apps": 35, "goals": 0 },
+      { "season": "2017/18", "club": "c0567-1871", "apps": 18, "goals": 1 },
+      { "season": "2018/19", "club": "c0567-1871", "apps": 19, "goals": 2 },
+      { "season": "2019/20", "club": "c0567-1871", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c1075-1908", "apps": 21, "goals": 0 },
+      { "season": "2021/22", "club": "c1688-1900", "apps": 22, "goals": 1 },
+      { "season": "2022/23", "club": "c1688-1900", "apps": 34, "goals": 4 },
+      { "season": "2023/24", "club": "c1688-1900", "apps": 18, "goals": 2 },
+      { "season": "2023/24", "club": "c0099-1891", "apps": 15, "goals": 1 },
+      { "season": "2024/25", "club": "c1553-1901", "apps": 26, "goals": 1 },
+      { "season": "2025/26", "club": "c1553-1901", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 2016, "to": 2016, "caps": 1, "goals": 0 },
+      { "team": "COL", "squad": "U21", "from": 2016, "to": 2016 },
+      { "team": "COL", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "COL", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "COL", "from": 2023, "to": 2023, "caps": 6, "goals": 0 },
+      { "team": "COL", "from": 2024, "to": 2024, "caps": 7, "goals": 2 },
+      { "team": "COL", "from": 2025, "to": 2025, "caps": 11, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KKC" }
+  }
+}

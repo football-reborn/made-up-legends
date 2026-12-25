@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Ivica Ćubelić", "given": "Ivica", "family": "Ćubelić" },
+  "born": "1942",
+  "nationality": "YUG",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1968,
+    "mainClub": "c1474-1951",
+    "categories": {
+      "technical": 23,
+      "physical": 80,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 23,
+        "crossing": 23,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 7,
+        "acceleration": 23,
+        "agility": 42,
+        "balance": 61,
+        "strength": 118,
+        "stamina": 61,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 99,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 42,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 175,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 61,
+        "sweeping": 61,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1963", "club": "c1474-1951" },
+      { "season": "1964", "club": "c1474-1951" },
+      { "season": "1965", "club": "c1474-1951" },
+      { "season": "1966", "club": "c1474-1951" },
+      { "season": "1967", "club": "c1474-1951" },
+      { "season": "1968", "club": "c1474-1951" },
+      { "season": "1969", "club": "c1474-1951" },
+      { "season": "1970", "club": "c1149-1908", "apps": 25, "goals": 0 },
+      { "season": "1971", "club": "c1149-1908", "apps": 19, "goals": 0 },
+      { "season": "1972", "club": "c1149-1908", "apps": 15, "goals": 0 },
+      { "season": "1973", "club": "c1149-1908", "apps": 7, "goals": 0 },
+      { "season": "1974", "club": "c1474-1951", "apps": 12, "goals": 0 },
+      { "season": "1975", "club": "c1474-1951", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "from": 1968, "to": 1968 },
+      { "team": "YUG", "from": 1969, "to": 1969 },
+      { "team": "YUG", "from": 1970, "to": 1970 },
+      { "team": "YUG", "from": 1971, "to": 1971 },
+      { "team": "YUG", "from": 1972, "to": 1972 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EBC" }
+  }
+}

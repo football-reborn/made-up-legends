@@ -1,0 +1,17 @@
+{
+  "name": "FC Hasselingen",
+  "shortName": "HSE",
+  "country": "GER",
+  "founded": "1900",
+  "colours": { "primary": "#ecc42a", "secondary": "#88282e" },
+  "crest": { "partition": "per-saltire", "charge": "draco" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#88282e", "socks": "#ecc42a" },
+      "away": { "shirt": "#88282e", "shorts": "#ecc42a", "socks": "#88282e" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Faletum Navium", "cloneShortName": "FET" }
+  }
+}

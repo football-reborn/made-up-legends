@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Christian Jesus", "given": "Christian", "family": "Jesus" },
+  "born": "1977",
+  "nationality": "BRA",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2004,
+    "mainClub": "c1342-1994",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 42,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2001", "club": "c1342-1994", "apps": 26, "goals": 0 },
+      { "season": "2002", "club": "c1342-1994", "apps": 26, "goals": 0 },
+      { "season": "2003", "club": "c1342-1994", "apps": 25, "goals": 0 },
+      { "season": "2004", "club": "c0973-2017", "apps": 35, "goals": 0 },
+      { "season": "2005", "club": "c0973-2017", "apps": 19, "goals": 0 },
+      { "season": "2006", "club": "c1342-1994", "apps": 24, "goals": 0 },
+      { "season": "2007", "club": "c1342-1994", "apps": 28, "goals": 0 },
+      { "season": "2008", "club": "c1342-1994", "apps": 28, "goals": 1 },
+      { "season": "2009", "club": "c1342-1994", "apps": 23, "goals": 0 },
+      { "season": "2010", "club": "c1460-1989", "apps": 17, "goals": 0 },
+      { "season": "2011", "clubName": "Miranone Calcio" },
+      { "season": "2012", "clubName": "Miranone Calcio" },
+      { "season": "2013", "clubName": "Miranone Calcio" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1998, "to": 1998 },
+      { "team": "BRA", "from": 1999, "to": 1999 },
+      { "team": "BRA", "from": 2000, "to": 2000 },
+      { "team": "BRA", "from": 2001, "to": 2001 },
+      { "team": "BRA", "from": 2002, "to": 2002 },
+      { "team": "BRA", "from": 2003, "to": 2003 },
+      { "team": "BRA", "from": 2004, "to": 2004 },
+      { "team": "BRA", "from": 2005, "to": 2005 },
+      { "team": "BRA", "from": 2006, "to": 2006 },
+      { "team": "BRA", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GBR" }
+  }
+}

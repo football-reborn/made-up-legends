@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Charles Kamara", "given": "Charles", "family": "Kamara" },
+  "born": "1987",
+  "nationality": "CIV",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "RDF", "level": 1 },
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2013,
+    "mainClub": "c1561-1906",
+    "categories": {
+      "technical": 42,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 232,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 80,
+        "tackling": 23,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 232,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 250,
+        "flexibility": 250,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 175,
+        "leadership": 232,
+        "flair": 80,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 250,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 232,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 250,
+        "parrying": 232,
+        "aerialCommand": 213,
+        "oneOnOnes": 232,
+        "gkPositioning": 232,
+        "distribution": 232,
+        "sweeping": 213,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 80,
+        "adaptability": 250,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 156,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c1597-1912" },
+      { "season": "2007/08", "club": "c1597-1912" },
+      { "season": "2011", "club": "c1561-1906" },
+      { "season": "2012", "club": "c1561-1906" },
+      { "season": "2013", "club": "c1561-1906" },
+      { "season": "2014", "club": "c1561-1906" },
+      { "season": "2015", "club": "c1561-1906" },
+      { "season": "2016", "club": "c1561-1906" },
+      { "season": "2017", "club": "c1561-1906" },
+      { "season": "2018/19", "club": "c1314-1906" },
+      { "season": "2019/20", "club": "c1314-1906" },
+      { "season": "2020/21", "club": "c1314-1906" },
+      { "season": "2021/22", "club": "c1314-1906" },
+      { "season": "2022/23", "club": "c1314-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "from": 2008, "to": 2008 },
+      { "team": "CIV", "from": 2009, "to": 2009 },
+      { "team": "CIV", "from": 2010, "to": 2010 },
+      { "team": "CIV", "from": 2011, "to": 2011 },
+      { "team": "CIV", "from": 2012, "to": 2012 },
+      { "team": "CIV", "from": 2013, "to": 2013 },
+      { "team": "CIV", "from": 2014, "to": 2014 },
+      { "team": "CIV", "from": 2015, "to": 2015 },
+      { "team": "CIV", "from": 2016, "to": 2016 },
+      { "team": "CIV", "from": 2017, "to": 2017 },
+      { "team": "CIV", "from": 2018, "to": 2018 },
+      { "team": "CIV", "from": 2019, "to": 2019 },
+      { "team": "CIV", "from": 2020, "to": 2020 },
+      { "team": "CIV", "from": 2021, "to": 2021 },
+      { "team": "CIV", "from": 2022, "to": 2022 },
+      { "team": "CIV", "from": 2023, "to": 2023 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WFH" }
+  }
+}

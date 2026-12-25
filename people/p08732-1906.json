@@ -1,0 +1,21 @@
+{
+  "name": { "known": "Reto Jendoubi", "given": "Reto", "family": "Jendoubi" },
+  "born": "1906",
+  "nationality": "SUI",
+  "coach": {
+    "stature": 137,
+    "formation": "3-2-2-3",
+    "otherFormations": ["2-3-5", "2-3-2-3"],
+    "characteristics": { "mentality": 4, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "teamName": "Kızılova FK", "from": 1940, "to": 1943 },
+      { "teamName": "Rot-Weiss Lindeningen", "from": 1945, "to": 1947, "caretaker": true },
+      { "teamName": "Rot-Weiss Lindeningen", "from": 1950, "to": 1950 },
+      { "team": "c0879-1915", "from": 1950, "to": 1951 },
+      { "team": "c0182-1905", "from": 1951, "to": 1955 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GWY" }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Steven Hrytsenko", "given": "Steven", "family": "Hrytsenko" },
+  "born": "1945",
+  "nationality": "DEN",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1971,
+    "mainClub": "c0446-1910",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1966/67", "club": "c1411-1913", "apps": 11, "goals": 2 },
+      { "season": "1967/68", "club": "c1411-1913", "apps": 20, "goals": 2 },
+      { "season": "1968/69", "club": "c1411-1913", "apps": 32, "goals": 7 },
+      { "season": "1969/70", "club": "c1411-1913", "apps": 31, "goals": 9 },
+      { "season": "1970/71", "club": "c0446-1910", "apps": 30, "goals": 4 },
+      { "season": "1971/72", "club": "c0446-1910", "apps": 26, "goals": 0 },
+      { "season": "1973/74", "club": "c1764-1896" },
+      { "season": "1974/75", "club": "c1764-1896" },
+      { "season": "1975/76", "club": "c1782-1950", "apps": 6, "goals": 0 },
+      { "season": "1976/77", "club": "c1612-1902" },
+      { "season": "1977/78", "club": "c1612-1902" },
+      { "season": "1979/80", "club": "c1411-1913" },
+      { "season": "1980/81", "club": "c1411-1913" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 1970, "to": 1970, "caps": 5, "goals": 0 },
+      { "team": "DEN", "from": 1971, "to": 1971, "caps": 10, "goals": 2 },
+      { "team": "DEN", "from": 1972, "to": 1972, "caps": 8, "goals": 1 },
+      { "team": "DEN", "from": 1973, "to": 1973, "caps": 10, "goals": 0 },
+      { "team": "DEN", "from": 1974, "to": 1974, "caps": 6, "goals": 1 },
+      { "team": "DEN", "from": 1975, "to": 1975, "caps": 7, "goals": 1 },
+      { "team": "DEN", "from": 1976, "to": 1976, "caps": 9, "goals": 0 },
+      { "team": "DEN", "from": 1977, "to": 1977, "caps": 11, "goals": 2 },
+      { "team": "DEN", "from": 1978, "to": 1978, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SSO" }
+  }
+}

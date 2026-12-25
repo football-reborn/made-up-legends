@@ -1,0 +1,128 @@
+{
+  "name": { "known": "André-Frank Ndoumou", "given": "André-Frank", "family": "Ndoumou" },
+  "born": "2000",
+  "nationality": "CMR",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CDF", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2026,
+    "mainClub": "c0509-1919",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 232,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c1149-1908", "apps": 7, "goals": 0 },
+      { "season": "2019/20", "club": "c1149-1908", "apps": 17, "goals": 1 },
+      { "season": "2020/21", "club": "c1149-1908", "apps": 30, "goals": 3 },
+      { "season": "2021/22", "club": "c1149-1908", "apps": 27, "goals": 5 },
+      { "season": "2022/23", "club": "c0509-1919", "apps": 30, "goals": 3 },
+      { "season": "2023/24", "club": "c0509-1919", "apps": 25, "goals": 3 },
+      { "season": "2024/25", "club": "c0509-1919", "apps": 21, "goals": 5 },
+      { "season": "2025/26", "club": "c0509-1919", "apps": 27, "goals": 3 },
+      { "season": "2026/27", "club": "c0509-1919", "apps": 34, "goals": 8 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "squad": "U17", "from": 2017, "to": 2017 },
+      { "team": "CMR", "squad": "U19", "from": 2018, "to": 2018 },
+      { "team": "CMR", "squad": "U19", "from": 2019, "to": 2019 },
+      { "team": "CMR", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "CMR", "from": 2019, "to": 2019, "caps": 1, "goals": 0 },
+      { "team": "CMR", "from": 2020, "to": 2020, "caps": 8, "goals": 2 },
+      { "team": "CMR", "from": 2021, "to": 2021, "caps": 7, "goals": 1 },
+      { "team": "CMR", "from": 2022, "to": 2022, "caps": 11, "goals": 1 },
+      { "team": "CMR", "from": 2023, "to": 2023, "caps": 8, "goals": 2 },
+      { "team": "CMR", "from": 2025, "to": 2025, "caps": 12, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BAL" }
+  }
+}

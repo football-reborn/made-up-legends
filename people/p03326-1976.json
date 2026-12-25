@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Bruno Oliveira", "given": "Bruno", "family": "Oliveira" },
+  "born": "1976",
+  "nationality": "POR",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2002,
+    "mainClub": "c0024-1966",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 213,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 156,
+        "ambition": 213,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1997/98", "club": "c0028-1960", "apps": 32, "goals": 20 },
+      { "season": "1998/99", "club": "c1267-1972", "apps": 33, "goals": 9 },
+      { "season": "1999/00", "club": "c1095-1963", "apps": 31, "goals": 8 },
+      { "season": "2000/01", "club": "c1095-1963", "apps": 34, "goals": 19 },
+      { "season": "2001/02", "club": "c0173-1905", "apps": 26, "goals": 11 },
+      { "season": "2002/03", "club": "c0024-1966", "apps": 34, "goals": 15 },
+      { "season": "2003/04", "club": "c0024-1966", "apps": 29, "goals": 8 },
+      { "season": "2004/05", "club": "c0024-1966", "apps": 34, "goals": 12 },
+      { "season": "2005/06", "club": "c0024-1966", "apps": 29, "goals": 10 },
+      { "season": "2006/07", "club": "c0024-1966", "apps": 20, "goals": 4 },
+      { "season": "2007", "club": "c0552-1965", "apps": 11, "goals": 2 },
+      { "season": "2007/08", "club": "c0170-1959", "apps": 25, "goals": 8 },
+      { "season": "2008/09", "club": "c0026-1915", "apps": 13, "goals": 2 },
+      { "season": "2009/10", "club": "c1806-1959", "apps": 20, "goals": 5 },
+      { "season": "2010/11", "club": "c1746-1898", "apps": 32, "goals": 14 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 2001, "to": 2001 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SBS" }
+  }
+}

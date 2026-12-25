@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Étienne Bielecki", "given": "Étienne", "family": "Bielecki" },
+  "born": "1953",
+  "nationality": "FRA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1979,
+    "mainClub": "c0684-1895",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 7,
+        "longPassing": 7,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 80,
+        "sweeping": 42,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1974/75", "club": "c0994-1908" },
+      { "season": "1974/75", "clubName": "Racing Club Sidi Safi" },
+      { "season": "1974/75", "club": "c0981-1927" },
+      { "season": "1975", "clubName": "Real Tataso" },
+      { "season": "1976", "clubName": "Real Tataso" },
+      { "season": "1977", "clubName": "Real Tataso" },
+      { "season": "1978", "club": "c0684-1895" },
+      { "season": "1979", "club": "c0684-1895" },
+      { "season": "1979", "clubName": "Karaköy Gençlik", "apps": 2, "goals": 0 },
+      { "season": "1980", "club": "c0684-1895" },
+      { "season": "1980/81", "club": "c0964-1884", "apps": 3, "goals": 0 },
+      { "season": "1981/82", "club": "c0964-1884", "apps": 0, "goals": 0 },
+      { "season": "1982/83", "club": "c0212-1894" },
+      { "season": "1982/83", "club": "c0557-1898", "apps": 6, "goals": 0 },
+      { "season": "1984", "club": "c1601-1901" },
+      { "season": "1985", "club": "c1601-1901" },
+      { "season": "1986", "club": "c1601-1901" },
+      { "season": "1986", "club": "c0888-1912", "apps": 8, "goals": 0 },
+      { "season": "1986", "clubName": "Fuenlares FC", "apps": 8, "goals": 0 },
+      { "season": "1987", "club": "c0888-1912", "apps": 13, "goals": 0 },
+      { "season": "1987", "clubName": "Fuenlares FC", "apps": 13, "goals": 0 },
+      { "season": "1988", "club": "c0888-1912", "apps": 4, "goals": 0 },
+      { "season": "1988", "clubName": "Fuenlares FC", "apps": 4, "goals": 0 },
+      { "season": "1989", "club": "c0888-1912", "apps": 1, "goals": 0 },
+      { "season": "1989", "clubName": "Fuenlares FC", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1984, "to": 1984, "caps": 8, "goals": 0 },
+      { "team": "FRA", "from": 1985, "to": 1985, "caps": 5, "goals": 0 },
+      { "team": "FRA", "from": 1986, "to": 1986, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RLF" }
+  }
+}

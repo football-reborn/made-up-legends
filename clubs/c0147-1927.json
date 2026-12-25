@@ -1,0 +1,17 @@
+{
+  "name": "Atromitos Limona",
+  "shortName": "LIM",
+  "country": "CYP",
+  "founded": "1927",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "bordure", "charge": "turris" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" },
+      "away": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Sabina Fontium", "cloneShortName": "SAN" }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": { "known": "Mile Williams", "given": "Mile", "family": "Williams" },
+  "born": "1967",
+  "nationality": "AUS",
+  "coach": {
+    "stature": 99,
+    "formation": "4-6-0",
+    "otherFormations": ["4-4-2", "3-4-2-1", "5-4-1", "5-3-2", "4-1-2-1-2", "4-3-3", "3-5-2"],
+    "characteristics": { "mentality": 3, "developing": -1, "motivating": -1 },
+    "spells": [
+      { "teamName": "Alköy FK", "from": 2007, "to": 2009 },
+      { "team": "c1635-1903", "from": 2009, "to": 2013 },
+      { "team": "c0194-1948", "from": 2013, "to": 2013 },
+      { "team": "c1512-1898", "from": 2013, "to": 2016 },
+      { "team": "c1305-1901", "from": 2016, "to": 2019 },
+      { "team": "c0430-1860", "from": 2019, "to": 2019 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WLL" }
+  }
+}

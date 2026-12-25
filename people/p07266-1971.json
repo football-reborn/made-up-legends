@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Henny van Haaften", "given": "Henny", "family": "van Haaften" },
+  "born": "1971",
+  "nationality": "NED",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 1998,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 232,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1994/95", "club": "c0865-1887", "apps": 31, "goals": 4 },
+      { "season": "1995/96", "club": "c0865-1887", "apps": 40, "goals": 4 },
+      { "season": "1996/97", "club": "c0865-1887", "apps": 38, "goals": 6 },
+      { "season": "1997/98", "club": "c0865-1887", "apps": 36, "goals": 5 },
+      { "season": "1998/99", "club": "c0865-1887", "apps": 35, "goals": 9 },
+      { "season": "1999/00", "club": "c0865-1887", "apps": 39, "goals": 4 },
+      { "season": "2000/01", "club": "c0865-1887", "apps": 39, "goals": 8 },
+      { "season": "2001/02", "club": "c0865-1887", "apps": 28, "goals": 5 },
+      { "season": "2002/03", "club": "c0865-1887", "apps": 28, "goals": 4 },
+      { "season": "2003/04", "club": "c0865-1887", "apps": 9, "goals": 1 },
+      { "season": "2004/05", "club": "c0865-1887", "apps": 6, "goals": 0 },
+      { "season": "2005", "clubName": "FC Mierţa", "apps": 26, "goals": 4 },
+      { "season": "2005", "club": "c0315" },
+      { "season": "2006", "club": "c0315" },
+      { "season": "2007", "club": "c0315" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1994, "to": 1994 },
+      { "team": "NED", "from": 1995, "to": 1995 },
+      { "team": "NED", "from": 1996, "to": 1996 },
+      { "team": "NED", "from": 1997, "to": 1997 },
+      { "team": "NED", "from": 1998, "to": 1998 },
+      { "team": "NED", "from": 1999, "to": 1999 },
+      { "team": "NED", "from": 2000, "to": 2000 },
+      { "team": "NED", "from": 2001, "to": 2001 },
+      { "team": "NED", "from": 2002, "to": 2002 },
+      { "team": "NED", "from": 2003, "to": 2003 },
+      { "team": "NED", "from": 2004, "to": 2004 },
+      { "team": "NED", "from": 2005, "to": 2005 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZLG" }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Roy O'Leary", "given": "Roy", "family": "O'Leary" },
+  "born": "1979",
+  "nationality": "IRL",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2012,
+    "mainClub": "c1432-1893",
+    "categories": {
+      "technical": 137,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 118,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1999", "club": "c1432-1893" },
+      { "season": "2000", "club": "c1432-1893" },
+      { "season": "2001", "club": "c1432-1893" },
+      { "season": "2002", "club": "c1432-1893" },
+      { "season": "2003", "club": "c1432-1893" },
+      { "season": "2004", "club": "c1432-1893" },
+      { "season": "2005", "club": "c1432-1893" },
+      { "season": "2006", "club": "c1432-1893" },
+      { "season": "2007", "club": "c1432-1893" },
+      { "season": "2008", "club": "c1432-1893" },
+      { "season": "2009", "club": "c1432-1893" },
+      { "season": "2010", "club": "c1432-1893" },
+      { "season": "2010", "club": "c0691-1900" },
+      { "season": "2010", "club": "c1096-1904" },
+      { "season": "2011", "club": "c1096-1904" },
+      { "season": "2012", "clubName": "Guaraquara FC" },
+      { "season": "2013", "clubName": "Guaraquara FC" },
+      { "season": "2014", "clubName": "Oakbury Harriers" },
+      { "season": "2014", "club": "c1479-1920" },
+      { "season": "2015", "club": "c1479-1920" },
+      { "season": "2016", "club": "c1432-1893" },
+      { "season": "2017", "clubName": "Sporting Mokdong" },
+      { "season": "2018", "clubName": "FC Berkkerk" },
+      { "season": "2018", "clubName": "US Lidunu" },
+      { "season": "2018", "clubName": "Clube Atlético Bageópolis" },
+      { "season": "2019", "clubName": "Clube Atlético Bageópolis" },
+      { "season": "2019/20", "clubName": "Dynamo Dufikel" },
+      { "season": "2019", "clubName": "Ain Qamar FC" },
+      { "season": "2020", "clubName": "Akashiro SC" }
+    ],
+    "nationalTeam": [
+      { "team": "IRL", "from": 2002, "to": 2002 },
+      { "team": "IRL", "from": 2003, "to": 2003 },
+      { "team": "IRL", "from": 2004, "to": 2004 },
+      { "team": "IRL", "from": 2005, "to": 2005 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RMV" }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Michel de Paiva Mendes", "given": "Michel", "family": "de Paiva Mendes" },
+  "born": "1975",
+  "nationality": "BRA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2000,
+    "mainClub": "c0187-1939",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 118,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1993", "club": "c0329-1877" },
+      { "season": "1994", "club": "c0329-1877" },
+      { "season": "1995", "club": "c0329-1877" },
+      { "season": "1996", "club": "c0329-1877" },
+      { "season": "1997", "club": "c0329-1877" },
+      { "season": "1998", "club": "c0329-1877" },
+      { "season": "1999", "club": "c0329-1877" },
+      { "season": "2000", "club": "c0187-1939", "apps": 24, "goals": 1 },
+      { "season": "2001", "club": "c0187-1939", "apps": 19, "goals": 2 },
+      { "season": "2002", "clubName": "Doxa Katokastro", "apps": 25, "goals": 1 },
+      { "season": "2003/04", "clubName": "Doxa Katokastro", "apps": 43, "goals": 7 },
+      { "season": "2004/05", "club": "c0597-1997", "apps": 7, "goals": 0 },
+      { "season": "2004/05", "club": "c0865-1887", "apps": 16, "goals": 0 },
+      { "season": "2005/06", "club": "c0865-1887", "apps": 1, "goals": 0 },
+      { "season": "2006/07", "club": "c1039-1884", "apps": 26, "goals": 1 },
+      { "season": "2007/08", "club": "c1039-1884", "apps": 31, "goals": 3 },
+      { "season": "2008/09", "club": "c1039-1884", "apps": 25, "goals": 1 },
+      { "season": "2009/10", "club": "c1039-1884", "apps": 16, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2003, "to": 2003 },
+      { "team": "BRA", "from": 2004, "to": 2004 },
+      { "team": "BRA", "from": 2005, "to": 2005 },
+      { "team": "BRA", "from": 2006, "to": 2006 },
+      { "team": "BRA", "from": 2007, "to": 2007 },
+      { "team": "BRA", "from": 2008, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MPV" }
+  }
+}

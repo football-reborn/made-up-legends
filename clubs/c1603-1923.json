@@ -1,0 +1,17 @@
+{
+  "name": "Torfors Boldklub",
+  "shortName": "TOF",
+  "country": "SWE",
+  "founded": "1923",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "navis" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#3a72c8", "socks": "#dc3a2c" },
+      "away": { "shirt": "#3a72c8", "shorts": "#dc3a2c", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Paletum Ventorum", "cloneShortName": "PAE" }
+  }
+}

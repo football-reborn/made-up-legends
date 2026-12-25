@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Gottfried Jacot", "given": "Gottfried", "family": "Jacot" },
+  "born": "1987",
+  "nationality": "SUI",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2015,
+    "mainClub": "c0978-1924",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 213,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c0978-1924", "apps": 8, "goals": 1 },
+      { "season": "2007/08", "club": "c0978-1924", "apps": 9, "goals": 2 },
+      { "season": "2008/09", "club": "c0978-1924", "apps": 22, "goals": 1 },
+      { "season": "2009/10", "club": "c0978-1924", "apps": 32, "goals": 1 },
+      { "season": "2010/11", "club": "c0978-1924", "apps": 35, "goals": 1 },
+      { "season": "2011/12", "club": "c0978-1924", "apps": 27, "goals": 0 },
+      { "season": "2012/13", "club": "c0978-1924", "apps": 37, "goals": 0 },
+      { "season": "2013/14", "club": "c0978-1924", "apps": 36, "goals": 1 },
+      { "season": "2014/15", "club": "c0978-1924", "apps": 37, "goals": 0 },
+      { "season": "2015/16", "club": "c0978-1924", "apps": 34, "goals": 0 },
+      { "season": "2016/17", "club": "c0978-1924", "apps": 24, "goals": 1 },
+      { "season": "2017/18", "club": "c0553-1971", "apps": 23, "goals": 0 },
+      { "season": "2018/19", "club": "c0553-1971", "apps": 19, "goals": 0 },
+      { "season": "2019/20", "clubName": "Sárpatak FC" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 2009, "to": 2009, "caps": 0, "goals": 0 },
+      { "team": "SUI", "from": 2010, "to": 2010, "caps": 3, "goals": 0 },
+      { "team": "SUI", "from": 2011, "to": 2011, "caps": 7, "goals": 0 },
+      { "team": "SUI", "from": 2012, "to": 2012, "caps": 7, "goals": 0 },
+      { "team": "SUI", "from": 2013, "to": 2013, "caps": 3, "goals": 0 },
+      { "team": "SUI", "from": 2014, "to": 2014, "caps": 4, "goals": 1 },
+      { "team": "SUI", "from": 2015, "to": 2015, "caps": 8, "goals": 0 },
+      { "team": "SUI", "from": 2016, "to": 2016, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PTE" }
+  }
+}

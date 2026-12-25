@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Salomon Kragbé", "given": "Salomon", "family": "Kragbé" },
+  "born": "1979",
+  "nationality": "CIV",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2007,
+    "mainClub": "c0010-1909",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1997/98", "club": "c1512-1898" },
+      { "season": "1998/99", "club": "c1512-1898" },
+      { "season": "1999/00", "club": "c1512-1898" },
+      { "season": "2000/01", "club": "c1512-1898" },
+      { "season": "2001/02", "club": "c1512-1898" },
+      { "season": "2002/03", "club": "c1512-1898" },
+      { "season": "2003/04", "club": "c0010-1909" },
+      { "season": "2004/05", "club": "c0010-1909" },
+      { "season": "2005/06", "club": "c1512-1898" },
+      { "season": "2006/07", "club": "c1512-1898" },
+      { "season": "2007/08", "club": "c1512-1898" },
+      { "season": "2008/09", "club": "c1512-1898" },
+      { "season": "2009/10", "club": "c1512-1898" },
+      { "season": "2010/11", "club": "c1512-1898" },
+      { "season": "2011/12", "club": "c1512-1898" },
+      { "season": "2012/13", "clubName": "FK Novoov" },
+      { "season": "2013/14", "clubName": "FK Novoov" }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "squad": "U21", "from": 1998, "to": 1998 },
+      { "team": "CIV", "squad": "U21", "from": 1999, "to": 1999 },
+      { "team": "CIV", "squad": "U21", "from": 2000, "to": 2000 },
+      { "team": "CIV", "squad": "U21", "from": 2001, "to": 2001 },
+      { "team": "CIV", "squad": "U21", "from": 2002, "to": 2002 },
+      { "team": "CIV", "squad": "Olympic", "from": 2000, "to": 2000 },
+      { "team": "CIV", "from": 2000, "to": 2000 },
+      { "team": "CIV", "from": 2001, "to": 2001 },
+      { "team": "CIV", "from": 2002, "to": 2002 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JCH" }
+  }
+}

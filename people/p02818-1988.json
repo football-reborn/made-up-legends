@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Hristo Svilarski", "given": "Hristo", "family": "Svilarski" },
+  "born": "1988",
+  "nationality": "BUL",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2014,
+    "mainClub": "c1340-1984",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2011", "club": "c1340-1984", "apps": 10, "goals": 5 },
+      { "season": "2012", "club": "c1340-1984", "apps": 19, "goals": 0 },
+      { "season": "2013", "club": "c1340-1984", "apps": 10, "goals": 0 },
+      { "season": "2014", "club": "c1340-1984", "apps": 9, "goals": 1 },
+      { "season": "2015", "club": "c1340-1984", "apps": 23, "goals": 1 },
+      { "season": "2016", "club": "c1340-1984", "apps": 32, "goals": 6 },
+      { "season": "2017", "club": "c1340-1984", "apps": 26, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 2008, "to": 2008, "caps": 6, "goals": 0 },
+      { "team": "BUL", "from": 2009, "to": 2009, "caps": 2, "goals": 0 },
+      { "team": "BUL", "from": 2010, "to": 2010, "caps": 9, "goals": 1 },
+      { "team": "BUL", "from": 2011, "to": 2011, "caps": 11, "goals": 2 },
+      { "team": "BUL", "from": 2012, "to": 2012 },
+      { "team": "BUL", "from": 2013, "to": 2013, "caps": 7, "goals": 0 },
+      { "team": "BUL", "from": 2014, "to": 2014, "caps": 8, "goals": 3 },
+      { "team": "BUL", "from": 2015, "to": 2015, "caps": 1, "goals": 0 },
+      { "team": "BUL", "from": 2016, "to": 2016, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LBH" }
+  }
+}

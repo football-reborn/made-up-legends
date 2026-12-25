@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Enzo Varela", "given": "Enzo", "family": "Varela" },
+  "born": "1921",
+  "nationality": "URU",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1945,
+    "mainClub": "c0129-1930",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1937", "club": "c1650-1982" },
+      { "season": "1939/40", "club": "c1691-1907" },
+      { "season": "1940/41", "club": "c1347-1965" },
+      { "season": "1940/41", "clubName": "Sporting Qingshan" },
+      { "season": "1941/42", "club": "c1347-1965" },
+      { "season": "1941/42", "clubName": "Sporting Qingshan" },
+      { "season": "1942/43", "club": "c1347-1965" },
+      { "season": "1942/43", "clubName": "Sporting Qingshan" },
+      { "season": "1943/44", "club": "c1347-1965" },
+      { "season": "1943/44", "clubName": "Petrolul Valeia" },
+      { "season": "1943/44", "clubName": "Sporting Qingshan" },
+      { "season": "1943/44", "clubName": "Filo Town" },
+      { "season": "1944/45", "club": "c1018-1917", "apps": 1, "goals": 0 },
+      { "season": "1944/45", "club": "c0129-1930" },
+      { "season": "1944/45", "club": "c1028-1947" },
+      { "season": "1944/45", "clubName": "Fuhe United" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "squad": "U17", "from": 1937, "to": 1937 },
+      { "team": "URU", "squad": "U20", "from": 1941, "to": 1941 },
+      { "team": "URU", "from": 1941, "to": 1941 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HVL" }
+  }
+}

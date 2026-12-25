@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Angelo Ruocco", "given": "Angelo", "family": "Ruocco" },
+  "born": "1967",
+  "nationality": "ITA",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1993,
+    "mainClub": "c1512-1898",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1990/91", "clubName": "VfL Schöntal", "apps": 22, "goals": 1 },
+      { "season": "1990/91", "club": "c1512-1898", "apps": 31, "goals": 1 },
+      { "season": "1991/92", "club": "c1512-1898", "apps": 29, "goals": 8 },
+      { "season": "1992/93", "club": "c1512-1898", "apps": 27, "goals": 3 },
+      { "season": "1993/94", "club": "c1776-1910", "apps": 12, "goals": 0 },
+      { "season": "1994/95", "club": "c1766-1936", "apps": 28, "goals": 1 },
+      { "season": "1995/96", "club": "c1766-1936", "apps": 33, "goals": 2 },
+      { "season": "1996/97", "club": "c0423-1903", "apps": 23, "goals": 1 },
+      { "season": "1997/98", "club": "c1038-1892", "apps": 17, "goals": 1 },
+      { "season": "1998/99", "club": "c1038-1892", "apps": 14, "goals": 1 },
+      { "season": "1999/00", "club": "c0530-1891", "apps": 10, "goals": 0 },
+      { "season": "2000", "club": "c1340-1984", "apps": 30, "goals": 0 },
+      { "season": "2001", "club": "c1340-1984", "apps": 28, "goals": 0 },
+      { "season": "2002", "club": "c1340-1984", "apps": 24, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1988, "to": 1988, "caps": 3, "goals": 0 },
+      { "team": "ITA", "from": 1989, "to": 1989, "caps": 15, "goals": 0 },
+      { "team": "ITA", "from": 1990, "to": 1990, "caps": 3, "goals": 0 },
+      { "team": "ITA", "from": 1991, "to": 1991, "caps": 10, "goals": 4 },
+      { "team": "ITA", "from": 1992, "to": 1992, "caps": 6, "goals": 0 },
+      { "team": "ITA", "from": 1993, "to": 1993, "caps": 1, "goals": 1 },
+      { "team": "ITA", "from": 1994, "to": 1994 },
+      { "team": "ITA", "from": 1995, "to": 1995 },
+      { "team": "ITA", "from": 1996, "to": 1996, "caps": 2, "goals": 0 },
+      { "team": "ITA", "from": 1997, "to": 1997, "caps": 9, "goals": 0 },
+      { "team": "ITA", "from": 1998, "to": 1998, "caps": 13, "goals": 0 },
+      { "team": "ITA", "from": 1999, "to": 1999 },
+      { "team": "ITA", "from": 2000, "to": 2000 },
+      { "team": "ITA", "from": 2001, "to": 2001, "caps": 4, "goals": 0 },
+      { "team": "ITA", "from": 2002, "to": 2002, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QFH" }
+  }
+}

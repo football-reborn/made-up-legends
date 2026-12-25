@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Olle Berg", "given": "Olle", "family": "Berg" },
+  "born": "1927",
+  "nationality": "SWE",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1952,
+    "mainClub": "c1654-1906",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 156,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1944", "club": "c1654-1906" },
+      { "season": "1945", "club": "c1654-1906" },
+      { "season": "1946", "club": "c1654-1906" },
+      { "season": "1947", "club": "c1654-1906" },
+      { "season": "1948", "club": "c1654-1906" },
+      { "season": "1949", "club": "c1654-1906" },
+      { "season": "1950", "club": "c1654-1906" },
+      { "season": "1951", "clubName": "América de Corauna" },
+      { "season": "1952", "clubName": "América de Corauna" },
+      { "season": "1953", "clubName": "América de Corauna" },
+      { "season": "1954", "clubName": "América de Corauna" },
+      { "season": "1955", "clubName": "América de Corauna" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WLH" }
+  }
+}

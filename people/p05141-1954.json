@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Raymond Nsoga", "given": "Raymond", "family": "Nsoga" },
+  "born": "1954",
+  "nationality": "CMR",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1979,
+    "mainClub": "c0393-1920",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1972", "clubName": "TSV Rautenheim", "apps": 14, "goals": 1 },
+      { "season": "1972", "club": "c0393-1920", "apps": 0, "goals": 0 },
+      { "season": "1973", "club": "c0393-1920", "apps": 0, "goals": 0 },
+      { "season": "1974", "club": "c0393-1920", "apps": 20, "goals": 2 },
+      { "season": "1975", "club": "c0393-1920", "apps": 22, "goals": 0 },
+      { "season": "1976/77", "club": "c0393-1920", "apps": 35, "goals": 1 },
+      { "season": "1977/78", "club": "c0393-1920", "apps": 22, "goals": 0 },
+      { "season": "1978/79", "club": "c0393-1920", "apps": 24, "goals": 0 },
+      { "season": "1979/80", "club": "c0393-1920", "apps": 25, "goals": 0 },
+      { "season": "1979/80", "club": "c1382-2008", "apps": 1, "goals": 0 },
+      { "season": "1980/81", "club": "c0393-1920", "apps": 15, "goals": 0 },
+      { "season": "1981/82", "club": "c0393-1920", "apps": 2, "goals": 0 },
+      { "season": "1981/82", "club": "c1382-2008", "apps": 5, "goals": 1 },
+      { "season": "1982/83", "club": "c1857-1933", "apps": 16, "goals": 0 },
+      { "season": "1983/84", "clubName": "Sportul Târţa", "apps": 7, "goals": 0 },
+      { "season": "1983/84", "club": "c1068-1931", "apps": 4, "goals": 0 },
+      { "season": "1984/85", "club": "c1652-1934", "apps": 8, "goals": 0 },
+      { "season": "1986", "clubName": "Lokomotiv Starets", "apps": 2, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "squad": "U21", "from": 1974, "to": 1974 },
+      { "team": "CMR", "squad": "U21", "from": 1975, "to": 1975 },
+      { "team": "CMR", "from": 1976, "to": 1976 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KZD" }
+  }
+}

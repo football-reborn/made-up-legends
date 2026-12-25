@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Antonio Bianchi", "given": "Antonio", "family": "Bianchi" },
+  "born": "1978",
+  "nationality": "ARG",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2005,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 156,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1995/96", "clubName": "Entente Dar Zahra", "apps": 22, "goals": 0 },
+      { "season": "1996/97", "club": "c1240-1880", "apps": 16, "goals": 0 },
+      { "season": "1997/98", "club": "c1240-1880", "apps": 38, "goals": 1 },
+      { "season": "1998/99", "club": "c1240-1880", "apps": 37, "goals": 1 },
+      { "season": "1999/00", "club": "c1240-1880", "apps": 40, "goals": 2 },
+      { "season": "2000/01", "club": "c1240-1880", "apps": 41, "goals": 2 },
+      { "season": "2001/02", "club": "c0865-1887" },
+      { "season": "2002/03", "club": "c0865-1887", "apps": 12, "goals": 1 },
+      { "season": "2003/04", "club": "c0865-1887", "apps": 14, "goals": 3 },
+      { "season": "2004/05", "club": "c0865-1887", "apps": 37, "goals": 0 },
+      { "season": "2005/06", "club": "c0865-1887", "apps": 35, "goals": 4 },
+      { "season": "2006/07", "club": "c0865-1887", "apps": 15, "goals": 1 },
+      { "season": "2007/08", "club": "c0865-1887", "apps": 13, "goals": 4 },
+      { "season": "2008/09", "club": "c0865-1887", "apps": 30, "goals": 1 },
+      { "season": "2009/10", "club": "c1038-1892", "apps": 24, "goals": 2 },
+      { "season": "2010/11", "club": "c1038-1892", "apps": 18, "goals": 0 },
+      { "season": "2011/12", "club": "c1038-1892", "apps": 27, "goals": 0 },
+      { "season": "2012/13", "club": "c1240-1880" },
+      { "season": "2013/14", "club": "c1240-1880" },
+      { "season": "2014/15", "club": "c1240-1880" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U21", "from": 1996, "to": 1996 },
+      { "team": "ARG", "squad": "U21", "from": 1997, "to": 1997 },
+      { "team": "ARG", "squad": "U21", "from": 1998, "to": 1998 },
+      { "team": "ARG", "squad": "U21", "from": 1999, "to": 1999 },
+      { "team": "ARG", "squad": "U21", "from": 2000, "to": 2000 },
+      { "team": "ARG", "from": 2005, "to": 2005, "caps": 1, "goals": 1 },
+      { "team": "ARG", "from": 2006, "to": 2006, "caps": 3, "goals": 1 },
+      { "team": "ARG", "from": 2007, "to": 2007, "caps": 4, "goals": 0 },
+      { "team": "ARG", "from": 2008, "to": 2008, "caps": 5, "goals": 0 },
+      { "team": "ARG", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MNN" }
+  }
+}

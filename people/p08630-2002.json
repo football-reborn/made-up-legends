@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Roger Gohi", "given": "Roger", "family": "Gohi" },
+  "born": "2002",
+  "nationality": "CIV",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "LDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2023,
+    "mainClub": "c1133-1909",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 250,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 175,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 232,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 250,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0772-1931", "apps": 3, "goals": 0 },
+      { "season": "2020/21", "club": "c0772-1931", "apps": 3, "goals": 0 },
+      { "season": "2021/22", "club": "c0772-1931", "apps": 14, "goals": 1 },
+      { "season": "2022/23", "club": "c0772-1931", "apps": 29, "goals": 10 },
+      { "season": "2022/23", "club": "c0376-1907", "apps": 4, "goals": 0 },
+      { "season": "2023/24", "club": "c1133-1909", "apps": 35, "goals": 6 },
+      { "season": "2024/25", "club": "c1133-1909", "apps": 35, "goals": 12 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "squad": "U20", "from": 2021, "to": 2021 },
+      { "team": "CIV", "from": 2023, "to": 2023, "caps": 1, "goals": 0 },
+      { "team": "CIV", "from": 2024, "to": 2024, "caps": 5, "goals": 0 },
+      { "team": "CIV", "from": 2025, "to": 2025, "caps": 7, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ENO" }
+  }
+}

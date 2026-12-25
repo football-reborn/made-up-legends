@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Roman Kalisiak", "given": "Roman", "family": "Kalisiak" },
+  "born": "1990",
+  "nationality": "POL",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2016,
+    "mainClub": "c0383-1955",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 213,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 250,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2010", "club": "c1015-1967" },
+      { "season": "2010/11", "club": "c0383-1955" },
+      { "season": "2011", "club": "c1015-1967" },
+      { "season": "2011/12", "club": "c0383-1955" },
+      { "season": "2012/13", "club": "c0383-1955" },
+      { "season": "2013/14", "club": "c0383-1955" },
+      { "season": "2014/15", "club": "c0383-1955" },
+      { "season": "2015/16", "club": "c0383-1955" },
+      { "season": "2016/17", "club": "c1485-1917" },
+      { "season": "2017/18", "club": "c0135-1965", "apps": 34, "goals": 0 },
+      { "season": "2018/19", "club": "c1214-1943" },
+      { "season": "2019/20", "club": "c1214-1943" },
+      { "season": "2020/21", "club": "c1214-1943" },
+      { "season": "2021/22", "club": "c1214-1943" },
+      { "season": "2022/23", "club": "c1203-1995" },
+      { "season": "2023/24", "club": "c1203-1995" }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 2012, "to": 2012 },
+      { "team": "POL", "from": 2013, "to": 2013 },
+      { "team": "POL", "from": 2014, "to": 2014 },
+      { "team": "POL", "from": 2015, "to": 2015 },
+      { "team": "POL", "from": 2016, "to": 2016 },
+      { "team": "POL", "from": 2017, "to": 2017 },
+      { "team": "POL", "from": 2018, "to": 2018 },
+      { "team": "POL", "from": 2019, "to": 2019 },
+      { "team": "POL", "from": 2020, "to": 2020 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KPE" }
+  }
+}

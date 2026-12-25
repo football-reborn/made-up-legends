@@ -1,0 +1,129 @@
+{
+  "name": { "known": "José Bastarrica", "given": "José", "family": "Bastarrica" },
+  "born": "1971",
+  "nationality": "URU",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1996,
+    "mainClub": "c0964-1884",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1988/89", "club": "c1567-1883" },
+      { "season": "1989/90", "club": "c1567-1883" },
+      { "season": "1990/91", "club": "c1567-1883" },
+      { "season": "1991/92", "club": "c1567-1883" },
+      { "season": "1992/93", "club": "c1567-1883" },
+      { "season": "1993/94", "club": "c1567-1883" },
+      { "season": "1994/95", "club": "c1567-1883" },
+      { "season": "1995/96", "club": "c0316-1877", "apps": 39, "goals": 2 },
+      { "season": "1996/97", "club": "c0964-1884" },
+      { "season": "1997/98", "club": "c0964-1884" },
+      { "season": "1998/99", "club": "c0964-1884" },
+      { "season": "1999/00", "club": "c0251-1913" },
+      { "season": "2000/01", "club": "c0720-1879", "apps": 42, "goals": 6 },
+      { "season": "2001/02", "club": "c0720-1879", "apps": 42, "goals": 2 },
+      { "season": "2002/03", "club": "c0720-1879", "apps": 40, "goals": 5 },
+      { "season": "2003/04", "club": "c0720-1879", "apps": 19, "goals": 0 },
+      { "season": "2004/05", "club": "c1240-1880" },
+      { "season": "2005/06", "club": "c1240-1880" },
+      { "season": "2006/07", "club": "c0210-1888", "apps": 28, "goals": 0 },
+      { "season": "2007/08", "club": "c1814-1892", "apps": 26, "goals": 0 },
+      { "season": "2008/09", "club": "c1814-1892", "apps": 4, "goals": 0 },
+      { "season": "2008/09", "club": "c0967-1890", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 2003, "to": 2003 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EAV" }
+  }
+}

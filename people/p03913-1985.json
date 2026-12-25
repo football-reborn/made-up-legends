@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Luciano Zanutto", "given": "Luciano", "family": "Zanutto" },
+  "born": "1985",
+  "nationality": "ITA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 3 },
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2011,
+    "mainClub": "c0238-1929",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2002", "club": "c0467-1896" },
+      { "season": "2003", "club": "c0467-1896" },
+      { "season": "2004", "club": "c0467-1896" },
+      { "season": "2005", "club": "c0467-1896" },
+      { "season": "2006", "club": "c0467-1896" },
+      { "season": "2007", "club": "c0467-1896" },
+      { "season": "2008/09", "club": "c0812-1900" },
+      { "season": "2009/10", "club": "c0812-1900" },
+      { "season": "2010/11", "club": "c1704-1951", "apps": 15, "goals": 1 },
+      { "season": "2011/12", "club": "c0812-1900" },
+      { "season": "2012/13", "club": "c1669-2001", "apps": 16, "goals": 0 },
+      { "season": "2013/14", "club": "c0812-1900", "apps": 33, "goals": 2 },
+      { "season": "2014/15", "club": "c0003-1911", "apps": 12, "goals": 0 },
+      { "season": "2015/16", "club": "c0812-1900" },
+      { "season": "2015", "club": "c0238-1929", "apps": 8, "goals": 3 },
+      { "season": "2016/17", "club": "c0812-1900" },
+      { "season": "2017/18", "club": "c0812-1900" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2003, "to": 2003 },
+      { "team": "ITA", "from": 2004, "to": 2004 },
+      { "team": "ITA", "from": 2005, "to": 2005 },
+      { "team": "ITA", "from": 2006, "to": 2006 },
+      { "team": "ITA", "from": 2007, "to": 2007 },
+      { "team": "ITA", "from": 2008, "to": 2008 },
+      { "team": "ITA", "from": 2009, "to": 2009 },
+      { "team": "ITA", "from": 2010, "to": 2010 },
+      { "team": "ITA", "from": 2011, "to": 2011 },
+      { "team": "ITA", "squad": "U20", "from": 2004, "to": 2004 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EKT" }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Wilfrid Ebai", "given": "Wilfrid", "family": "Ebai" },
+  "born": "1965",
+  "nationality": "CMR",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1989,
+    "mainClub": "c0435-1886",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1982/83", "club": "c1033-1876", "apps": 1, "goals": 0 },
+      { "season": "1983/84", "club": "c1033-1876", "apps": 4, "goals": 0 },
+      { "season": "1984/85", "club": "c1033-1876", "apps": 17, "goals": 6 },
+      { "season": "1985/86", "club": "c1033-1876", "apps": 29, "goals": 8 },
+      { "season": "1986", "clubName": "Olympique Bir Jadid", "apps": 11, "goals": 1 },
+      { "season": "1986/87", "club": "c0435-1886", "apps": 42, "goals": 12 },
+      { "season": "1987/88", "club": "c0435-1886", "apps": 41, "goals": 10 },
+      { "season": "1988/89", "club": "c0435-1886", "apps": 41, "goals": 13 },
+      { "season": "1989/90", "club": "c0435-1886", "apps": 42, "goals": 13 },
+      { "season": "1990/91", "club": "c0435-1886", "apps": 40, "goals": 13 },
+      { "season": "1991/92", "club": "c0435-1886", "apps": 34, "goals": 4 },
+      { "season": "1992/93", "club": "c0435-1886", "apps": 8, "goals": 0 },
+      { "season": "1993/94", "club": "c1354-1914", "apps": 6, "goals": 1 },
+      { "season": "1993/94", "club": "c0430-1860", "apps": 10, "goals": 2 },
+      { "season": "1994/95", "club": "c0430-1860", "apps": 39, "goals": 9 },
+      { "season": "1995/96", "club": "c0430-1860", "apps": 19, "goals": 3 },
+      { "season": "1996/97", "club": "c0430-1860", "apps": 10, "goals": 0 },
+      { "season": "1997/98", "club": "c0430-1860", "apps": 11, "goals": 0 },
+      { "season": "1998/99", "club": "c0430-1860", "apps": 7, "goals": 1 },
+      { "season": "1999/00", "club": "c0430-1860", "apps": 0, "goals": 0 },
+      { "season": "2000/01", "club": "c0430-1860", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 1989, "to": 1989, "caps": 5, "goals": 2 },
+      { "team": "CMR", "from": 1990, "to": 1990, "caps": 5, "goals": 2 },
+      { "team": "CMR", "from": 1991, "to": 1991, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TCH" }
+  }
+}

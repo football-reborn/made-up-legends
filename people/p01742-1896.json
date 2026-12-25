@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Roger do Nascimento Teixeira", "given": "Roger", "family": "do Nascimento Teixeira" },
+  "born": "1896",
+  "nationality": "BRA",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1922,
+    "mainClub": "c1202-1922",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 250,
+        "longShots": 232,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 250,
+        "elevation": 232,
+        "reactions": 250,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 250,
+        "flair": 250,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 213,
+        "stability": 250,
+        "concentration": 232,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 250,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 232,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1913", "club": "c1202-1922" },
+      { "season": "1914", "club": "c1202-1922" },
+      { "season": "1915", "club": "c1202-1922" },
+      { "season": "1916", "club": "c1202-1922" },
+      { "season": "1917", "club": "c1202-1922" },
+      { "season": "1918", "club": "c1202-1922" },
+      { "season": "1919", "club": "c1202-1922" },
+      { "season": "1920", "club": "c1202-1922" },
+      { "season": "1921", "club": "c1202-1922" },
+      { "season": "1922", "club": "c1202-1922" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1917, "to": 1917 },
+      { "team": "BRA", "from": 1918, "to": 1918 },
+      { "team": "BRA", "from": 1919, "to": 1919 },
+      { "team": "BRA", "from": 1920, "to": 1920 },
+      { "team": "BRA", "from": 1921, "to": 1921 },
+      { "team": "BRA", "from": 1922, "to": 1922 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JZJ" }
+  }
+}

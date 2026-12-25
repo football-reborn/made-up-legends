@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Juan Pittamiglio", "given": "Juan", "family": "Pittamiglio" },
+  "born": "2000",
+  "nationality": "URU",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2023,
+    "mainClub": "c1202-1922",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2022", "club": "c1202-1922", "apps": 35, "goals": 3 },
+      { "season": "2023", "club": "c1202-1922", "apps": 34, "goals": 4 },
+      { "season": "2023/24", "club": "c0383-1955", "apps": 17, "goals": 1 },
+      { "season": "2024/25", "club": "c0383-1955", "apps": 35, "goals": 4 },
+      { "season": "2025/26", "club": "c0383-1955", "apps": 6, "goals": 0 },
+      { "season": "2025/26", "club": "c0414-1999", "apps": 26, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 2022, "to": 2022, "caps": 2, "goals": 1 },
+      { "team": "URU", "from": 2023, "to": 2023, "caps": 3, "goals": 1 },
+      { "team": "URU", "from": 2024, "to": 2024, "caps": 10, "goals": 2 },
+      { "team": "URU", "from": 2025, "to": 2025, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CSR" }
+  }
+}

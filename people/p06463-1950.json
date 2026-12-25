@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Raúl Pacheco", "given": "Raúl", "family": "Pacheco" },
+  "born": "1950",
+  "nationality": "PER",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1975,
+    "mainClub": "c0010-1909",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1967/68", "clubName": "Petrolul Târţa" },
+      { "season": "1968/69", "clubName": "Petrolul Târţa" },
+      { "season": "1968/69", "club": "c1678-1943", "apps": 7, "goals": 1 },
+      { "season": "1969/70", "club": "c1678-1943", "apps": 27, "goals": 2 },
+      { "season": "1970/71", "club": "c1678-1943", "apps": 33, "goals": 2 },
+      { "season": "1971/72", "club": "c1678-1943", "apps": 32, "goals": 4 },
+      { "season": "1972/73", "club": "c1678-1943", "apps": 32, "goals": 7 },
+      { "season": "1973/74", "club": "c1678-1943", "apps": 33, "goals": 12 },
+      { "season": "1974/75", "club": "c0010-1909", "apps": 34, "goals": 7 },
+      { "season": "1975/76", "club": "c0010-1909", "apps": 32, "goals": 2 },
+      { "season": "1976/77", "club": "c0010-1909", "apps": 38, "goals": 9 },
+      { "season": "1977/78", "club": "c0010-1909", "apps": 34, "goals": 4 },
+      { "season": "1978/79", "club": "c0010-1909", "apps": 18, "goals": 0 },
+      { "season": "1979/80", "club": "c1286-1914", "goals": 24 },
+      { "season": "1980/81", "club": "c1286-1914", "goals": 0 },
+      { "season": "1981/82", "club": "c1286-1914", "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "squad": "U21", "from": 1969, "to": 1969 },
+      { "team": "PER", "squad": "U21", "from": 1970, "to": 1970 },
+      { "team": "PER", "squad": "B", "from": 1971, "to": 1971 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KYH" }
+  }
+}

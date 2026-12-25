@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Shinji Kubo", "given": "Shinji", "family": "Kubo" },
+  "born": "1971",
+  "nationality": "JPN",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1997,
+    "mainClub": "c0287-1911",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 250,
+        "crossing": 194,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 250,
+        "communication": 194,
+        "gameReading": 250,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1990", "club": "c0287-1911" },
+      { "season": "1991", "club": "c0287-1911" },
+      { "season": "1992", "club": "c0287-1911" },
+      { "season": "1993", "club": "c0287-1911" },
+      { "season": "1994", "club": "c0287-1911" },
+      { "season": "1995", "club": "c0287-1911" },
+      { "season": "1995", "club": "c0382-1901", "apps": 1, "goals": 0 },
+      { "season": "1995", "club": "c0808-1906", "apps": 17, "goals": 1 },
+      { "season": "1996", "club": "c0808-1906", "apps": 34, "goals": 1 },
+      { "season": "1997", "club": "c0808-1906", "apps": 34, "goals": 1 },
+      { "season": "1998", "club": "c0808-1906", "apps": 38, "goals": 0 },
+      { "season": "1999", "club": "c0808-1906", "apps": 32, "goals": 2 },
+      { "season": "2000", "club": "c0808-1906", "apps": 16, "goals": 0 },
+      { "season": "2001", "club": "c0808-1906", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 1992, "to": 1992, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GIV" }
+  }
+}

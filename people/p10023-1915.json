@@ -1,0 +1,112 @@
+{
+  "name": { "known": "Ânderson Pereira da Silva", "given": "Ânderson", "family": "Pereira da Silva" },
+  "born": "1915",
+  "nationality": "BRA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "c0808-1906",
+    "categories": {
+      "technical": 118,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1930", "clubName": "Alsu Belediyespor" },
+      { "season": "1931", "clubName": "Alsu Belediyespor" },
+      { "season": "1932", "clubName": "Alsu Belediyespor" },
+      { "season": "1933", "clubName": "Alsu Belediyespor" },
+      { "season": "1934", "clubName": "Alsu Belediyespor" },
+      { "season": "1935/36", "clubName": "Atlético Guaraópolis" },
+      { "season": "1935/36", "club": "c1684-1940" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1934, "to": 1934, "caps": 3, "goals": 0 },
+      { "team": "BRA", "from": 1935, "to": 1935, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CWB" }
+  }
+}

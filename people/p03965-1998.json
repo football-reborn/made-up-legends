@@ -1,0 +1,119 @@
+{
+  "name": { "known": "József Hegyes", "given": "József", "family": "Hegyes" },
+  "born": "1998",
+  "nationality": "HUN",
+  "appearance": { "height": 196 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2024,
+    "mainClub": "c1123-1999",
+    "categories": {
+      "technical": 80,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 232,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 232,
+        "distribution": 175,
+        "sweeping": 175,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c0794-1905", "apps": 11, "goals": 0, "conceded": 10 },
+      { "season": "2018/19", "club": "c0780-1929", "apps": 10, "goals": 0, "conceded": 10 },
+      { "season": "2019/20", "clubName": "SC Tulifi", "apps": 12, "goals": 0, "conceded": 11 },
+      { "season": "2020/21", "club": "c1791-1894", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2021/22", "clubName": "Jebel Baida SC", "apps": 13, "goals": 0, "conceded": 24 },
+      { "season": "2022/23", "club": "c0480-1963", "apps": 26, "goals": 0, "conceded": 30 },
+      { "season": "2023/24", "club": "c0480-1963", "apps": 9, "goals": 0, "conceded": 16 },
+      { "season": "2024/25", "club": "c0144-1963", "apps": 5, "goals": 0 },
+      { "season": "2024/25", "club": "c0480-1963", "apps": 1, "goals": 0, "conceded": 3 },
+      { "season": "2025/26", "club": "c0144-1963", "apps": 27, "goals": 0, "conceded": 3 },
+      { "season": "2025/26", "club": "c0483-1930", "apps": 23, "goals": 0, "conceded": 19 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 2026, "to": 2026, "caps": 6, "goals": 0, "conceded": 4 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MLL" }
+  }
+}

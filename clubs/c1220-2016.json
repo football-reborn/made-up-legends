@@ -1,0 +1,17 @@
+{
+  "name": "Radnik Kamsk",
+  "shortName": "KMS",
+  "country": "RUS",
+  "founded": "2016",
+  "colours": { "primary": "#1b1712", "secondary": "#dc3a2c" },
+  "crest": { "partition": "quarterly", "charge": "clavis" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#dc3a2c", "socks": "#1b1712" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#1b1712", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Cervona Falconum", "cloneShortName": "SZW" }
+  }
+}

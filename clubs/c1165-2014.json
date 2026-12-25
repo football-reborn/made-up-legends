@@ -1,0 +1,17 @@
+{
+  "name": "Pyeongbong City",
+  "shortName": "PYN",
+  "country": "KOR",
+  "founded": "2014",
+  "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend-sinister", "charge": "gladius" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#dc3a2c", "socks": "#3a72c8" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#3a72c8", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Albanum Liliorum", "cloneShortName": "BZN" }
+  }
+}

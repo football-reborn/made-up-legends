@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Yasser Hanafy", "given": "Yasser", "family": "Hanafy" },
+  "born": "1907",
+  "nationality": "EGY",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1926,
+    "mainClub": "c0667-1930",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1925/26", "club": "c1075-1908", "apps": 4, "goals": 0 },
+      { "season": "1926/27", "club": "c1075-1908", "apps": 15, "goals": 0 },
+      { "season": "1927/28", "club": "c1075-1908", "apps": 16, "goals": 1 },
+      { "season": "1928/29", "club": "c1075-1908", "apps": 22, "goals": 1 },
+      { "season": "1929/30", "club": "c1075-1908", "apps": 24, "goals": 1 },
+      { "season": "1930/31", "club": "c0667-1930" },
+      { "season": "1931/32", "club": "c0667-1930" },
+      { "season": "1932/33", "club": "c0667-1930" },
+      { "season": "1933/34", "club": "c0667-1930" },
+      { "season": "1934/35", "club": "c0667-1930" },
+      { "season": "1935/36", "club": "c1075-1908", "apps": 16, "goals": 0 },
+      { "season": "1935/36", "club": "c0667-1930" },
+      { "season": "1936/37", "club": "c0667-1930" }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "squad": "U17", "from": 1923, "to": 1923 },
+      { "team": "EGY", "squad": "U17", "from": 1924, "to": 1924 },
+      { "team": "EGY", "squad": "U21", "from": 1927, "to": 1927 },
+      { "team": "EGY", "squad": "U21", "from": 1928, "to": 1928 },
+      { "team": "EGY", "squad": "U21", "from": 1929, "to": 1929 },
+      { "team": "EGY", "from": 1930, "to": 1930, "caps": 3, "goals": 0 },
+      { "team": "EGY", "from": 1931, "to": 1931 },
+      { "team": "EGY", "from": 1932, "to": 1932 },
+      { "team": "EGY", "from": 1933, "to": 1933, "caps": 1, "goals": 0 },
+      { "team": "EGY", "from": 1934, "to": 1934, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VCZ" }
+  }
+}

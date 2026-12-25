@@ -1,0 +1,130 @@
+{
+  "name": { "known": "František Bartošek", "given": "František", "family": "Bartošek" },
+  "born": "1978",
+  "nationality": "CZE",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2004,
+    "mainClub": "c0567-1871",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "c1567-1883", "apps": 27, "goals": 1 },
+      { "season": "1999/00", "club": "c1567-1883", "apps": 37, "goals": 3 },
+      { "season": "2000/01", "club": "c1567-1883", "apps": 41, "goals": 1 },
+      { "season": "2001/02", "club": "c1567-1883", "apps": 25, "goals": 3 },
+      { "season": "2002/03", "club": "c1567-1883", "apps": 31, "goals": 0 },
+      { "season": "2003/04", "club": "c0567-1871" },
+      { "season": "2004/05", "club": "c0567-1871" },
+      { "season": "2005/06", "club": "c0567-1871" },
+      { "season": "2006/07", "club": "c0567-1871" },
+      { "season": "2007/08", "club": "c0567-1871" },
+      { "season": "2008/09", "club": "c0567-1871" },
+      { "season": "2009/10", "club": "c0317-1880" },
+      { "season": "2010/11", "club": "c0317-1880" },
+      { "season": "2011/12", "club": "c0317-1880" },
+      { "season": "2012/13", "club": "c0317-1880" },
+      { "season": "2013/14", "club": "c0317-1880" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2000, "to": 2000, "caps": 4, "goals": 1 },
+      { "team": "CZE", "from": 2001, "to": 2001, "caps": 8, "goals": 1 },
+      { "team": "CZE", "from": 2002, "to": 2002, "caps": 5, "goals": 1 },
+      { "team": "CZE", "from": 2003, "to": 2003, "caps": 11, "goals": 0 },
+      { "team": "CZE", "from": 2004, "to": 2004, "caps": 8, "goals": 0 },
+      { "team": "CZE", "from": 2005, "to": 2005, "caps": 5, "goals": 0 },
+      { "team": "CZE", "from": 2006, "to": 2006, "caps": 2, "goals": 1 },
+      { "team": "CZE", "from": 2007, "to": 2007, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MRE" }
+  }
+}

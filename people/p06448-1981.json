@@ -1,0 +1,145 @@
+{
+  "name": { "known": "Rory McBrearty", "given": "Rory", "family": "McBrearty" },
+  "born": "1981",
+  "nationality": "IRL",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2007,
+    "mainClub": "c0829-1987",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 42,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 61,
+        "heading": 250,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 250,
+        "reactions": 213,
+        "flexibility": 118,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 99,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 250,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 175,
+        "anticipation": 250,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1999", "club": "c0829-1987", "apps": 0, "goals": 0 },
+      { "season": "2000", "club": "c0829-1987", "apps": 0, "goals": 0 },
+      { "season": "2001", "club": "c0829-1987", "apps": 24, "goals": 1 },
+      { "season": "2002", "club": "c0829-1987", "apps": 27, "goals": 1 },
+      { "season": "2003", "club": "c0829-1987", "apps": 23, "goals": 0 },
+      { "season": "2004", "club": "c0829-1987", "apps": 18, "goals": 1 },
+      { "season": "2005", "club": "c0829-1987", "apps": 34, "goals": 2 },
+      { "season": "2006", "club": "c0829-1987", "apps": 31, "goals": 2 },
+      { "season": "2007", "club": "c0829-1987", "apps": 34, "goals": 2 },
+      { "season": "2008", "club": "c1488-1974", "apps": 34, "goals": 1 },
+      { "season": "2009", "club": "c1488-1974", "apps": 34, "goals": 1 },
+      { "season": "2010", "club": "c1488-1974", "apps": 23, "goals": 0 },
+      { "season": "2011", "club": "c1488-1974", "apps": 34, "goals": 2 },
+      { "season": "2012", "club": "c1488-1974", "apps": 34, "goals": 3 },
+      { "season": "2013", "club": "c1488-1974", "apps": 34, "goals": 2 },
+      { "season": "2014", "club": "c1488-1974", "apps": 35, "goals": 3 },
+      { "season": "2015", "club": "c1488-1974", "apps": 29, "goals": 1 },
+      { "season": "2016", "club": "c0532-1937", "apps": 1, "goals": 0 },
+      { "season": "2016", "club": "c0527-1977", "apps": 12, "goals": 1 },
+      { "season": "2017", "club": "c0527-1977", "apps": 39, "goals": 1 },
+      { "season": "2018", "club": "c0527-1977", "apps": 24, "goals": 1 },
+      { "season": "2019", "clubName": "Zvezda Radoin", "apps": 29, "goals": 1 },
+      { "season": "2020", "clubName": "Zvezda Radoin", "apps": 24, "goals": 1 },
+      { "season": "2021", "clubName": "Zvezda Radoin", "apps": 23, "goals": 0 },
+      { "season": "2022", "clubName": "Zvezda Radoin", "apps": 17, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "IRL", "squad": "U20", "from": 2000, "to": 2000 },
+      { "team": "IRL", "squad": "U20", "from": 2001, "to": 2001 },
+      { "team": "IRL", "squad": "U23", "from": 2002, "to": 2002 },
+      { "team": "IRL", "from": 2005, "to": 2005, "caps": 6, "goals": 0 },
+      { "team": "IRL", "from": 2006, "to": 2006, "caps": 11, "goals": 0 },
+      { "team": "IRL", "from": 2007, "to": 2007, "caps": 13, "goals": 0 },
+      { "team": "IRL", "from": 2008, "to": 2008, "caps": 13, "goals": 1 },
+      { "team": "IRL", "from": 2009, "to": 2009, "caps": 9, "goals": 1 },
+      { "team": "IRL", "from": 2010, "to": 2010, "caps": 10, "goals": 0 },
+      { "team": "IRL", "from": 2011, "to": 2011, "caps": 7, "goals": 2 },
+      { "team": "IRL", "from": 2012, "to": 2012, "caps": 6, "goals": 0 },
+      { "team": "IRL", "from": 2013, "to": 2013, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PGZ" }
+  }
+}

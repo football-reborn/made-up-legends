@@ -1,0 +1,33 @@
+{
+  "name": { "known": "Milaim Schüpbach", "given": "Milaim", "family": "Schüpbach" },
+  "born": "1947",
+  "nationality": "SUI",
+  "coach": {
+    "stature": 175,
+    "formation": "3-4-1-2",
+    "characteristics": {
+      "width": 5,
+      "pressing": 1,
+      "passingStyle": 5,
+      "mentality": 3,
+      "discipline": -1,
+      "reading": 1,
+      "developing": 2,
+      "motivating": 0
+    },
+    "spells": [
+      { "team": "c0780-1929", "from": 1980, "to": 1980 },
+      { "team": "c0978-1924", "from": 1982, "to": 1992 },
+      { "team": "c1762-1888", "from": 1992, "to": 1996 },
+      { "team": "c0978-1924", "from": 1997, "to": 2000 },
+      { "team": "FRA", "from": 1998, "to": 2000 },
+      { "team": "c1762-1888", "from": 1999, "to": 2003 },
+      { "team": "c0494-1906", "from": 2004, "to": 2007 },
+      { "teamName": "Unión Zaranera", "from": 2007, "to": 2011 },
+      { "team": "c0489-1930", "from": 2011, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UXP" }
+  }
+}

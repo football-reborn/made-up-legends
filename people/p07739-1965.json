@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Ben Fryer", "given": "Ben", "family": "Fryer" },
+  "born": "1965",
+  "nationality": "ENG",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1984,
+    "mainClub": "c0736-1946",
+    "categories": { "technical": 80, "physical": 80, "mental": 99, "tactical": 99, "goalkeeping": 7, "intangibles": 99 },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 61,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 99,
+        "strength": 80,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 99,
+        "flexibility": 61,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 99,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 118,
+        "aggression": 61,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 80,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 80,
+        "offTheBall": 80,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 42,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 118,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1985", "club": "c0736-1946" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1984, "to": 1984 },
+      { "team": "ENG", "from": 1985, "to": 1985 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LUO" }
+  }
+}

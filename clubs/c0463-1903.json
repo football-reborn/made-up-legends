@@ -1,0 +1,17 @@
+{
+  "name": "Estudiantes de Albarejo",
+  "shortName": "ALJ",
+  "country": "PER",
+  "founded": "1903",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#3a72c8", "socks": "#efe6d4" },
+      "away": { "shirt": "#3a72c8", "shorts": "#efe6d4", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Arvum Ursorum", "cloneShortName": "ARM" }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": { "known": "Willian Gabbardo", "given": "Willian", "family": "Gabbardo" },
+  "born": "1950",
+  "nationality": "BRA",
+  "coach": {
+    "stature": 137,
+    "formation": "4-5-1",
+    "otherFormations": ["5-4-1", "4-2-2-2"],
+    "characteristics": { "pressing": 5, "mentality": 2, "developing": -1, "motivating": -1 },
+    "spells": [
+      { "teamName": "SC Kara", "from": 1987, "to": 1988 },
+      { "teamName": "Marmore City", "from": 1988, "to": 1990 },
+      { "team": "c1761-1897", "from": 1990, "to": 1993 },
+      { "team": "c1294-1891", "from": 1993, "to": 1994 },
+      { "team": "c1640-1904", "from": 1994, "to": 1998 },
+      { "team": "c0194-1948", "from": 1998, "to": 2002 },
+      { "team": "c1505-1895", "from": 2002, "to": 2006 },
+      { "team": "c0630-1886", "from": 2006, "to": 2006 },
+      { "team": "c1640-1904", "from": 2009, "to": 2009 },
+      { "team": "c1678-1943", "from": 2010, "to": 2011 },
+      { "team": "c0194-1948", "from": 2012, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OKJ" }
+  }
+}

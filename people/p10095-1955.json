@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Bruno Ferreira", "given": "Bruno", "family": "Ferreira" },
+  "born": "1955",
+  "nationality": "BRA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1981,
+    "mainClub": "c1696-1946",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1973/74", "club": "c1696-1946" },
+      { "season": "1974/75", "club": "c1696-1946" },
+      { "season": "1975/76", "club": "c1696-1946" },
+      { "season": "1976/77", "club": "c1696-1946" },
+      { "season": "1977/78", "club": "c1696-1946" },
+      { "season": "1978/79", "club": "c1696-1946" },
+      { "season": "1979/80", "club": "c1696-1946" },
+      { "season": "1980/81", "club": "c1696-1946" },
+      { "season": "1981/82", "club": "c1696-1946" },
+      { "season": "1982/83", "club": "c0553-1971", "apps": 31, "goals": 0 },
+      { "season": "1983/84", "club": "c0553-1971", "apps": 17, "goals": 0 },
+      { "season": "1984/85", "club": "c0553-1971", "apps": 32, "goals": 1 },
+      { "season": "1985/86", "club": "c0553-1971", "apps": 30, "goals": 0 },
+      { "season": "1986/87", "club": "c0553-1971", "apps": 32, "goals": 0 },
+      { "season": "1987/88", "club": "c0553-1971", "apps": 18, "goals": 0 },
+      { "season": "1988/89", "clubName": "Union Sportive Sidi Tawil" },
+      { "season": "1989/90", "clubName": "Union Sportive Sidi Tawil" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "Olympic", "from": 1981, "to": 1981 },
+      { "team": "BRA", "from": 1981, "to": 1981 },
+      { "team": "BRA", "from": 1982, "to": 1982 },
+      { "team": "BRA", "from": 1983, "to": 1983 },
+      { "team": "BRA", "squad": "U21", "from": 1988, "to": 1988 },
+      { "team": "BRA", "squad": "U21", "from": 1989, "to": 1989 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PXT" }
+  }
+}

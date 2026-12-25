@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Samuel Mladin", "given": "Samuel", "family": "Mladin" },
+  "born": "1958",
+  "nationality": "ROU",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1982,
+    "mainClub": "c1586-1899",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1973/74", "club": "c1829-1972" },
+      { "season": "1974/75", "club": "c1829-1972" },
+      { "season": "1975/76", "club": "c1829-1972" },
+      { "season": "1976/77", "club": "c1829-1972" },
+      { "season": "1977/78", "club": "c1829-1972" },
+      { "season": "1977/78", "club": "c0160-1993" },
+      { "season": "1978/79", "club": "c1829-1972" },
+      { "season": "1979/80", "club": "c1829-1972" },
+      { "season": "1980/81", "club": "c1829-1972" },
+      { "season": "1981/82", "club": "c1586-1899" },
+      { "season": "1982/83", "club": "c1586-1899" },
+      { "season": "1983/84", "club": "c1586-1899" },
+      { "season": "1984/85", "club": "c1586-1899" },
+      { "season": "1985/86", "club": "c1586-1899" },
+      { "season": "1986/87", "club": "c1586-1899" },
+      { "season": "1987/88", "club": "c1586-1899" },
+      { "season": "1988/89", "club": "c1586-1899" },
+      { "season": "1989/90", "club": "c1586-1899" },
+      { "season": "1990/91", "club": "c1586-1899" },
+      { "season": "1991/92", "club": "c1586-1899" },
+      { "season": "1991/92", "club": "c0362-1972", "apps": 10, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "squad": "U21", "from": 1979, "to": 1979 },
+      { "team": "ROU", "squad": "U21", "from": 1980, "to": 1980 },
+      { "team": "ROU", "from": 1979, "to": 1979 },
+      { "team": "ROU", "from": 1980, "to": 1980 },
+      { "team": "ROU", "from": 1981, "to": 1981 },
+      { "team": "ROU", "from": 1982, "to": 1982 },
+      { "team": "ROU", "from": 1983, "to": 1983 },
+      { "team": "ROU", "from": 1984, "to": 1984 },
+      { "team": "ROU", "from": 1985, "to": 1985 },
+      { "team": "ROU", "from": 1986, "to": 1986 },
+      { "team": "ROU", "from": 1987, "to": 1987 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PTV" }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Yussuf Wallentin", "given": "Yussuf", "family": "Wallentin" },
+  "born": "1983",
+  "nationality": "DEN",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2009,
+    "mainClub": "c1265-1905",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2000", "club": "c1145-1928", "apps": 1, "goals": 0 },
+      { "season": "2001", "club": "c1145-1928", "apps": 18, "goals": 3 },
+      { "season": "2002", "club": "c1145-1928", "apps": 24, "goals": 4 },
+      { "season": "2003", "club": "c1145-1928", "apps": 33, "goals": 16 },
+      { "season": "2004", "club": "c1145-1928", "apps": 28, "goals": 21 },
+      { "season": "2004/05", "club": "c0151-1915", "apps": 15, "goals": 4 },
+      { "season": "2005/06", "club": "c0151-1915", "apps": 33, "goals": 8 },
+      { "season": "2006/07", "club": "c0151-1915", "apps": 30, "goals": 6 },
+      { "season": "2007/08", "club": "c0151-1915", "apps": 19, "goals": 2 },
+      { "season": "2008/09", "club": "c1265-1905", "apps": 14, "goals": 3 },
+      { "season": "2009/10", "club": "c0645-1926", "apps": 18, "goals": 1 },
+      { "season": "2010/11", "club": "c0645-1926", "apps": 28, "goals": 3 },
+      { "season": "2011/12", "club": "c0645-1926", "apps": 9, "goals": 0 },
+      { "season": "2012", "club": "c0864-1998", "apps": 19, "goals": 4 },
+      { "season": "2013", "club": "c0864-1998", "apps": 21, "goals": 7 },
+      { "season": "2014", "club": "c0864-1998", "apps": 9, "goals": 1 },
+      { "season": "2015", "club": "c1076-1956", "apps": 1, "goals": 0 },
+      { "season": "2015", "clubName": "Minamura City", "apps": 17, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 2004, "to": 2004, "caps": 1, "goals": 2 },
+      { "team": "DEN", "from": 2005, "to": 2005 },
+      { "team": "DEN", "from": 2006, "to": 2006, "caps": 7, "goals": 3 },
+      { "team": "DEN", "from": 2007, "to": 2007, "caps": 9, "goals": 5 },
+      { "team": "DEN", "from": 2008, "to": 2008, "caps": 2, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VFT" }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Mouin Ouertani", "given": "Mouin", "family": "Ouertani" },
+  "born": "1994",
+  "nationality": "TUN",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2019,
+    "mainClub": "c0582-1909",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c0994-1908" },
+      { "season": "2016/17", "club": "c0994-1908" },
+      { "season": "2017/18", "clubName": "Kumköy İdman Yurdu" },
+      { "season": "2018/19", "clubName": "Kumköy İdman Yurdu" },
+      { "season": "2019", "club": "c0759-1963", "apps": 7, "goals": 3 },
+      { "season": "2019", "club": "c0582-1909" },
+      { "season": "2020", "club": "c0582-1909" },
+      { "season": "2020/21", "club": "c0981-1927", "apps": 7, "goals": 2 },
+      { "season": "2020/21", "club": "c0007-1895", "apps": 9, "goals": 2 },
+      { "season": "2021/22", "clubName": "Kumköy İdman Yurdu" }
+    ],
+    "nationalTeam": [
+      { "team": "TUN", "squad": "U17", "from": 2011, "to": 2011 },
+      { "team": "TUN", "squad": "U17", "from": 2012, "to": 2012 },
+      { "team": "TUN", "squad": "U17", "from": 2013, "to": 2013 },
+      { "team": "TUN", "squad": "U20", "from": 2013, "to": 2013 },
+      { "team": "TUN", "squad": "U20", "from": 2014, "to": 2014 },
+      { "team": "TUN", "squad": "U20", "from": 2015, "to": 2015 },
+      { "team": "TUN", "from": 2019, "to": 2019 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KKY" }
+  }
+}

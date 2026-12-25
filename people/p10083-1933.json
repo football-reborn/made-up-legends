@@ -1,0 +1,23 @@
+{
+  "name": { "known": "Tommy Clarke", "given": "Tommy", "family": "Clarke" },
+  "born": "1933",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 118,
+    "formation": "1-2-5-2",
+    "otherFormations": ["4-5-1"],
+    "characteristics": { "mentality": 2, "developing": -1, "motivating": 1 },
+    "spells": [
+      { "team": "c0911-1905", "from": 1966, "to": 1967 },
+      { "team": "c0911-1905", "from": 1971, "to": 1982 },
+      { "team": "MEX", "from": 1979, "to": 1982 },
+      { "team": "c0373-1952", "from": 1983, "to": 1983 },
+      { "teamName": "Sporting Fiwali", "from": 1986, "to": 1986 },
+      { "teamName": "Clube Loueira", "from": 1987, "to": 1987 },
+      { "teamName": "Juventud Palanera", "from": 1987, "to": 1988 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CLR" }
+  }
+}

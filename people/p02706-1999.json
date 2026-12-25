@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Gonçalo Seca", "given": "Gonçalo", "family": "Seca" },
+  "born": "1999",
+  "nationality": "POR",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "c1335-1974",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c1335-1974", "apps": 5, "goals": 0 },
+      { "season": "2018/19", "club": "c1335-1974", "apps": 9, "goals": 0 },
+      { "season": "2019/20", "club": "c1335-1974", "apps": 31, "goals": 8 },
+      { "season": "2020/21", "clubName": "Tiszahalom AC", "apps": 11, "goals": 1 },
+      { "season": "2020/21", "clubName": "Wynport Athletic", "apps": 15, "goals": 1 },
+      { "season": "2021/22", "clubName": "Wynport Athletic", "apps": 38, "goals": 6 },
+      { "season": "2022/23", "club": "c1183-1888", "apps": 7, "goals": 0 },
+      { "season": "2022/23", "club": "c0446-1910", "apps": 17, "goals": 0 },
+      { "season": "2023/24", "club": "c1183-1888", "apps": 28, "goals": 5 },
+      { "season": "2024/25", "club": "c1183-1888", "apps": 34, "goals": 8 },
+      { "season": "2025/26", "club": "c0794-1905", "apps": 4, "goals": 0 },
+      { "season": "2026/27", "club": "c0794-1905", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 2025, "to": 2025, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DSN" }
+  }
+}

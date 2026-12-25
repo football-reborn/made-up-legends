@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Georg Hülsmann", "given": "Georg", "family": "Hülsmann" },
+  "born": "1940",
+  "nationality": "GER",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1965,
+    "mainClub": "c0002-1898",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1950/51", "clubName": "Union Lindenheim" },
+      { "season": "1951/52", "clubName": "Union Lindenheim" },
+      { "season": "1952/53", "clubName": "Union Lindenheim" },
+      { "season": "1953/54", "clubName": "Union Lindenheim" },
+      { "season": "1954/55", "clubName": "Union Lindenheim" },
+      { "season": "1955/56", "clubName": "Union Lindenheim" },
+      { "season": "1956/57", "clubName": "Union Lindenheim" },
+      { "season": "1957/58", "clubName": "Union Lindenheim" },
+      { "season": "1958/59", "clubName": "Union Lindenheim" },
+      { "season": "1959/60", "clubName": "Union Lindenheim" },
+      { "season": "1960/61", "club": "c1294-1891", "apps": 33, "goals": 4 },
+      { "season": "1961/62", "club": "c1294-1891", "apps": 33, "goals": 0 },
+      { "season": "1962/63", "club": "c0002-1898" },
+      { "season": "1963/64", "club": "c0002-1898" },
+      { "season": "1964/65", "club": "c0002-1898" },
+      { "season": "1965/66", "club": "c0002-1898" },
+      { "season": "1966/67", "club": "c0002-1898" },
+      { "season": "1967/68", "club": "c0002-1898" },
+      { "season": "1967/68", "clubName": "CS Miercea" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "amateur", "from": 1959, "to": 1959 },
+      { "team": "GER", "squad": "amateur", "from": 1960, "to": 1960 },
+      { "team": "GER", "squad": "amateur", "from": 1961, "to": 1961 },
+      { "team": "GER", "squad": "amateur", "from": 1962, "to": 1962 },
+      { "team": "GER", "squad": "B", "from": 1964, "to": 1964 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ENL" }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Hugo Kettering", "given": "Hugo", "family": "Kettering" },
+  "born": "1910",
+  "nationality": "USA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1936,
+    "mainClub": "c0393-1920",
+    "categories": {
+      "technical": 99,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 99
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 118,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 156,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 194,
+        "agility": 137,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 194,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 61,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 80,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1931", "club": "c1862-1937" },
+      { "season": "1932", "club": "c1862-1937" },
+      { "season": "1933", "club": "c1862-1937" },
+      { "season": "1934", "club": "c0393-1920", "apps": 28, "goals": 14 },
+      { "season": "1935", "club": "c0393-1920", "apps": 23, "goals": 10 },
+      { "season": "1936", "club": "c0393-1920", "apps": 36, "goals": 14 },
+      { "season": "1937", "club": "c0393-1920", "apps": 30, "goals": 5 },
+      { "season": "1938", "club": "c0393-1920", "apps": 27, "goals": 5 },
+      { "season": "1939", "club": "c0393-1920", "apps": 17, "goals": 2 },
+      { "season": "1940", "club": "c0393-1920", "apps": 36, "goals": 8 },
+      { "season": "1941", "club": "c0393-1920", "apps": 38, "goals": 14 },
+      { "season": "1942", "club": "c0393-1920", "apps": 31, "goals": 12 },
+      { "season": "1943", "club": "c0393-1920", "apps": 32, "goals": 12 },
+      { "season": "1944", "club": "c0393-1920", "apps": 25, "goals": 3 },
+      { "season": "1945", "club": "c0393-1920", "apps": 20, "goals": 3 },
+      { "season": "1946", "club": "c0393-1920", "apps": 3, "goals": 0 },
+      { "season": "1947", "club": "c0393-1920", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "USA", "from": 1933, "to": 1933 },
+      { "team": "USA", "from": 1934, "to": 1934 },
+      { "team": "USA", "from": 1935, "to": 1935 },
+      { "team": "USA", "from": 1936, "to": 1936 },
+      { "team": "USA", "from": 1937, "to": 1937 },
+      { "team": "USA", "from": 1938, "to": 1938 },
+      { "team": "USA", "from": 1939, "to": 1939 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SLX" }
+  }
+}

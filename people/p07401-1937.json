@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Karl-Erik Liljeholm", "given": "Karl-Erik", "family": "Liljeholm" },
+  "born": "1937",
+  "nationality": "SWE",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1962,
+    "mainClub": "c1666-1899",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1956/57", "club": "c0379-1922", "apps": 22, "goals": 15 },
+      { "season": "1956/57", "club": "c1666-1899", "apps": 16, "goals": 9 },
+      { "season": "1957/58", "club": "c1666-1899", "apps": 30, "goals": 15 },
+      { "season": "1958/59", "club": "c1666-1899", "apps": 24, "goals": 17 },
+      { "season": "1959/60", "club": "c1666-1899", "apps": 25, "goals": 11 },
+      { "season": "1960/61", "club": "c1666-1899", "apps": 24, "goals": 17 },
+      { "season": "1961/62", "club": "c1666-1899", "apps": 24, "goals": 12 },
+      { "season": "1962/63", "club": "c1666-1899", "apps": 20, "goals": 8 },
+      { "season": "1963/64", "club": "c1666-1899", "apps": 3, "goals": 6 },
+      { "season": "1963/64", "club": "c0122-2004", "apps": 14, "goals": 1 },
+      { "season": "1964/65", "club": "c0122-2004", "apps": 32, "goals": 9 },
+      { "season": "1965/66", "club": "c1799-1910", "apps": 15, "goals": 4 },
+      { "season": "1966/67", "club": "c1799-1910", "apps": 10, "goals": 4 },
+      { "season": "1967/68", "club": "c1717-1930", "apps": 32, "goals": 9 },
+      { "season": "1968/69", "club": "c1717-1930", "apps": 20, "goals": 3 },
+      { "season": "1969/70", "club": "c1717-1930", "apps": 27, "goals": 4 },
+      { "season": "1970/71", "club": "c1717-1930", "apps": 24, "goals": 5 },
+      { "season": "1971/72", "club": "c1666-1899" },
+      { "season": "1972/73", "club": "c1666-1899" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1957, "to": 1957, "caps": 1, "goals": 1 },
+      { "team": "SWE", "from": 1958, "to": 1958 },
+      { "team": "SWE", "from": 1959, "to": 1959 },
+      { "team": "SWE", "from": 1960, "to": 1960 },
+      { "team": "SWE", "from": 1961, "to": 1961, "caps": 3, "goals": 3 },
+      { "team": "SWE", "from": 1962, "to": 1962, "caps": 3, "goals": 0 },
+      { "team": "SWE", "from": 1963, "to": 1963, "caps": 1, "goals": 1 },
+      { "team": "SWE", "from": 1967, "to": 1967, "caps": 3, "goals": 0 },
+      { "team": "SWE", "squad": "U21", "from": 1960, "to": 1960 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YAE" }
+  }
+}

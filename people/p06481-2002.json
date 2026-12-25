@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Pedro Sáenz", "given": "Pedro", "family": "Sáenz" },
+  "born": "2002",
+  "nationality": "PER",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2023,
+    "mainClub": "c0553-1971",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 250,
+        "finishing": 250,
+        "longShots": 232,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 250,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 232,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 250,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 232,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0794-1905", "apps": 4, "goals": 0 },
+      { "season": "2020/21", "club": "c0794-1905", "apps": 6, "goals": 1 },
+      { "season": "2021/22", "clubName": "Oakmore Wanderers", "apps": 26, "goals": 3 },
+      { "season": "2021/22", "club": "c0794-1905", "apps": 1, "goals": 0 },
+      { "season": "2022/23", "club": "c0794-1905", "apps": 31, "goals": 4 },
+      { "season": "2023/24", "club": "c0553-1971", "apps": 31, "goals": 6 },
+      { "season": "2024/25", "club": "c0553-1971", "apps": 23, "goals": 7 },
+      { "season": "2025/26", "club": "c0553-1971", "apps": 8, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "squad": "U17", "from": 2020, "to": 2020 },
+      { "team": "PER", "squad": "U17", "from": 2021, "to": 2021 },
+      { "team": "PER", "squad": "U19", "from": 2021, "to": 2021 },
+      { "team": "PER", "squad": "U19", "from": 2022, "to": 2022 },
+      { "team": "PER", "squad": "U21", "from": 2022, "to": 2022 },
+      { "team": "PER", "squad": "U21", "from": 2023, "to": 2023 },
+      { "team": "PER", "squad": "Olympic", "from": 2023, "to": 2023 },
+      { "team": "PER", "from": 2024, "to": 2024, "caps": 3, "goals": 1 },
+      { "team": "PER", "from": 2025, "to": 2025, "caps": 16, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JSP" }
+  }
+}

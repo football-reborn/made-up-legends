@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Eduardo Bahamondes", "given": "Eduardo", "family": "Bahamondes" },
+  "born": "1980",
+  "nationality": "CHI",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2006,
+    "mainClub": "c1061-1915",
+    "categories": {
+      "technical": 61,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 99,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 42,
+        "anticipation": 213,
+        "vision": 61,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 118,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 213,
+        "oneOnOnes": 175,
+        "gkPositioning": 175,
+        "distribution": 175,
+        "sweeping": 194,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "c1061-1915", "apps": 20, "goals": 0 },
+      { "season": "2003/04", "club": "c1061-1915", "apps": 18, "goals": 0 },
+      { "season": "2004/05", "club": "c1162-1922" },
+      { "season": "2004/05", "club": "c1163-1925" },
+      { "season": "2005/06", "club": "c1162-1922" },
+      { "season": "2005/06", "club": "c1163-1925" },
+      { "season": "2006/07", "club": "c0656-1928" },
+      { "season": "2007/08", "club": "c0656-1928" },
+      { "season": "2008/09", "club": "c0656-1928" },
+      { "season": "2009/10", "club": "c0656-1928" },
+      { "season": "2010/11", "club": "c0656-1928" },
+      { "season": "2011/12", "club": "c0656-1928" },
+      { "season": "2012/13", "club": "c0656-1928" },
+      { "season": "2013/14", "club": "c1718-1924" },
+      { "season": "2013/14", "club": "c0522-1945" },
+      { "season": "2016/17", "club": "c0509-1919" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 2003, "to": 2003 },
+      { "team": "CHI", "from": 2004, "to": 2004 },
+      { "team": "CHI", "from": 2005, "to": 2005 },
+      { "team": "CHI", "from": 2006, "to": 2006 },
+      { "team": "CHI", "from": 2007, "to": 2007 },
+      { "team": "CHI", "from": 2008, "to": 2008 },
+      { "team": "CHI", "from": 2009, "to": 2009 },
+      { "team": "CHI", "from": 2010, "to": 2010 },
+      { "team": "CHI", "from": 2011, "to": 2011 },
+      { "team": "CHI", "from": 2012, "to": 2012 },
+      { "team": "CHI", "from": 2013, "to": 2013 },
+      { "team": "CHI", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DLZ" }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Srđan Đorđević", "given": "Srđan", "family": "Đorđević" },
+  "born": "1988",
+  "nationality": "SRB",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2014,
+    "mainClub": "c1286-1914",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c0648-1970", "apps": 19, "goals": 0 },
+      { "season": "2009/10", "club": "c0912-1900", "apps": 39, "goals": 3 },
+      { "season": "2010/11", "club": "c0912-1900", "apps": 28, "goals": 1 },
+      { "season": "2011/12", "club": "c0135-1965", "apps": 36, "goals": 3 },
+      { "season": "2012/13", "club": "c0135-1965", "apps": 34, "goals": 5 },
+      { "season": "2013/14", "club": "c0135-1965", "apps": 31, "goals": 1 },
+      { "season": "2014/15", "club": "c0135-1965", "apps": 22, "goals": 0 },
+      { "season": "2015/16", "club": "c0135-1965", "apps": 14, "goals": 0 },
+      { "season": "2016", "club": "c0416-2017", "apps": 14, "goals": 0 },
+      { "season": "2017", "club": "c0416-2017", "apps": 10, "goals": 0 },
+      { "season": "2018/19", "club": "c0637-1911", "apps": 7, "goals": 0 },
+      { "season": "2018/19", "clubName": "Juha Wanderers", "apps": 17, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "from": 2011, "to": 2011, "caps": 3, "goals": 1 },
+      { "team": "SRB", "from": 2012, "to": 2012, "caps": 2, "goals": 0 },
+      { "team": "SRB", "from": 2013, "to": 2013, "caps": 6, "goals": 1 },
+      { "team": "SRB", "from": 2014, "to": 2014, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BGB" }
+  }
+}

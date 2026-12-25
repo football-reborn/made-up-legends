@@ -1,0 +1,17 @@
+{
+  "name": "FC Weidenau",
+  "shortName": "WEA",
+  "country": "GER",
+  "founded": "1920",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "aquila" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#efe6d4", "socks": "#7fbcdc" },
+      "away": { "shirt": "#efe6d4", "shorts": "#7fbcdc", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Auria Luporum", "cloneShortName": "YDX" }
+  }
+}

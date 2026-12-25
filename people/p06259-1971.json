@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Takehiro Hirakawa", "given": "Takehiro", "family": "Hirakawa" },
+  "born": "1971",
+  "nationality": "JPN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1998,
+    "mainClub": "c0019-1899",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1988/89", "clubName": "Petrolul Târani", "apps": 29, "goals": 0 },
+      { "season": "1989/90", "club": "c0122-2004", "apps": 0, "goals": 0 },
+      { "season": "1990/91", "club": "c0122-2004", "apps": 0, "goals": 0 },
+      { "season": "1991/92", "clubName": "VV Berkburg", "apps": 32, "goals": 2 },
+      { "season": "1992/93", "club": "c1131-1917", "apps": 3, "goals": 0 },
+      { "season": "1993/94", "club": "c1131-1917", "apps": 7, "goals": 0 },
+      { "season": "1994/95", "club": "c1131-1917", "apps": 24, "goals": 0 },
+      { "season": "1995/96", "club": "c1131-1917", "apps": 32, "goals": 1 },
+      { "season": "1996/97", "club": "c1131-1917", "apps": 31, "goals": 4 },
+      { "season": "1997/98", "club": "c0019-1899", "apps": 24, "goals": 1 },
+      { "season": "1998/99", "club": "c0019-1899", "apps": 30, "goals": 0 },
+      { "season": "1999/00", "club": "c0019-1899", "apps": 28, "goals": 3 },
+      { "season": "2000/01", "club": "c0019-1899", "apps": 31, "goals": 0 },
+      { "season": "2001/02", "club": "c0019-1899", "apps": 23, "goals": 1 },
+      { "season": "2002/03", "club": "c0019-1899", "apps": 16, "goals": 0 },
+      { "season": "2003/04", "club": "c0868-1897", "apps": 21, "goals": 1 },
+      { "season": "2004/05", "club": "c0868-1897", "apps": 18, "goals": 1 },
+      { "season": "2005/06", "club": "c0979-1927", "apps": 18, "goals": 0 },
+      { "season": "2006/07", "club": "c0122-2004", "apps": 6, "goals": 0 },
+      { "season": "2007/08", "club": "c0122-2004", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 1999, "to": 1999, "caps": 3, "goals": 0 },
+      { "team": "JPN", "from": 2000, "to": 2000, "caps": 4, "goals": 0 },
+      { "team": "JPN", "from": 2001, "to": 2001, "caps": 6, "goals": 1 },
+      { "team": "JPN", "from": 2002, "to": 2002, "caps": 2, "goals": 0 },
+      { "team": "JPN", "from": 2003, "to": 2003, "caps": 3, "goals": 0 },
+      { "team": "JPN", "from": 2004, "to": 2004, "caps": 2, "goals": 0 },
+      { "team": "JPN", "from": 2005, "to": 2005, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SOQ" }
+  }
+}

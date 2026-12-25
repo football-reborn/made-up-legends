@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Piet Dobbelaar", "given": "Piet", "family": "Dobbelaar" },
+  "born": "2001",
+  "nationality": "NED",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "c0202-1880",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c0870-1906", "apps": 2, "goals": 0 },
+      { "season": "2019/20", "club": "c0870-1906", "apps": 4, "goals": 0 },
+      { "season": "2020/21", "club": "c1796-1899", "apps": 35, "goals": 5 },
+      { "season": "2021/22", "club": "c1796-1899", "apps": 33, "goals": 3 },
+      { "season": "2022/23", "club": "c0202-1880", "apps": 28, "goals": 2 },
+      { "season": "2023/24", "club": "c0202-1880", "apps": 25, "goals": 0 },
+      { "season": "2024/25", "club": "c0202-1880", "apps": 20, "goals": 0 },
+      { "season": "2025/26", "club": "c0202-1880", "apps": 3, "goals": 0 },
+      { "season": "2026/27", "club": "c0202-1880", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2022, "to": 2022, "caps": 3, "goals": 0 },
+      { "team": "NED", "from": 2023, "to": 2023, "caps": 8, "goals": 1 },
+      { "team": "NED", "from": 2024, "to": 2024, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ISS" }
+  }
+}

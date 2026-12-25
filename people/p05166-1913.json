@@ -1,0 +1,30 @@
+{
+  "name": { "known": "Jonás Bodrato", "given": "Jonás", "family": "Bodrato" },
+  "born": "1913",
+  "nationality": "ARG",
+  "coach": {
+    "stature": 194,
+    "formation": "2-3-2-3",
+    "otherFormations": ["3-2-2-3", "1-3-3-3", "4-2-4"],
+    "characteristics": { "mentality": 4, "discipline": 1, "reading": 2, "developing": -2, "motivating": 2 },
+    "spells": [
+      { "teamName": "Kawamura SC", "from": 1942, "to": 1950 },
+      { "team": "c0156-1883", "from": 1950, "to": 1951 },
+      { "team": "HUN", "from": 1954, "to": 1957 },
+      { "team": "KUW", "from": 1957, "to": 1959 },
+      { "teamName": "Kiskút SC", "from": 1959, "to": 1959 },
+      { "team": "HUN", "from": 1959, "to": 1961 },
+      { "teamName": "Clube Miraar", "from": 1962, "to": 1962 },
+      { "team": "c1562-1944", "from": 1963, "to": 1963 },
+      { "team": "c1561-1906", "from": 1963, "to": 1964 },
+      { "teamName": "Xihai United", "from": 1964, "to": 1964 },
+      { "teamName": "Kawamura SC", "from": 1968, "to": 1969 },
+      { "team": "c0956-1908", "from": 1971, "to": 1973 },
+      { "teamName": "Dugonu Athletic", "from": 1975, "to": 1975 },
+      { "team": "c1562-1944", "from": 1979, "to": 1983 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VAT" }
+  }
+}

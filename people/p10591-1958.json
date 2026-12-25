@@ -1,0 +1,130 @@
+{
+  "name": { "known": "António Almeida da Cunha", "given": "António", "family": "Almeida da Cunha" },
+  "born": "1958",
+  "nationality": "POR",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1985,
+    "mainClub": "c1149-1908",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 232,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1975/76", "clubName": "Libertas Caldenello", "apps": 0, "goals": 0 },
+      { "season": "1976", "club": "c1043-1908", "apps": 5, "goals": 1 },
+      { "season": "1977", "club": "c1043-1908", "apps": 10, "goals": 0 },
+      { "season": "1977", "club": "c1041-2000", "apps": 13, "goals": 5 },
+      { "season": "1978", "club": "c1041-2000", "apps": 13, "goals": 5 },
+      { "season": "1978", "clubName": "AC Riparate", "apps": 16, "goals": 8 },
+      { "season": "1979", "clubName": "AC Riparate", "apps": 18, "goals": 7 },
+      { "season": "1979/80", "club": "c1149-1908", "apps": 7, "goals": 2 },
+      { "season": "1980", "clubName": "AC Riparate", "apps": 0, "goals": 0 },
+      { "season": "1980/81", "club": "c1149-1908", "apps": 7, "goals": 0 },
+      { "season": "1981/82", "club": "c1149-1908", "apps": 7, "goals": 1 },
+      { "season": "1981/82", "club": "c1869-1988", "apps": 8, "goals": 2 },
+      { "season": "1982/83", "club": "c1149-1908", "apps": 0, "goals": 0 },
+      { "season": "1982/83", "clubName": "Halton", "apps": 4, "goals": 1 },
+      { "season": "1983", "clubName": "Olympique Beauonne", "apps": 27, "goals": 19 },
+      { "season": "1984", "clubName": "Entente Vilières", "apps": 10, "goals": 4 },
+      { "season": "1985/86", "clubName": "SC Bab Safi", "apps": 32, "goals": 9 },
+      { "season": "1986/87", "clubName": "SC Bab Safi", "apps": 23, "goals": 4 },
+      { "season": "1987/88", "club": "c0355-1936", "apps": 12, "goals": 2 },
+      { "season": "1987", "club": "c0879-1915", "apps": 13, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "squad": "U20", "from": 1976, "to": 1976 },
+      { "team": "POR", "from": 1978, "to": 1978, "caps": 4, "goals": 2 },
+      { "team": "POR", "from": 1979, "to": 1979, "caps": 2, "goals": 0 },
+      { "team": "POR", "from": 1981, "to": 1981, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RBS" }
+  }
+}

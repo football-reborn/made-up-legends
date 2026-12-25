@@ -1,0 +1,129 @@
+{
+  "name": { "known": "José Siqueira", "given": "José", "family": "Siqueira" },
+  "born": "1938",
+  "nationality": "BRA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1963,
+    "mainClub": "c0720-1879",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1956/57", "club": "c0436-1891", "apps": 1, "goals": 0 },
+      { "season": "1957/58", "club": "c0436-1891", "apps": 3, "goals": 0 },
+      { "season": "1957/58", "clubName": "Sandstead Athletic" },
+      { "season": "1958/59", "club": "c0098-1892" },
+      { "season": "1959/60", "club": "c0098-1892" },
+      { "season": "1960/61", "club": "c0098-1892" },
+      { "season": "1961/62", "club": "c0098-1892" },
+      { "season": "1962/63", "club": "c0098-1892" },
+      { "season": "1963/64", "club": "c0720-1879" },
+      { "season": "1964/65", "club": "c0720-1879" },
+      { "season": "1965/66", "club": "c0720-1879" },
+      { "season": "1966/67", "club": "c1567-1883" },
+      { "season": "1967/68", "club": "c1567-1883" },
+      { "season": "1968/69", "club": "c1567-1883" },
+      { "season": "1969/70", "club": "c0437-1888" },
+      { "season": "1969/70", "club": "c1241-1862" },
+      { "season": "1970/71", "club": "c1241-1862" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U21", "from": 1961, "to": 1961 },
+      { "team": "BRA", "squad": "B", "from": 1962, "to": 1962 },
+      { "team": "BRA", "squad": "B", "from": 1963, "to": 1963 },
+      { "team": "BRA", "from": 1962, "to": 1962 },
+      { "team": "BRA", "from": 1963, "to": 1963 },
+      { "team": "BRA", "from": 1964, "to": 1964 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RTG" }
+  }
+}

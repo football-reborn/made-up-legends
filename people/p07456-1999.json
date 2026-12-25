@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Juan Mendivil", "given": "Juan", "family": "Mendivil" },
+  "born": "1999",
+  "nationality": "COL",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2025,
+    "mainClub": "c1469-1869",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 232,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 118,
+        "flair": 232,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c1469-1869", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c1469-1869", "apps": 21, "goals": 1 },
+      { "season": "2018/19", "club": "c1469-1869", "apps": 7, "goals": 0 },
+      { "season": "2019/20", "club": "c0568-1996", "apps": 32, "goals": 8 },
+      { "season": "2020/21", "club": "c0106-1891", "apps": 1, "goals": 1 },
+      { "season": "2020/21", "club": "c0568-1996", "apps": 31, "goals": 14 },
+      { "season": "2021/22", "club": "c0106-1891", "apps": 22, "goals": 3 },
+      { "season": "2022/23", "club": "c0106-1891", "apps": 16, "goals": 1 },
+      { "season": "2023/24", "club": "c0106-1891", "apps": 29, "goals": 3 },
+      { "season": "2024/25", "club": "c0106-1891", "apps": 0, "goals": 0 },
+      { "season": "2024/25", "club": "c0446-1910", "apps": 30, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 2024, "to": 2024, "caps": 9, "goals": 0 },
+      { "team": "COL", "from": 2025, "to": 2025, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QPH" }
+  }
+}

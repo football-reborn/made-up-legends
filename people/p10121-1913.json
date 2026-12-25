@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Mike Brkljačić", "given": "Mike", "family": "Brkljačić" },
+  "born": "1913",
+  "nationality": "BEL",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1940,
+    "mainClub": "c1642-1898",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1933/34", "club": "c1642-1898" },
+      { "season": "1934/35", "club": "c1642-1898" },
+      { "season": "1935/36", "club": "c1642-1898" },
+      { "season": "1936/37", "club": "c1642-1898" },
+      { "season": "1937/38", "club": "c1642-1898" },
+      { "season": "1938/39", "club": "c1642-1898" },
+      { "season": "1939/40", "club": "c1642-1898" },
+      { "season": "1940/41", "club": "c0601-1897" },
+      { "season": "1941/42", "club": "c0601-1897" },
+      { "season": "1942/43", "club": "c0601-1897" },
+      { "season": "1943/44", "club": "c0601-1897" },
+      { "season": "1944/45", "club": "c0409-1893" },
+      { "season": "1945/46", "club": "c0409-1893" },
+      { "season": "1949/50", "club": "c1768-1905" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1936, "to": 1936 },
+      { "team": "BEL", "from": 1937, "to": 1937 },
+      { "team": "BEL", "from": 1938, "to": 1938 },
+      { "team": "BEL", "from": 1939, "to": 1939 },
+      { "team": "BEL", "from": 1940, "to": 1940 },
+      { "team": "BEL", "from": 1941, "to": 1941 },
+      { "team": "BEL", "from": 1942, "to": 1942 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AJR" }
+  }
+}

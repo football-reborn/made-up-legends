@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Didier Pirie", "given": "Didier", "family": "Pirie" },
+  "born": "1944",
+  "nationality": "SCO",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1973,
+    "mainClub": "c0686-1898",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1962", "club": "c0633-1897" },
+      { "season": "1963", "club": "c0633-1897" },
+      { "season": "1964", "club": "c0633-1897" },
+      { "season": "1965", "club": "c0633-1897" },
+      { "season": "1966", "club": "c0633-1897" },
+      { "season": "1967", "club": "c0633-1897" },
+      { "season": "1967", "club": "c0686-1898" },
+      { "season": "1968", "club": "c0686-1898" },
+      { "season": "1969", "club": "c0686-1898" },
+      { "season": "1970", "club": "c0686-1898" },
+      { "season": "1971", "club": "c0686-1898" },
+      { "season": "1972", "club": "c0686-1898" },
+      { "season": "1973", "club": "c0686-1898" },
+      { "season": "1974", "club": "c0686-1898" },
+      { "season": "1975", "club": "c0686-1898" },
+      { "season": "1976", "club": "c1441-1944" },
+      { "season": "1977", "club": "c1441-1944" },
+      { "season": "1978", "club": "c0633-1897" },
+      { "season": "1979", "club": "c0633-1897" },
+      { "season": "1980", "club": "c0633-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1965, "to": 1965 },
+      { "team": "SCO", "from": 1966, "to": 1966 },
+      { "team": "SCO", "from": 1967, "to": 1967 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KER" }
+  }
+}

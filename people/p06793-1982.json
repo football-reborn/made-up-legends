@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Simone Ottavi", "given": "Simone", "family": "Ottavi" },
+  "born": "1982",
+  "nationality": "ITA",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2008,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 250,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006", "clubName": "Sokel United" },
+      { "season": "2007", "clubName": "Sokel United" },
+      { "season": "2008", "clubName": "Sokel United" },
+      { "season": "2009", "clubName": "Sokel United" },
+      { "season": "2012/13", "clubName": "Atlético Guaraópolis" },
+      { "season": "2013/14", "club": "c0363-1919", "apps": 24, "goals": 0 },
+      { "season": "2014/15", "clubName": "FC Jingol", "apps": 38, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2008, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FDM" }
+  }
+}

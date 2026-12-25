@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Tomáš Dusl", "given": "Tomáš", "family": "Dusl" },
+  "born": "1983",
+  "nationality": "CZE",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2009,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1999/00", "clubName": "Grupo Desportivo Alvaar", "apps": 12, "goals": 2 },
+      { "season": "2000/01", "clubName": "Grupo Desportivo Alvaar", "apps": 35, "goals": 5 },
+      { "season": "2001/02", "clubName": "Grupo Desportivo Alvaar", "apps": 42, "goals": 10 },
+      { "season": "2002/03", "clubName": "Grupo Desportivo Alvaar", "apps": 45, "goals": 10 },
+      { "season": "2003/04", "club": "c0865-1887", "apps": 16, "goals": 0 },
+      { "season": "2004/05", "clubName": "Grupo Desportivo Alvaar", "apps": 16, "goals": 1 },
+      { "season": "2004/05", "club": "c0865-1887", "apps": 1, "goals": 0 },
+      { "season": "2005/06", "club": "c0865-1887", "apps": 23, "goals": 3 },
+      { "season": "2006/07", "club": "c0865-1887", "apps": 27, "goals": 4 },
+      { "season": "2007/08", "club": "c0865-1887", "apps": 36, "goals": 6 },
+      { "season": "2008/09", "club": "c0865-1887", "apps": 36, "goals": 7 },
+      { "season": "2009/10", "club": "c0865-1887", "apps": 31, "goals": 5 },
+      { "season": "2010/11", "club": "c0095-1906", "apps": 38, "goals": 3 },
+      { "season": "2011/12", "club": "c0095-1906", "apps": 18, "goals": 4 },
+      { "season": "2011/12", "club": "c0202-1880", "apps": 10, "goals": 0 },
+      { "season": "2012/13", "club": "c0202-1880", "apps": 12, "goals": 1 },
+      { "season": "2013/14", "club": "c1815-1882", "apps": 33, "goals": 5 },
+      { "season": "2014/15", "club": "c1815-1882", "apps": 38, "goals": 5 },
+      { "season": "2015/16", "club": "c1815-1882", "apps": 25, "goals": 5 },
+      { "season": "2016/17", "club": "c1815-1882", "apps": 37, "goals": 0 },
+      { "season": "2017/18", "club": "c1815-1882", "apps": 36, "goals": 2 },
+      { "season": "2018/19", "club": "c1455-1872", "apps": 26, "goals": 1 },
+      { "season": "2019/20", "club": "c1455-1872", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "squad": "U18", "from": 2000, "to": 2000 },
+      { "team": "CZE", "squad": "U18", "from": 2001, "to": 2001 },
+      { "team": "CZE", "squad": "U20", "from": 2003, "to": 2003 },
+      { "team": "CZE", "squad": "U21", "from": 2003, "to": 2003 },
+      { "team": "CZE", "squad": "U21", "from": 2004, "to": 2004 },
+      { "team": "CZE", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "CZE", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "CZE", "from": 2007, "to": 2007, "caps": 1, "goals": 1 },
+      { "team": "CZE", "from": 2008, "to": 2008, "caps": 3, "goals": 0 },
+      { "team": "CZE", "from": 2009, "to": 2009, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "INM" }
+  }
+}

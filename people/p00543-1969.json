@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Horațiu Lazea", "given": "Horațiu", "family": "Lazea" },
+  "born": "1969",
+  "nationality": "ROU",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1994,
+    "mainClub": "c0312-1895",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1992/93", "club": "c1035-1896" },
+      { "season": "1993/94", "club": "c1035-1896" },
+      { "season": "1994/95", "club": "c0312-1895" },
+      { "season": "1995/96", "club": "c0312-1895" },
+      { "season": "1996/97", "club": "c0720-1879", "apps": 42, "goals": 0 },
+      { "season": "1997/98", "club": "c0720-1879", "apps": 39, "goals": 1 },
+      { "season": "1998/99", "club": "c0720-1879", "apps": 38, "goals": 1 },
+      { "season": "1999/00", "club": "c0720-1879", "apps": 28, "goals": 0 },
+      { "season": "2000/01", "club": "c0317-1880" },
+      { "season": "2001/02", "club": "c0317-1880" },
+      { "season": "2002/03", "club": "c0317-1880" },
+      { "season": "2002/03", "club": "c1238-1879" },
+      { "season": "2002", "clubName": "Sporting Peya" },
+      { "season": "2003", "clubName": "Sporting Peya" },
+      { "season": "2003/04", "clubName": "SC Rosenbach" },
+      { "season": "2004/05", "clubName": "SC Rosenbach" },
+      { "season": "2005/06", "club": "c0620-1903" },
+      { "season": "2005/06", "clubName": "Asamura City" },
+      { "season": "2006/07", "clubName": "Asamura City" },
+      { "season": "2007/08", "clubName": "Tiszakút SE" },
+      { "season": "2007/08", "clubName": "Sporting Shelcombe" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LIM" }
+  }
+}

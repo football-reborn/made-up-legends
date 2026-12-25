@@ -1,0 +1,17 @@
+{
+  "name": "Kumovaspor",
+  "shortName": "KUO",
+  "country": "TUR",
+  "founded": "1967",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "navis" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#efe6d4", "socks": "#1b1712" },
+      "away": { "shirt": "#efe6d4", "shorts": "#1b1712", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Solia Liliorum", "cloneShortName": "MCY" }
+  }
+}

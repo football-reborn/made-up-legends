@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Marc Ramos", "given": "Marc", "family": "Ramos" },
+  "born": "1970",
+  "nationality": "ESP",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1996,
+    "mainClub": "c1286-1914",
+    "categories": {
+      "technical": 99,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 80,
+        "balance": 99,
+        "strength": 156,
+        "stamina": 99,
+        "elevation": 156,
+        "reactions": 118,
+        "flexibility": 80,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1988", "club": "c1838-1912" },
+      { "season": "1989", "club": "c1838-1912" },
+      { "season": "1990", "club": "c1838-1912" },
+      { "season": "1990/91", "club": "c1286-1914", "apps": 29, "goals": 0 },
+      { "season": "1991/92", "club": "c1286-1914", "apps": 24, "goals": 1 },
+      { "season": "1992/93", "club": "c1286-1914", "apps": 31, "goals": 3 },
+      { "season": "1993/94", "club": "c1286-1914", "apps": 28, "goals": 1 },
+      { "season": "1994/95", "club": "c1286-1914", "apps": 30, "goals": 3 },
+      { "season": "1995/96", "club": "c1286-1914", "apps": 23, "goals": 2 },
+      { "season": "1996/97", "club": "c1286-1914", "apps": 33, "goals": 0 },
+      { "season": "1997/98", "club": "c1286-1914", "apps": 31, "goals": 1 },
+      { "season": "1998/99", "club": "c1286-1914", "apps": 30, "goals": 0 },
+      { "season": "1999/00", "club": "c1286-1914", "apps": 30, "goals": 1 },
+      { "season": "2000/01", "club": "c1286-1914", "apps": 13, "goals": 0 },
+      { "season": "2001/02", "club": "c1286-1914" },
+      { "season": "2002/03", "club": "c1286-1914" },
+      { "season": "2002/03", "clubName": "Yeşilova Belediyespor" },
+      { "season": "2003/04", "club": "c0823-1966" },
+      { "season": "2004/05", "club": "c0823-1966" },
+      { "season": "2005/06", "club": "c0823-1966" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U23", "from": 1991, "to": 1991 },
+      { "team": "ESP", "from": 1996, "to": 1996 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TSR" }
+  }
+}

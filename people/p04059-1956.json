@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Sayed Mohamed", "given": "Sayed", "family": "Mohamed" },
+  "born": "1956",
+  "nationality": "EGY",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1981,
+    "mainClub": "c1740-1932",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 137,
+        "strength": 232,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1974", "clubName": "CD Torrelares" },
+      { "season": "1974/75", "club": "c0451-1903" },
+      { "season": "1975/76", "club": "c0451-1903" },
+      { "season": "1976/77", "club": "c1477-1921", "apps": 0, "goals": 0 },
+      { "season": "1979/80", "club": "c1555-1909", "apps": 33, "goals": 0 },
+      { "season": "1980/81", "club": "c1555-1909", "apps": 27, "goals": 1 },
+      { "season": "1981/82", "club": "c1740-1932", "apps": 32, "goals": 1 },
+      { "season": "1982/83", "club": "c1740-1932", "apps": 34, "goals": 2 },
+      { "season": "1983/84", "club": "c1740-1932", "apps": 27, "goals": 0 },
+      { "season": "1984/85", "club": "c1740-1932", "apps": 30, "goals": 2 },
+      { "season": "1985/86", "club": "c1767-1931", "apps": 29, "goals": 4 },
+      { "season": "1986/87", "club": "c1767-1931", "apps": 33, "goals": 0 },
+      { "season": "1987/88", "club": "c0509-1919", "apps": 14, "goals": 1 },
+      { "season": "1989/90", "club": "c0598-2005" }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "from": 1976, "to": 1976, "caps": 2, "goals": 0 },
+      { "team": "EGY", "from": 1977, "to": 1977, "caps": 2, "goals": 1 },
+      { "team": "EGY", "from": 1978, "to": 1978, "caps": 1, "goals": 1 },
+      { "team": "EGY", "from": 1979, "to": 1979 },
+      { "team": "EGY", "from": 1980, "to": 1980 },
+      { "team": "EGY", "from": 1981, "to": 1981 },
+      { "team": "EGY", "from": 1982, "to": 1982 },
+      { "team": "EGY", "from": 1983, "to": 1983, "caps": 7, "goals": 0 },
+      { "team": "EGY", "from": 1984, "to": 1984, "caps": 3, "goals": 1 },
+      { "team": "EGY", "from": 1985, "to": 1985 },
+      { "team": "EGY", "from": 1986, "to": 1986, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VLD" }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Denys Pavlyshyn", "given": "Denys", "family": "Pavlyshyn" },
+  "born": "2000",
+  "nationality": "UKR",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2026,
+    "mainClub": "c0873-1900",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 232,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 232,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 232,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 250,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 250,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c1390-1913", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c1390-1913", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "club": "c1390-1913", "apps": 17, "goals": 2 },
+      { "season": "2018/19", "club": "c1390-1913", "apps": 30, "goals": 7 },
+      { "season": "2019/20", "club": "c0672-1916", "apps": 32, "goals": 11 },
+      { "season": "2020/21", "club": "c0672-1916", "apps": 28, "goals": 8 },
+      { "season": "2021/22", "club": "c0672-1916", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "club": "c0873-1900", "apps": 14, "goals": 0 },
+      { "season": "2022/23", "club": "c0873-1900", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "club": "c1553-1901", "apps": 7, "goals": 2 },
+      { "season": "2023/24", "club": "c0979-1927", "apps": 19, "goals": 1 },
+      { "season": "2024/25", "club": "c0873-1900", "apps": 0, "goals": 0 },
+      { "season": "2024/25", "club": "c0495-1913", "apps": 4, "goals": 1 },
+      { "season": "2025/26", "club": "c1444-1898", "apps": 35, "goals": 3 },
+      { "season": "2026/27", "club": "c0122-2004", "apps": 24, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "UKR", "squad": "U17", "from": 2016, "to": 2016 },
+      { "team": "UKR", "squad": "U19", "from": 2017, "to": 2017 },
+      { "team": "UKR", "squad": "U18", "from": 2017, "to": 2017 },
+      { "team": "UKR", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "UKR", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "UKR", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "UKR", "squad": "U20", "from": 2018, "to": 2018 },
+      { "team": "UKR", "squad": "U20", "from": 2019, "to": 2019 },
+      { "team": "UKR", "squad": "U20", "from": 2020, "to": 2020 },
+      { "team": "UKR", "from": 2019, "to": 2019, "caps": 0, "goals": 0 },
+      { "team": "UKR", "from": 2020, "to": 2020, "caps": 6, "goals": 1 },
+      { "team": "UKR", "from": 2021, "to": 2021, "caps": 6, "goals": 1 },
+      { "team": "UKR", "from": 2022, "to": 2022, "caps": 2, "goals": 0 },
+      { "team": "UKR", "from": 2023, "to": 2023, "caps": 12, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZAY" }
+  }
+}

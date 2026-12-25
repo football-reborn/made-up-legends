@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Hamzah Al-Bishi", "given": "Hamzah", "family": "Al-Bishi" },
+  "born": "1988",
+  "nationality": "KSA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CDM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2014,
+    "mainClub": "c0548-1907",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 250,
+        "flair": 156,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 250,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 232,
+        "roleLearning": 194,
+        "consistency": 250,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c1709-1908" },
+      { "season": "2008/09", "club": "c0548-1907" },
+      { "season": "2009/10", "club": "c1709-1908" },
+      { "season": "2009/10", "club": "c0548-1907" },
+      { "season": "2010/11", "club": "c1709-1908" },
+      { "season": "2010/11", "club": "c0548-1907" },
+      { "season": "2011/12", "club": "c1709-1908" },
+      { "season": "2011/12", "club": "c0548-1907" },
+      { "season": "2012/13", "club": "c1709-1908" },
+      { "season": "2012/13", "club": "c0548-1907" },
+      { "season": "2013/14", "club": "c1709-1908" },
+      { "season": "2013/14", "club": "c0548-1907" },
+      { "season": "2014/15", "club": "c1709-1908" },
+      { "season": "2014/15", "club": "c0548-1907" },
+      { "season": "2015/16", "club": "c1709-1908" },
+      { "season": "2015/16", "club": "c0548-1907" },
+      { "season": "2016/17", "club": "c1709-1908" },
+      { "season": "2016/17", "club": "c0548-1907" },
+      { "season": "2017/18", "club": "c1709-1908" },
+      { "season": "2017/18", "club": "c0548-1907" }
+    ],
+    "nationalTeam": [
+      { "team": "KSA", "from": 2012, "to": 2012 },
+      { "team": "KSA", "from": 2013, "to": 2013 },
+      { "team": "KSA", "from": 2014, "to": 2014 },
+      { "team": "KSA", "from": 2015, "to": 2015 },
+      { "team": "KSA", "from": 2016, "to": 2016 },
+      { "team": "KSA", "from": 2017, "to": 2017 },
+      { "team": "KSA", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IMC" }
+  }
+}

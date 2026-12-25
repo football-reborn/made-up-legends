@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Óscar Luis Notario", "given": "Óscar", "family": "Luis Notario" },
+  "born": "1983",
+  "nationality": "PAR",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2009,
+    "mainClub": "c0106-1891",
+    "categories": {
+      "technical": 61,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 175,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 61,
+        "shortPassing": 61,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 118,
+        "agility": 194,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 118,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 80,
+        "offTheBall": 42,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 194,
+        "communication": 232,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 175,
+        "parrying": 194,
+        "aerialCommand": 156,
+        "oneOnOnes": 175,
+        "gkPositioning": 175,
+        "distribution": 137,
+        "sweeping": 137,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2003", "club": "c0691-1900" },
+      { "season": "2004", "club": "c0691-1900", "apps": 0, "goals": 0 },
+      { "season": "2005", "club": "c0691-1900", "apps": 23, "goals": 0 },
+      { "season": "2006", "club": "c0691-1900", "apps": 25, "goals": 0 },
+      { "season": "2007", "club": "c0691-1900", "apps": 4, "goals": 0 },
+      { "season": "2007/08", "club": "c0022-1967", "apps": 9, "goals": 0 },
+      { "season": "2008/09", "club": "c0022-1967", "apps": 28, "goals": 0 },
+      { "season": "2009/10", "club": "c0022-1967", "apps": 30, "goals": 0 },
+      { "season": "2010/11", "club": "c0106-1891", "apps": 11, "goals": 0 },
+      { "season": "2011/12", "club": "c0106-1891", "apps": 30, "goals": 0 },
+      { "season": "2012/13", "club": "c0106-1891", "apps": 25, "goals": 0 },
+      { "season": "2013/14", "club": "c0106-1891", "apps": 26, "goals": 0, "conceded": 12 },
+      { "season": "2014/15", "club": "c0106-1891", "apps": 24, "goals": 0, "conceded": 20 },
+      { "season": "2015/16", "club": "c0106-1891", "apps": 25, "goals": 0, "conceded": 9 },
+      { "season": "2016/17", "club": "c0106-1891", "apps": 29, "goals": 0, "conceded": 17 },
+      { "season": "2017/18", "club": "c0106-1891", "apps": 30, "goals": 0, "conceded": 14 },
+      { "season": "2018/19", "club": "c0106-1891", "apps": 23, "goals": 0, "conceded": 18 },
+      { "season": "2019/20", "club": "c0106-1891", "apps": 7, "goals": 0, "conceded": 2 },
+      { "season": "2020/21", "club": "c0106-1891", "apps": 2, "goals": 0, "conceded": 0 },
+      { "season": "2024/25", "club": "c0022-1967", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "squad": "U23", "from": 2005, "to": 2005 },
+      { "team": "PAR", "from": 2011, "to": 2011, "caps": 1, "goals": 0, "conceded": 1 },
+      { "team": "PAR", "from": 2012, "to": 2012, "caps": 1, "goals": 0, "conceded": 4 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CHL" }
+  }
+}

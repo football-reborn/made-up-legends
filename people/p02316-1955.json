@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Wilfred Nwoke", "given": "Wilfred", "family": "Nwoke" },
+  "born": "1955",
+  "nationality": "NGA",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1981,
+    "mainClub": "c0331-1920",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 250,
+        "agility": 194,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1976/77", "club": "c1004-1913" },
+      { "season": "1977/78", "club": "c0331-1920" },
+      { "season": "1978/79", "club": "c0331-1920" },
+      { "season": "1979/80", "club": "c0331-1920" },
+      { "season": "1980/81", "club": "c0331-1920" },
+      { "season": "1981/82", "club": "c0773-1976" },
+      { "season": "1982/83", "club": "c1349-1941" },
+      { "season": "1983/84", "club": "c0999-1908", "apps": 20, "goals": 8 },
+      { "season": "1984/85", "club": "c0999-1908", "apps": 15, "goals": 9 },
+      { "season": "1985/86", "club": "c0999-1908", "apps": 4, "goals": 1 },
+      { "season": "1986/87", "club": "c0999-1908", "apps": 21, "goals": 6 },
+      { "season": "1987/88", "club": "c0999-1908", "apps": 25, "goals": 10 },
+      { "season": "1988/89", "club": "c0999-1908", "apps": 19, "goals": 1 },
+      { "season": "1989/90", "club": "c0999-1908", "apps": 24, "goals": 3 },
+      { "season": "1990/91", "club": "c0999-1908", "apps": 7, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "from": 1979, "to": 1979, "caps": 5, "goals": 1 },
+      { "team": "NGA", "from": 1980, "to": 1980, "caps": 18, "goals": 4 },
+      { "team": "NGA", "from": 1981, "to": 1981, "caps": 13, "goals": 2 },
+      { "team": "NGA", "from": 1982, "to": 1982, "caps": 4, "goals": 1 },
+      { "team": "NGA", "from": 1983, "to": 1983, "caps": 5, "goals": 0 },
+      { "team": "NGA", "from": 1984, "to": 1984, "caps": 7, "goals": 0 },
+      { "team": "NGA", "from": 1985, "to": 1985, "caps": 9, "goals": 0 },
+      { "team": "NGA", "from": 1986, "to": 1986, "caps": 0, "goals": 0 },
+      { "team": "NGA", "from": 1987, "to": 1987 },
+      { "team": "NGA", "from": 1988, "to": 1988, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CCV" }
+  }
+}

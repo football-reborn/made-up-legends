@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Paul Hennigan", "given": "Paul", "family": "Hennigan" },
+  "born": "1970",
+  "nationality": "ENG",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2000,
+    "mainClub": "c1192-1916",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 42,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 137,
+        "agility": 80,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 99,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1988/89", "club": "c0547-1943" },
+      { "season": "1989/90", "club": "c0547-1943" },
+      { "season": "1990/91", "club": "c1561-1906" },
+      { "season": "1991/92", "club": "c1561-1906" },
+      { "season": "1992/93", "club": "c1561-1906" },
+      { "season": "1993/94", "club": "c1561-1906" },
+      { "season": "1994/95", "club": "c1192-1916" },
+      { "season": "1995/96", "club": "c1192-1916" },
+      { "season": "1996/97", "club": "c1192-1916" },
+      { "season": "1997/98", "club": "c1192-1916" },
+      { "season": "1998/99", "club": "c0441-1914" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U20", "from": 1989, "to": 1989 },
+      { "team": "ENG", "squad": "U20", "from": 1990, "to": 1990 },
+      { "team": "ENG", "squad": "U20", "from": 1991, "to": 1991 },
+      { "team": "ENG", "squad": "U20", "from": 1992, "to": 1992 },
+      { "team": "ENG", "squad": "Olympic", "from": 1992, "to": 1992 },
+      { "team": "ENG", "from": 1992, "to": 1992 },
+      { "team": "ENG", "from": 1993, "to": 1993 },
+      { "team": "ENG", "from": 1994, "to": 1994 },
+      { "team": "ENG", "from": 1995, "to": 1995 },
+      { "team": "ENG", "from": 1996, "to": 1996 },
+      { "team": "ENG", "from": 1997, "to": 1997 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YWD" }
+  }
+}

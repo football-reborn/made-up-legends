@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Tomislav Gavrilović", "given": "Tomislav", "family": "Gavrilović" },
+  "born": "1937",
+  "nationality": "YUG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "CDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1963,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 61,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 194,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 23,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 23,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 61,
+        "balance": 61,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 80,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 99,
+        "leadership": 175,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 80,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 42,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 99,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 175,
+        "distribution": 156,
+        "sweeping": 175,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 23,
+        "adaptability": 80,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1958/59", "club": "c0366-1891" },
+      { "season": "1959/60", "club": "c0366-1891" },
+      { "season": "1960/61", "club": "c0366-1891" },
+      { "season": "1961/62", "club": "c0366-1891" },
+      { "season": "1962/63", "club": "c0366-1891" },
+      { "season": "1963/64", "club": "c0467-1896" },
+      { "season": "1964/65", "club": "c0467-1896" },
+      { "season": "1965/66", "club": "c0467-1896" },
+      { "season": "1966/67", "club": "c0467-1896" },
+      { "season": "1967/68", "club": "c0467-1896" },
+      { "season": "1968/69", "club": "c0280-1902", "apps": 27, "goals": 0 },
+      { "season": "1969/70", "club": "c0280-1902", "apps": 24, "goals": 0 },
+      { "season": "1970/71", "club": "c0379-1922", "apps": 10, "goals": 0 },
+      { "season": "1971/72", "club": "c0177-1917", "apps": 36, "goals": 0 },
+      { "season": "1972/73", "club": "c0177-1917", "apps": 7, "goals": 0 },
+      { "season": "1973/74", "club": "c0177-1917", "apps": 14, "goals": 0 },
+      { "season": "1974/75", "club": "c0177-1917", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "squad": "U20", "from": 1956, "to": 1956 },
+      { "team": "YUG", "from": 1963, "to": 1963, "caps": 2, "goals": 0, "conceded": 4 },
+      { "team": "YUG", "from": 1964, "to": 1964 },
+      { "team": "YUG", "from": 1965, "to": 1965 },
+      { "team": "YUG", "from": 1966, "to": 1966, "caps": 3, "goals": 0, "conceded": 6 },
+      { "team": "YUG", "from": 1967, "to": 1967, "caps": 9, "goals": 0, "conceded": 7 },
+      { "team": "YUG", "from": 1968, "to": 1968 },
+      { "team": "YUG", "from": 1969, "to": 1969 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LHO" }
+  }
+}

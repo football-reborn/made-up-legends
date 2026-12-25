@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Dimitar Gramov", "given": "Dimitar", "family": "Gramov" },
+  "born": "1937",
+  "nationality": "BUL",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "LAM", "level": 1 },
+      { "position": "RAM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1963,
+    "mainClub": "c1505-1895",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 23,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 250,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 250,
+        "versatility": 194,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1957/58", "club": "c1505-1895" },
+      { "season": "1958/59", "club": "c1505-1895" },
+      { "season": "1959/60", "club": "c1505-1895" },
+      { "season": "1960/61", "club": "c1505-1895" },
+      { "season": "1961/62", "club": "c1505-1895" },
+      { "season": "1962/63", "club": "c1505-1895" },
+      { "season": "1963/64", "club": "c1505-1895" },
+      { "season": "1964/65", "club": "c1505-1895" },
+      { "season": "1965/66", "club": "c1505-1895" },
+      { "season": "1966/67", "club": "c0376-1907", "apps": 25, "goals": 0 },
+      { "season": "1967/68", "club": "c0376-1907", "apps": 31, "goals": 7 },
+      { "season": "1968/69", "club": "c0376-1907", "apps": 29, "goals": 2 },
+      { "season": "1968/69", "club": "c1506-1881", "apps": 26, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 1958, "to": 1958, "caps": 1, "goals": 1 },
+      { "team": "BUL", "from": 1959, "to": 1959, "caps": 3, "goals": 1 },
+      { "team": "BUL", "from": 1960, "to": 1960, "caps": 2, "goals": 0 },
+      { "team": "BUL", "from": 1961, "to": 1961, "caps": 7, "goals": 0 },
+      { "team": "BUL", "from": 1962, "to": 1962 },
+      { "team": "BUL", "from": 1963, "to": 1963, "caps": 4, "goals": 2 },
+      { "team": "BUL", "from": 1964, "to": 1964, "caps": 8, "goals": 3 },
+      { "team": "BUL", "from": 1965, "to": 1965, "caps": 8, "goals": 1 },
+      { "team": "BUL", "from": 1966, "to": 1966, "caps": 0, "goals": 0 },
+      { "team": "BUL", "from": 1967, "to": 1967, "caps": 2, "goals": 0 },
+      { "team": "BUL", "from": 1968, "to": 1968, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GAX" }
+  }
+}

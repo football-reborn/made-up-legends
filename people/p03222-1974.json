@@ -1,0 +1,131 @@
+{
+  "name": { "known": "João Leite Nascimento", "given": "João", "family": "Leite Nascimento" },
+  "born": "1974",
+  "nationality": "POR",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2000,
+    "mainClub": "c1835-2005",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 156,
+        "crossing": 23,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 61,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 250,
+        "reactions": 156,
+        "flexibility": 80,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 175,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 42,
+        "adaptability": 80,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1992", "clubName": "Sporting Ripe", "apps": 1, "goals": 0 },
+      { "season": "1993", "clubName": "Sporting Ripe", "apps": 2, "goals": 1 },
+      { "season": "1994", "clubName": "Sporting Ripe", "apps": 5, "goals": 0 },
+      { "season": "1995", "club": "c1097-1908", "apps": 4, "goals": 0 },
+      { "season": "1996", "club": "c1835-2005", "apps": 27, "goals": 0 },
+      { "season": "1997", "club": "c1835-2005", "apps": 10, "goals": 0 },
+      { "season": "1998", "club": "c0134-1898", "apps": 32, "goals": 4 },
+      { "season": "1999", "club": "c0134-1898", "apps": 5, "goals": 1 },
+      { "season": "1999", "club": "c0690-1915", "apps": 25, "goals": 2 },
+      { "season": "2000", "club": "c0690-1915", "apps": 33, "goals": 0 },
+      { "season": "2001", "club": "c0690-1915", "apps": 1, "goals": 0 },
+      { "season": "2001/02", "club": "c1136-2004", "apps": 10, "goals": 0 },
+      { "season": "2001/02", "clubName": "SC Sidi Wardah", "apps": 2, "goals": 0 },
+      { "season": "2002/03", "club": "c1136-2004", "apps": 19, "goals": 1 },
+      { "season": "2003/04", "club": "c1136-2004", "apps": 23, "goals": 0 },
+      { "season": "2004/05", "club": "c1136-2004", "apps": 29, "goals": 0 },
+      { "season": "2005/06", "club": "c1136-2004", "apps": 18, "goals": 0 },
+      { "season": "2006/07", "club": "c1136-2004", "apps": 23, "goals": 4 },
+      { "season": "2007/08", "club": "c1136-2004", "apps": 24, "goals": 1 },
+      { "season": "2008/09", "club": "c1136-2004", "apps": 13, "goals": 1 },
+      { "season": "2008", "club": "c0462-1929", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 2006, "to": 2006, "caps": 5, "goals": 1 },
+      { "team": "POR", "from": 2007, "to": 2007, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ABP" }
+  }
+}

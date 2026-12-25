@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Eduardo Valencia", "given": "Eduardo", "family": "Valencia" },
+  "born": "1906",
+  "nationality": "CHI",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1929,
+    "mainClub": "c0002-1898",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 137,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1923/24", "club": "c0612-1955" },
+      { "season": "1924/25", "club": "c0612-1955" },
+      { "season": "1925/26", "clubName": "Viktoria Steinbrück", "apps": 8, "goals": 1 },
+      { "season": "1925/26", "club": "c0002-1898" },
+      { "season": "1926/27", "clubName": "Viktoria Steinbrück", "apps": 14, "goals": 4 },
+      { "season": "1926/27", "club": "c0002-1898" },
+      { "season": "1927/28", "club": "c0002-1898" },
+      { "season": "1928/29", "club": "c0002-1898" },
+      { "season": "1929/30", "club": "c0002-1898" },
+      { "season": "1930/31", "club": "c0002-1898" },
+      { "season": "1931/32", "club": "c0002-1898" },
+      { "season": "1932/33", "club": "c0002-1898" },
+      { "season": "1933/34", "club": "c0002-1898" },
+      { "season": "1934/35", "club": "c0002-1898" },
+      { "season": "1935/36", "club": "c0002-1898" },
+      { "season": "1936/37", "club": "c0002-1898" },
+      { "season": "1937/38", "club": "c1767-1931", "apps": 31, "goals": 9 },
+      { "season": "1938/39", "club": "c1767-1931", "apps": 29, "goals": 22 },
+      { "season": "1939/40", "club": "c1767-1931", "apps": 29, "goals": 16 },
+      { "season": "1940/41", "club": "c1767-1931", "apps": 24, "goals": 5 },
+      { "season": "1941/42", "club": "c1767-1931", "apps": 24, "goals": 4 },
+      { "season": "1942/43", "club": "c1635-1903", "apps": 15, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "squad": "U21", "from": 1925, "to": 1925 },
+      { "team": "CHI", "squad": "U21", "from": 1926, "to": 1926 },
+      { "team": "CHI", "squad": "U21", "from": 1927, "to": 1927 },
+      { "team": "CHI", "squad": "U21", "from": 1928, "to": 1928 },
+      { "team": "CHI", "from": 1930, "to": 1930, "caps": 0, "goals": 0 },
+      { "team": "CHI", "from": 1931, "to": 1931, "caps": 3, "goals": 1 },
+      { "team": "CHI", "from": 1932, "to": 1932, "caps": 2, "goals": 2 },
+      { "team": "CHI", "from": 1933, "to": 1933, "caps": 4, "goals": 0 },
+      { "team": "CHI", "from": 1934, "to": 1934, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GBQ" }
+  }
+}

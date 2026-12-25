@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Krepin Konté", "given": "Krepin", "family": "Konté" },
+  "born": "1998",
+  "nationality": "SEN",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2024,
+    "mainClub": "c1864-1922",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c1864-1922", "apps": 18, "goals": 1 },
+      { "season": "2019/20", "club": "c1864-1922", "apps": 31, "goals": 4 },
+      { "season": "2020/21", "club": "c1864-1922", "apps": 13, "goals": 3 },
+      { "season": "2020/21", "clubName": "Apollon Agiakastro", "apps": 16, "goals": 5 },
+      { "season": "2021/22", "club": "c1864-1922", "apps": 34, "goals": 12 },
+      { "season": "2022/23", "club": "c0601-1897", "apps": 34, "goals": 16 },
+      { "season": "2023/24", "club": "c0601-1897", "apps": 29, "goals": 9 },
+      { "season": "2024/25", "club": "c0601-1897", "apps": 28, "goals": 13 }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "from": 2021, "to": 2021, "caps": 1, "goals": 3 },
+      { "team": "SEN", "from": 2022, "to": 2022, "caps": 8, "goals": 0 },
+      { "team": "SEN", "from": 2023, "to": 2023, "caps": 7, "goals": 1 },
+      { "team": "SEN", "from": 2024, "to": 2024, "caps": 1, "goals": 0 },
+      { "team": "SEN", "from": 2025, "to": 2025, "caps": 3, "goals": 0 },
+      { "team": "SEN", "from": 2021, "to": 2021, "caps": 1, "goals": 3 },
+      { "team": "SEN", "from": 2022, "to": 2022, "caps": 8, "goals": 1 },
+      { "team": "SEN", "from": 2023, "to": 2023, "caps": 6, "goals": 1 },
+      { "team": "SEN", "from": 2024, "to": 2024, "caps": 0, "goals": 0 },
+      { "team": "SEN", "from": 2025, "to": 2025, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CWQ" }
+  }
+}

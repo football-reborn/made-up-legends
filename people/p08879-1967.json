@@ -1,0 +1,151 @@
+{
+  "name": { "known": "Stellan Andersson", "given": "Stellan", "family": "Andersson" },
+  "born": "1967",
+  "nationality": "SWE",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1996,
+    "mainClub": "c1145-1928",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1985", "clubName": "Union Sportive Kelsa" },
+      { "season": "1986", "clubName": "Union Sportive Kelsa" },
+      { "season": "1987", "clubName": "Union Sportive Kelsa" },
+      { "season": "1988", "clubName": "Union Sportive Kelsa" },
+      { "season": "1989", "club": "c1149-1908" },
+      { "season": "1990", "clubName": "Union Sportive Kelsa" },
+      { "season": "1991", "clubName": "Union Sportive Kelsa" },
+      { "season": "1992", "clubName": "Union Sportive Kelsa" },
+      { "season": "1992", "club": "c1145-1928" },
+      { "season": "1993", "club": "c1145-1928" },
+      { "season": "1994", "club": "c1145-1928" },
+      { "season": "1995", "club": "c1145-1928" },
+      { "season": "1996", "club": "c1145-1928" },
+      { "season": "1997", "club": "c1145-1928" },
+      { "season": "1998", "club": "c1145-1928" },
+      { "season": "1999", "club": "c1145-1928" },
+      { "season": "2000", "club": "c1145-1928" },
+      { "season": "2001", "club": "c1145-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 1993, "to": 1993 },
+      { "team": "SWE", "from": 1994, "to": 1994 },
+      { "team": "SWE", "from": 1995, "to": 1995 },
+      { "team": "SWE", "from": 1996, "to": 1996 },
+      { "team": "SWE", "from": 1997, "to": 1997 },
+      { "team": "SWE", "from": 1998, "to": 1998 }
+    ]
+  },
+  "coach": {
+    "stature": 137,
+    "formation": "4-2-3-1",
+    "otherFormations": ["3-4-2-1", "4-1-4-1", "4-4-2", "4-1-2-1-2"],
+    "characteristics": {
+      "width": 5,
+      "pressing": 5,
+      "passingStyle": 1,
+      "mentality": 3,
+      "reading": 1,
+      "developing": 1,
+      "motivating": 1
+    },
+    "spells": [
+      { "teamName": "Linfors AIF", "from": 1999, "to": 2003 },
+      { "team": "c1485-1917", "from": 2003, "to": 2004 },
+      { "team": "c0475-1926", "from": 2004, "to": 2008 },
+      { "team": "c0912-1900", "from": 2011, "to": 2014 },
+      { "teamName": "Polisportiva Albiago", "from": 2014, "to": 2015 },
+      { "team": "c0475-1926", "from": 2018, "to": 2018 },
+      { "team": "c0383-1955", "from": 2018, "to": 2019 },
+      { "team": "c0641-1920", "from": 2019, "to": 2025 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NMB" }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Sergio Pecorari", "given": "Sergio", "family": "Pecorari" },
+  "born": "1941",
+  "nationality": "ARG",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1969,
+    "mainClub": "c1402-1922",
+    "categories": {
+      "technical": 118,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 80,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1956/57", "club": "c1870-1917" },
+      { "season": "1957/58", "club": "c1870-1917" },
+      { "season": "1958/59", "club": "c1870-1917" },
+      { "season": "1959/60", "club": "c1870-1917" },
+      { "season": "1960/61", "club": "c1870-1917" },
+      { "season": "1961/62", "clubName": "Stourbury Town" },
+      { "season": "1962/63", "club": "c1402-1922" },
+      { "season": "1963/64", "club": "c1402-1922" },
+      { "season": "1964/65", "club": "c1402-1922" },
+      { "season": "1965/66", "club": "c1402-1922" },
+      { "season": "1966/67", "club": "c1372-1945" },
+      { "season": "1967/68", "club": "c1372-1945" },
+      { "season": "1968/69", "club": "c1870-1917" },
+      { "season": "1969/70", "club": "c1870-1917" },
+      { "season": "1970/71", "club": "c1870-1917" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CFM" }
+  }
+}

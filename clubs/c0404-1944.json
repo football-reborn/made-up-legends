@@ -1,0 +1,17 @@
+{
+  "name": "Doxa Neochori",
+  "shortName": "NEC",
+  "country": "CYP",
+  "founded": "1944",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "flamma" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" },
+      "away": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Marvona Montium", "cloneShortName": "MVO" }
+  }
+}

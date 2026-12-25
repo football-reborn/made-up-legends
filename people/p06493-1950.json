@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Roland Horváth", "given": "Roland", "family": "Horváth" },
+  "born": "1950",
+  "nationality": "HUN",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1978,
+    "mainClub": "c0685-1912",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1968/69", "club": "c0273-1906" },
+      { "season": "1969/70", "club": "c0273-1906" },
+      { "season": "1970/71", "club": "c0273-1906" },
+      { "season": "1971/72", "club": "c0273-1906" },
+      { "season": "1972/73", "club": "c0150-1903" },
+      { "season": "1973/74", "club": "c0808-1906" },
+      { "season": "1974/75", "club": "c0808-1906" },
+      { "season": "1975/76", "club": "c0273-1906" },
+      { "season": "1976", "clubName": "Górnik Kamovo", "apps": 24, "goals": 1 },
+      { "season": "1976", "club": "c0340-2016" },
+      { "season": "1977", "club": "c0340-2016" },
+      { "season": "1978", "club": "c0340-2016" },
+      { "season": "1979", "club": "c0340-2016" },
+      { "season": "1979", "club": "c0685-1912" },
+      { "season": "1980", "club": "c0685-1912" },
+      { "season": "1981", "club": "c0685-1912" },
+      { "season": "1982", "club": "c0685-1912" },
+      { "season": "1983", "club": "c0685-1912" },
+      { "season": "1984", "club": "c0685-1912" },
+      { "season": "1985", "club": "c0340-2016", "apps": 18, "goals": 0 },
+      { "season": "1985", "club": "c0691-1900" },
+      { "season": "1986", "club": "c0691-1900" },
+      { "season": "1987", "club": "c0691-1900" },
+      { "season": "1988/89", "club": "c1454-1915" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1975, "to": 1975, "caps": 4, "goals": 1 },
+      { "team": "HUN", "from": 1976, "to": 1976 },
+      { "team": "HUN", "from": 1977, "to": 1977 },
+      { "team": "HUN", "from": 1978, "to": 1978 },
+      { "team": "HUN", "from": 1979, "to": 1979 },
+      { "team": "HUN", "from": 1980, "to": 1980 },
+      { "team": "HUN", "from": 1981, "to": 1981 },
+      { "team": "HUN", "from": 1982, "to": 1982 },
+      { "team": "HUN", "from": 1983, "to": 1983, "caps": 1, "goals": 1 },
+      { "team": "HUN", "from": 1984, "to": 1984, "caps": 8, "goals": 0 },
+      { "team": "HUN", "from": 1985, "to": 1985, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ODK" }
+  }
+}

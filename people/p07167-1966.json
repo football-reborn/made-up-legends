@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Ondřej Brejcha", "given": "Ondřej", "family": "Brejcha" },
+  "born": "1966",
+  "nationality": "CZE",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1996,
+    "mainClub": "c0536-1897",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 80,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 99,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 194,
+        "vision": 80,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 213,
+        "handling": 156,
+        "parrying": 175,
+        "aerialCommand": 137,
+        "oneOnOnes": 156,
+        "gkPositioning": 194,
+        "distribution": 80,
+        "sweeping": 42,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1986/87", "club": "c0536-1897" },
+      { "season": "1987/88", "club": "c0536-1897" },
+      { "season": "1988/89", "club": "c0536-1897" },
+      { "season": "1989/90", "club": "c0536-1897" },
+      { "season": "1990/91", "club": "c0536-1897" },
+      { "season": "1991/92", "club": "c0536-1897" },
+      { "season": "1992/93", "club": "c0536-1897" },
+      { "season": "1993/94", "club": "c0536-1897" },
+      { "season": "1994/95", "club": "c0536-1897" },
+      { "season": "1995/96", "club": "c0536-1897" },
+      { "season": "1996/97", "club": "c0536-1897" },
+      { "season": "1997/98", "club": "c0536-1897" },
+      { "season": "1998/99", "club": "c0536-1897" },
+      { "season": "1999/00", "club": "c0536-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 1986, "to": 1986 },
+      { "team": "CZE", "from": 1987, "to": 1987 },
+      { "team": "CZE", "from": 1988, "to": 1988 },
+      { "team": "CZE", "from": 1989, "to": 1989 },
+      { "team": "CZE", "from": 1990, "to": 1990 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VLU" }
+  }
+}

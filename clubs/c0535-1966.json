@@ -1,0 +1,17 @@
+{
+  "name": "FC Nishimoto",
+  "shortName": "NIO",
+  "country": "JPN",
+  "founded": "1966",
+  "colours": { "primary": "#8054c0", "secondary": "#ec7820" },
+  "crest": { "partition": "chief", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": { "shirt": "#8054c0", "shorts": "#ec7820", "socks": "#8054c0" },
+      "away": { "shirt": "#ec7820", "shorts": "#8054c0", "socks": "#ec7820" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Siletum Liliorum", "cloneShortName": "STM" }
+  }
+}

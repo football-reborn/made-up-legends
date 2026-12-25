@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Willie Saldívar", "given": "Willie", "family": "Saldívar" },
+  "born": "1974",
+  "nationality": "USA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2001,
+    "mainClub": "c0667-1930",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1993/94", "club": "c0898-1928" },
+      { "season": "1994/95", "club": "c0898-1928" },
+      { "season": "1996/97", "club": "c0667-1930" },
+      { "season": "1997/98", "club": "c0667-1930" },
+      { "season": "1998/99", "club": "c0667-1930" },
+      { "season": "1999/00", "club": "c0667-1930" },
+      { "season": "2000/01", "club": "c0667-1930" },
+      { "season": "2001/02", "club": "c1226-1914" },
+      { "season": "2002", "club": "c1869-1988" }
+    ],
+    "nationalTeam": [
+      { "team": "USA", "from": 1994, "to": 1994 },
+      { "team": "USA", "from": 1995, "to": 1995 },
+      { "team": "USA", "from": 1996, "to": 1996 },
+      { "team": "USA", "from": 1997, "to": 1997 },
+      { "team": "USA", "from": 1998, "to": 1998 },
+      { "team": "USA", "from": 1999, "to": 1999 },
+      { "team": "USA", "from": 2000, "to": 2000 },
+      { "team": "USA", "from": 2001, "to": 2001 },
+      { "team": "USA", "from": 2002, "to": 2002 },
+      { "team": "USA", "from": 2003, "to": 2003 },
+      { "team": "USA", "from": 2004, "to": 2004 },
+      { "team": "USA", "from": 2005, "to": 2005 },
+      { "team": "USA", "from": 2006, "to": 2006 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EEV" }
+  }
+}

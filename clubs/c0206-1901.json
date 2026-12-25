@@ -1,0 +1,17 @@
+{
+  "name": "Bramgate City",
+  "shortName": "BRT",
+  "country": "ENG",
+  "founded": "1901",
+  "colours": { "primary": "#ec7820", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-saltire", "charge": "clavis" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#2e3d7a", "socks": "#ec7820" },
+      "away": { "shirt": "#2e3d7a", "shorts": "#ec7820", "socks": "#2e3d7a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Albanum Portuum", "cloneShortName": "AAN" }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Benedict Tari", "given": "Benedict", "family": "Tari" },
+  "born": "1945",
+  "nationality": "NGA",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LMF", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "CAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1973,
+    "mainClub": "c1767-1931",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 232,
+        "versatility": 156,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1963/64", "club": "c0672-1916" },
+      { "season": "1964/65", "club": "c0672-1916" },
+      { "season": "1965/66", "club": "c1139-1904" },
+      { "season": "1966/67", "club": "c1139-1904" },
+      { "season": "1967/68", "club": "c1700-1885" },
+      { "season": "1968/69", "club": "c1139-1904" },
+      { "season": "1969/70", "club": "c1139-1904" },
+      { "season": "1970/71", "club": "c1767-1931", "apps": 35, "goals": 11 },
+      { "season": "1971/72", "club": "c1767-1931", "apps": 36, "goals": 14 },
+      { "season": "1972/73", "club": "c1767-1931", "apps": 33, "goals": 14 },
+      { "season": "1973/74", "club": "c1767-1931", "apps": 24, "goals": 3 },
+      { "season": "1974/75", "club": "c0423-1903", "apps": 22, "goals": 2 },
+      { "season": "1975/76", "club": "c0423-1903", "apps": 23, "goals": 3 },
+      { "season": "1976/77", "club": "c1767-1931", "apps": 25, "goals": 4 },
+      { "season": "1977/78", "club": "c1767-1931", "apps": 3, "goals": 0 },
+      { "season": "1978/79", "club": "c1767-1931", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "from": 1969, "to": 1969 },
+      { "team": "NGA", "from": 1970, "to": 1970 },
+      { "team": "NGA", "from": 1969, "to": 1969, "caps": 1, "goals": 0 },
+      { "team": "NGA", "from": 1970, "to": 1970, "caps": 2, "goals": 0 },
+      { "team": "NGA", "from": 1971, "to": 1971, "caps": 1, "goals": 0 },
+      { "team": "NGA", "from": 1972, "to": 1972, "caps": 0, "goals": 0 },
+      { "team": "NGA", "from": 1973, "to": 1973, "caps": 5, "goals": 1 },
+      { "team": "NGA", "from": 1974, "to": 1974, "caps": 4, "goals": 1 },
+      { "team": "NGA", "from": 1975, "to": 1975, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FCG" }
+  }
+}

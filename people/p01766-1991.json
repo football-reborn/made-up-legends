@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Iddrisu Aidoo", "given": "Iddrisu", "family": "Aidoo" },
+  "born": "1991",
+  "nationality": "GHA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2014,
+    "mainClub": "c0467-1896",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 156,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2009", "clubName": "Pyeonghwa United", "apps": 6, "goals": 0 },
+      { "season": "2010", "clubName": "Pyeonghwa United", "apps": 10, "goals": 2 },
+      { "season": "2011", "club": "c0340-2016", "apps": 22, "goals": 2 },
+      { "season": "2012", "club": "c0340-2016", "apps": 17, "goals": 0 },
+      { "season": "2013", "club": "c0340-2016", "apps": 21, "goals": 1 },
+      { "season": "2014", "club": "c0340-2016", "apps": 29, "goals": 1 },
+      { "season": "2015", "club": "c0340-2016", "apps": 33, "goals": 1 },
+      { "season": "2016", "club": "c0340-2016", "apps": 31, "goals": 0 },
+      { "season": "2017", "club": "c0340-2016", "apps": 23, "goals": 1 },
+      { "season": "2017/18", "club": "c0467-1896", "apps": 25, "goals": 1 },
+      { "season": "2018/19", "club": "c0467-1896", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GHA", "squad": "U17", "from": 2007, "to": 2007 },
+      { "team": "GHA", "squad": "U20", "from": 2010, "to": 2010 },
+      { "team": "GHA", "squad": "U20", "from": 2011, "to": 2011 },
+      { "team": "GHA", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GHZ" }
+  }
+}

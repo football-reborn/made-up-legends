@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Ryan van Tongeren", "given": "Ryan", "family": "van Tongeren" },
+  "born": "1978",
+  "nationality": "NED",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2006,
+    "mainClub": "c0720-1879",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1997/98", "club": "c0621-1886", "apps": 36, "goals": 11 },
+      { "season": "1998/99", "club": "c0621-1886", "apps": 15, "goals": 3 },
+      { "season": "1999/00", "club": "c0621-1886", "apps": 22, "goals": 1 },
+      { "season": "2000/01", "club": "c0720-1879", "apps": 15, "goals": 3 },
+      { "season": "2001/02", "club": "c0720-1879", "apps": 26, "goals": 8 },
+      { "season": "2002/03", "club": "c0720-1879", "apps": 36, "goals": 14 },
+      { "season": "2003/04", "club": "c0720-1879", "apps": 33, "goals": 6 },
+      { "season": "2004/05", "club": "c0720-1879", "apps": 20, "goals": 7 },
+      { "season": "2005/06", "club": "c1240-1880" },
+      { "season": "2006/07", "club": "c1240-1880" },
+      { "season": "2007/08", "club": "c1240-1880" },
+      { "season": "2008/09", "club": "c1354-1914" },
+      { "season": "2009/10", "clubName": "Taumirim FC" },
+      { "season": "2009/10", "clubName": "Alvaouro FC" },
+      { "season": "2010/11", "club": "c0702-1880" },
+      { "season": "2011/12", "club": "c0702-1880" },
+      { "season": "2012/13", "clubName": "Nishimura City" },
+      { "season": "2013/14", "clubName": "Sporting Minazawa" },
+      { "season": "2014/15", "clubName": "Sporting Tave" },
+      { "season": "2014/15", "clubName": "União Santães" },
+      { "season": "2015/16", "clubName": "Alvaouro FC" },
+      { "season": "2015/16", "clubName": "Étoile Khor Qamar" },
+      { "season": "2017/18", "clubName": "União Santães", "apps": 3, "goals": 1 },
+      { "season": "2017/18", "clubName": "Takata City" },
+      { "season": "2018/19", "clubName": "Sárháza Vasutas" },
+      { "season": "2019/20", "clubName": "Sárháza Vasutas" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U18", "from": 1997, "to": 1997 },
+      { "team": "NED", "squad": "U19", "from": 1997, "to": 1997 },
+      { "team": "NED", "squad": "U21", "from": 1998, "to": 1998 },
+      { "team": "NED", "squad": "U21", "from": 1999, "to": 1999 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HXG" }
+  }
+}

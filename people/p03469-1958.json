@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Roman Szczotka", "given": "Roman", "family": "Szczotka" },
+  "born": "1958",
+  "nationality": "POL",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1986,
+    "mainClub": "c0933-1926",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 61,
+        "longPassing": 23,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 118,
+        "balance": 80,
+        "strength": 137,
+        "stamina": 80,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 7,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 42,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 99,
+        "sweeping": 42,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1979/80", "club": "c0933-1926" },
+      { "season": "1980/81", "club": "c0933-1926" },
+      { "season": "1981/82", "club": "c0933-1926" },
+      { "season": "1982/83", "club": "c0933-1926" },
+      { "season": "1983/84", "club": "c0933-1926" },
+      { "season": "1984/85", "club": "c0933-1926" },
+      { "season": "1985/86", "club": "c0933-1926" },
+      { "season": "1986/87", "club": "c0852-1928" },
+      { "season": "1987/88", "club": "c0852-1928" },
+      { "season": "1988/89", "club": "c0852-1928" },
+      { "season": "1989/90", "club": "c0852-1928" },
+      { "season": "1990/91", "club": "c0852-1928" },
+      { "season": "1991/92", "club": "c0483-1930" },
+      { "season": "1992/93", "club": "c0483-1930" },
+      { "season": "1993/94", "club": "c0483-1930" },
+      { "season": "1994/95", "club": "c0109-1909" },
+      { "season": "1996/97", "club": "c0932-1912" }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 1983, "to": 1983 },
+      { "team": "POL", "from": 1984, "to": 1984 },
+      { "team": "POL", "from": 1985, "to": 1985 },
+      { "team": "POL", "from": 1986, "to": 1986 },
+      { "team": "POL", "from": 1987, "to": 1987 },
+      { "team": "POL", "from": 1988, "to": 1988 },
+      { "team": "POL", "from": 1989, "to": 1989 },
+      { "team": "POL", "from": 1990, "to": 1990 },
+      { "team": "POL", "from": 1991, "to": 1991 },
+      { "team": "POL", "from": 1992, "to": 1992 },
+      { "team": "POL", "from": 1993, "to": 1993 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ILV" }
+  }
+}

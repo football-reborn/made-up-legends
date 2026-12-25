@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Patrick Asamoah", "given": "Patrick", "family": "Asamoah" },
+  "born": "1969",
+  "nationality": "GHA",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1995,
+    "mainClub": "c0597-1997",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 250,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 232,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 232,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 250,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1988/89", "club": "c0746-1916" },
+      { "season": "1989/90", "club": "c0746-1916" },
+      { "season": "1990/91", "club": "c0746-1916" },
+      { "season": "1991/92", "club": "c1802-1917" },
+      { "season": "1992/93", "club": "c1802-1917" },
+      { "season": "1993/94", "club": "c0597-1997", "apps": 33, "goals": 4 },
+      { "season": "1994/95", "club": "c0597-1997", "apps": 29, "goals": 1 },
+      { "season": "1995/96", "club": "c0597-1997", "apps": 32, "goals": 1 },
+      { "season": "1996/97", "club": "c0597-1997", "apps": 18, "goals": 1 },
+      { "season": "1997/98", "club": "c0436-1891" },
+      { "season": "1998/99", "club": "c1286-1914" },
+      { "season": "1999/00", "club": "c1286-1914" },
+      { "season": "2000/01", "club": "c1815-1882", "apps": 16, "goals": 0 },
+      { "season": "2001/02", "club": "c1815-1882", "apps": 0, "goals": 0 },
+      { "season": "2002/03", "club": "c0597-1997" },
+      { "season": "2003/04", "club": "c0597-1997" },
+      { "season": "2004/05", "club": "c0597-1997" }
+    ],
+    "nationalTeam": [
+      { "team": "GHA", "squad": "U21", "from": 1989, "to": 1989 },
+      { "team": "GHA", "squad": "U21", "from": 1990, "to": 1990 },
+      { "team": "GHA", "squad": "U21", "from": 1991, "to": 1991 },
+      { "team": "GHA", "from": 1993, "to": 1993, "caps": 1, "goals": 0 },
+      { "team": "GHA", "from": 1994, "to": 1994 },
+      { "team": "GHA", "from": 1995, "to": 1995, "caps": 1, "goals": 1 },
+      { "team": "GHA", "from": 1996, "to": 1996, "caps": 3, "goals": 1 },
+      { "team": "GHA", "from": 1997, "to": 1997, "caps": 12, "goals": 1 },
+      { "team": "GHA", "from": 1998, "to": 1998, "caps": 10, "goals": 1 },
+      { "team": "GHA", "from": 1999, "to": 1999, "caps": 13, "goals": 0 },
+      { "team": "GHA", "from": 2000, "to": 2000, "caps": 10, "goals": 0 },
+      { "team": "GHA", "from": 2001, "to": 2001, "caps": 5, "goals": 0 },
+      { "team": "GHA", "from": 2002, "to": 2002, "caps": 6, "goals": 1 },
+      { "team": "GHA", "from": 2003, "to": 2003, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WBI" }
+  }
+}

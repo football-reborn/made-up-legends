@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Michael Bornholt", "given": "Michael", "family": "Bornholt" },
+  "born": "1886",
+  "nationality": "DEN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1911,
+    "mainClub": "c1839-1925",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1904", "club": "c1101-1911" },
+      { "season": "1905", "club": "c1101-1911" },
+      { "season": "1905", "club": "c0130" },
+      { "season": "1906", "clubName": "Borussia Kirchingen" },
+      { "season": "1907", "club": "c1101-1911" },
+      { "season": "1907", "clubName": "Borussia Kirchingen" },
+      { "season": "1908", "club": "c1839-1925" },
+      { "season": "1909", "club": "c1839-1925" },
+      { "season": "1910", "club": "c1839-1925" },
+      { "season": "1911", "club": "c1839-1925" },
+      { "season": "1912", "club": "c1839-1925" },
+      { "season": "1913", "club": "c1839-1925" },
+      { "season": "1914", "club": "c1839-1925" },
+      { "season": "1915/16", "club": "c0868-1897", "apps": 20, "goals": 5 },
+      { "season": "1916/17", "club": "c0868-1897", "apps": 23, "goals": 6 },
+      { "season": "1917/18", "club": "c0868-1897", "apps": 20, "goals": 3 },
+      { "season": "1919", "club": "c0221-1912" },
+      { "season": "1920", "club": "c0221-1912" },
+      { "season": "1921", "club": "c0221-1912" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 1911, "to": 1911, "caps": 3, "goals": 0 },
+      { "team": "DEN", "from": 1912, "to": 1912, "caps": 4, "goals": 0 },
+      { "team": "DEN", "from": 1913, "to": 1913, "caps": 3, "goals": 1 },
+      { "team": "DEN", "from": 1914, "to": 1914, "caps": 3, "goals": 1 },
+      { "team": "DEN", "from": 1915, "to": 1915 },
+      { "team": "DEN", "from": 1916, "to": 1916 },
+      { "team": "DEN", "from": 1917, "to": 1917 },
+      { "team": "DEN", "from": 1918, "to": 1918 },
+      { "team": "DEN", "from": 1919, "to": 1919 },
+      { "team": "DEN", "from": 1920, "to": 1920, "caps": 0, "goals": 0 }
+    ]
+  },
+  "referee": {},
+  "extensions": {
+    "footballReborn": { "dnaCode": "BYR" }
+  }
+}

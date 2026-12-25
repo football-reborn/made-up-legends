@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Bogdan Stoica", "given": "Bogdan", "family": "Stoica" },
+  "born": "1994",
+  "nationality": "ROU",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "c0202-1880",
+    "categories": {
+      "technical": 99,
+      "physical": 118,
+      "mental": 99,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 118,
+        "crossing": 61,
+        "heading": 156,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 118,
+        "agility": 80,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 80,
+        "anticipation": 99,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 118,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 80,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "c0280-1902" },
+      { "season": "2010/11", "club": "c0280-1902" },
+      { "season": "2011/12", "club": "c0280-1902" },
+      { "season": "2012/13", "club": "c0280-1902" },
+      { "season": "2013/14", "club": "c0280-1902" },
+      { "season": "2014/15", "club": "c0280-1902" },
+      { "season": "2015/16", "club": "c0280-1902" },
+      { "season": "2016/17", "club": "c1200-1934", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "clubName": "AE Kalaaki", "apps": 5, "goals": 3 },
+      { "season": "2017/18", "club": "c1200-1934", "apps": 32, "goals": 0 },
+      { "season": "2018/19", "club": "c1251-1930", "apps": 13, "goals": 0 },
+      { "season": "2019/20", "club": "c0676-1901", "apps": 30, "goals": 3 },
+      { "season": "2020/21", "club": "c0676-1901", "apps": 23, "goals": 4 },
+      { "season": "2021/22", "club": "c0202-1880", "apps": 15, "goals": 3 },
+      { "season": "2021/22", "club": "c0676-1901", "apps": 14, "goals": 2 },
+      { "season": "2022/23", "club": "c0202-1880", "apps": 35, "goals": 3 },
+      { "season": "2023/24", "club": "c0202-1880", "apps": 33, "goals": 2 },
+      { "season": "2024/25", "club": "c0202-1880", "apps": 34, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "ROU", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "ROU", "from": 2020, "to": 2020, "caps": 2, "goals": 1 },
+      { "team": "ROU", "from": 2021, "to": 2021, "caps": 1, "goals": 1 },
+      { "team": "ROU", "from": 2022, "to": 2022, "caps": 2, "goals": 0 },
+      { "team": "ROU", "from": 2023, "to": 2023, "caps": 4, "goals": 0 },
+      { "team": "ROU", "from": 2024, "to": 2024, "caps": 9, "goals": 0 },
+      { "team": "ROU", "from": 2025, "to": 2025, "caps": 10, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZZM" }
+  }
+}

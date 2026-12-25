@@ -1,0 +1,17 @@
+{
+  "name": "Yenipınar FK",
+  "shortName": "YEP",
+  "country": "TUR",
+  "founded": "1901",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "aper" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" },
+      "away": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Lupina Cygnorum", "cloneShortName": "BCU" }
+  }
+}

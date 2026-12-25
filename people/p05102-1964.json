@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Petre Rusnac", "given": "Petre", "family": "Rusnac" },
+  "born": "1964",
+  "nationality": "ROU",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1990,
+    "mainClub": "c0489-1930",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 156,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1982/83", "club": "c1688-1900" },
+      { "season": "1983/84", "club": "c1688-1900" },
+      { "season": "1984/85", "club": "c1688-1900" },
+      { "season": "1984/85", "club": "c0623-1899" },
+      { "season": "1984/85", "club": "c1291-1901" },
+      { "season": "1985/86", "club": "c1688-1900" },
+      { "season": "1986/87", "club": "c1688-1900" },
+      { "season": "1987/88", "club": "c1688-1900" },
+      { "season": "1988/89", "club": "c0457-1947", "apps": 21, "goals": 4 },
+      { "season": "1989/90", "club": "c0457-1947", "apps": 2, "goals": 0 },
+      { "season": "1990/91", "club": "c0489-1930" },
+      { "season": "1991/92", "club": "c1640-1904" },
+      { "season": "1992/93", "club": "c1640-1904" },
+      { "season": "1993/94", "club": "c1647-1906" },
+      { "season": "1994/95", "club": "c1647-1906" },
+      { "season": "1995/96", "club": "c1647-1906" },
+      { "season": "1996/97", "club": "c1647-1906" },
+      { "season": "1997/98", "club": "c1291-1901" },
+      { "season": "1997/98", "clubName": "Associação Olielo" }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "from": 1987, "to": 1987, "caps": 7, "goals": 2 },
+      { "team": "ROU", "from": 1988, "to": 1988, "caps": 12, "goals": 1 },
+      { "team": "ROU", "from": 1989, "to": 1989, "caps": 9, "goals": 1 },
+      { "team": "ROU", "from": 1990, "to": 1990, "caps": 1, "goals": 0 },
+      { "team": "ROU", "from": 1991, "to": 1991, "caps": 4, "goals": 0 }
+    ]
+  },
+  "coach": {
+    "stature": 137,
+    "formation": "3-4-2-1",
+    "otherFormations": ["4-2-3-1"],
+    "characteristics": { "mentality": 3, "developing": -1, "motivating": -1 },
+    "spells": [
+      { "team": "c0667-1930", "from": 2005, "to": 2008 },
+      { "team": "c1349-1941", "from": 2008, "to": 2009 },
+      { "team": "c1563-1898", "from": 2009, "to": 2010 },
+      { "team": "c0778-1971", "from": 2010, "to": 2013 },
+      { "team": "UKR", "from": 2013, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MCH" }
+  }
+}

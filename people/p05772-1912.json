@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Idriz Hadžiomerović", "given": "Idriz", "family": "Hadžiomerović" },
+  "born": "1912",
+  "nationality": "YUG",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1934,
+    "mainClub": "c0994-1908",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 232,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 156,
+        "gameReading": 232,
+        "tacticalDiscipline": 175,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 232,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1930", "club": "c0815-1994" },
+      { "season": "1931/32", "clubName": "Longhai FC", "apps": 12, "goals": 3 },
+      { "season": "1931/32", "clubName": "Atletico Keri" },
+      { "season": "1932/33", "club": "c1722-2002" },
+      { "season": "1933/34", "club": "c1722-2002" },
+      { "season": "1934", "club": "c1360-1910" },
+      { "season": "1935", "club": "c1360-1910" },
+      { "season": "1935/36", "club": "c0989-1959", "apps": 19, "goals": 4 },
+      { "season": "1936/37", "club": "c0489-1930" },
+      { "season": "1937", "club": "c0700-1889" },
+      { "season": "1938", "club": "c0700-1889" },
+      { "season": "1938", "clubName": "Union Sportive Sowadu", "apps": 6, "goals": 1 },
+      { "season": "1938/39", "club": "c0994-1908" },
+      { "season": "1939/40", "club": "c0994-1908" },
+      { "season": "1940/41", "club": "c0994-1908" },
+      { "season": "1941/42", "club": "c1524-1939", "apps": 7, "goals": 1 },
+      { "season": "1941/42", "clubName": "Baihai FC", "apps": 9, "goals": 2 },
+      { "season": "1942/43", "club": "c0510-1917", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "from": 1931, "to": 1931, "caps": 3, "goals": 0 },
+      { "team": "YUG", "from": 1932, "to": 1932, "caps": 4, "goals": 0 },
+      { "team": "YUG", "from": 1933, "to": 1933, "caps": 1, "goals": 1 },
+      { "team": "YUG", "from": 1934, "to": 1934, "caps": 5, "goals": 5 },
+      { "team": "YUG", "from": 1935, "to": 1935, "caps": 11, "goals": 8 },
+      { "team": "YUG", "from": 1936, "to": 1936, "caps": 6, "goals": 0 },
+      { "team": "YUG", "from": 1937, "to": 1937, "caps": 6, "goals": 3 },
+      { "team": "YUG", "from": 1938, "to": 1938, "caps": 1, "goals": 1 },
+      { "team": "YUG", "from": 1939, "to": 1939, "caps": 5, "goals": 2 },
+      { "team": "YUG", "from": 1940, "to": 1940, "caps": 3, "goals": 0 },
+      { "team": "YUG", "from": 1941, "to": 1941, "caps": 2, "goals": 0 },
+      { "team": "YUG", "from": 1942, "to": 1942 },
+      { "team": "YUG", "from": 1943, "to": 1943, "caps": 2, "goals": 1 },
+      { "team": "YUG", "squad": "U20", "from": 1932, "to": 1932 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HGG" }
+  }
+}

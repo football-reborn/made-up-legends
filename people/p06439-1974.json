@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Johnny Holst-Bramsen", "given": "Johnny", "family": "Holst-Bramsen" },
+  "born": "1974",
+  "nationality": "DEN",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2000,
+    "mainClub": "c0968-1989",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 194,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1992", "club": "c0968-1989", "apps": 20, "goals": 1 },
+      { "season": "1993", "club": "c0968-1989", "apps": 22, "goals": 0 },
+      { "season": "1994", "club": "c0968-1989", "apps": 26, "goals": 2 },
+      { "season": "1995", "club": "c0968-1989", "apps": 30, "goals": 2 },
+      { "season": "1996", "club": "c0968-1989", "apps": 30, "goals": 1 },
+      { "season": "1997", "club": "c0968-1989", "apps": 23, "goals": 0 },
+      { "season": "1998", "club": "c0968-1989", "apps": 3, "goals": 0 },
+      { "season": "1999", "club": "c0968-1989", "apps": 34, "goals": 0 },
+      { "season": "2000", "club": "c0968-1989", "apps": 31, "goals": 1 },
+      { "season": "2001", "club": "c0968-1989", "apps": 33, "goals": 4 },
+      { "season": "2002", "club": "c0968-1989", "apps": 27, "goals": 0 },
+      { "season": "2003", "club": "c0968-1989", "apps": 25, "goals": 1 },
+      { "season": "2004", "club": "c0968-1989", "apps": 21, "goals": 0 },
+      { "season": "2005", "club": "c0543-1964", "apps": 22, "goals": 0 },
+      { "season": "2006", "club": "c0715-1999", "apps": 32, "goals": 1 },
+      { "season": "2007", "club": "c0519-2008", "apps": 8, "goals": 0 },
+      { "season": "2008", "club": "c0519-2008", "apps": 6, "goals": 0 },
+      { "season": "2009", "clubName": "Zvezda Radoin", "apps": 1, "goals": 0 },
+      { "season": "2010", "clubName": "Gimnasia Talamonte", "apps": 20, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 1992, "to": 1992, "caps": 2, "goals": 0 },
+      { "team": "DEN", "from": 1993, "to": 1993, "caps": 1, "goals": 1 },
+      { "team": "DEN", "from": 1994, "to": 1994, "caps": 1, "goals": 0 },
+      { "team": "DEN", "from": 1995, "to": 1995, "caps": 1, "goals": 0 },
+      { "team": "DEN", "from": 1996, "to": 1996, "caps": 9, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HEL" }
+  }
+}

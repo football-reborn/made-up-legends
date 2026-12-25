@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Hugo Rguig", "given": "Hugo", "family": "Rguig" },
+  "born": "1963",
+  "nationality": "FRA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1989,
+    "mainClub": "c1560-1883",
+    "categories": {
+      "technical": 213,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 213,
+        "shortPassing": 250,
+        "longPassing": 232,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1982/83", "club": "c1307-1905" },
+      { "season": "1983/84", "club": "c1307-1905" },
+      { "season": "1984/85", "club": "c1560-1883", "apps": 26, "goals": 13 },
+      { "season": "1985/86", "club": "c1560-1883", "apps": 24, "goals": 6 },
+      { "season": "1986", "club": "c1560-1883", "apps": 8, "goals": 3 },
+      { "season": "1987", "club": "c1560-1883", "apps": 18, "goals": 2 },
+      { "season": "1988", "club": "c1560-1883", "apps": 23, "goals": 7 },
+      { "season": "1989", "club": "c1560-1883", "apps": 25, "goals": 9 },
+      { "season": "1990", "club": "c1560-1883", "apps": 24, "goals": 4 },
+      { "season": "1991", "club": "c1560-1883", "apps": 29, "goals": 7 },
+      { "season": "1992", "club": "c1560-1883", "apps": 30, "goals": 8 },
+      { "season": "1993/94", "club": "c1560-1883", "apps": 15, "goals": 3 },
+      { "season": "1994/95", "club": "c0957-1952", "apps": 23, "goals": 1 },
+      { "season": "1995/96", "club": "c0957-1952", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1983, "to": 1983 },
+      { "team": "FRA", "from": 1984, "to": 1984 },
+      { "team": "FRA", "from": 1985, "to": 1985 },
+      { "team": "FRA", "from": 1986, "to": 1986 },
+      { "team": "FRA", "from": 1987, "to": 1987 },
+      { "team": "FRA", "from": 1988, "to": 1988 },
+      { "team": "FRA", "from": 1989, "to": 1989 },
+      { "team": "FRA", "from": 1990, "to": 1990 },
+      { "team": "FRA", "from": 1991, "to": 1991 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HWW" }
+  }
+}

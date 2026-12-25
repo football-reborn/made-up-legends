@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Petr Hrubeček", "given": "Petr", "family": "Hrubeček" },
+  "born": "1994",
+  "nationality": "CZE",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2017,
+    "mainClub": "c0717-1877",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c0717-1877", "apps": 2, "goals": 0 },
+      { "season": "2018/19", "club": "c0717-1877", "apps": 3, "goals": 0 },
+      { "season": "2019/20", "club": "c0717-1877", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "club": "c1510-1894", "apps": 13, "goals": 0 },
+      { "season": "2019/20", "club": "c0080-1889", "apps": 10, "goals": 0 },
+      { "season": "2020/21", "club": "c0717-1877", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c0204-1878", "apps": 20, "goals": 1 },
+      { "season": "2021/22", "club": "c0204-1878", "apps": 38, "goals": 4 },
+      { "season": "2022/23", "club": "c0880-1880", "apps": 33, "goals": 4 },
+      { "season": "2023/24", "club": "c0880-1880", "apps": 30, "goals": 2 },
+      { "season": "2024/25", "club": "c0437-1888", "apps": 21, "goals": 0 },
+      { "season": "2025/26", "club": "c0437-1888", "apps": 2, "goals": 1 },
+      { "season": "2026/27", "club": "c0437-1888", "apps": 2, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2024, "to": 2024, "caps": 1, "goals": 2 },
+      { "team": "CZE", "from": 2025, "to": 2025, "caps": 10, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FAY" }
+  }
+}

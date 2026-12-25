@@ -1,0 +1,17 @@
+{
+  "name": "Marford Town",
+  "shortName": "MAD",
+  "country": "AUS",
+  "founded": "2006",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "fons" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" },
+      "away": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Sabacum Aquilarum", "cloneShortName": "SBC" }
+  }
+}

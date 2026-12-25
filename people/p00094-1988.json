@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Garry Hunt", "given": "Garry", "family": "Hunt" },
+  "born": "1988",
+  "nationality": "ENG",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2016,
+    "mainClub": "c1567-1883",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2005/06", "club": "c1567-1883", "apps": 0, "goals": 0 },
+      { "season": "2006/07", "club": "c1567-1883", "apps": 0, "goals": 0 },
+      { "season": "2007/08", "club": "c1567-1883", "apps": 1, "goals": 0 },
+      { "season": "2008/09", "club": "c1567-1883", "apps": 13, "goals": 0 },
+      { "season": "2009/10", "club": "c1567-1883", "apps": 34, "goals": 3 },
+      { "season": "2010/11", "club": "c1567-1883", "apps": 39, "goals": 1 },
+      { "season": "2011/12", "club": "c1567-1883", "apps": 24, "goals": 1 },
+      { "season": "2012/13", "club": "c1567-1883", "apps": 39, "goals": 4 },
+      { "season": "2013/14", "club": "c1567-1883", "apps": 26, "goals": 0 },
+      { "season": "2014/15", "club": "c1567-1883", "apps": 24, "goals": 4 },
+      { "season": "2015/16", "club": "c1567-1883", "apps": 7, "goals": 0 },
+      { "season": "2016/17", "club": "c0437-1888" },
+      { "season": "2017/18", "club": "c0437-1888" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TFF" }
+  }
+}

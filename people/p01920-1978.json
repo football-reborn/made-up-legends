@@ -1,0 +1,148 @@
+{
+  "name": { "known": "Leander Truyen", "given": "Leander", "family": "Truyen" },
+  "born": "1978",
+  "nationality": "BEL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 4 },
+      { "position": "RDM", "level": 4 },
+      { "position": "CDF", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2004,
+    "mainClub": "c0475-1926",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 250,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 250,
+        "longPassing": 250,
+        "crossing": 156,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 213,
+        "strength": 250,
+        "stamina": 232,
+        "elevation": 232,
+        "reactions": 250,
+        "flexibility": 213,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 232,
+        "leadership": 250,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 250,
+        "bravery": 250,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 232,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 250,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 118,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1996", "clubName": "Mokryeong City" },
+      { "season": "1996", "clubName": "Mokri SC" },
+      { "season": "1997", "clubName": "Mokri SC" },
+      { "season": "1998", "clubName": "Sporting Lindale", "apps": 14, "goals": 0 },
+      { "season": "1999", "clubName": "Mokri SC", "apps": 29, "goals": 1 },
+      { "season": "2000", "clubName": "Mokri SC", "apps": 30, "goals": 3 },
+      { "season": "2001", "clubName": "Mokri SC", "apps": 18, "goals": 3 },
+      { "season": "2001", "club": "c0340-2016", "apps": 17, "goals": 4 },
+      { "season": "2002", "club": "c0340-2016", "apps": 24, "goals": 4 },
+      { "season": "2003", "club": "c0340-2016", "apps": 26, "goals": 4 },
+      { "season": "2003/04", "club": "c0475-1926", "apps": 38, "goals": 6 },
+      { "season": "2004/05", "club": "c0475-1926", "apps": 37, "goals": 5 },
+      { "season": "2005/06", "club": "c0475-1926", "apps": 36, "goals": 6 },
+      { "season": "2006/07", "club": "c1033-1876", "apps": 12, "goals": 1 },
+      { "season": "2007/08", "club": "c0453-1961", "apps": 33, "goals": 2 },
+      { "season": "2008/09", "club": "c0453-1961", "apps": 30, "goals": 0 },
+      { "season": "2009", "club": "c0686-1898", "apps": 20, "goals": 3 },
+      { "season": "2010", "club": "c0686-1898", "apps": 23, "goals": 2 },
+      { "season": "2011", "club": "c1476-1906", "apps": 40, "goals": 5 },
+      { "season": "2012", "club": "c1476-1906", "apps": 42, "goals": 3 },
+      { "season": "2013", "club": "c1476-1906", "apps": 25, "goals": 3 },
+      { "season": "2014", "club": "c0340-2016", "apps": 27, "goals": 0 },
+      { "season": "2015", "club": "c0340-2016", "apps": 26, "goals": 1 },
+      { "season": "2016", "clubName": "Bankello Harriers", "apps": 25, "goals": 2 },
+      { "season": "2017", "clubName": "Bankello Harriers", "apps": 34, "goals": 2 },
+      { "season": "2018", "club": "c0340-2016", "apps": 17, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 2001, "to": 2001, "caps": 3, "goals": 0 },
+      { "team": "BEL", "from": 2002, "to": 2002, "caps": 9, "goals": 0 },
+      { "team": "BEL", "from": 2003, "to": 2003, "caps": 15, "goals": 4 },
+      { "team": "BEL", "from": 2004, "to": 2004, "caps": 7, "goals": 3 },
+      { "team": "BEL", "from": 2005, "to": 2005, "caps": 12, "goals": 2 },
+      { "team": "BEL", "from": 2006, "to": 2006, "caps": 13, "goals": 3 },
+      { "team": "BEL", "from": 2007, "to": 2007, "caps": 18, "goals": 4 },
+      { "team": "BEL", "from": 2008, "to": 2008, "caps": 6, "goals": 1 },
+      { "team": "BEL", "from": 2009, "to": 2009, "caps": 5, "goals": 0 },
+      { "team": "BEL", "from": 2010, "to": 2010, "caps": 2, "goals": 1 },
+      { "team": "BEL", "from": 2012, "to": 2012, "caps": 4, "goals": 0 },
+      { "team": "BEL", "from": 2013, "to": 2013, "caps": 6, "goals": 0 },
+      { "team": "BEL", "from": 2014, "to": 2014, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QHV" }
+  }
+}

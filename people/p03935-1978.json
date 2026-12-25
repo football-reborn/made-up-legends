@@ -1,0 +1,147 @@
+{
+  "name": { "known": "Fernando Fraser", "given": "Fernando", "family": "Fraser" },
+  "born": "1978",
+  "nationality": "CHI",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RFW", "level": 2 },
+      { "position": "CAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2001,
+    "mainClub": "c0019-1899",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 232,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 232,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 232,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1993", "club": "c0465-1927", "apps": 12, "goals": 2 },
+      { "season": "1994", "club": "c0465-1927", "apps": 10, "goals": 3 },
+      { "season": "1995", "club": "c0465-1927", "apps": 19, "goals": 9 },
+      { "season": "1996", "club": "c0465-1927", "apps": 26, "goals": 11 },
+      { "season": "1997", "club": "c0465-1927", "apps": 11, "goals": 8 },
+      { "season": "1997/98", "club": "c0248-1927", "apps": 33, "goals": 8 },
+      { "season": "1998/99", "club": "c0248-1927", "apps": 37, "goals": 4 },
+      { "season": "1999/00", "club": "c0248-1927", "apps": 36, "goals": 18 },
+      { "season": "2000/01", "club": "c0019-1899", "apps": 33, "goals": 8 },
+      { "season": "2001/02", "club": "c0019-1899", "apps": 27, "goals": 8 },
+      { "season": "2002/03", "club": "c0019-1899", "apps": 33, "goals": 11 },
+      { "season": "2003/04", "club": "c0019-1899", "apps": 31, "goals": 13 },
+      { "season": "2004/05", "club": "c1799-1910", "apps": 28, "goals": 20 },
+      { "season": "2005/06", "club": "c1799-1910", "apps": 28, "goals": 16 },
+      { "season": "2006/07", "club": "c1799-1910", "apps": 20, "goals": 8 },
+      { "season": "2007/08", "club": "c1286-1914", "apps": 17, "goals": 3 },
+      { "season": "2008/09", "club": "c0218-1937", "apps": 35, "goals": 7 },
+      { "season": "2009", "club": "c0633-1897", "apps": 15, "goals": 5 },
+      { "season": "2010", "club": "c0633-1897", "apps": 22, "goals": 13 },
+      { "season": "2011", "club": "c0633-1897", "apps": 22, "goals": 5 },
+      { "season": "2012", "club": "c0633-1897", "goals": 2 },
+      { "season": "2013", "club": "c0633-1897", "goals": 1 },
+      { "season": "2014", "clubName": "US Boisignac", "apps": 13, "goals": 1 },
+      { "season": "2015", "club": "c0633-1897", "apps": 11, "goals": 1 },
+      { "season": "2016", "club": "c0633-1897", "apps": 4, "goals": 0 },
+      { "season": "2017/18", "club": "c0288-1918" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "squad": "U20", "from": 1995, "to": 1995 },
+      { "team": "CHI", "from": 1996, "to": 1996, "caps": 5, "goals": 1 },
+      { "team": "CHI", "from": 1997, "to": 1997 },
+      { "team": "CHI", "from": 1998, "to": 1998 },
+      { "team": "CHI", "from": 1999, "to": 1999, "caps": 5, "goals": 0 },
+      { "team": "CHI", "from": 2000, "to": 2000, "caps": 1, "goals": 2 },
+      { "team": "CHI", "from": 2001, "to": 2001, "caps": 12, "goals": 9 },
+      { "team": "CHI", "from": 2002, "to": 2002, "caps": 7, "goals": 0 },
+      { "team": "CHI", "from": 2003, "to": 2003 },
+      { "team": "CHI", "from": 2004, "to": 2004 },
+      { "team": "CHI", "from": 2005, "to": 2005, "caps": 9, "goals": 5 },
+      { "team": "CHI", "from": 2006, "to": 2006 },
+      { "team": "CHI", "from": 2007, "to": 2007, "caps": 7, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UNU" }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Bert Hughes", "given": "Bert", "family": "Hughes" },
+  "born": "1994",
+  "nationality": "WAL",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2020,
+    "mainClub": "c0494-1906",
+    "categories": {
+      "technical": 156,
+      "physical": 213,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c0494-1906", "apps": 1, "goals": 1 },
+      { "season": "2019/20", "club": "c0494-1906", "apps": 26, "goals": 3 },
+      { "season": "2020/21", "club": "c0078-1908", "apps": 24, "goals": 7 },
+      { "season": "2021/22", "club": "c0078-1908", "apps": 28, "goals": 5 },
+      { "season": "2022/23", "club": "c0078-1908", "apps": 4, "goals": 0 },
+      { "season": "2022/23", "club": "c1696-1946", "apps": 28, "goals": 5 },
+      { "season": "2023/24", "club": "c1696-1946", "apps": 6, "goals": 0 },
+      { "season": "2024/25", "club": "c1696-1946", "apps": 11, "goals": 0 },
+      { "season": "2025/26", "club": "c1696-1946", "apps": 12, "goals": 3 },
+      { "season": "2025", "club": "c1235-1999", "apps": 15, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "WAL", "from": 2019, "to": 2019, "caps": 4, "goals": 0 },
+      { "team": "WAL", "from": 2021, "to": 2021, "caps": 3, "goals": 1 },
+      { "team": "WAL", "from": 2022, "to": 2022, "caps": 3, "goals": 0 },
+      { "team": "WAL", "from": 2023, "to": 2023, "caps": 4, "goals": 0 },
+      { "team": "WAL", "from": 2025, "to": 2025, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ASN" }
+  }
+}

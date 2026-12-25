@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Michele Locati", "given": "Michele", "family": "Locati" },
+  "born": "1985",
+  "nationality": "ITA",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2012,
+    "mainClub": "c1432-1893",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2004", "club": "c0221-1912" },
+      { "season": "2005", "club": "c0221-1912" },
+      { "season": "2006", "club": "c0221-1912" },
+      { "season": "2007", "club": "c0221-1912" },
+      { "season": "2009", "club": "c1432-1893" },
+      { "season": "2010", "club": "c1432-1893" },
+      { "season": "2010", "club": "c0256-1888" },
+      { "season": "2010", "club": "c0808-1906" },
+      { "season": "2011", "club": "c0691-1900" },
+      { "season": "2012", "club": "c0691-1900" },
+      { "season": "2016", "club": "c0061-1906" },
+      { "season": "2017", "club": "c0061-1906" },
+      { "season": "2018", "club": "c0061-1906" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OKQ" }
+  }
+}

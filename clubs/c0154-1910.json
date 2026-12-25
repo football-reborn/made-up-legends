@@ -1,0 +1,17 @@
+{
+  "name": "Bab Rimal Club",
+  "shortName": "BAB",
+  "country": "EGY",
+  "founded": "1910",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "bordure", "charge": "ancora" },
+  "kits": [
+    {
+      "home": { "shirt": "#50b04a", "shorts": "#1b1712", "socks": "#50b04a" },
+      "away": { "shirt": "#1b1712", "shorts": "#50b04a", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Nervina Leonum", "cloneShortName": "NRN" }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Maximilian Müller", "given": "Maximilian", "family": "Müller" },
+  "born": "1973",
+  "nationality": "GER",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1999,
+    "mainClub": "c0806-1910",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 250,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 232,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 99,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1988", "clubName": "Estudiantes de Miraalta" },
+      { "season": "1989", "clubName": "Estudiantes de Miraalta" },
+      { "season": "1990", "clubName": "Estudiantes de Miraalta" },
+      { "season": "1991", "clubName": "Estudiantes de Miraalta" },
+      { "season": "1992", "clubName": "Estudiantes de Miraalta" },
+      { "season": "1993", "clubName": "Estudiantes de Miraalta" },
+      { "season": "1994", "clubName": "Estudiantes de Miraalta" },
+      { "season": "1994/95", "club": "c1251-1930" },
+      { "season": "1995/96", "club": "c1251-1930" },
+      { "season": "1996/97", "club": "c1251-1930" },
+      { "season": "1997/98", "club": "c1251-1930" },
+      { "season": "1997/98", "club": "c0248-1927", "apps": 29, "goals": 4 },
+      { "season": "1999/00", "club": "c0806-1910", "apps": 31, "goals": 2 },
+      { "season": "2000/01", "club": "c0806-1910", "apps": 24, "goals": 1 },
+      { "season": "2002", "club": "c0238-1929", "apps": 13, "goals": 1 },
+      { "season": "2003", "club": "c0652-1928" },
+      { "season": "2004", "club": "c0652-1928" },
+      { "season": "2005", "club": "c0652-1928" },
+      { "season": "2006", "club": "c0652-1928" },
+      { "season": "2007", "club": "c0652-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1991, "to": 1991 },
+      { "team": "GER", "from": 1992, "to": 1992 },
+      { "team": "GER", "from": 1993, "to": 1993 },
+      { "team": "GER", "from": 1994, "to": 1994 },
+      { "team": "GER", "from": 1995, "to": 1995 },
+      { "team": "GER", "from": 1996, "to": 1996 },
+      { "team": "GER", "from": 1997, "to": 1997 },
+      { "team": "GER", "from": 1998, "to": 1998 },
+      { "team": "GER", "from": 1999, "to": 1999 },
+      { "team": "GER", "from": 2000, "to": 2000 },
+      { "team": "GER", "from": 2001, "to": 2001 },
+      { "team": "GER", "from": 2002, "to": 2002 },
+      { "team": "GER", "from": 2003, "to": 2003 },
+      { "team": "GER", "from": 2004, "to": 2004 },
+      { "team": "GER", "from": 2005, "to": 2005 },
+      { "team": "GER", "from": 2006, "to": 2006 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UFJ" }
+  }
+}

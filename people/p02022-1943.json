@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Sebastian Kucharski", "given": "Sebastian", "family": "Kucharski" },
+  "born": "1943",
+  "nationality": "POL",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1969,
+    "mainClub": "c1163-1925",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 250,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 213,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 250,
+        "vision": 250,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 250,
+        "injuryResistance": 213,
+        "sportsmanship": 232,
+        "roleLearning": 250,
+        "consistency": 213,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1959/60", "club": "c1060-1912" },
+      { "season": "1960/61", "club": "c1060-1912" },
+      { "season": "1961/62", "club": "c1060-1912" },
+      { "season": "1962/63", "club": "c1060-1912" },
+      { "season": "1963/64", "club": "c1060-1912" },
+      { "season": "1964/65", "club": "c1060-1912" },
+      { "season": "1965/66", "club": "c1060-1912" },
+      { "season": "1966/67", "club": "c1060-1912" },
+      { "season": "1967/68", "club": "c1060-1912" },
+      { "season": "1968/69", "club": "c1060-1912" },
+      { "season": "1969/70", "club": "c1060-1912" },
+      { "season": "1970/71", "club": "c1060-1912" },
+      { "season": "1971/72", "club": "c1163-1925" },
+      { "season": "1972/73", "club": "c1163-1925" },
+      { "season": "1973/74", "club": "c1163-1925" },
+      { "season": "1974/75", "club": "c1163-1925" },
+      { "season": "1975/76", "club": "c1163-1925" }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 1965, "to": 1965 },
+      { "team": "POL", "from": 1966, "to": 1966 },
+      { "team": "POL", "from": 1967, "to": 1967 }
+    ]
+  },
+  "coach": {
+    "stature": 213,
+    "formation": "4-3-3",
+    "characteristics": { "mentality": 4, "discipline": -2, "reading": 1, "developing": 2, "motivating": 1 },
+    "spells": [
+      { "team": "c1418-1918", "from": 1983, "to": 1990 },
+      { "team": "c1418-1918", "from": 1991, "to": 1991 },
+      { "team": "c1216-1922", "from": 1991, "to": 1994 },
+      { "teamName": "Polonia Zlatec", "from": 1994, "to": 1994 },
+      { "teamName": "Szentegyház SC", "from": 1995, "to": 1996 },
+      { "team": "SVK", "from": 1996, "to": 2001 },
+      { "team": "c1418-1918", "from": 2006, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZIT" }
+  }
+}

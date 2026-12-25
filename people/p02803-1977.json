@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Petar Mešić", "given": "Petar", "family": "Mešić" },
+  "born": "1977",
+  "nationality": "CRO",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2002,
+    "mainClub": "c1183-1888",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1996/97", "club": "c1736-1957" },
+      { "season": "1997/98", "club": "c1086-1949" },
+      { "season": "1998/99", "club": "c1086-1949" },
+      { "season": "1999/00", "club": "c1183-1888", "apps": 11, "goals": 0 },
+      { "season": "2000/01", "clubName": "Virtus Corvarate", "apps": 9, "goals": 0 },
+      { "season": "2001/02", "club": "c0303-1927", "apps": 14, "goals": 1 },
+      { "season": "2002/03", "clubName": "Sporting Cerouro", "apps": 20, "goals": 1 },
+      { "season": "2003/04", "clubName": "Dunafalva AC" },
+      { "season": "2004/05", "clubName": "Torpedo Starava" },
+      { "season": "2006/07", "clubName": "Sporting Sotakel" },
+      { "season": "2008", "clubName": "Unirea Bisina" },
+      { "season": "2008/09", "clubName": "Asagawa United", "apps": 8, "goals": 0 },
+      { "season": "2009", "club": "c0910-2000" },
+      { "season": "2010/11", "clubName": "Bab Fajr FC" },
+      { "season": "2011/12", "clubName": "Bab Fajr FC" },
+      { "season": "2012/13", "clubName": "Bab Fajr FC" }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "from": 1996, "to": 1996 },
+      { "team": "CRO", "from": 1997, "to": 1997 },
+      { "team": "CRO", "from": 1998, "to": 1998 },
+      { "team": "CRO", "from": 1999, "to": 1999 },
+      { "team": "CRO", "from": 2000, "to": 2000 },
+      { "team": "CRO", "from": 2001, "to": 2001 },
+      { "team": "CRO", "from": 2002, "to": 2002 },
+      { "team": "CRO", "from": 2003, "to": 2003 },
+      { "team": "CRO", "from": 2004, "to": 2004 },
+      { "team": "CRO", "from": 2005, "to": 2005 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FKK" }
+  }
+}

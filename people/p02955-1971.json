@@ -1,0 +1,24 @@
+{
+  "name": { "known": "Fabian Mbarga", "given": "Fabian", "family": "Mbarga" },
+  "born": "1971",
+  "nationality": "SUI",
+  "coach": {
+    "stature": 99,
+    "formation": "3-5-2",
+    "otherFormations": ["4-4-2", "4-1-2-1-2", "4-2-3-1", "5-4-1"],
+    "characteristics": { "mentality": 3, "developing": 1, "motivating": -1 },
+    "spells": [
+      { "team": "c0080-1889", "from": 2010, "to": 2010, "caretaker": true },
+      { "team": "c0080-1889", "from": 2011, "to": 2011, "caretaker": true },
+      { "teamName": "Chimia Roşiia", "from": 2014, "to": 2015 },
+      { "team": "c1689-1927", "from": 2015, "to": 2015 },
+      { "team": "c0080-1889", "from": 2015, "to": 2019 },
+      { "team": "c0509-1919", "from": 2019, "to": 2021 },
+      { "team": "c0567-1871", "from": 2021, "to": 2022 },
+      { "team": "c1811-1904", "from": 2022, "to": 2024 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EOO" }
+  }
+}

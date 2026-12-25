@@ -1,0 +1,114 @@
+{
+  "name": { "known": "John Martin Knudsen", "given": "John", "family": "Martin Knudsen" },
+  "born": "1914",
+  "nationality": "DEN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1935,
+    "mainClub": "c1820-1994",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1939", "club": "c1494-1953" },
+      { "season": "1940", "club": "c1494-1953" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 1939, "to": 1939 },
+      { "team": "DEN", "from": 1940, "to": 1940 },
+      { "team": "DEN", "from": 1941, "to": 1941 },
+      { "team": "DEN", "from": 1942, "to": 1942 },
+      { "team": "DEN", "from": 1943, "to": 1943 },
+      { "team": "DEN", "from": 1944, "to": 1944 },
+      { "team": "DEN", "from": 1945, "to": 1945 },
+      { "team": "DEN", "from": 1946, "to": 1946 },
+      { "team": "DEN", "from": 1947, "to": 1947 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SYE" }
+  }
+}

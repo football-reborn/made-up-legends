@@ -1,0 +1,17 @@
+{
+  "name": "Defensor Navador",
+  "shortName": "NAD",
+  "country": "CHI",
+  "founded": "1960",
+  "colours": { "primary": "#efe6d4", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "luna" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#ecc42a", "socks": "#efe6d4" },
+      "away": { "shirt": "#ecc42a", "shorts": "#efe6d4", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Valventum Draconum", "cloneShortName": "YZU" }
+  }
+}

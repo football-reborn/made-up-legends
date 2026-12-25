@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Mamadou Mondoloni", "given": "Mamadou", "family": "Mondoloni" },
+  "born": "1960",
+  "nationality": "FRA",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1982,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1976/77", "clubName": "Almemar FC" },
+      { "season": "1977/78", "clubName": "Almemar FC" },
+      { "season": "1978/79", "club": "c0640-1924" },
+      { "season": "1979/80", "club": "c0640-1924" },
+      { "season": "1980/81", "club": "c0640-1924" },
+      { "season": "1981/82", "club": "c0280-1902" },
+      { "season": "1982/83", "club": "c0280-1902" },
+      { "season": "1983/84", "club": "c0280-1902" },
+      { "season": "1984/85", "club": "c0280-1902" },
+      { "season": "1985/86", "club": "c0280-1902" },
+      { "season": "1986/87", "club": "c0280-1902" },
+      { "season": "1987/88", "club": "c0280-1902" },
+      { "season": "1988/89", "club": "c0280-1902" },
+      { "season": "1989/90", "club": "c0280-1902" },
+      { "season": "1990/91", "club": "c0280-1902" },
+      { "season": "1991/92", "club": "c0476-1948" },
+      { "season": "1992/93", "club": "c0476-1948" },
+      { "season": "1993/94", "clubName": "Espérance Boiseux", "apps": 29, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "U18", "from": 1978, "to": 1978 },
+      { "team": "FRA", "squad": "U18", "from": 1979, "to": 1979 },
+      { "team": "FRA", "from": 1978, "to": 1978 },
+      { "team": "FRA", "from": 1979, "to": 1979 },
+      { "team": "FRA", "from": 1980, "to": 1980 },
+      { "team": "FRA", "from": 1981, "to": 1981 },
+      { "team": "FRA", "from": 1982, "to": 1982 },
+      { "team": "FRA", "squad": "U23", "from": 1980, "to": 1980 },
+      { "team": "FRA", "squad": "U23", "from": 1981, "to": 1981 },
+      { "team": "FRA", "squad": "U23", "from": 1982, "to": 1982 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PLS" }
+  }
+}

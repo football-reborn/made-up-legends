@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Luis Haegel", "given": "Luis", "family": "Haegel" },
+  "born": "2000",
+  "nationality": "FRA",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2022,
+    "mainClub": "c0625-1890",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 42,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 137,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "c1184-1885", "apps": 5, "goals": 0 },
+      { "season": "2020/21", "club": "c1156-1909", "apps": 13, "goals": 0 },
+      { "season": "2021/22", "club": "c1156-1909", "apps": 26, "goals": 1 },
+      { "season": "2022/23", "club": "c1156-1909", "apps": 35, "goals": 5 },
+      { "season": "2023/24", "club": "c1156-1909", "apps": 37, "goals": 6 },
+      { "season": "2024/25", "club": "c1799-1910", "apps": 33, "goals": 5 },
+      { "season": "2025/26", "club": "c1799-1910", "apps": 4, "goals": 1 },
+      { "season": "2026/27", "club": "c1799-1910", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 2025, "to": 2025, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZUG" }
+  }
+}

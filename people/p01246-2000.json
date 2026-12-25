@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Pál Balogh", "given": "Pál", "family": "Balogh" },
+  "born": "2000",
+  "nationality": "HUN",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2026,
+    "mainClub": "c0818-1920",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c0818-1920", "apps": 8, "goals": 0 },
+      { "season": "2017/18", "club": "c0818-1920", "apps": 5, "goals": 2 },
+      { "season": "2018/19", "clubName": "Polonia Radoin", "apps": 18, "goals": 2 },
+      { "season": "2019/20", "clubName": "Polonia Radoin", "apps": 4, "goals": 0 },
+      { "season": "2020/21", "clubName": "Polonia Radoin", "apps": 1, "goals": 0 },
+      { "season": "2020/21", "club": "c1372-1945", "apps": 25, "goals": 4 },
+      { "season": "2021/22", "club": "c1372-1945", "apps": 30, "goals": 8 },
+      { "season": "2022/23", "club": "c1372-1945", "apps": 16, "goals": 8 },
+      { "season": "2022/23", "club": "c1131-1917", "apps": 4, "goals": 0 },
+      { "season": "2023/24", "club": "c0192-1906", "apps": 19, "goals": 8 },
+      { "season": "2024/25", "club": "c1131-1917", "apps": 1, "goals": 0 },
+      { "season": "2024/25", "club": "c1136-2004", "apps": 20, "goals": 5 },
+      { "season": "2025/26", "club": "c1136-2004", "apps": 25, "goals": 6 },
+      { "season": "2026/27", "club": "c1136-2004", "apps": 30, "goals": 14 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "squad": "U17", "from": 2016, "to": 2016 },
+      { "team": "HUN", "squad": "U17", "from": 2017, "to": 2017 },
+      { "team": "HUN", "squad": "U19", "from": 2016, "to": 2016 },
+      { "team": "HUN", "squad": "U19", "from": 2017, "to": 2017 },
+      { "team": "HUN", "squad": "U19", "from": 2018, "to": 2018 },
+      { "team": "HUN", "squad": "U19", "from": 2019, "to": 2019 },
+      { "team": "HUN", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "HUN", "from": 2019, "to": 2019, "caps": 0, "goals": 0 },
+      { "team": "HUN", "from": 2022, "to": 2022, "caps": 4, "goals": 1 },
+      { "team": "HUN", "from": 2023, "to": 2023, "caps": 7, "goals": 0 },
+      { "team": "HUN", "from": 2024, "to": 2024, "caps": 3, "goals": 0 },
+      { "team": "HUN", "from": 2025, "to": 2025, "caps": 11, "goals": 1 },
+      { "team": "HUN", "from": 2026, "to": 2026, "caps": 9, "goals": 5 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DBE" }
+  }
+}

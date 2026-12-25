@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Émile De Gols", "given": "Émile", "family": "De Gols" },
+  "born": "1971",
+  "nationality": "BEL",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1997,
+    "mainClub": "c1202-1922",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 250,
+        "stamina": 175,
+        "elevation": 232,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 213,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1991", "club": "c0463-1903" },
+      { "season": "1992", "club": "c0463-1903" },
+      { "season": "1993", "club": "c0463-1903" },
+      { "season": "1994", "club": "c1202-1922" },
+      { "season": "1995", "club": "c1202-1922" },
+      { "season": "1996", "club": "c1202-1922" },
+      { "season": "1997", "club": "c1202-1922" },
+      { "season": "1998", "club": "c1202-1922" },
+      { "season": "1999", "club": "c1202-1922" },
+      { "season": "2000", "club": "c1202-1922" },
+      { "season": "2001", "club": "c1202-1922" },
+      { "season": "2002", "club": "c1202-1922" },
+      { "season": "2003", "club": "c1210-1928" },
+      { "season": "2004", "club": "c1210-1928" },
+      { "season": "2004", "club": "c1174-1956" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1995, "to": 1995 },
+      { "team": "BEL", "from": 1996, "to": 1996 },
+      { "team": "BEL", "from": 1997, "to": 1997 },
+      { "team": "BEL", "from": 1998, "to": 1998 },
+      { "team": "BEL", "from": 1999, "to": 1999 },
+      { "team": "BEL", "from": 2000, "to": 2000 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LBX" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Dorriya FC",
+  "shortName": "DOI",
+  "country": "CIV",
+  "founded": "1982",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "falco" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#1b1712", "socks": "#dc3a2c" },
+      "away": { "shirt": "#1b1712", "shorts": "#dc3a2c", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Auretum Aquilarum", "cloneShortName": "AUT" }
+  }
+}

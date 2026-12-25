@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Wilfried Bédi", "given": "Wilfried", "family": "Bédi" },
+  "born": "1996",
+  "nationality": "CIV",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c1782-1950",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c1782-1950", "apps": 3, "goals": 0 },
+      { "season": "2017/18", "clubName": "Sloboda Lipoin", "apps": 14, "goals": 2 },
+      { "season": "2017/18", "clubName": "Yangbong SC", "apps": 3, "goals": 0 },
+      { "season": "2018/19", "clubName": "SC Lancourt", "apps": 1, "goals": 0 },
+      { "season": "2018/19", "club": "c1095-1963", "apps": 10, "goals": 1 },
+      { "season": "2019/20", "club": "c1663-2016", "apps": 9, "goals": 1 },
+      { "season": "2020/21", "club": "c1039-1884", "apps": 30, "goals": 1 },
+      { "season": "2021/22", "club": "c1039-1884", "apps": 32, "goals": 4 },
+      { "season": "2022/23", "club": "c1799-1910", "apps": 16, "goals": 2 },
+      { "season": "2023/24", "club": "c1799-1910", "apps": 27, "goals": 3 },
+      { "season": "2024/25", "club": "c1799-1910", "apps": 23, "goals": 3 },
+      { "season": "2025/26", "club": "c1799-1910", "apps": 9, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "from": 2024, "to": 2024, "caps": 1, "goals": 0 },
+      { "team": "CIV", "from": 2025, "to": 2025, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LHP" }
+  }
+}

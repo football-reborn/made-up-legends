@@ -1,0 +1,121 @@
+{
+  "name": { "known": "David González", "given": "David", "family": "González" },
+  "born": "1998",
+  "nationality": "ARG",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2024,
+    "mainClub": "c1647-1906",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 175,
+        "balance": 213,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c0536-1897", "apps": 1, "goals": 0 },
+      { "season": "2015/16", "club": "c0536-1897", "apps": 1, "goals": 1 },
+      { "season": "2016/17", "club": "c0536-1897", "apps": 31, "goals": 4 },
+      { "season": "2017/18", "club": "c0536-1897", "apps": 33, "goals": 9 },
+      { "season": "2018/19", "club": "c0536-1897", "apps": 7, "goals": 3 },
+      { "season": "2018/19", "club": "c0457-1947", "apps": 15, "goals": 2 },
+      { "season": "2019/20", "club": "c1647-1906", "apps": 16, "goals": 4 },
+      { "season": "2020/21", "club": "c0536-1897", "apps": 29, "goals": 8 },
+      { "season": "2021/22", "club": "c1688-1900", "apps": 31, "goals": 12 },
+      { "season": "2022/23", "club": "c1688-1900", "apps": 3, "goals": 0 },
+      { "season": "2022/23", "club": "c0161-1906", "apps": 14, "goals": 3 },
+      { "season": "2023/24", "club": "c1640-1904", "apps": 29, "goals": 4 },
+      { "season": "2024/25", "club": "c0161-1906", "apps": 1, "goals": 0 },
+      { "season": "2024/25", "club": "c1187-1931", "apps": 27, "goals": 12 },
+      { "season": "2025/26", "club": "c1700-1885", "apps": 39, "goals": 24 },
+      { "season": "2026/27", "club": "c1700-1885", "apps": 14, "goals": 7 },
+      { "season": "2026/27", "club": "c1553-1901", "apps": 15, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U21", "from": 2017, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DTZ" }
+  }
+}

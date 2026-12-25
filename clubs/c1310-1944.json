@@ -1,0 +1,17 @@
+{
+  "name": "Sarıköy Belediyespor",
+  "shortName": "SRO",
+  "country": "TUR",
+  "founded": "1944",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "arbor" },
+  "kits": [
+    {
+      "home": { "shirt": "#2e3d7a", "shorts": "#efe6d4", "socks": "#2e3d7a" },
+      "away": { "shirt": "#efe6d4", "shorts": "#2e3d7a", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Tarvona Pontium", "cloneShortName": "TKM" }
+  }
+}

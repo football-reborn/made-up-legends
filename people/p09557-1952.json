@@ -1,0 +1,120 @@
+{
+  "name": { "known": "José Borges", "given": "José", "family": "Borges" },
+  "born": "1952",
+  "nationality": "URU",
+  "appearance": { "height": 169 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1975,
+    "mainClub": "c0273-1906",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 80,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1972", "club": "c0071-1916" },
+      { "season": "1973", "club": "c0071-1916" },
+      { "season": "1974", "club": "c0273-1906" },
+      { "season": "1975", "club": "c0273-1906" },
+      { "season": "1976", "club": "c0273-1906" },
+      { "season": "1977", "club": "c0273-1906" },
+      { "season": "1977/78", "club": "c1666-1899", "apps": 20, "goals": 1 },
+      { "season": "1978/79", "club": "c1666-1899", "apps": 30, "goals": 6 },
+      { "season": "1979/80", "club": "c1666-1899", "apps": 28, "goals": 7 },
+      { "season": "1980/81", "club": "c1666-1899", "apps": 19, "goals": 2 },
+      { "season": "1981/82", "club": "c1666-1899", "apps": 1, "goals": 0 },
+      { "season": "1982/83", "club": "c1666-1899", "apps": 1, "goals": 0 },
+      { "season": "1982", "club": "c0812-1900" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1979, "to": 1979, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ENN" }
+  }
+}

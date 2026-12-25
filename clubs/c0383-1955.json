@@ -1,0 +1,17 @@
+{
+  "name": "Deportivo Zarazal",
+  "shortName": "ZAZ",
+  "country": "MEX",
+  "founded": "1955",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "gladius" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#efe6d4", "socks": "#3a72c8" },
+      "away": { "shirt": "#efe6d4", "shorts": "#3a72c8", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Silum Taurorum", "cloneShortName": "RBT" }
+  }
+}

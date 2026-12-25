@@ -1,0 +1,147 @@
+{
+  "name": { "known": "Curtis Palmer", "given": "Curtis", "family": "Palmer" },
+  "born": "1974",
+  "nationality": "ENG",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2000,
+    "mainClub": "c0652-1928",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 118,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 118,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1993", "club": "c0238-1929" },
+      { "season": "1994", "club": "c0238-1929" },
+      { "season": "1995", "club": "c0238-1929" },
+      { "season": "1996/97", "club": "c0132-1895" },
+      { "season": "1997", "club": "c0652-1928" },
+      { "season": "1998", "club": "c0652-1928" },
+      { "season": "1999", "club": "c0652-1928" },
+      { "season": "2000", "club": "c0652-1928" },
+      { "season": "2001", "club": "c0652-1928" },
+      { "season": "2001/02", "club": "c0345-1930" },
+      { "season": "2002/03", "club": "c0345-1930" },
+      { "season": "2003", "club": "c0346-1960" },
+      { "season": "2004", "club": "c0238-1929", "apps": 26, "goals": 4 },
+      { "season": "2004", "club": "c0346-1960" },
+      { "season": "2005", "club": "c0238-1929" },
+      { "season": "2005", "club": "c0382-1901", "apps": 6, "goals": 1 },
+      { "season": "2006/07", "club": "c0132-1895", "apps": 10, "goals": 0 },
+      { "season": "2006", "club": "c0353-1915" },
+      { "season": "2007/08", "club": "c0241-1952" },
+      { "season": "2008/09", "club": "c0241-1952" },
+      { "season": "2009", "club": "c0238-1929", "apps": 5, "goals": 2 },
+      { "season": "2010", "club": "c0250-1951" },
+      { "season": "2011", "club": "c0250-1951" },
+      { "season": "2012", "club": "c0250-1951" },
+      { "season": "2013", "club": "c1683-1924" },
+      { "season": "2014", "clubName": "Nadi Bab Baida" },
+      { "season": "2015", "clubName": "Nadi Bab Baida" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1997, "to": 1997 },
+      { "team": "ENG", "from": 1998, "to": 1998 },
+      { "team": "ENG", "from": 1999, "to": 1999 },
+      { "team": "ENG", "from": 2000, "to": 2000 },
+      { "team": "ENG", "from": 2001, "to": 2001 },
+      { "team": "ENG", "from": 2002, "to": 2002 },
+      { "team": "ENG", "from": 2003, "to": 2003 },
+      { "team": "ENG", "from": 2004, "to": 2004 },
+      { "team": "ENG", "from": 2005, "to": 2005 },
+      { "team": "ENG", "from": 2006, "to": 2006 },
+      { "team": "ENG", "from": 2007, "to": 2007 },
+      { "team": "ENG", "from": 2008, "to": 2008 },
+      { "team": "ENG", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NLZ" }
+  }
+}

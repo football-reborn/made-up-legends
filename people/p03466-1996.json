@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Ki-hun Moon", "given": "Ki-hun", "family": "Moon" },
+  "born": "1996",
+  "nationality": "KOR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "c0167-1924",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2011/12", "club": "c0167-1924", "apps": 0, "goals": 0 },
+      { "season": "2012/13", "club": "c0167-1924", "apps": 1, "goals": 0 },
+      { "season": "2015", "club": "c0167-1924", "apps": 5, "goals": 0 },
+      { "season": "2016", "club": "c0167-1924", "apps": 17, "goals": 1 },
+      { "season": "2017", "club": "c0167-1924", "apps": 21, "goals": 0 },
+      { "season": "2017/18", "club": "c1224-1907", "apps": 3, "goals": 0 },
+      { "season": "2018", "club": "c0167-1924" },
+      { "season": "2018/19", "club": "c1224-1907", "apps": 5, "goals": 0 },
+      { "season": "2019", "club": "c0167-1924", "apps": 10, "goals": 0 },
+      { "season": "2019/20", "clubName": "Sporting Seonae", "apps": 21, "goals": 1 },
+      { "season": "2020/21", "clubName": "Sporting Seonae", "apps": 29, "goals": 1 },
+      { "season": "2021/22", "clubName": "Sporting Seonae", "apps": 2, "goals": 0 },
+      { "season": "2021/22", "club": "c1793-1898", "apps": 25, "goals": 1 },
+      { "season": "2022/23", "club": "c1793-1898", "apps": 24, "goals": 0 },
+      { "season": "2023/24", "club": "c1793-1898", "apps": 7, "goals": 0 },
+      { "season": "2023/24", "club": "c1728-1916", "apps": 18, "goals": 0 },
+      { "season": "2024/25", "club": "c1640-1904", "apps": 33, "goals": 5 },
+      { "season": "2025/26", "club": "c1782-1950", "apps": 6, "goals": 0 },
+      { "season": "2026/27", "club": "c1782-1950", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "KOR", "from": 2020, "to": 2020, "caps": 1, "goals": 0 },
+      { "team": "KOR", "from": 2021, "to": 2021, "caps": 2, "goals": 0 },
+      { "team": "KOR", "from": 2022, "to": 2022, "caps": 5, "goals": 0 },
+      { "team": "KOR", "from": 2023, "to": 2023, "caps": 9, "goals": 0 },
+      { "team": "KOR", "from": 2024, "to": 2024, "caps": 9, "goals": 1 },
+      { "team": "KOR", "from": 2025, "to": 2025, "caps": 8, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DYN" }
+  }
+}

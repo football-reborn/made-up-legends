@@ -1,0 +1,114 @@
+{
+  "name": { "known": "Jadon Stainton", "given": "Jadon", "family": "Stainton" },
+  "born": "1996",
+  "nationality": "ENG",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2022,
+    "mainClub": "c1149-1908",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c1149-1908", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c0580-1895", "apps": 23, "goals": 2 },
+      { "season": "2018/19", "club": "c1410-1918", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "club": "c1228-1993", "apps": 25, "goals": 0 },
+      { "season": "2020/21", "club": "c1762-1888", "apps": 30, "goals": 2 },
+      { "season": "2021/22", "club": "c1762-1888", "apps": 24, "goals": 1 },
+      { "season": "2022/23", "club": "c1294-1891", "apps": 27, "goals": 0 },
+      { "season": "2023/24", "club": "c1294-1891", "apps": 2, "goals": 0 },
+      { "season": "2024/25", "club": "c1762-1888", "apps": 2, "goals": 0 },
+      { "season": "2025/26", "club": "c1762-1888", "apps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BEC" }
+  }
+}

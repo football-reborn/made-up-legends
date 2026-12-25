@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Américo Gianfranchi", "given": "Américo", "family": "Gianfranchi" },
+  "born": "1964",
+  "nationality": "ARG",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1989,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 194,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1983/84", "club": "c1280-1905", "apps": 19, "goals": 3 },
+      { "season": "1984/85", "club": "c1280-1905", "apps": 15, "goals": 7 },
+      { "season": "1985/86", "club": "c1280-1905", "apps": 46, "goals": 4 },
+      { "season": "1986/87", "club": "c1240-1880", "apps": 34, "goals": 0 },
+      { "season": "1987/88", "club": "c1240-1880", "apps": 40, "goals": 3 },
+      { "season": "1988/89", "club": "c1240-1880", "apps": 3, "goals": 0 },
+      { "season": "1988/89", "club": "c0865-1887", "apps": 34, "goals": 0 },
+      { "season": "1989/90", "club": "c0865-1887", "apps": 28, "goals": 0 },
+      { "season": "1990/91", "club": "c0865-1887", "apps": 22, "goals": 1 },
+      { "season": "1991/92", "club": "c0865-1887", "apps": 19, "goals": 0 },
+      { "season": "1992/93", "club": "c0865-1887", "apps": 25, "goals": 0 },
+      { "season": "1993/94", "club": "c0865-1887", "apps": 0, "goals": 0 },
+      { "season": "1993/94", "club": "c0317-1880", "apps": 4, "goals": 0 },
+      { "season": "1994/95", "club": "c0676-1901", "apps": 10, "goals": 0 },
+      { "season": "1995/96", "club": "c0676-1901", "apps": 27, "goals": 0 },
+      { "season": "1996/97", "club": "c1033-1876", "apps": 26, "goals": 0 },
+      { "season": "1997/98", "club": "c1033-1876", "apps": 16, "goals": 0 },
+      { "season": "1998/99", "club": "c1033-1876", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1987, "to": 1987, "caps": 2, "goals": 1 },
+      { "team": "ARG", "from": 1988, "to": 1988, "caps": 13, "goals": 1 },
+      { "team": "ARG", "from": 1989, "to": 1989, "caps": 8, "goals": 0 },
+      { "team": "ARG", "from": 1990, "to": 1990, "caps": 2, "goals": 0 },
+      { "team": "ARG", "from": 1991, "to": 1991, "caps": 3, "goals": 1 },
+      { "team": "ARG", "from": 1992, "to": 1992, "caps": 3, "goals": 0 },
+      { "team": "ARG", "from": 1993, "to": 1993, "caps": 4, "goals": 1 },
+      { "team": "ARG", "from": 1994, "to": 1994, "caps": 4, "goals": 0 },
+      { "team": "ARG", "from": 1995, "to": 1995, "caps": 1, "goals": 1 },
+      { "team": "ARG", "from": 1996, "to": 1996, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FSJ" }
+  }
+}

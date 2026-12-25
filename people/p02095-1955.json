@@ -1,0 +1,22 @@
+{
+  "name": { "known": "David Pineda", "given": "David", "family": "Pineda" },
+  "born": "1955",
+  "nationality": "ESP",
+  "coach": {
+    "stature": 137,
+    "formation": "3-5-2",
+    "otherFormations": ["4-4-1-1", "3-4-3", "4-4-2", "3-4-2-1"],
+    "characteristics": { "mentality": 3, "developing": 0, "motivating": -1 },
+    "spells": [
+      { "teamName": "Sandton Borough", "from": 1986, "to": 1990 },
+      { "teamName": "Union Sportive Veroux", "from": 1990, "to": 1991 },
+      { "team": "c0530-1891", "from": 1991, "to": 1992 },
+      { "teamName": "Espérance Ain Tawil", "from": 1993, "to": 1994 },
+      { "team": "FRG", "from": 2006, "to": 2013 },
+      { "team": "c1827-1901", "from": 2013, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HJC" }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Hernán Sánchez", "given": "Hernán", "family": "Sánchez" },
+  "born": "1997",
+  "nationality": "CHI",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "both",
+    "stature": 194,
+    "primeYear": 2021,
+    "mainClub": "c0868-1897",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 99,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 232,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 213,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c1553-1901", "apps": 4, "goals": 0 },
+      { "season": "2019/20", "club": "c1553-1901", "apps": 19, "goals": 1 },
+      { "season": "2020/21", "club": "c1553-1901", "apps": 31, "goals": 2 },
+      { "season": "2021/22", "club": "c1553-1901", "apps": 3, "goals": 0 },
+      { "season": "2021/22", "club": "c0868-1897", "apps": 20, "goals": 0 },
+      { "season": "2022/23", "club": "c0868-1897", "apps": 21, "goals": 0 },
+      { "season": "2023/24", "club": "c0868-1897", "apps": 22, "goals": 0 },
+      { "season": "2024/25", "club": "c1587-1889", "apps": 35, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 2022, "to": 2022, "caps": 3, "goals": 1 },
+      { "team": "CHI", "from": 2024, "to": 2024, "caps": 3, "goals": 0 },
+      { "team": "CHI", "from": 2025, "to": 2025, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MUT" }
+  }
+}

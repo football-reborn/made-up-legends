@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Paul Zappia", "given": "Paul", "family": "Zappia" },
+  "born": "1979",
+  "nationality": "AUS",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2005,
+    "mainClub": "c1015-1967",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 213,
+        "crossing": 232,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1998", "club": "c1015-1967", "apps": 16, "goals": 0 },
+      { "season": "1999", "club": "c1015-1967", "apps": 31, "goals": 2 },
+      { "season": "2000", "club": "c1015-1967", "apps": 12, "goals": 0 },
+      { "season": "2001", "club": "c1015-1967", "apps": 27, "goals": 0 },
+      { "season": "2002", "club": "c1015-1967", "apps": 24, "goals": 2 },
+      { "season": "2003", "club": "c1015-1967", "apps": 29, "goals": 0 },
+      { "season": "2004", "club": "c1015-1967", "apps": 25, "goals": 2 },
+      { "season": "2005", "club": "c1015-1967", "apps": 20, "goals": 0 },
+      { "season": "2006", "club": "c1015-1967", "apps": 24, "goals": 1 },
+      { "season": "2007", "club": "c1015-1967", "apps": 27, "goals": 1 },
+      { "season": "2008", "club": "c1015-1967", "apps": 29, "goals": 4 },
+      { "season": "2009", "club": "c1015-1967", "apps": 8, "goals": 1 },
+      { "season": "2010", "club": "c1015-1967", "apps": 30, "goals": 1 },
+      { "season": "2011", "club": "c1015-1967", "apps": 31, "goals": 1 },
+      { "season": "2012", "club": "c1015-1967", "apps": 19, "goals": 1 },
+      { "season": "2012", "club": "c1356-2003", "apps": 15, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "AUS", "squad": "U17", "from": 1995, "to": 1995 },
+      { "team": "AUS", "squad": "U20", "from": 1997, "to": 1997 },
+      { "team": "AUS", "squad": "U23", "from": 1998, "to": 1998 },
+      { "team": "AUS", "squad": "U23", "from": 1999, "to": 1999 },
+      { "team": "AUS", "squad": "U23", "from": 2000, "to": 2000 },
+      { "team": "AUS", "squad": "U23", "from": 2001, "to": 2001 },
+      { "team": "AUS", "squad": "U23", "from": 2002, "to": 2002 },
+      { "team": "AUS", "from": 2002, "to": 2002, "caps": 15, "goals": 0 },
+      { "team": "AUS", "from": 2003, "to": 2003, "caps": 11, "goals": 1 },
+      { "team": "AUS", "from": 2004, "to": 2004, "caps": 13, "goals": 0 },
+      { "team": "AUS", "from": 2005, "to": 2005, "caps": 0, "goals": 0 },
+      { "team": "AUS", "from": 2006, "to": 2006, "caps": 3, "goals": 0 },
+      { "team": "AUS", "from": 2007, "to": 2007, "caps": 1, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KOE" }
+  }
+}

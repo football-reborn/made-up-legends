@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Stefan Wassenberg", "given": "Stefan", "family": "Wassenberg" },
+  "born": "1948",
+  "nationality": "GER",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1974,
+    "mainClub": "c1796-1899",
+    "categories": {
+      "technical": 23,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 42,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 194,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 23,
+        "offTheBall": 61,
+        "anticipation": 213,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 250,
+        "handling": 194,
+        "parrying": 232,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 232,
+        "distribution": 137,
+        "sweeping": 99,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1966/67", "club": "c1793-1898" },
+      { "season": "1967/68", "club": "c1793-1898" },
+      { "season": "1968/69", "club": "c0869-1908", "apps": 33, "goals": 0 },
+      { "season": "1969/70", "club": "c1132-1911", "apps": 34, "goals": 0 },
+      { "season": "1970/71", "club": "c1793-1898" },
+      { "season": "1971/72", "club": "c1793-1898" },
+      { "season": "1972/73", "club": "c1793-1898" },
+      { "season": "1973/74", "club": "c1793-1898" },
+      { "season": "1974/75", "club": "c1796-1899" },
+      { "season": "1975/76", "club": "c1796-1899" },
+      { "season": "1976/77", "club": "c1796-1899" },
+      { "season": "1977/78", "club": "c1796-1899" },
+      { "season": "1978/79", "club": "c1796-1899" },
+      { "season": "1979/80", "club": "c1796-1899" },
+      { "season": "1980/81", "club": "c0018-1943" },
+      { "season": "1981/82", "club": "c0018-1943" },
+      { "season": "1982/83", "club": "c0018-1943" },
+      { "season": "1983/84", "club": "c1846-2022" },
+      { "season": "1984/85", "club": "c1846-2022" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SVV" }
+  }
+}

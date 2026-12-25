@@ -1,0 +1,25 @@
+{
+  "name": { "known": "Warren Rastoin", "given": "Warren", "family": "Rastoin" },
+  "born": "1888",
+  "nationality": "FRA",
+  "coach": {
+    "stature": 137,
+    "formation": "2-3-2-3",
+    "otherFormations": ["2-3-5", "3-2-2-3"],
+    "characteristics": { "mentality": 4, "discipline": 2, "developing": 0, "motivating": 0 },
+    "spells": [
+      { "team": "c0285-1903", "from": 1926, "to": 1930 },
+      { "team": "c0132-1895", "from": 1930, "to": 1931 },
+      { "team": "c0852-1928", "from": 1931, "to": 1934 },
+      { "team": "c0464-1924", "from": 1934, "to": 1934 },
+      { "team": "c0852-1928", "from": 1934, "to": 1935 },
+      { "team": "c0254-1920", "from": 1935, "to": 1937 },
+      { "team": "c0285-1903", "from": 1937, "to": 1941 },
+      { "team": "c0280-1902", "from": 1941, "to": 1944 },
+      { "team": "c0285-1903", "from": 1947, "to": 1950 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LLR" }
+  }
+}

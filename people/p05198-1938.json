@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Pavol Lenko", "given": "Pavol", "family": "Lenko" },
+  "born": "1938",
+  "nationality": "TCH",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1963,
+    "mainClub": "c1609-1945",
+    "categories": {
+      "technical": 99,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 99,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1955", "club": "c1609-1945" },
+      { "season": "1956", "club": "c1609-1945" },
+      { "season": "1957", "club": "c1609-1945" },
+      { "season": "1958", "club": "c1609-1945" },
+      { "season": "1959", "club": "c1609-1945" },
+      { "season": "1960/61", "club": "c1609-1945" },
+      { "season": "1961/62", "club": "c1609-1945" },
+      { "season": "1962/63", "club": "c1609-1945" },
+      { "season": "1963/64", "club": "c1609-1945" },
+      { "season": "1964/65", "club": "c1609-1945" },
+      { "season": "1965/66", "club": "c1609-1945" },
+      { "season": "1966/67", "club": "c1609-1945" },
+      { "season": "1967/68", "club": "c1609-1945" },
+      { "season": "1968/69", "club": "c0894-1915" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1960, "to": 1960 },
+      { "team": "TCH", "from": 1961, "to": 1961 },
+      { "team": "TCH", "from": 1962, "to": 1962 },
+      { "team": "TCH", "from": 1963, "to": 1963 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BSZ" }
+  }
+}

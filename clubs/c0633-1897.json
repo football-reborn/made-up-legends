@@ -1,0 +1,17 @@
+{
+  "name": "Gimnasia Almelejo",
+  "shortName": "ALM",
+  "country": "URU",
+  "founded": "1897",
+  "colours": { "primary": "#1b1712", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "lilium" },
+  "kits": [
+    {
+      "home": { "shirt": "#1b1712", "shorts": "#dc3a2c", "socks": "#1b1712" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#1b1712", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Castum Aquilarum", "cloneShortName": "CAT" }
+  }
+}

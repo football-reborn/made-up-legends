@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Per Bichler", "given": "Per", "family": "Bichler" },
+  "born": "1974",
+  "nationality": "GER",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2002,
+    "mainClub": "c0553-1971",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1993/94", "club": "c0553-1971", "apps": 7, "goals": 0 },
+      { "season": "1994/95", "club": "c0553-1971", "apps": 17, "goals": 2 },
+      { "season": "1995/96", "club": "c0553-1971", "apps": 32, "goals": 3 },
+      { "season": "1996/97", "club": "c0553-1971", "apps": 35, "goals": 1 },
+      { "season": "1997/98", "club": "c0553-1971", "apps": 32, "goals": 6 },
+      { "season": "1998/99", "club": "c0553-1971", "apps": 35, "goals": 3 },
+      { "season": "1999/00", "club": "c0553-1971", "apps": 30, "goals": 6 },
+      { "season": "2000/01", "club": "c0553-1971", "apps": 37, "goals": 9 },
+      { "season": "2001/02", "clubName": "Jeunesse Umm Nakhil", "apps": 26, "goals": 2 },
+      { "season": "2002/03", "clubName": "Jeunesse Umm Nakhil", "apps": 29, "goals": 1 },
+      { "season": "2003/04", "clubName": "Jeunesse Umm Nakhil", "apps": 4, "goals": 0 },
+      { "season": "2004/05", "club": "c1194-1904", "apps": 25, "goals": 2 },
+      { "season": "2005/06", "club": "c1194-1904", "apps": 36, "goals": 1 },
+      { "season": "2006/07", "club": "c1194-1904", "apps": 24, "goals": 2 },
+      { "season": "2007/08", "club": "c1194-1904", "apps": 6, "goals": 0 },
+      { "season": "2008/09", "club": "c1194-1904", "apps": 2, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1997, "to": 1997 },
+      { "team": "GER", "from": 1998, "to": 1998 },
+      { "team": "GER", "from": 1999, "to": 1999 },
+      { "team": "GER", "from": 2000, "to": 2000 },
+      { "team": "GER", "from": 2001, "to": 2001 },
+      { "team": "GER", "from": 2002, "to": 2002 },
+      { "team": "GER", "from": 2003, "to": 2003 },
+      { "team": "GER", "from": 2004, "to": 2004 },
+      { "team": "GER", "from": 2005, "to": 2005 },
+      { "team": "GER", "from": 2006, "to": 2006 },
+      { "team": "GER", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HNS" }
+  }
+}

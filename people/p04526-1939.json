@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Carlos Barrionuevo", "given": "Carlos", "family": "Barrionuevo" },
+  "born": "1939",
+  "nationality": "ARG",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1964,
+    "mainClub": "c1583-1968",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 156,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1957/58", "club": "c0658-1922" },
+      { "season": "1958/59", "club": "c0658-1922" },
+      { "season": "1959/60", "club": "c0658-1922" },
+      { "season": "1960/61", "club": "c0658-1922" },
+      { "season": "1961/62", "club": "c0522-1945", "apps": 20, "goals": 8 },
+      { "season": "1962/63", "club": "c0522-1945", "apps": 15, "goals": 2 },
+      { "season": "1963/64", "club": "c1770-1906" },
+      { "season": "1964/65", "club": "c0522-1945", "apps": 26, "goals": 0 },
+      { "season": "1965/66", "club": "c1583-1968", "apps": 26, "goals": 6 },
+      { "season": "1966/67", "club": "c1583-1968", "apps": 26, "goals": 2 },
+      { "season": "1967/68", "club": "c1583-1968", "apps": 20, "goals": 1 },
+      { "season": "1968/69", "club": "c1583-1968", "apps": 30, "goals": 8 },
+      { "season": "1969/70", "club": "c1583-1968", "apps": 15, "goals": 0 },
+      { "season": "1970/71", "club": "c1583-1968", "apps": 15, "goals": 1 },
+      { "season": "1971/72", "club": "c0522-1945", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1962, "to": 1962, "caps": 7, "goals": 0 },
+      { "team": "ARG", "from": 1963, "to": 1963, "caps": 3, "goals": 1 },
+      { "team": "ARG", "from": 1964, "to": 1964, "caps": 3, "goals": 0 },
+      { "team": "ARG", "from": 1965, "to": 1965, "caps": 3, "goals": 1 },
+      { "team": "ARG", "from": 1966, "to": 1966, "caps": 5, "goals": 0 },
+      { "team": "ARG", "from": 1967, "to": 1967, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PFZ" }
+  }
+}

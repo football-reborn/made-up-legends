@@ -1,0 +1,17 @@
+{
+  "name": "Atlético Torredor",
+  "shortName": "TRR",
+  "country": "CHI",
+  "founded": "1961",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "bordure", "charge": "aper" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" },
+      "away": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Lupanum Portuum", "cloneShortName": "LAN" }
+  }
+}

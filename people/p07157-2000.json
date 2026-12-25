@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Axel Paixão de Oliveira Júnior", "given": "Axel", "family": "Paixão de Oliveira Júnior" },
+  "born": "2000",
+  "nationality": "BRA",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "c0566-1878",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 42,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c0781-1915", "apps": 6, "goals": 0 },
+      { "season": "2018/19", "club": "c0781-1915", "apps": 17, "goals": 0 },
+      { "season": "2019/20", "club": "c0566-1878", "apps": 21, "goals": 1 },
+      { "season": "2019/20", "club": "c0781-1915", "apps": 3, "goals": 0 },
+      { "season": "2020/21", "club": "c0566-1878", "apps": 23, "goals": 1 },
+      { "season": "2021/22", "club": "c0566-1878", "apps": 21, "goals": 1 },
+      { "season": "2022/23", "club": "c0566-1878", "apps": 33, "goals": 2 },
+      { "season": "2023/24", "club": "c0566-1878", "apps": 37, "goals": 4 },
+      { "season": "2023/24", "club": "c0436-1891" },
+      { "season": "2024/25", "club": "c0436-1891", "apps": 17, "goals": 0 },
+      { "season": "2025/26", "club": "c0436-1891", "apps": 0, "goals": 0 },
+      { "season": "2026/27", "club": "c0436-1891", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2022, "to": 2022, "caps": 5, "goals": 0 },
+      { "team": "BRA", "from": 2023, "to": 2023, "caps": 11, "goals": 1 },
+      { "team": "BRA", "from": 2024, "to": 2024, "caps": 7, "goals": 1 },
+      { "team": "BRA", "from": 2025, "to": 2025, "caps": 9, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KYU" }
+  }
+}

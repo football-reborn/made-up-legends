@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Ronaldo da Silva", "given": "Ronaldo", "family": "da Silva" },
+  "born": "1906",
+  "nationality": "BRA",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1933,
+    "mainClub": "c1824-1998",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1922/23", "club": "c1018-1917", "apps": 1, "goals": 0 },
+      { "season": "1923/24", "club": "c1018-1917", "apps": 2, "goals": 0 },
+      { "season": "1924/25", "club": "c1799-1910", "apps": 0, "goals": 0 },
+      { "season": "1924/25", "club": "c1372-1945", "apps": 0, "goals": 0 },
+      { "season": "1924/25", "club": "c1546-1908", "apps": 14, "goals": 4 },
+      { "season": "1925/26", "club": "c1377-1953", "apps": 22, "goals": 2 },
+      { "season": "1926/27", "club": "c0005-1908", "apps": 18, "goals": 5 },
+      { "season": "1927/28", "club": "c0074-1997", "apps": 6, "goals": 0 },
+      { "season": "1928/29", "club": "c1426-1959", "apps": 29, "goals": 13 },
+      { "season": "1929/30", "club": "c1426-1959", "apps": 19, "goals": 10 },
+      { "season": "1929/30", "club": "c1824-1998", "apps": 18, "goals": 11 },
+      { "season": "1930/31", "club": "c1824-1998", "apps": 31, "goals": 11 },
+      { "season": "1931/32", "club": "c1824-1998", "apps": 34, "goals": 13 },
+      { "season": "1932/33", "club": "c1824-1998", "apps": 28, "goals": 9 },
+      { "season": "1933/34", "club": "c1862-1937", "apps": 5, "goals": 0 },
+      { "season": "1933/34", "clubName": "Nadi Qasr Nur", "apps": 7, "goals": 0 },
+      { "season": "1934/35", "club": "c1824-1998", "apps": 22, "goals": 9 },
+      { "season": "1935/36", "club": "c1018-1917", "apps": 26, "goals": 7 },
+      { "season": "1936/37", "clubName": "Fukashiro FC", "apps": 1, "goals": 1 },
+      { "season": "1936/37", "club": "c0957-1952", "apps": 10, "goals": 2 },
+      { "season": "1937/38", "club": "c0481-1953", "apps": 36, "goals": 19 },
+      { "season": "1938/39", "club": "c0481-1953", "apps": 35, "goals": 10 },
+      { "season": "1939/40", "club": "c0481-1953", "apps": 21, "goals": 2 },
+      { "season": "1940/41", "clubName": "Slovan Zlatsk", "apps": 11, "goals": 6 },
+      { "season": "1940/41", "clubName": "AE Chalpolis", "apps": 14, "goals": 0 },
+      { "season": "1941/42", "clubName": "Unione Sportiva Albinese", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1931, "to": 1931 },
+      { "team": "BRA", "from": 1932, "to": 1932 },
+      { "team": "BRA", "from": 1933, "to": 1933 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ECS" }
+  }
+}

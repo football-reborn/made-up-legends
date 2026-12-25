@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Luis Galindo", "given": "Luis", "family": "Galindo" },
+  "born": "1948",
+  "nationality": "PER",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "CFW", "level": 2 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1970,
+    "mainClub": "c0071-1916",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 232,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 213,
+        "agility": 250,
+        "balance": 250,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 250,
+        "flexibility": 232,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 213,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 250,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 156,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 250,
+        "tacticalDiscipline": 194,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 232,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1963", "clubName": "Sporting Mokdong" },
+      { "season": "1964", "clubName": "Sporting Mokdong" },
+      { "season": "1965", "club": "c0071-1916" },
+      { "season": "1966", "club": "c0071-1916" },
+      { "season": "1967", "club": "c0071-1916" },
+      { "season": "1968", "club": "c0071-1916" },
+      { "season": "1969", "club": "c0071-1916" },
+      { "season": "1970", "club": "c0071-1916" },
+      { "season": "1971", "club": "c0071-1916" },
+      { "season": "1972", "club": "c0071-1916" },
+      { "season": "1973", "club": "c0691-1900", "apps": 24, "goals": 3 },
+      { "season": "1974", "club": "c0691-1900", "apps": 21, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 1967, "to": 1967, "caps": 8, "goals": 6 },
+      { "team": "PER", "from": 1968, "to": 1968, "caps": 3, "goals": 0 },
+      { "team": "PER", "from": 1969, "to": 1969, "caps": 15, "goals": 8 },
+      { "team": "PER", "from": 1970, "to": 1970, "caps": 9, "goals": 13 },
+      { "team": "PER", "from": 1971, "to": 1971, "caps": 9, "goals": 3 },
+      { "team": "PER", "from": 1972, "to": 1972, "caps": 5, "goals": 2 },
+      { "team": "PER", "from": 1973, "to": 1973, "caps": 6, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PFM" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Mike Rose", "given": "Mike", "family": "Rose" },
+  "born": "1958",
+  "nationality": "ENG",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1984,
+    "mainClub": "c0167-1924",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1976", "clubName": "Independiente Riverosa", "apps": 1, "goals": 0 },
+      { "season": "1976", "club": "c0167-1924", "apps": 0, "goals": 0 },
+      { "season": "1977", "clubName": "Independiente Riverosa", "apps": 28, "goals": 3 },
+      { "season": "1978", "club": "c0167-1924", "apps": 23, "goals": 3 },
+      { "season": "1979", "club": "c0167-1924", "apps": 28, "goals": 7 },
+      { "season": "1980", "club": "c0167-1924", "apps": 20, "goals": 5 },
+      { "season": "1981", "club": "c0167-1924", "apps": 5, "goals": 1 },
+      { "season": "1982", "club": "c0167-1924", "apps": 24, "goals": 12 },
+      { "season": "1983", "club": "c0167-1924", "apps": 18, "goals": 9 },
+      { "season": "1984", "club": "c0167-1924", "apps": 27, "goals": 14 },
+      { "season": "1985", "club": "c0167-1924", "apps": 25, "goals": 7 },
+      { "season": "1986", "club": "c0167-1924", "apps": 22, "goals": 3 },
+      { "season": "1987", "club": "c0167-1924", "apps": 31, "goals": 8 },
+      { "season": "1988", "club": "c0167-1924", "apps": 18, "goals": 8 },
+      { "season": "1989", "club": "c0167-1924", "apps": 3, "goals": 2 },
+      { "season": "1990", "club": "c0167-1924", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1981, "to": 1981, "caps": 1, "goals": 1 },
+      { "team": "ENG", "from": 1982, "to": 1982 },
+      { "team": "ENG", "from": 1983, "to": 1983 },
+      { "team": "ENG", "from": 1984, "to": 1984, "caps": 7, "goals": 2 },
+      { "team": "ENG", "from": 1985, "to": 1985, "caps": 6, "goals": 3 },
+      { "team": "ENG", "from": 1986, "to": 1986, "caps": 5, "goals": 0 },
+      { "team": "ENG", "from": 1987, "to": 1987 },
+      { "team": "ENG", "from": 1988, "to": 1988, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SZF" }
+  }
+}

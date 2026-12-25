@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Rasmus Abelsen", "given": "Rasmus", "family": "Abelsen" },
+  "born": "2000",
+  "nationality": "DEN",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 },
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2024,
+    "mainClub": "c1782-1950",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 80,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c1860-1921", "apps": 24, "goals": 4 },
+      { "season": "2018/19", "clubName": "FC Pyeongryeong", "apps": 6, "goals": 2 },
+      { "season": "2019/20", "club": "c1860-1921", "apps": 28, "goals": 1 },
+      { "season": "2020/21", "club": "c1860-1921", "apps": 33, "goals": 9 },
+      { "season": "2021/22", "club": "c0194-1948", "apps": 31, "goals": 4 },
+      { "season": "2022/23", "club": "c0194-1948", "apps": 17, "goals": 0 },
+      { "season": "2023/24", "club": "c0194-1948", "apps": 22, "goals": 0 },
+      { "season": "2024/25", "club": "c1782-1950", "apps": 34, "goals": 7 },
+      { "season": "2024/25", "club": "c1738-1907", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 2020, "to": 2020, "caps": 1, "goals": 1 },
+      { "team": "DEN", "from": 2021, "to": 2021, "caps": 7, "goals": 0 },
+      { "team": "DEN", "from": 2022, "to": 2022, "caps": 5, "goals": 0 },
+      { "team": "DEN", "from": 2023, "to": 2023, "caps": 3, "goals": 0 },
+      { "team": "DEN", "from": 2024, "to": 2024, "caps": 10, "goals": 2 },
+      { "team": "DEN", "from": 2025, "to": 2025, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SYI" }
+  }
+}

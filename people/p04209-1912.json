@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Malcom Moscon", "given": "Malcom", "family": "Moscon" },
+  "born": "1912",
+  "nationality": "BRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1934,
+    "mainClub": "c1477-1921",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1930/31", "club": "c1796-1899" },
+      { "season": "1931/32", "club": "c1796-1899" },
+      { "season": "1932/33", "club": "c1796-1899" },
+      { "season": "1933/34", "club": "c1796-1899" },
+      { "season": "1934/35", "club": "c1796-1899" },
+      { "season": "1935/36", "club": "c1796-1899" },
+      { "season": "1936/37", "club": "c1796-1899" },
+      { "season": "1937/38", "club": "c1796-1899" },
+      { "season": "1938/39", "club": "c1477-1921" },
+      { "season": "1939/40", "club": "c1477-1921" },
+      { "season": "1940/41", "club": "c0979-1927" },
+      { "season": "1941/42", "club": "c0979-1927" },
+      { "season": "1942/43", "club": "c0979-1927" },
+      { "season": "1943/44", "club": "c1796-1899" },
+      { "season": "1944/45", "club": "c1796-1899" },
+      { "season": "1945/46", "clubName": "Entente Walodor" },
+      { "season": "1946/47", "club": "c1515-1911" },
+      { "season": "1946/47", "clubName": "Sporting Hamseong" },
+      { "season": "1947/48", "clubName": "Sporting Hamseong" },
+      { "season": "1948/49", "clubName": "Sporting Hamseong" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U21", "from": 1935, "to": 1935 },
+      { "team": "BRA", "from": 1937, "to": 1937, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HIC" }
+  }
+}

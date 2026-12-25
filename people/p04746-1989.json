@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Dorival de Macedo", "given": "Dorival", "family": "de Macedo" },
+  "born": "1989",
+  "nationality": "BRA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2015,
+    "mainClub": "c0238-1929",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2010", "club": "c0238-1929" },
+      { "season": "2011", "club": "c0238-1929" },
+      { "season": "2012", "club": "c0238-1929" },
+      { "season": "2013", "club": "c0238-1929" },
+      { "season": "2014", "club": "c0238-1929" },
+      { "season": "2015", "club": "c0238-1929" },
+      { "season": "2016", "club": "c0238-1929" },
+      { "season": "2017", "club": "c0238-1929" },
+      { "season": "2018", "club": "c0238-1929" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2014, "to": 2014 },
+      { "team": "BRA", "from": 2015, "to": 2015 },
+      { "team": "BRA", "from": 2016, "to": 2016 },
+      { "team": "BRA", "from": 2017, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OLQ" }
+  }
+}

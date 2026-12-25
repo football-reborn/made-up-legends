@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Mohamed Kabbaj", "given": "Mohamed", "family": "Kabbaj" },
+  "born": "1953",
+  "nationality": "MAR",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1980,
+    "mainClub": "c1390-1913",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 118,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1971/72", "clubName": "Slovan Volograd", "apps": 13, "goals": 3 },
+      { "season": "1972/73", "club": "c1390-1913", "apps": 3, "goals": 0 },
+      { "season": "1972/73", "clubName": "Slovan Volograd", "apps": 17, "goals": 3 },
+      { "season": "1973/74", "club": "c1390-1913", "apps": 8, "goals": 0 },
+      { "season": "1974/75", "club": "c1390-1913", "apps": 22, "goals": 1 },
+      { "season": "1975/76", "club": "c1390-1913", "apps": 5, "goals": 0 },
+      { "season": "1975/76", "club": "c0672-1916", "apps": 10, "goals": 0 },
+      { "season": "1976/77", "club": "c0672-1916", "apps": 6, "goals": 0 },
+      { "season": "1977/78", "club": "c0672-1916", "apps": 22, "goals": 2 },
+      { "season": "1978/79", "club": "c0672-1916", "apps": 17, "goals": 0 },
+      { "season": "1979/80", "club": "c0672-1916", "apps": 17, "goals": 1 },
+      { "season": "1980/81", "club": "c0672-1916", "apps": 12, "goals": 3 },
+      { "season": "1981/82", "club": "c0672-1916", "apps": 23, "goals": 3 },
+      { "season": "1982/83", "club": "c0672-1916", "apps": 12, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "MAR", "squad": "U19", "from": 1971, "to": 1971 },
+      { "team": "MAR", "squad": "U19", "from": 1972, "to": 1972 },
+      { "team": "MAR", "squad": "U21", "from": 1974, "to": 1974 },
+      { "team": "MAR", "from": 1978, "to": 1978, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZDL" }
+  }
+}

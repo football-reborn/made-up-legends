@@ -1,0 +1,19 @@
+{
+  "name": { "known": "Rasmus Danielsen", "given": "Rasmus", "family": "Danielsen" },
+  "born": "1881",
+  "nationality": "DEN",
+  "coach": {
+    "stature": 118,
+    "formation": "2-3-2-3",
+    "otherFormations": ["3-2-2-3", "2-3-5"],
+    "characteristics": { "passingStyle": 1, "mentality": 4, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "team": "c0173-1905", "from": 1920, "to": 1922 },
+      { "team": "c0280-1902", "from": 1922, "to": 1929 },
+      { "teamName": "Eintracht Oberhausen", "from": 1943, "to": 1946 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DAE" }
+  }
+}

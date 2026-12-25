@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Cyril Barrero", "given": "Cyril", "family": "Barrero" },
+  "born": "1997",
+  "nationality": "ENG",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "c1202-1922",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2017", "club": "c1202-1922", "apps": 44, "goals": 4 },
+      { "season": "2017/18", "club": "c1156-1909", "apps": 5, "goals": 0 },
+      { "season": "2018/19", "club": "c1443-1915", "apps": 9, "goals": 0 },
+      { "season": "2018", "club": "c1202-1922" },
+      { "season": "2019", "club": "c1202-1922" },
+      { "season": "2019/20", "club": "c1728-1916" },
+      { "season": "2020", "club": "c1202-1922" },
+      { "season": "2021", "clubName": "Sártelek AC" },
+      { "season": "2022", "clubName": "Sártelek AC" },
+      { "season": "2023", "clubName": "Sártelek AC" },
+      { "season": "2023", "club": "c0335-1936" },
+      { "season": "2024", "club": "c0335-1936" },
+      { "season": "2024/25", "clubName": "Maroux FC" },
+      { "season": "2025", "club": "c0335-1936" },
+      { "season": "2026", "club": "c0335-1936" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 2017, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AFR" }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Martin Fournier", "given": "Martin", "family": "Fournier" },
+  "born": "1997",
+  "nationality": "SUI",
+  "appearance": { "height": 197 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "c0544-1952",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 42,
+        "agility": 175,
+        "balance": 99,
+        "strength": 156,
+        "stamina": 80,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 194,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 156,
+        "oneOnOnes": 194,
+        "gkPositioning": 175,
+        "distribution": 99,
+        "sweeping": 61,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c0544-1952", "apps": 11, "goals": 0, "conceded": 14 },
+      { "season": "2017/18", "club": "c0544-1952", "apps": 24, "goals": 0, "conceded": 27 },
+      { "season": "2018/19", "club": "c0544-1952", "apps": 32, "goals": 0, "conceded": 39 },
+      { "season": "2018/19", "club": "c1767-1931", "apps": 1, "goals": 0, "conceded": 4 },
+      { "season": "2019/20", "club": "c1767-1931", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "2020", "clubName": "FC Corncea", "apps": 8, "goals": 0, "conceded": 17 },
+      { "season": "2020", "club": "c0841-2004", "apps": 4, "goals": 0, "conceded": 2 },
+      { "season": "2020/21", "club": "c1767-1931", "apps": 5, "goals": 0, "conceded": 6 },
+      { "season": "2021/22", "club": "c1767-1931", "apps": 1, "goals": 0, "conceded": 0 },
+      { "season": "2022", "club": "c0622-1990", "apps": 34, "goals": 0, "conceded": 5 },
+      { "season": "2023", "club": "c0622-1990", "apps": 33, "goals": 0 },
+      { "season": "2024", "club": "c0622-1990", "apps": 34, "goals": 0 },
+      { "season": "2025", "club": "c0622-1990", "apps": 27, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "squad": "U17", "from": 2014, "to": 2014 },
+      { "team": "SUI", "from": 2024, "to": 2024, "caps": 5, "goals": 0 },
+      { "team": "SUI", "from": 2025, "to": 2025, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OIS" }
+  }
+}

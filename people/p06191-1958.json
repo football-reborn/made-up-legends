@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Karl Haldrup", "given": "Karl", "family": "Haldrup" },
+  "born": "1958",
+  "nationality": "DEN",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1983,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 7,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 99,
+      "goalkeeping": 156,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 23,
+        "acceleration": 23,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 7,
+        "decisions": 118,
+        "communication": 175,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 156,
+        "oneOnOnes": 194,
+        "gkPositioning": 175,
+        "distribution": 61,
+        "sweeping": 7,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1976/77", "club": "c0280-1902" },
+      { "season": "1977/78", "club": "c0280-1902" },
+      { "season": "1978/79", "club": "c0472-1967" },
+      { "season": "1979/80", "club": "c0280-1902" },
+      { "season": "1979/80", "club": "c0472-1967" },
+      { "season": "1980/81", "club": "c0280-1902" },
+      { "season": "1980/81", "club": "c0472-1967" },
+      { "season": "1981/82", "club": "c0280-1902" },
+      { "season": "1981/82", "club": "c0472-1967" },
+      { "season": "1982/83", "club": "c0280-1902" },
+      { "season": "1983/84", "club": "c0280-1902" },
+      { "season": "1984/85", "club": "c0283-1908" },
+      { "season": "1985/86", "club": "c0283-1908" },
+      { "season": "1986/87", "club": "c0283-1908" },
+      { "season": "1987/88", "club": "c0283-1908" },
+      { "season": "1988/89", "club": "c0283-1908" },
+      { "season": "1989/90", "club": "c0283-1908" },
+      { "season": "1990/91", "club": "c0283-1908" },
+      { "season": "1991/92", "club": "c0283-1908" },
+      { "season": "1992/93", "club": "c0283-1908" },
+      { "season": "1993/94", "club": "c0283-1908" },
+      { "season": "1994/95", "club": "c0283-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "squad": "U21", "from": 1979, "to": 1979 },
+      { "team": "DEN", "squad": "U21", "from": 1980, "to": 1980 },
+      { "team": "DEN", "squad": "U21", "from": 1981, "to": 1981 },
+      { "team": "DEN", "squad": "U23", "from": 1980, "to": 1980 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VRF" }
+  }
+}

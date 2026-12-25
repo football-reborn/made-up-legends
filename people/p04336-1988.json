@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Raymond Chauvelot", "given": "Raymond", "family": "Chauvelot" },
+  "born": "1988",
+  "nationality": "FRA",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2017,
+    "mainClub": "c0630-1886",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 80,
+        "agility": 156,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 80,
+        "elevation": 99,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 175,
+        "gkPositioning": 213,
+        "distribution": 118,
+        "sweeping": 118,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c1507-1909", "apps": 9, "goals": 0 },
+      { "season": "2007/08", "club": "c0630-1886", "apps": 14, "goals": 0 },
+      { "season": "2008/09", "club": "c0630-1886", "apps": 10, "goals": 0 },
+      { "season": "2009/10", "club": "c0630-1886", "apps": 33, "goals": 0 },
+      { "season": "2010/11", "club": "c0630-1886", "apps": 33, "goals": 0 },
+      { "season": "2011/12", "club": "c0630-1886", "apps": 34, "goals": 0 },
+      { "season": "2012/13", "club": "c0630-1886", "apps": 29, "goals": 0 },
+      { "season": "2013/14", "club": "c0630-1886", "apps": 34, "goals": 0 },
+      { "season": "2014/15", "club": "c0630-1886", "apps": 34, "goals": 0 },
+      { "season": "2015/16", "club": "c0630-1886", "apps": 33, "goals": 0 },
+      { "season": "2016/17", "club": "c1640-1904" },
+      { "season": "2017/18", "club": "c1640-1904" },
+      { "season": "2018/19", "club": "c1640-1904" },
+      { "season": "2019/20", "club": "c1640-1904" },
+      { "season": "2020/21", "club": "c1549-1889", "apps": 15, "goals": 0 },
+      { "season": "2021/22", "club": "c1549-1889", "apps": 7, "goals": 0 },
+      { "season": "2022/23", "club": "c0530-1891", "apps": 20, "goals": 0 },
+      { "season": "2023/24", "club": "c1782-1950", "apps": 0, "goals": 0 },
+      { "season": "2024/25", "club": "c1782-1950", "apps": 0, "goals": 0 },
+      { "season": "2025/26", "club": "c1782-1950", "apps": 0, "goals": 0 },
+      { "season": "2026/27", "club": "c1782-1950", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 2011, "to": 2011 },
+      { "team": "FRA", "from": 2012, "to": 2012 },
+      { "team": "FRA", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MHX" }
+  }
+}

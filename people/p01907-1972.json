@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Leon Hennig", "given": "Leon", "family": "Hennig" },
+  "born": "1972",
+  "nationality": "GER",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1998,
+    "mainClub": "c1028-1947",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 232,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1990/91", "clubName": "Stade Kaju" },
+      { "season": "1991/92", "clubName": "Stade Kaju" },
+      { "season": "1992/93", "club": "c1028-1947", "apps": 10, "goals": 7 },
+      { "season": "1993/94", "club": "c1028-1947", "apps": 22, "goals": 10 },
+      { "season": "1994/95", "club": "c1028-1947", "apps": 21, "goals": 14 },
+      { "season": "1995/96", "club": "c1028-1947", "apps": 21, "goals": 7 },
+      { "season": "1996/97", "club": "c1028-1947", "apps": 25, "goals": 16 },
+      { "season": "1997/98", "club": "c1028-1947", "apps": 20, "goals": 4 },
+      { "season": "1998/99", "club": "c1028-1947", "apps": 24, "goals": 15 },
+      { "season": "1999/00", "club": "c1028-1947", "apps": 5, "goals": 1 },
+      { "season": "2000/01", "club": "c0451-1903", "apps": 22, "goals": 9 },
+      { "season": "2001/02", "club": "c0451-1903", "apps": 14, "goals": 2 },
+      { "season": "2002/03", "club": "c0451-1903", "apps": 23, "goals": 5 },
+      { "season": "2003/04", "club": "c0451-1903", "apps": 25, "goals": 17 },
+      { "season": "2004/05", "club": "c1085-1930", "apps": 36, "goals": 14 },
+      { "season": "2005/06", "club": "c1085-1930", "apps": 16, "goals": 3 },
+      { "season": "2006/07", "club": "c1085-1930", "apps": 3, "goals": 1 },
+      { "season": "2007/08", "club": "c1085-1930", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1993, "to": 1993, "caps": 1, "goals": 2 },
+      { "team": "GER", "from": 1994, "to": 1994, "caps": 15, "goals": 15 },
+      { "team": "GER", "from": 1995, "to": 1995, "caps": 12, "goals": 8 },
+      { "team": "GER", "from": 1996, "to": 1996, "caps": 10, "goals": 9 },
+      { "team": "GER", "from": 1997, "to": 1997, "caps": 3, "goals": 2 },
+      { "team": "GER", "from": 1998, "to": 1998, "caps": 5, "goals": 1 },
+      { "team": "GER", "from": 1999, "to": 1999, "caps": 6, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HAI" }
+  }
+}

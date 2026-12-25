@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Hugo Arboleda", "given": "Hugo", "family": "Arboleda" },
+  "born": "1990",
+  "nationality": "COL",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2014,
+    "mainClub": "c0041-1968",
+    "categories": {
+      "technical": 23,
+      "physical": 99,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 175,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 80,
+        "balance": 80,
+        "strength": 118,
+        "stamina": 80,
+        "elevation": 61,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 61,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 42,
+        "decisions": 99,
+        "communication": 118,
+        "gameReading": 99,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 232,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 118,
+        "sweeping": 99,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "c0786-1965" },
+      { "season": "2013/14", "club": "c0786-1965" },
+      { "season": "2014/15", "club": "c0041-1968" },
+      { "season": "2015/16", "club": "c0041-1968" },
+      { "season": "2016/17", "club": "c0041-1968" },
+      { "season": "2017", "club": "c0710-1907", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "clubName": "Pyeongseong United" },
+      { "season": "2019/20", "clubName": "Grupo Desportivo Louança" },
+      { "season": "2020/21", "clubName": "Grupo Desportivo Louança" },
+      { "season": "2021/22", "clubName": "Grupo Desportivo Louança" },
+      { "season": "2022/23", "clubName": "Grupo Desportivo Louança" },
+      { "season": "2023/24", "clubName": "Grupo Desportivo Louança" },
+      { "season": "2024/25", "club": "c0789-2003" },
+      { "season": "2026/27", "clubName": "Grupo Desportivo Louança" }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 2014, "to": 2014, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "COL", "from": 2015, "to": 2015, "caps": 6, "goals": 0, "conceded": 4 },
+      { "team": "COL", "from": 2016, "to": 2016, "caps": 3, "goals": 0, "conceded": 1 },
+      { "team": "COL", "from": 2017, "to": 2017, "caps": 2, "goals": 0, "conceded": 3 },
+      { "team": "COL", "from": 2018, "to": 2018, "caps": 1, "goals": 0, "conceded": 5 },
+      { "team": "COL", "from": 2019, "to": 2019, "caps": 0, "goals": 0 },
+      { "team": "COL", "from": 2020, "to": 2020, "caps": 1, "goals": 0 },
+      { "team": "COL", "from": 2021, "to": 2021, "caps": 5, "goals": 0, "conceded": 0 },
+      { "team": "COL", "from": 2022, "to": 2022, "caps": 6, "goals": 0, "conceded": 4 },
+      { "team": "COL", "from": 2023, "to": 2023, "caps": 6, "goals": 0, "conceded": 6 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EBS" }
+  }
+}

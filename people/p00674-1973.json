@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Gerry Roberts", "given": "Gerry", "family": "Roberts" },
+  "born": "1973",
+  "nationality": "ENG",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2001,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1992/93", "club": "c1238-1879" },
+      { "season": "1993/94", "club": "c1238-1879" },
+      { "season": "1994/95", "club": "c0865-1887" },
+      { "season": "1995/96", "club": "c0865-1887" },
+      { "season": "1996/97", "club": "c0865-1887" },
+      { "season": "1997/98", "club": "c0865-1887" },
+      { "season": "1998/99", "club": "c0865-1887" },
+      { "season": "1999/00", "club": "c0865-1887" },
+      { "season": "2000/01", "club": "c0865-1887" },
+      { "season": "2001/02", "club": "c0865-1887" },
+      { "season": "2002/03", "club": "c0865-1887" },
+      { "season": "2003/04", "club": "c0865-1887" },
+      { "season": "2004/05", "club": "c0558-1871" },
+      { "season": "2005/06", "club": "c0558-1871" },
+      { "season": "2006/07", "club": "c0558-1871" },
+      { "season": "2007/08", "club": "c0558-1871" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1995, "to": 1995 },
+      { "team": "ENG", "from": 1996, "to": 1996 },
+      { "team": "ENG", "from": 1997, "to": 1997 },
+      { "team": "ENG", "from": 1998, "to": 1998 },
+      { "team": "ENG", "from": 1999, "to": 1999 },
+      { "team": "ENG", "from": 2000, "to": 2000 },
+      { "team": "ENG", "from": 2001, "to": 2001 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WHS" }
+  }
+}

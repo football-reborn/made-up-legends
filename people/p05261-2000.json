@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Wilberforce Mensah", "given": "Wilberforce", "family": "Mensah" },
+  "born": "2000",
+  "nationality": "GHA",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2026,
+    "mainClub": "c1265-1905",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c0746-1916", "apps": 16, "goals": 3 },
+      { "season": "2018/19", "club": "c1154-1917", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "club": "c1154-1917", "apps": 1, "goals": 0 },
+      { "season": "2020/21", "club": "c0026-1915", "apps": 24, "goals": 7 },
+      { "season": "2021/22", "club": "c0003-1911", "apps": 6, "goals": 0 },
+      { "season": "2021/22", "club": "c1716-1934", "apps": 19, "goals": 1 },
+      { "season": "2022/23", "club": "c0169-1939", "apps": 30, "goals": 8 },
+      { "season": "2023/24", "club": "c0722-1966", "apps": 29, "goals": 9 },
+      { "season": "2024/25", "club": "c0722-1966", "apps": 17, "goals": 1 },
+      { "season": "2024/25", "club": "c1265-1905", "apps": 10, "goals": 2 },
+      { "season": "2025/26", "club": "c1265-1905", "apps": 29, "goals": 6 },
+      { "season": "2026/27", "club": "c1265-1905", "apps": 26, "goals": 5 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VZZ" }
+  }
+}

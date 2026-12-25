@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Saša Laba", "given": "Saša", "family": "Laba" },
+  "born": "1978",
+  "nationality": "CRO",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2004,
+    "mainClub": "c1198-1924",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1997/98", "club": "c0366-1891" },
+      { "season": "1998/99", "club": "c0467-1896" },
+      { "season": "1999/00", "club": "c0467-1896" },
+      { "season": "2000/01", "club": "c1666-1899", "apps": 34, "goals": 2 },
+      { "season": "2001/02", "club": "c0019-1899", "apps": 6, "goals": 0 },
+      { "season": "2002/03", "club": "c1198-1924" },
+      { "season": "2003/04", "club": "c1198-1924" },
+      { "season": "2004/05", "club": "c1198-1924" },
+      { "season": "2006/07", "club": "c0403-1907", "apps": 14, "goals": 0 },
+      { "season": "2006/07", "clubName": "Mizushiro FC" },
+      { "season": "2008/09", "club": "c0366-1891", "apps": 35, "goals": 2 },
+      { "season": "2008/09", "club": "c1248-1950" },
+      { "season": "2009/10", "clubName": "Atlético Juruuna", "apps": 14, "goals": 0 },
+      { "season": "2011", "club": "c1258-1920", "apps": 21, "goals": 8 },
+      { "season": "2011", "clubName": "Stade Ain Baida" },
+      { "season": "2012", "clubName": "Stade Ain Baida" },
+      { "season": "2013/14", "clubName": "Ypiranga de Camalândia" },
+      { "season": "2014/15", "clubName": "Ypiranga de Camalândia" }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "squad": "U20", "from": 1998, "to": 1998 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AFQ" }
+  }
+}

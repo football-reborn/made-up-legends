@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Jakub Bradáč", "given": "Jakub", "family": "Bradáč" },
+  "born": "1996",
+  "nationality": "CZE",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2022,
+    "mainClub": "c1506-1881",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 250,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2014", "club": "c0915-1938", "apps": 8, "goals": 2 },
+      { "season": "2015", "club": "c0915-1938", "apps": 6, "goals": 0 },
+      { "season": "2015", "clubName": "Csorkút TE", "apps": 8, "goals": 1 },
+      { "season": "2015", "clubName": "Ypiranga de Itapava", "apps": 3, "goals": 1 },
+      { "season": "2016", "club": "c0915-1938", "apps": 13, "goals": 0 },
+      { "season": "2016", "clubName": "Nahda Jebel Fajr", "apps": 3, "goals": 0 },
+      { "season": "2017", "club": "c0915-1938", "apps": 28, "goals": 15 },
+      { "season": "2018", "club": "c1364-1893", "apps": 29, "goals": 7 },
+      { "season": "2019", "club": "c1364-1893", "apps": 26, "goals": 14 },
+      { "season": "2020", "club": "c1364-1893", "apps": 9, "goals": 5 },
+      { "season": "2020/21", "club": "c1349-1941", "apps": 10, "goals": 0 },
+      { "season": "2020/21", "club": "c0630-1886", "apps": 6, "goals": 0 },
+      { "season": "2021/22", "club": "c0630-1886", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "clubName": "Polisportiva Gavisate", "apps": 1, "goals": 0 },
+      { "season": "2022/23", "club": "c1506-1881", "apps": 12, "goals": 0 },
+      { "season": "2023", "club": "c1364-1893", "apps": 11, "goals": 3 },
+      { "season": "2023/24", "club": "c1506-1881", "apps": 17, "goals": 3 },
+      { "season": "2023/24", "club": "c1806-1959", "apps": 7, "goals": 0 },
+      { "season": "2024", "club": "c1364-1893", "apps": 8, "goals": 2 },
+      { "season": "2025", "club": "c1364-1893", "apps": 17, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "CZE", "from": 2019, "to": 2019 },
+      { "team": "CZE", "from": 2020, "to": 2020 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZMK" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Roger de Carvalho", "given": "Roger", "family": "de Carvalho" },
+  "born": "1962",
+  "nationality": "BRA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1990,
+    "mainClub": "c0247-1939",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 194,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 250,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 175,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 118,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1980", "club": "c0247-1939", "apps": 0, "goals": 0 },
+      { "season": "1981", "club": "c0247-1939", "apps": 1, "goals": 0 },
+      { "season": "1982", "club": "c0247-1939", "apps": 6, "goals": 0 },
+      { "season": "1983", "club": "c0247-1939", "apps": 15, "goals": 0 },
+      { "season": "1984", "club": "c0247-1939", "apps": 7, "goals": 0 },
+      { "season": "1985", "club": "c0247-1939", "apps": 37, "goals": 0 },
+      { "season": "1986", "club": "c0247-1939", "apps": 36, "goals": 0 },
+      { "season": "1987", "club": "c0247-1939", "apps": 17, "goals": 0 },
+      { "season": "1988/89", "club": "c0247-1939", "apps": 1, "goals": 0 },
+      { "season": "1989/90", "club": "c0247-1939", "apps": 31, "goals": 0 },
+      { "season": "1990/91", "club": "c0247-1939", "apps": 26, "goals": 0 },
+      { "season": "1991", "club": "c0247-1939", "apps": 15, "goals": 0 },
+      { "season": "1991/92", "club": "c0049-1919", "apps": 7, "goals": 0 },
+      { "season": "1992", "club": "c1211-1906", "apps": 15, "goals": 0 },
+      { "season": "1993", "club": "c0247-1939", "apps": 4, "goals": 0 },
+      { "season": "1994", "club": "c0247-1939", "apps": 1, "goals": 0 },
+      { "season": "1995", "club": "c1683-1924", "apps": 29, "goals": 0 },
+      { "season": "1996", "clubName": "Gouoso FC", "apps": 24, "goals": 0 },
+      { "season": "1997", "club": "c0238-1929", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U20", "from": 1981, "to": 1981 },
+      { "team": "BRA", "squad": "U20", "from": 1982, "to": 1982 },
+      { "team": "BRA", "squad": "U20", "from": 1983, "to": 1983 },
+      { "team": "BRA", "from": 1984, "to": 1984, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "BRA", "from": 1986, "to": 1986, "caps": 2, "goals": 0, "conceded": 2 },
+      { "team": "BRA", "from": 1988, "to": 1988, "caps": 0, "goals": 0, "conceded": 0 },
+      { "team": "BRA", "from": 1990, "to": 1990, "caps": 3, "goals": 0, "conceded": 3 },
+      { "team": "BRA", "from": 1991, "to": 1991, "caps": 1, "goals": 0, "conceded": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UJB" }
+  }
+}

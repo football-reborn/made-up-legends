@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Illés Rauch", "given": "Illés", "family": "Rauch" },
+  "born": "1986",
+  "nationality": "HUN",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2012,
+    "mainClub": "c0148-1929",
+    "categories": {
+      "technical": 42,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 175,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 42,
+        "shortPassing": 42,
+        "longPassing": 99,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 42,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 23,
+        "offTheBall": 42,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 213,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 194,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 213,
+        "gkPositioning": 213,
+        "distribution": 118,
+        "sweeping": 80,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 194,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2005/06", "club": "c0035-1938" },
+      { "season": "2006/07", "club": "c0035-1938" },
+      { "season": "2007/08", "club": "c0148-1929" },
+      { "season": "2008/09", "club": "c0148-1929" },
+      { "season": "2009/10", "club": "c0035-1938" },
+      { "season": "2009/10", "club": "c0148-1929" },
+      { "season": "2010/11", "club": "c0148-1929" },
+      { "season": "2010/11", "clubName": "Olimpia Huneaşi" },
+      { "season": "2011/12", "club": "c0148-1929" },
+      { "season": "2012/13", "club": "c0148-1929" },
+      { "season": "2013/14", "club": "c0148-1929" },
+      { "season": "2014/15", "club": "c0148-1929" },
+      { "season": "2015/16", "club": "c0148-1929" },
+      { "season": "2016/17", "club": "c0148-1929" },
+      { "season": "2017/18", "club": "c0148-1929" },
+      { "season": "2018/19", "club": "c0148-1929" },
+      { "season": "2020/21", "clubName": "Takagawa City" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 2014, "to": 2014 },
+      { "team": "HUN", "from": 2015, "to": 2015 },
+      { "team": "HUN", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YCA" }
+  }
+}

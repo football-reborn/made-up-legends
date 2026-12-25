@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Thibaut Ouahbi", "given": "Thibaut", "family": "Ouahbi" },
+  "born": "1973",
+  "nationality": "BEL",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1999,
+    "mainClub": "c0822-1911",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 232,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1994/95", "club": "c0998-1920" },
+      { "season": "1995/96", "club": "c0994-1908" },
+      { "season": "1996/97", "club": "c0994-1908" },
+      { "season": "1998/99", "club": "c0822-1911" },
+      { "season": "1999/00", "clubName": "SV Rijnhout" },
+      { "season": "2001/02", "club": "c0994-1908", "apps": 9, "goals": 2 },
+      { "season": "2001/02", "clubName": "Sporting Shanshan" },
+      { "season": "2002/03", "clubName": "Sporting Shanshan" },
+      { "season": "2005/06", "clubName": "Modu United" },
+      { "season": "2006/07", "clubName": "Modu United" },
+      { "season": "2007/08", "clubName": "Modu United" },
+      { "season": "2008/09", "clubName": "Modu United" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1993, "to": 1993 },
+      { "team": "BEL", "from": 1994, "to": 1994 },
+      { "team": "BEL", "from": 1995, "to": 1995 },
+      { "team": "BEL", "from": 1996, "to": 1996 },
+      { "team": "BEL", "from": 1997, "to": 1997 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RNR" }
+  }
+}

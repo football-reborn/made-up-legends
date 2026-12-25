@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Roberto Pazzaglia", "given": "Roberto", "family": "Pazzaglia" },
+  "born": "1968",
+  "nationality": "ARG",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 1992,
+    "mainClub": "c0283-1908",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 232,
+        "strength": 250,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 250,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 250,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1984/85", "club": "c0572-1995", "apps": 0, "goals": 0 },
+      { "season": "1985/86", "club": "c0572-1995", "apps": 1, "goals": 0 },
+      { "season": "1986/87", "club": "c0572-1995" },
+      { "season": "1987/88", "club": "c0572-1995" },
+      { "season": "1988/89", "club": "c0572-1995" },
+      { "season": "1989/90", "club": "c0572-1995" },
+      { "season": "1990/91", "club": "c0119-1909", "apps": 5, "goals": 0 },
+      { "season": "1991", "club": "c0883-1916", "apps": 14, "goals": 0 },
+      { "season": "1992", "club": "c0883-1916", "apps": 20, "goals": 0 },
+      { "season": "1993", "club": "c0883-1916", "apps": 20, "goals": 0 },
+      { "season": "1993/94", "club": "c0283-1908" },
+      { "season": "1994/95", "club": "c0283-1908" },
+      { "season": "1994/95", "club": "c0597-1997" },
+      { "season": "1995/96", "club": "c0597-1997" },
+      { "season": "1996/97", "club": "c0597-1997" },
+      { "season": "1997/98", "club": "c0597-1997" },
+      { "season": "1998/99", "club": "c0597-1997" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U20", "from": 1987, "to": 1987 },
+      { "team": "ARG", "squad": "U21", "from": 1988, "to": 1988 },
+      { "team": "ARG", "from": 1992, "to": 1992, "caps": 2, "goals": 0 },
+      { "team": "ARG", "from": 1993, "to": 1993, "caps": 4, "goals": 1 },
+      { "team": "ARG", "from": 1995, "to": 1995, "caps": 2, "goals": 1 },
+      { "team": "ARG", "from": 1996, "to": 1996, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CTD" }
+  }
+}

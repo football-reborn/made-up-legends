@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Berat Tafilaj", "given": "Berat", "family": "Tafilaj" },
+  "born": "2002",
+  "nationality": "ALB",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LMF", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2024,
+    "mainClub": "c0002-1898",
+    "categories": {
+      "technical": 194,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 232,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2019/20", "clubName": "Viktoria Steinbrück", "apps": 2, "goals": 0 },
+      { "season": "2019/20", "club": "c0002-1898", "apps": 26, "goals": 6 },
+      { "season": "2020/21", "club": "c0002-1898", "apps": 30, "goals": 5 },
+      { "season": "2021/22", "club": "c0002-1898", "apps": 33, "goals": 12 },
+      { "season": "2022/23", "club": "c0002-1898", "apps": 24, "goals": 10 },
+      { "season": "2023/24", "club": "c0002-1898", "apps": 25, "goals": 12 },
+      { "season": "2024/25", "clubName": "Viktoria Steinbrück", "apps": 14, "goals": 3 },
+      { "season": "2024/25", "club": "c0002-1898", "apps": 15, "goals": 3 },
+      { "season": "2025/26", "club": "c0002-1898", "apps": 3, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ALB", "squad": "U15", "from": 2015, "to": 2015 },
+      { "team": "ALB", "squad": "U15", "from": 2016, "to": 2016 },
+      { "team": "ALB", "squad": "U16", "from": 2017, "to": 2017 },
+      { "team": "ALB", "squad": "U16", "from": 2017, "to": 2017 },
+      { "team": "ALB", "squad": "U16", "from": 2018, "to": 2018 },
+      { "team": "ALB", "squad": "U17", "from": 2018, "to": 2018 },
+      { "team": "ALB", "squad": "U17", "from": 2019, "to": 2019 },
+      { "team": "ALB", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "ALB", "from": 2020, "to": 2020, "caps": 9, "goals": 2 },
+      { "team": "ALB", "from": 2021, "to": 2021, "caps": 10, "goals": 0 },
+      { "team": "ALB", "from": 2022, "to": 2022, "caps": 4, "goals": 1 },
+      { "team": "ALB", "from": 2023, "to": 2023, "caps": 13, "goals": 5 },
+      { "team": "ALB", "from": 2024, "to": 2024, "caps": 1, "goals": 1 },
+      { "team": "ALB", "from": 2025, "to": 2025, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ORM" }
+  }
+}

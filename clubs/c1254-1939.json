@@ -1,0 +1,17 @@
+{
+  "name": "Real Maratun",
+  "shortName": "MRT",
+  "country": "ISR",
+  "founded": "1939",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-chevron", "charge": "gladius" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Clarona Silvarum", "cloneShortName": "XUV" }
+  }
+}

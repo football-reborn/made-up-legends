@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Marino Gaviria", "given": "Marino", "family": "Gaviria" },
+  "born": "1998",
+  "nationality": "COL",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2021,
+    "mainClub": "c1754-1902",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 232,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "c0536-1897", "apps": 23, "goals": 0 },
+      { "season": "2020/21", "club": "c0536-1897", "apps": 30, "goals": 2 },
+      { "season": "2021/22", "club": "c0536-1897", "apps": 33, "goals": 7 },
+      { "season": "2022/23", "club": "c0536-1897", "apps": 3, "goals": 1 },
+      { "season": "2022/23", "club": "c0794-1905", "apps": 15, "goals": 1 },
+      { "season": "2023/24", "club": "c0609-1896", "apps": 21, "goals": 1 },
+      { "season": "2024/25", "club": "c1754-1902", "apps": 32, "goals": 6 },
+      { "season": "2024/25", "club": "c0794-1905", "apps": 3, "goals": 0 },
+      { "season": "2025/26", "club": "c1754-1902", "apps": 8, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "COL", "from": 2021, "to": 2021, "caps": 2, "goals": 0 },
+      { "team": "COL", "from": 2022, "to": 2022, "caps": 1, "goals": 0 },
+      { "team": "COL", "from": 2023, "to": 2023, "caps": 11, "goals": 1 },
+      { "team": "COL", "from": 2024, "to": 2024, "caps": 9, "goals": 2 },
+      { "team": "COL", "from": 2025, "to": 2025, "caps": 13, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BHR" }
+  }
+}

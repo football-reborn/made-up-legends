@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Steve Pellow", "given": "Steve", "family": "Pellow" },
+  "born": "1944",
+  "nationality": "ENG",
+  "appearance": { "height": 165 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1971,
+    "mainClub": "c0865-1887",
+    "categories": {
+      "technical": 99,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 23,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 99,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 80,
+        "stability": 80,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 99,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1963/64", "club": "c1238-1879", "apps": 5, "goals": 0 },
+      { "season": "1964/65", "club": "c1238-1879", "apps": 5, "goals": 0 },
+      { "season": "1965/66", "club": "c1238-1879", "apps": 33, "goals": 1 },
+      { "season": "1966/67", "club": "c1238-1879", "apps": 38, "goals": 2 },
+      { "season": "1967/68", "club": "c0865-1887" },
+      { "season": "1968/69", "club": "c0865-1887" },
+      { "season": "1969/70", "club": "c0865-1887" },
+      { "season": "1970/71", "club": "c0865-1887" },
+      { "season": "1971/72", "club": "c0865-1887" },
+      { "season": "1972/73", "club": "c0865-1887" },
+      { "season": "1973/74", "club": "c0865-1887" },
+      { "season": "1974/75", "club": "c0967-1890", "apps": 34, "goals": 2 },
+      { "season": "1975/76", "club": "c0967-1890", "apps": 18, "goals": 2 },
+      { "season": "1976/77", "club": "c0967-1890", "apps": 9, "goals": 0 },
+      { "season": "1977/78", "club": "c1571-1933" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1970, "to": 1970 },
+      { "team": "ENG", "from": 1971, "to": 1971 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TMH" }
+  }
+}

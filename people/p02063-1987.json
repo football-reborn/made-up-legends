@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Bruno Neto", "given": "Bruno", "family": "Neto" },
+  "born": "1987",
+  "nationality": "BRA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "RDM", "level": 3 },
+      { "position": "LMF", "level": 1 },
+      { "position": "RMF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2013,
+    "mainClub": "c0221-1912",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2010", "club": "c0221-1912" },
+      { "season": "2011", "club": "c0221-1912" },
+      { "season": "2012", "club": "c0221-1912" },
+      { "season": "2013", "club": "c0221-1912" },
+      { "season": "2014", "club": "c0221-1912" },
+      { "season": "2015", "club": "c0221-1912" },
+      { "season": "2016", "club": "c0691-1900" },
+      { "season": "2017", "club": "c0691-1900" },
+      { "season": "2018", "club": "c0691-1900" },
+      { "season": "2019", "club": "c0691-1900" },
+      { "season": "2020", "club": "c1837-1919" },
+      { "season": "2021", "club": "c0461-1918" },
+      { "season": "2021", "club": "c0690-1915" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GAI" }
+  }
+}

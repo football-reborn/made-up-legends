@@ -1,0 +1,22 @@
+{
+  "name": { "known": "Carlos Pineda", "given": "Carlos", "family": "Pineda" },
+  "born": "1907",
+  "nationality": "MEX",
+  "coach": {
+    "stature": 137,
+    "formation": "2-3-5",
+    "otherFormations": ["3-2-2-3"],
+    "characteristics": { "mentality": 5, "developing": 1, "motivating": 0 },
+    "spells": [
+      { "teamName": "Taliban City", "from": 1942, "to": 1944 },
+      { "teamName": "Körfalva TE", "from": 1944, "to": 1945 },
+      { "teamName": "Real Calalejo", "from": 1945, "to": 1945 },
+      { "teamName": "Tell Sabah SC", "from": 1945, "to": 1946 },
+      { "team": "HUN", "from": 1950, "to": 1959 },
+      { "teamName": "Szentegyház FC", "from": 1969, "to": 1969 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HIQ" }
+  }
+}

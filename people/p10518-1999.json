@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Hernâni Lima Silva Machado", "given": "Hernâni", "family": "Lima Silva Machado" },
+  "born": "1999",
+  "nationality": "POR",
+  "appearance": { "height": 194 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2022,
+    "mainClub": "c1666-1899",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 61,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 61,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2011/12", "clubName": "Lancheng FC" },
+      { "season": "2012/13", "clubName": "Lancheng FC" },
+      { "season": "2013/14", "clubName": "Lancheng FC" },
+      { "season": "2014/15", "clubName": "Lancheng FC" },
+      { "season": "2015/16", "clubName": "Lancheng FC" },
+      { "season": "2016/17", "clubName": "AS Marerre" },
+      { "season": "2017/18", "clubName": "AS Marerre" },
+      { "season": "2018/19", "clubName": "AS Marerre" },
+      { "season": "2019/20", "clubName": "AJ Fontaineeux", "apps": 1, "goals": 0 },
+      { "season": "2020/21", "clubName": "AJ Fontaineeux", "apps": 18, "goals": 1 },
+      { "season": "2020/21", "club": "c0647-1905", "apps": 11, "goals": 0 },
+      { "season": "2021/22", "club": "c0647-1905", "apps": 28, "goals": 1 },
+      { "season": "2022/23", "club": "c0805-1985", "apps": 23, "goals": 1 },
+      { "season": "2023/24", "club": "c0805-1985", "apps": 36, "goals": 1 },
+      { "season": "2024/25", "club": "c1666-1899", "apps": 19, "goals": 1 },
+      { "season": "2025/26", "club": "c1666-1899", "apps": 5, "goals": 1 },
+      { "season": "2026/27", "club": "c1666-1899", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "squad": "U19", "from": 2020, "to": 2020 },
+      { "team": "POR", "squad": "U21", "from": 2023, "to": 2023 },
+      { "team": "POR", "squad": "U21", "from": 2024, "to": 2024 },
+      { "team": "POR", "squad": "Olympic", "from": 2025, "to": 2025 },
+      { "team": "POR", "from": 2025, "to": 2025, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GGR" }
+  }
+}

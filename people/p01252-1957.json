@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Hiroki Kamimura", "given": "Hiroki", "family": "Kamimura" },
+  "born": "1957",
+  "nationality": "JPN",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1986,
+    "mainClub": "c0018-1943",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 118,
+        "strength": 194,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1976/77", "club": "c1799-1910" },
+      { "season": "1976/77", "club": "c1515-1911" },
+      { "season": "1977/78", "club": "c1799-1910" },
+      { "season": "1978/79", "club": "c0138-1918", "apps": 23, "goals": 0 },
+      { "season": "1979/80", "club": "c0138-1918", "apps": 30, "goals": 1 },
+      { "season": "1980/81", "club": "c1477-1921", "apps": 9, "goals": 0 },
+      { "season": "1981/82", "club": "c1752-1900" },
+      { "season": "1982/83", "club": "c1752-1900" },
+      { "season": "1983/84", "club": "c0018-1943" },
+      { "season": "1984/85", "club": "c0018-1943" },
+      { "season": "1985/86", "club": "c0018-1943" },
+      { "season": "1986/87", "club": "c0018-1943" },
+      { "season": "1987/88", "club": "c1452-1904" },
+      { "season": "1988/89", "club": "c0152-1927" },
+      { "season": "1989/90", "club": "c0152-1927" },
+      { "season": "1990/91", "club": "c0152-1927" },
+      { "season": "1991/92", "club": "c0152-1927" },
+      { "season": "1992/93", "clubName": "SV Hilbroek" },
+      { "season": "1992/93", "clubName": "FC Mizuoka" }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "squad": "U21", "from": 1977, "to": 1977 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PMU" }
+  }
+}

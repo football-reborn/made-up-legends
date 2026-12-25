@@ -1,0 +1,17 @@
+{
+  "name": "Penford Town",
+  "shortName": "PNF",
+  "country": "ENG",
+  "founded": "1910",
+  "colours": { "primary": "#ec7820", "secondary": "#2e3d7a" },
+  "crest": { "partition": "quarterly", "charge": "noctua" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#2e3d7a", "socks": "#ec7820" },
+      "away": { "shirt": "#2e3d7a", "shorts": "#ec7820", "socks": "#2e3d7a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Valvaria Luporum", "cloneShortName": "BWC" }
+  }
+}

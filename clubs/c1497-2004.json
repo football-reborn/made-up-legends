@@ -1,0 +1,17 @@
+{
+  "name": "Sportul Bisova",
+  "shortName": "BIS",
+  "country": "ROU",
+  "founded": "2004",
+  "colours": { "primary": "#ec7820", "secondary": "#8054c0" },
+  "crest": { "partition": "per-bend", "charge": "leo" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#8054c0", "socks": "#ec7820" },
+      "away": { "shirt": "#8054c0", "shorts": "#ec7820", "socks": "#8054c0" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Verbentum Equorum", "cloneShortName": "VEE" }
+  }
+}

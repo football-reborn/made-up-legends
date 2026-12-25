@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Paul Brockbank", "given": "Paul", "family": "Brockbank" },
+  "born": "1962",
+  "nationality": "ENG",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1988,
+    "mainClub": "c1512-1898",
+    "categories": {
+      "technical": 175,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 250,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 250,
+        "balance": 250,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 232,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 232,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 137,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 250,
+        "communication": 232,
+        "gameReading": 213,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 137,
+        "adaptability": 213,
+        "injuryResistance": 118,
+        "sportsmanship": 250,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1982/83", "club": "c1512-1898", "apps": 4, "goals": 0 },
+      { "season": "1983/84", "club": "c1512-1898", "apps": 7, "goals": 2 },
+      { "season": "1984/85", "club": "c1512-1898", "apps": 32, "goals": 3 },
+      { "season": "1985/86", "club": "c1512-1898", "apps": 34, "goals": 10 },
+      { "season": "1986/87", "club": "c1512-1898", "apps": 33, "goals": 5 },
+      { "season": "1987/88", "club": "c1512-1898", "apps": 34, "goals": 12 },
+      { "season": "1988/89", "club": "c1512-1898", "apps": 30, "goals": 13 },
+      { "season": "1989/90", "club": "c1512-1898", "apps": 33, "goals": 12 },
+      { "season": "1990/91", "club": "c1512-1898", "apps": 33, "goals": 16 },
+      { "season": "1991/92", "club": "c1512-1898", "apps": 34, "goals": 16 },
+      { "season": "1992/93", "club": "c1512-1898", "apps": 30, "goals": 26 },
+      { "season": "1993/94", "club": "c1512-1898", "apps": 34, "goals": 15 },
+      { "season": "1994/95", "club": "c1512-1898", "apps": 26, "goals": 8 },
+      { "season": "1995/96", "club": "c1512-1898", "apps": 29, "goals": 11 },
+      { "season": "1996/97", "club": "c1512-1898", "apps": 27, "goals": 11 },
+      { "season": "1997", "club": "c0559-2005", "apps": 18, "goals": 4 },
+      { "season": "1998", "club": "c0559-2005", "apps": 28, "goals": 6 },
+      { "season": "1999", "clubName": "Brambury City" },
+      { "season": "2000", "clubName": "Brambury City" },
+      { "season": "2001", "clubName": "Be Quick Hoogburg" },
+      { "season": "2002/03", "clubName": "Asteras Anoaki" },
+      { "season": "2003/04", "clubName": "Asteras Anoaki" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U23", "from": 1985, "to": 1985 },
+      { "team": "ENG", "from": 1989, "to": 1989 },
+      { "team": "ENG", "from": 1990, "to": 1990 },
+      { "team": "ENG", "from": 1991, "to": 1991 },
+      { "team": "ENG", "from": 1992, "to": 1992 },
+      { "team": "ENG", "from": 1993, "to": 1993 },
+      { "team": "ENG", "from": 1994, "to": 1994 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PQF" }
+  }
+}

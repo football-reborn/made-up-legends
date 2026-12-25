@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Aritz Toribio", "given": "Aritz", "family": "Toribio" },
+  "born": "1987",
+  "nationality": "ESP",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2013,
+    "mainClub": "c1241-1862",
+    "categories": {
+      "technical": 118,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c1814-1892", "apps": 28, "goals": 9 },
+      { "season": "2006/07", "club": "c1241-1862" },
+      { "season": "2007/08", "club": "c1241-1862" },
+      { "season": "2008/09", "club": "c1241-1862" },
+      { "season": "2009/10", "club": "c1241-1862" },
+      { "season": "2010/11", "club": "c1241-1862" },
+      { "season": "2011/12", "club": "c1241-1862" },
+      { "season": "2012/13", "club": "c1241-1862" },
+      { "season": "2013/14", "club": "c1241-1862" },
+      { "season": "2014/15", "club": "c1241-1862" },
+      { "season": "2015/16", "club": "c1241-1862" },
+      { "season": "2016/17", "club": "c1241-1862" },
+      { "season": "2017/18", "club": "c0210-1888" },
+      { "season": "2018/19", "club": "c0210-1888" },
+      { "season": "2019/20", "club": "c0210-1888" },
+      { "season": "2020/21", "club": "c0210-1888" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "ESP", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "ESP", "squad": "B", "from": 2011, "to": 2011 },
+      { "team": "ESP", "squad": "B", "from": 2012, "to": 2012 },
+      { "team": "ESP", "from": 2011, "to": 2011, "caps": 2, "goals": 1 },
+      { "team": "ESP", "from": 2012, "to": 2012, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WMQ" }
+  }
+}

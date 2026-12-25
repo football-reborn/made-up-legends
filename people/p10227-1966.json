@@ -1,0 +1,139 @@
+{
+  "name": { "known": "Ørjan Øyen", "given": "Ørjan", "family": "Øyen" },
+  "born": "1966",
+  "nationality": "NOR",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1998,
+    "mainClub": "c1512-1898",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 213,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 99,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 232,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 156,
+        "offTheBall": 80,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 250,
+        "communication": 175,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 250,
+        "aerialCommand": 213,
+        "oneOnOnes": 232,
+        "gkPositioning": 250,
+        "distribution": 137,
+        "sweeping": 156,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1984/85", "clubName": "Yangbong SC" },
+      { "season": "1985/86", "clubName": "Yangbong SC" },
+      { "season": "1986/87", "clubName": "Yangbong SC" },
+      { "season": "1987/88", "clubName": "Asteras Neoaki" },
+      { "season": "1988/89", "club": "c1509-1887" },
+      { "season": "1989/90", "club": "c1509-1887" },
+      { "season": "1990/91", "club": "c1640-1904" },
+      { "season": "1991/92", "club": "c1640-1904" },
+      { "season": "1992/93", "club": "c1640-1904" },
+      { "season": "1993/94", "club": "c1640-1904" },
+      { "season": "1994/95", "club": "c1640-1904" },
+      { "season": "1995/96", "club": "c1640-1904" },
+      { "season": "1996/97", "club": "c1640-1904" },
+      { "season": "1997/98", "club": "c1640-1904" },
+      { "season": "1998/99", "club": "c1512-1898", "apps": 34, "goals": 0 },
+      { "season": "1999/00", "club": "c1512-1898", "apps": 32, "goals": 0 },
+      { "season": "2000/01", "club": "c0791-1896", "apps": 35, "goals": 0 },
+      { "season": "2001/02", "club": "c0791-1896", "apps": 29, "goals": 0 },
+      { "season": "2002/03", "club": "c1640-1904", "apps": 16, "goals": 0 },
+      { "season": "2003/04", "club": "c1640-1904", "apps": 31, "goals": 0 },
+      { "season": "2004/05", "club": "c1640-1904", "apps": 27, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "squad": "Olympic", "from": 1991, "to": 1991 },
+      { "team": "NOR", "squad": "Olympic", "from": 1992, "to": 1992 },
+      { "team": "NOR", "from": 1994, "to": 1994 },
+      { "team": "NOR", "from": 1995, "to": 1995 },
+      { "team": "NOR", "from": 1996, "to": 1996 },
+      { "team": "NOR", "from": 1997, "to": 1997 },
+      { "team": "NOR", "from": 1998, "to": 1998 },
+      { "team": "NOR", "from": 1999, "to": 1999 },
+      { "team": "NOR", "from": 2000, "to": 2000 },
+      { "team": "NOR", "from": 2001, "to": 2001 },
+      { "team": "NOR", "from": 2002, "to": 2002 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FOP" }
+  }
+}

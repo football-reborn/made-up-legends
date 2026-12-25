@@ -1,0 +1,17 @@
+{
+  "name": "Agiaona FC",
+  "shortName": "AGA",
+  "country": "GRE",
+  "founded": "1938",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "corona" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#dc3a2c", "socks": "#ecc42a" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#ecc42a", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Belentum Luporum", "cloneShortName": "BLT" }
+  }
+}

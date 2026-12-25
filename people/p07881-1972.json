@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Andreas O'Dowd", "given": "Andreas", "family": "O'Dowd" },
+  "born": "1972",
+  "nationality": "DEN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2003,
+    "mainClub": "c0029-1893",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 250,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 156,
+        "strength": 232,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1993", "club": "c1818-1967" },
+      { "season": "1993", "club": "c0819-1973" },
+      { "season": "1994/95", "club": "c1093-1953" },
+      { "season": "1995/96", "club": "c0029-1893", "apps": 0, "goals": 0 },
+      { "season": "1996/97", "club": "c0029-1893", "apps": 9, "goals": 1 },
+      { "season": "1997/98", "club": "c0029-1893", "apps": 3, "goals": 0 },
+      { "season": "1998/99", "club": "c0029-1893", "apps": 9, "goals": 0 },
+      { "season": "1999", "club": "c1817-1992", "apps": 29, "goals": 2 },
+      { "season": "2000", "club": "c1817-1992", "apps": 4, "goals": 0 },
+      { "season": "2000", "club": "c1276-1998" },
+      { "season": "2000/01", "club": "c0640-1924", "apps": 1, "goals": 0 },
+      { "season": "2001/02", "club": "c0316-1877", "apps": 10, "goals": 0 },
+      { "season": "2002/03", "club": "c0316-1877", "apps": 0, "goals": 0 },
+      { "season": "2003/04", "club": "c0316-1877", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 1993, "to": 1993 },
+      { "team": "DEN", "from": 1994, "to": 1994 },
+      { "team": "DEN", "from": 1995, "to": 1995 },
+      { "team": "DEN", "from": 1996, "to": 1996 },
+      { "team": "DEN", "from": 1997, "to": 1997 },
+      { "team": "DEN", "from": 1998, "to": 1998 },
+      { "team": "DEN", "from": 1999, "to": 1999 },
+      { "team": "DEN", "from": 2000, "to": 2000 },
+      { "team": "DEN", "from": 2001, "to": 2001 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KII" }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Sofyan Daïf", "given": "Sofyan", "family": "Daïf" },
+  "born": "1998",
+  "nationality": "MAR",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2024,
+    "mainClub": "c1198-1924",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2014/15", "clubName": "União Espide", "apps": 0, "goals": 0 },
+      { "season": "2015/16", "clubName": "União Espide", "apps": 1, "goals": 0 },
+      { "season": "2016/17", "clubName": "União Espide", "apps": 16, "goals": 1 },
+      { "season": "2017/18", "clubName": "União Espide", "apps": 15, "goals": 6 },
+      { "season": "2018/19", "clubName": "União Espide", "apps": 15, "goals": 6 },
+      { "season": "2018", "club": "c0300-1923", "apps": 6, "goals": 0 },
+      { "season": "2019", "club": "c0300-1923", "apps": 1, "goals": 0 },
+      { "season": "2019/20", "club": "c1198-1924", "apps": 24, "goals": 0 },
+      { "season": "2020", "club": "c0465-1927", "apps": 5, "goals": 0 },
+      { "season": "2021/22", "club": "c0812-1900", "apps": 4, "goals": 0 },
+      { "season": "2021", "club": "c0465-1927", "apps": 22, "goals": 6 },
+      { "season": "2021/22", "club": "c1454-1915", "apps": 24, "goals": 4 },
+      { "season": "2022/23", "club": "c1198-1924", "apps": 10, "goals": 0 },
+      { "season": "2022/23", "club": "c0812-1900", "apps": 0, "goals": 0 },
+      { "season": "2023/24", "club": "c1198-1924", "apps": 35, "goals": 1 },
+      { "season": "2024/25", "club": "c1198-1924", "apps": 18, "goals": 0 },
+      { "season": "2024/25", "club": "c1251-1930", "apps": 14, "goals": 1 },
+      { "season": "2025/26", "club": "c1251-1930", "apps": 11, "goals": 0 },
+      { "season": "2025/26", "club": "c0640-1924", "apps": 5, "goals": 1 },
+      { "season": "2026/27", "club": "c1251-1930", "apps": 23, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "MAR", "squad": "U20", "from": 2016, "to": 2016 },
+      { "team": "MAR", "squad": "U20", "from": 2017, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PDL" }
+  }
+}

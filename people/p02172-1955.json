@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Jorge Mareco", "given": "Jorge", "family": "Mareco" },
+  "born": "1955",
+  "nationality": "PAR",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1981,
+    "mainClub": "c1587-1889",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1972", "clubName": "Clube Atlético Camapoã" },
+      { "season": "1973", "clubName": "Clube Atlético Camapoã" },
+      { "season": "1973", "clubName": "Fukazawa SC" },
+      { "season": "1974", "clubName": "Fukazawa SC" },
+      { "season": "1974", "club": "c0167-1924" },
+      { "season": "1975", "club": "c0167-1924" },
+      { "season": "1976", "club": "c0167-1924" },
+      { "season": "1977", "club": "c0167-1924" },
+      { "season": "1978", "club": "c0167-1924" },
+      { "season": "1979/80", "club": "c0065-1916" },
+      { "season": "1980/81", "club": "c0065-1916" },
+      { "season": "1981/82", "club": "c0031-1920" },
+      { "season": "1982/83", "club": "c0031-1920" },
+      { "season": "1983/84", "club": "c0031-1920" },
+      { "season": "1984/85", "club": "c1587-1889", "apps": 31, "goals": 3 },
+      { "season": "1985/86", "club": "c1587-1889", "apps": 26, "goals": 5 },
+      { "season": "1986/87", "club": "c1587-1889", "apps": 21, "goals": 0 },
+      { "season": "1987/88", "club": "c0566-1878", "apps": 22, "goals": 3 },
+      { "season": "1988/89", "club": "c1044-1894", "apps": 22, "goals": 6 },
+      { "season": "1989/90", "club": "c0065-1916" },
+      { "season": "1990/91", "club": "c0065-1916" },
+      { "season": "1991/92", "club": "c0065-1916" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 1979, "to": 1979 },
+      { "team": "PAR", "from": 1980, "to": 1980 },
+      { "team": "PAR", "from": 1981, "to": 1981 },
+      { "team": "PAR", "from": 1982, "to": 1982 },
+      { "team": "PAR", "from": 1983, "to": 1983 },
+      { "team": "PAR", "from": 1984, "to": 1984 },
+      { "team": "PAR", "from": 1985, "to": 1985 },
+      { "team": "PAR", "from": 1986, "to": 1986 },
+      { "team": "PAR", "from": 1987, "to": 1987 },
+      { "team": "PAR", "from": 1988, "to": 1988 },
+      { "team": "PAR", "from": 1989, "to": 1989 },
+      { "team": "PAR", "from": 1990, "to": 1990 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KNS" }
+  }
+}

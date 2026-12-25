@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Nemanja Simeunović", "given": "Nemanja", "family": "Simeunović" },
+  "born": "1980",
+  "nationality": "SRB",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RFW", "level": 2 },
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2006,
+    "mainClub": "c1864-1922",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1996/97", "club": "c1855-1901" },
+      { "season": "1997/98", "club": "c1855-1901" },
+      { "season": "1998/99", "club": "c1855-1901" },
+      { "season": "1999/00", "club": "c1855-1901" },
+      { "season": "2000/01", "club": "c1855-1901" },
+      { "season": "2001/02", "club": "c1230-1914" },
+      { "season": "2002/03", "club": "c1230-1914" },
+      { "season": "2003/04", "club": "c1855-1901" },
+      { "season": "2004/05", "club": "c1855-1901" },
+      { "season": "2005/06", "club": "c1864-1922" },
+      { "season": "2006/07", "club": "c1864-1922" },
+      { "season": "2007/08", "club": "c0940-2000", "apps": 28, "goals": 14 },
+      { "season": "2008/09", "club": "c0601-1897" },
+      { "season": "2009/10", "club": "c0601-1897" },
+      { "season": "2010/11", "club": "c0601-1897" },
+      { "season": "2011/12", "club": "c0601-1897" },
+      { "season": "2012/13", "club": "c0601-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "from": 2009, "to": 2009 },
+      { "team": "SRB", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TLI" }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Massimo Melis", "given": "Massimo", "family": "Melis" },
+  "born": "1957",
+  "nationality": "ITA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1987,
+    "mainClub": "c0467-1896",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 175,
+        "longShots": 232,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 194,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 250,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 250,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 250,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 250,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 175,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 232,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 250,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 250,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1974", "club": "c0467-1896" },
+      { "season": "1975", "club": "c0467-1896", "apps": 10, "goals": 1 },
+      { "season": "1976", "club": "c0467-1896", "apps": 26, "goals": 12 },
+      { "season": "1977", "club": "c0467-1896", "apps": 16, "goals": 3 },
+      { "season": "1978", "club": "c0467-1896", "apps": 10, "goals": 1 },
+      { "season": "1979", "club": "c0467-1896", "apps": 28, "goals": 20 },
+      { "season": "1980", "club": "c0467-1896", "apps": 14, "goals": 1 },
+      { "season": "1980/81", "club": "c0791-1896", "apps": 17, "goals": 3 },
+      { "season": "1981", "club": "c0467-1896", "apps": 0, "goals": 0 },
+      { "season": "1982", "club": "c0467-1896", "apps": 14, "goals": 15 },
+      { "season": "1983", "club": "c0467-1896", "apps": 13, "goals": 8 },
+      { "season": "1984", "club": "c0467-1896", "apps": 24, "goals": 7 },
+      { "season": "1985", "club": "c0467-1896", "apps": 20, "goals": 6 },
+      { "season": "1986", "club": "c1484-1909", "apps": 24, "goals": 2 },
+      { "season": "1987", "club": "c1484-1909", "apps": 24, "goals": 4 },
+      { "season": "1988", "club": "c0467-1896", "apps": 27, "goals": 7 },
+      { "season": "1989", "club": "c0467-1896", "apps": 15, "goals": 5 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1976, "to": 1976 },
+      { "team": "ITA", "from": 1977, "to": 1977 },
+      { "team": "ITA", "from": 1978, "to": 1978 },
+      { "team": "ITA", "from": 1979, "to": 1979 },
+      { "team": "ITA", "from": 1980, "to": 1980 },
+      { "team": "ITA", "from": 1981, "to": 1981 },
+      { "team": "ITA", "from": 1982, "to": 1982 },
+      { "team": "ITA", "from": 1983, "to": 1983 },
+      { "team": "ITA", "from": 1984, "to": 1984 },
+      { "team": "ITA", "from": 1985, "to": 1985 },
+      { "team": "ITA", "from": 1986, "to": 1986 },
+      { "team": "ITA", "from": 1987, "to": 1987 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UBQ" }
+  }
+}

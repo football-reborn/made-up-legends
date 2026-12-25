@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Julio Arratia", "given": "Julio", "family": "Arratia" },
+  "born": "1997",
+  "nationality": "CHI",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "LDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2020,
+    "mainClub": "c1286-1914",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2018", "club": "c0915-1938", "apps": 3, "goals": 0 },
+      { "season": "2019", "club": "c0915-1938", "apps": 3, "goals": 1 },
+      { "season": "2019/20", "club": "c0572-1995", "apps": 22, "goals": 0 },
+      { "season": "2020/21", "club": "c0572-1995", "apps": 27, "goals": 1 },
+      { "season": "2021/22", "club": "c0572-1995", "apps": 29, "goals": 2 },
+      { "season": "2022/23", "club": "c0572-1995", "apps": 31, "goals": 2 },
+      { "season": "2023/24", "club": "c1286-1914", "apps": 12, "goals": 1 },
+      { "season": "2023/24", "club": "c0572-1995", "apps": 17, "goals": 2 },
+      { "season": "2024/25", "club": "c1286-1914", "apps": 33, "goals": 2 },
+      { "season": "2025/26", "club": "c1286-1914", "apps": 5, "goals": 1 },
+      { "season": "2026/27", "club": "c1286-1914", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 2023, "to": 2023, "caps": 0, "goals": 0 },
+      { "team": "CHI", "from": 2024, "to": 2024, "caps": 8, "goals": 0 },
+      { "team": "CHI", "from": 2025, "to": 2025, "caps": 11, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VEQ" }
+  }
+}

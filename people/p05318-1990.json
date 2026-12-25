@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Wojciech Sołtys", "given": "Wojciech", "family": "Sołtys" },
+  "born": "1990",
+  "nationality": "POL",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "LAM", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2015,
+    "mainClub": "c0007-1895",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 213,
+        "strength": 118,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2011/12", "club": "c0007-1895" },
+      { "season": "2012/13", "club": "c0007-1895" },
+      { "season": "2013/14", "club": "c0007-1895" },
+      { "season": "2014/15", "club": "c0007-1895" },
+      { "season": "2015/16", "club": "c0007-1895" },
+      { "season": "2020/21", "club": "c1762-1888" },
+      { "season": "2021/22", "club": "c1762-1888" },
+      { "season": "2022/23", "club": "c1762-1888" }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "from": 2011, "to": 2011 },
+      { "team": "POL", "from": 2012, "to": 2012 },
+      { "team": "POL", "from": 2013, "to": 2013 },
+      { "team": "POL", "from": 2014, "to": 2014 },
+      { "team": "POL", "from": 2015, "to": 2015 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FDS" }
+  }
+}

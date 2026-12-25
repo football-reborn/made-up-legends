@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Juan Pernalete", "given": "Juan", "family": "Pernalete" },
+  "born": "1973",
+  "nationality": "VEN",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1999,
+    "mainClub": "c0401-1931",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 232,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 232,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1994", "club": "c0401-1931" },
+      { "season": "1995", "club": "c0401-1931" },
+      { "season": "1996", "club": "c0401-1931" },
+      { "season": "1997", "club": "c0401-1931" },
+      { "season": "1998", "club": "c0401-1931" },
+      { "season": "1999", "club": "c0401-1931" },
+      { "season": "2000", "club": "c0401-1931" },
+      { "season": "2001", "club": "c0401-1931" },
+      { "season": "2002", "club": "c0401-1931" },
+      { "season": "2003", "club": "c0401-1931" },
+      { "season": "2004/05", "club": "c1510-1894" },
+      { "season": "2004", "club": "c0401-1931" },
+      { "season": "2005/06", "club": "c1510-1894" },
+      { "season": "2006/07", "clubName": "Viktoria Rautenstedt" },
+      { "season": "2007/08", "clubName": "Viktoria Rautenstedt" }
+    ],
+    "nationalTeam": [
+      { "team": "VEN", "from": 1995, "to": 1995 },
+      { "team": "VEN", "from": 1996, "to": 1996 },
+      { "team": "VEN", "from": 1997, "to": 1997 },
+      { "team": "VEN", "from": 1998, "to": 1998 },
+      { "team": "VEN", "from": 1999, "to": 1999 },
+      { "team": "VEN", "from": 2000, "to": 2000 },
+      { "team": "VEN", "from": 2001, "to": 2001 },
+      { "team": "VEN", "from": 2002, "to": 2002 },
+      { "team": "VEN", "from": 2003, "to": 2003 },
+      { "team": "VEN", "from": 2004, "to": 2004 },
+      { "team": "VEN", "from": 2005, "to": 2005 },
+      { "team": "VEN", "from": 2006, "to": 2006 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RGI" }
+  }
+}

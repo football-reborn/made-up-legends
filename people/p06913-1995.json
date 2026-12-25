@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Alf-Inge Strand", "given": "Alf-Inge", "family": "Strand" },
+  "born": "1995",
+  "nationality": "NOR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2020,
+    "mainClub": "c0286-1921",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2015", "clubName": "Ersu FK", "apps": 11, "goals": 0 },
+      { "season": "2015", "club": "c0286-1921" },
+      { "season": "2015", "clubName": "Germania Hasseltal" },
+      { "season": "2015", "clubName": "Sluishoven" },
+      { "season": "2016", "clubName": "Sluishoven" },
+      { "season": "2017", "clubName": "Sluishoven" },
+      { "season": "2018", "clubName": "Sluishoven" },
+      { "season": "2019", "clubName": "Sluishoven" },
+      { "season": "2020", "clubName": "Sluishoven" },
+      { "season": "2021", "clubName": "Sluishoven" },
+      { "season": "2021", "clubName": "Entente Maka" },
+      { "season": "2022", "clubName": "Sporting Rivellana" },
+      { "season": "2023", "clubName": "Sporting Rivellana" },
+      { "season": "2024", "clubName": "Sporting Rivellana" },
+      { "season": "2025", "clubName": "Sporting Rivellana" },
+      { "season": "2026", "clubName": "Sporting Rivellana" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KTY" }
+  }
+}

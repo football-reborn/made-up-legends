@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Salvador Fonseca", "given": "Salvador", "family": "Fonseca" },
+  "born": "1953",
+  "nationality": "MEX",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1982,
+    "mainClub": "c0122-2004",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1972/73", "club": "c0192-1906", "apps": 32, "goals": 0 },
+      { "season": "1973/74", "club": "c0192-1906", "apps": 36, "goals": 2 },
+      { "season": "1974/75", "club": "c0192-1906", "apps": 18, "goals": 1 },
+      { "season": "1975/76", "club": "c0192-1906", "apps": 12, "goals": 1 },
+      { "season": "1976/77", "club": "c0192-1906", "apps": 30, "goals": 5 },
+      { "season": "1977/78", "club": "c0122-2004", "apps": 19, "goals": 2 },
+      { "season": "1978/79", "club": "c0122-2004", "apps": 11, "goals": 0 },
+      { "season": "1978/79", "club": "c0126-1908", "apps": 10, "goals": 0 },
+      { "season": "1979/80", "club": "c0122-2004", "apps": 0, "goals": 0 },
+      { "season": "1979/80", "club": "c1774-1898", "apps": 7, "goals": 0 },
+      { "season": "1980/81", "club": "c0192-1906", "apps": 15, "goals": 0 },
+      { "season": "1981/82", "club": "c0192-1906", "apps": 12, "goals": 2 },
+      { "season": "1982/83", "club": "c0001-2004", "apps": 20, "goals": 0 },
+      { "season": "1983/84", "club": "c0004-1913", "apps": 32, "goals": 2 },
+      { "season": "1984/85", "club": "c0004-1913", "apps": 25, "goals": 1 },
+      { "season": "1985/86", "club": "c0004-1913", "apps": 22, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "squad": "U17", "from": 1968, "to": 1968 },
+      { "team": "MEX", "squad": "U17", "from": 1969, "to": 1969 },
+      { "team": "MEX", "squad": "U17", "from": 1970, "to": 1970 },
+      { "team": "MEX", "squad": "U19", "from": 1970, "to": 1970 },
+      { "team": "MEX", "squad": "U19", "from": 1971, "to": 1971 },
+      { "team": "MEX", "squad": "U19", "from": 1972, "to": 1972 },
+      { "team": "MEX", "squad": "U21", "from": 1971, "to": 1971 },
+      { "team": "MEX", "squad": "U21", "from": 1972, "to": 1972 },
+      { "team": "MEX", "squad": "U21", "from": 1973, "to": 1973 },
+      { "team": "MEX", "squad": "U21", "from": 1974, "to": 1974 },
+      { "team": "MEX", "from": 1974, "to": 1974, "caps": 2, "goals": 0 },
+      { "team": "MEX", "from": 1976, "to": 1976, "caps": 5, "goals": 0 },
+      { "team": "MEX", "from": 1977, "to": 1977, "caps": 10, "goals": 0 },
+      { "team": "MEX", "from": 1978, "to": 1978, "caps": 0, "goals": 0 },
+      { "team": "MEX", "from": 1981, "to": 1981, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OND" }
+  }
+}

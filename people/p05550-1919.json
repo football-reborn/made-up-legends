@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Moritz Radinović", "given": "Moritz", "family": "Radinović" },
+  "born": "1919",
+  "nationality": "AUT",
+  "appearance": { "height": 166 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1939,
+    "mainClub": "c1166",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 23,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 156,
+        "strength": 80,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 80,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "nationalTeam": [
+      { "team": "AUT", "from": 1946, "to": 1946, "caps": 2, "goals": 0 },
+      { "team": "AUT", "from": 1947, "to": 1947, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QJF" }
+  }
+}

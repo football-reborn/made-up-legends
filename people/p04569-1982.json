@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Lamine Mbacke", "given": "Lamine", "family": "Mbacke" },
+  "born": "1982",
+  "nationality": "SEN",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2008,
+    "mainClub": "c0256-1888",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2003", "club": "c0256-1888" },
+      { "season": "2004", "club": "c0256-1888" },
+      { "season": "2005", "club": "c0256-1888" },
+      { "season": "2006", "club": "c0256-1888" },
+      { "season": "2007", "club": "c0256-1888" },
+      { "season": "2008", "club": "c0256-1888" },
+      { "season": "2009", "club": "c0256-1888" },
+      { "season": "2010", "club": "c0256-1888" },
+      { "season": "2011", "club": "c0256-1888" },
+      { "season": "2012", "club": "c0256-1888" },
+      { "season": "2013", "club": "c0256-1888" }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "from": 2008, "to": 2008 },
+      { "team": "SEN", "from": 2009, "to": 2009 },
+      { "team": "SEN", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FBJ" }
+  }
+}

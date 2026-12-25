@@ -1,0 +1,17 @@
+{
+  "name": "Dinamo Lugec",
+  "shortName": "LUC",
+  "country": "BUL",
+  "founded": "1950",
+  "colours": { "primary": "#3a72c8", "secondary": "#ecc42a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "flamma" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" },
+      "away": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Paletum Falconum", "cloneShortName": "PEM" }
+  }
+}

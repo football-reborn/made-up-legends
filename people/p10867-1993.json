@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Sotiris Tsolakos", "given": "Sotiris", "family": "Tsolakos" },
+  "born": "1993",
+  "nationality": "GRE",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2019,
+    "mainClub": "c0247-1939",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 156,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2010", "club": "c0238-1929" },
+      { "season": "2011", "club": "c0238-1929" },
+      { "season": "2012", "club": "c0238-1929" },
+      { "season": "2013", "club": "c0247-1939" },
+      { "season": "2014", "club": "c0247-1939" },
+      { "season": "2015", "club": "c0247-1939" },
+      { "season": "2016", "club": "c0346-1960" },
+      { "season": "2017", "club": "c0346-1960" },
+      { "season": "2018", "club": "c0247-1939", "apps": 17, "goals": 0 },
+      { "season": "2018", "club": "c0559-2005", "apps": 16, "goals": 2 },
+      { "season": "2019", "club": "c0247-1939" },
+      { "season": "2020", "club": "c0247-1939" },
+      { "season": "2020", "club": "c0859-2003", "apps": 11, "goals": 0 },
+      { "season": "2020", "clubName": "Nadi Bab Baida", "apps": 14, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 2017, "to": 2017 },
+      { "team": "GRE", "from": 2018, "to": 2018 },
+      { "team": "GRE", "from": 2019, "to": 2019 },
+      { "team": "GRE", "from": 2020, "to": 2020 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UXN" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Lago Zoukou", "given": "Lago", "family": "Zoukou" },
+  "born": "1972",
+  "nationality": "CIV",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1998,
+    "mainClub": "c0522-1945",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 156,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1990/91", "club": "c1723-1953" },
+      { "season": "1991/92", "club": "c0522-1945" },
+      { "season": "1992/93", "club": "c0522-1945" },
+      { "season": "1992/93", "clubName": "Tupapava FC" },
+      { "season": "1993/94", "club": "c0522-1945" },
+      { "season": "1994/95", "club": "c0522-1945" },
+      { "season": "1995/96", "club": "c0522-1945" },
+      { "season": "1995/96", "club": "c0511-1943" },
+      { "season": "1996/97", "club": "c0522-1945" },
+      { "season": "1997/98", "club": "c0425-1969" },
+      { "season": "1998/99", "club": "c0194-1948" },
+      { "season": "1999/00", "club": "c0194-1948" },
+      { "season": "1999/00", "club": "c0446-1910" },
+      { "season": "2000/01", "club": "c0194-1948" },
+      { "season": "2000/01", "clubName": "VfL Schöntal" },
+      { "season": "2001/02", "club": "c0194-1948" },
+      { "season": "2001/02", "club": "c0006-1898" },
+      { "season": "2002/03", "club": "c0522-1945" },
+      { "season": "2002/03", "clubName": "RKSV Dordam" },
+      { "season": "2002/03", "club": "c1511-1994", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "squad": "U21", "from": 1992, "to": 1992 },
+      { "team": "CIV", "from": 1993, "to": 1993 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MTD" }
+  }
+}

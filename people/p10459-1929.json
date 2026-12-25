@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Josu Moraleda", "given": "Josu", "family": "Moraleda" },
+  "born": "1929",
+  "nationality": "ESP",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1956,
+    "mainClub": "c0489-1930",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 194,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 118,
+        "strength": 194,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1945/46", "clubName": "Audace Ripasate" },
+      { "season": "1946/47", "club": "c1326-1901" },
+      { "season": "1947/48", "club": "c1326-1901" },
+      { "season": "1948/49", "club": "c1326-1901" },
+      { "season": "1949/50", "club": "c1326-1901" },
+      { "season": "1950/51", "club": "c1326-1901" },
+      { "season": "1951/52", "club": "c1326-1901" },
+      { "season": "1952/53", "club": "c1326-1901" },
+      { "season": "1953/54", "club": "c1326-1901" },
+      { "season": "1954/55", "club": "c0489-1930" },
+      { "season": "1957/58", "club": "c1326-1901" },
+      { "season": "1958/59", "club": "c1326-1901" },
+      { "season": "1959/60", "club": "c1326-1901" },
+      { "season": "1960/61", "club": "c1326-1901" },
+      { "season": "1961/62", "club": "c1326-1901" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1952, "to": 1952, "caps": 3, "goals": 1 },
+      { "team": "ESP", "from": 1953, "to": 1953, "caps": 2, "goals": 0 },
+      { "team": "ESP", "from": 1957, "to": 1957, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OBK" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Takaoka United",
+  "shortName": "TKO",
+  "country": "JPN",
+  "founded": "1995",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-chevron", "charge": "aquila" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" },
+      "away": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Galvacum Rosarum", "cloneShortName": "GLC" }
+  }
+}

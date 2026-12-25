@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Anselmo Zarębski", "given": "Anselmo", "family": "Zarębski" },
+  "born": "1955",
+  "nationality": "POL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1981,
+    "mainClub": "c0722-1966",
+    "categories": {
+      "technical": 213,
+      "physical": 194,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 213,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 213,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 250,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 232,
+        "gameReading": 194,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 232,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 250,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1972/73", "club": "c1744-1914" },
+      { "season": "1973/74", "club": "c1406-1898", "apps": 3, "goals": 0 },
+      { "season": "1974/75", "club": "c1406-1898", "apps": 10, "goals": 1 },
+      { "season": "1975/76", "club": "c1406-1898", "apps": 18, "goals": 3 },
+      { "season": "1976/77", "club": "c1406-1898", "apps": 34, "goals": 3 },
+      { "season": "1977/78", "club": "c0722-1966", "apps": 26, "goals": 1 },
+      { "season": "1978/79", "club": "c0722-1966", "apps": 32, "goals": 5 },
+      { "season": "1979/80", "club": "c0722-1966", "apps": 31, "goals": 6 },
+      { "season": "1980/81", "club": "c0722-1966", "apps": 30, "goals": 3 },
+      { "season": "1981/82", "club": "c0173-1905", "apps": 32, "goals": 7 },
+      { "season": "1982/83", "club": "c0173-1905", "apps": 27, "goals": 1 },
+      { "season": "1983/84", "club": "c0393-1920", "apps": 10, "goals": 2 },
+      { "season": "1984/85", "club": "c0393-1920", "apps": 12, "goals": 0 },
+      { "season": "1984/85", "club": "c0495-1913", "apps": 4, "goals": 0 },
+      { "season": "1985/86", "club": "c0495-1913", "apps": 14, "goals": 1 },
+      { "season": "1986/87", "club": "c1748-1911", "apps": 9, "goals": 2 },
+      { "season": "1987/88", "club": "c1748-1911", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "squad": "U21", "from": 1977, "to": 1977 },
+      { "team": "POL", "squad": "U21", "from": 1978, "to": 1978 },
+      { "team": "POL", "from": 1979, "to": 1979, "caps": 10, "goals": 1 },
+      { "team": "POL", "from": 1980, "to": 1980, "caps": 10, "goals": 0 },
+      { "team": "POL", "from": 1981, "to": 1981, "caps": 3, "goals": 0 },
+      { "team": "POL", "from": 1982, "to": 1982, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MJQ" }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "name": { "known": "János Bálint", "given": "János", "family": "Bálint" },
+  "born": "1959",
+  "nationality": "HUN",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1983,
+    "mainClub": "c0868-1897",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1978/79", "club": "c0979-1927", "apps": 25, "goals": 2 },
+      { "season": "1979/80", "club": "c0979-1927", "apps": 20, "goals": 2 },
+      { "season": "1980/81", "club": "c0979-1927", "apps": 18, "goals": 7 },
+      { "season": "1981/82", "club": "c0979-1927", "apps": 27, "goals": 12 },
+      { "season": "1982/83", "club": "c0979-1927", "apps": 26, "goals": 5 },
+      { "season": "1983/84", "club": "c0979-1927", "apps": 20, "goals": 5 },
+      { "season": "1984/85", "club": "c0868-1897", "apps": 27, "goals": 12 },
+      { "season": "1985/86", "club": "c0868-1897", "apps": 28, "goals": 11 },
+      { "season": "1986/87", "club": "c0868-1897", "apps": 26, "goals": 7 },
+      { "season": "1987/88", "club": "c0868-1897", "apps": 23, "goals": 7 },
+      { "season": "1988/89", "club": "c1477-1921", "apps": 21, "goals": 5 },
+      { "season": "1989/90", "club": "c1477-1921", "apps": 13, "goals": 2 },
+      { "season": "1990/91", "club": "c0018-1943", "apps": 30, "goals": 5 },
+      { "season": "1991/92", "club": "c1265-1905", "apps": 13, "goals": 3 },
+      { "season": "1992/93", "club": "c1130-1915", "apps": 13, "goals": 1 },
+      { "season": "1993/94", "clubName": "Polisportiva Albinone", "apps": 22, "goals": 7 },
+      { "season": "1994/95", "clubName": "Sporting Changshan", "apps": 22, "goals": 10 },
+      { "season": "1995/96", "clubName": "Sporting Changshan", "apps": 23, "goals": 5 },
+      { "season": "1996/97", "clubName": "Sporting Changshan", "apps": 11, "goals": 2 },
+      { "season": "1997/98", "clubName": "Sporting Changshan", "apps": 4, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "squad": "U21", "from": 1979, "to": 1979 },
+      { "team": "HUN", "from": 1981, "to": 1981, "caps": 1, "goals": 1 },
+      { "team": "HUN", "from": 1982, "to": 1982 },
+      { "team": "HUN", "from": 1983, "to": 1983 },
+      { "team": "HUN", "from": 1984, "to": 1984 },
+      { "team": "HUN", "from": 1985, "to": 1985 },
+      { "team": "HUN", "from": 1986, "to": 1986, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PLL" }
+  }
+}

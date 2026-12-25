@@ -1,0 +1,17 @@
+{
+  "name": "Polisportiva Pievemonte",
+  "shortName": "PIM",
+  "country": "ITA",
+  "founded": "1909",
+  "colours": { "primary": "#ec729c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "ursus" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec729c", "shorts": "#efe6d4", "socks": "#ec729c" },
+      "away": { "shirt": "#efe6d4", "shorts": "#ec729c", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Arvia Coronarum", "cloneShortName": "ERA" }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Mario Kogelnik", "given": "Mario", "family": "Kogelnik" },
+  "born": "1946",
+  "nationality": "AUT",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CAM", "level": 2 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1973,
+    "mainClub": "c0132-1895",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 250,
+        "aggression": 156,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 250,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 250,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 250,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1963/64", "club": "c0118-1964", "apps": 7, "goals": 1 },
+      { "season": "1964/65", "club": "c0118-1964", "apps": 31, "goals": 6 },
+      { "season": "1964/65", "club": "c0766-1920", "apps": 3, "goals": 1 },
+      { "season": "1965/66", "club": "c0118-1964", "apps": 16, "goals": 5 },
+      { "season": "1965/66", "club": "c0766-1920", "apps": 8, "goals": 1 },
+      { "season": "1966/67", "club": "c0766-1920", "apps": 35, "goals": 4 },
+      { "season": "1967/68", "club": "c1692-1879", "apps": 32, "goals": 2 },
+      { "season": "1968/69", "club": "c1692-1879", "apps": 21, "goals": 2 },
+      { "season": "1969/70", "club": "c0132-1895", "apps": 8, "goals": 0 },
+      { "season": "1969/70", "club": "c0436-1891", "apps": 15, "goals": 1 },
+      { "season": "1970/71", "club": "c0132-1895", "apps": 28, "goals": 4 },
+      { "season": "1971/72", "club": "c0132-1895", "apps": 36, "goals": 4 },
+      { "season": "1972/73", "club": "c0865-1887", "apps": 28, "goals": 3 },
+      { "season": "1973/74", "club": "c0865-1887", "apps": 12, "goals": 0 },
+      { "season": "1974/75", "club": "c0852-1928", "apps": 26, "goals": 6 },
+      { "season": "1975/76", "club": "c1827-1901", "apps": 30, "goals": 1 },
+      { "season": "1976/77", "club": "c1827-1901", "apps": 26, "goals": 2 },
+      { "season": "1977/78", "club": "c1827-1901", "apps": 4, "goals": 0 },
+      { "season": "1977/78", "club": "c0316-1877", "apps": 8, "goals": 1 },
+      { "season": "1978/79", "club": "c0766-1920", "apps": 6, "goals": 0 },
+      { "season": "1978/79", "club": "c1796-1899", "apps": 0, "goals": 0 },
+      { "season": "1979/80", "clubName": "Real Finigo", "apps": 12, "goals": 1 },
+      { "season": "1979/80", "clubName": "Zerbagnano Calcio", "apps": 1, "goals": 0 },
+      { "season": "1980/81", "clubName": "Zerbagnano Calcio", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "squad": "U18", "from": 1964, "to": 1964 },
+      { "team": "AUT", "squad": "U18", "from": 1965, "to": 1965 },
+      { "team": "AUT", "squad": "U21", "from": 1966, "to": 1966 },
+      { "team": "AUT", "squad": "U21", "from": 1967, "to": 1967 },
+      { "team": "AUT", "from": 1971, "to": 1971, "caps": 3, "goals": 1 },
+      { "team": "AUT", "from": 1972, "to": 1972, "caps": 4, "goals": 0 },
+      { "team": "AUT", "from": 1973, "to": 1973, "caps": 8, "goals": 4 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VVD" }
+  }
+}

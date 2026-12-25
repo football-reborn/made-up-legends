@@ -1,0 +1,17 @@
+{
+  "name": "Duma Borough",
+  "shortName": "DIY",
+  "country": "NGA",
+  "founded": "1974",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "quarterly", "charge": "fons" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" },
+      "away": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Auria Stellarum", "cloneShortName": "YEH" }
+  }
+}

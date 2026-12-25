@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Afonso Macedo Filho", "given": "Afonso", "family": "Macedo Filho" },
+  "born": "1965",
+  "nationality": "BRA",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1990,
+    "mainClub": "c0216-1939",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 194,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1985", "club": "c0685-1912", "apps": 0, "goals": 0 },
+      { "season": "1985/86", "club": "c0216-1939", "apps": 13, "goals": 4 },
+      { "season": "1986/87", "club": "c0216-1939", "apps": 12, "goals": 4 },
+      { "season": "1987/88", "club": "c0216-1939", "apps": 23, "goals": 11 },
+      { "season": "1988/89", "club": "c0216-1939", "apps": 21, "goals": 10 },
+      { "season": "1989/90", "club": "c0216-1939", "apps": 23, "goals": 12 },
+      { "season": "1990/91", "club": "c0216-1939", "apps": 19, "goals": 7 },
+      { "season": "1991/92", "club": "c0216-1939", "apps": 25, "goals": 20 },
+      { "season": "1992/93", "club": "c0216-1939", "apps": 21, "goals": 9 },
+      { "season": "1993/94", "club": "c0868-1897", "apps": 26, "goals": 4 },
+      { "season": "1994/95", "club": "c0868-1897", "apps": 7, "goals": 0 },
+      { "season": "1994/95", "club": "c0393-1920", "apps": 8, "goals": 2 },
+      { "season": "1995/96", "club": "c0393-1920", "apps": 25, "goals": 10 },
+      { "season": "1996/97", "club": "c0393-1920", "apps": 22, "goals": 6 },
+      { "season": "1997/98", "club": "c0393-1920", "apps": 3, "goals": 1 },
+      { "season": "1997", "club": "c1101-1911", "apps": 13, "goals": 6 },
+      { "season": "1998", "club": "c1101-1911", "apps": 24, "goals": 10 },
+      { "season": "1999", "club": "c1101-1911", "apps": 19, "goals": 3 },
+      { "season": "1999/00", "club": "c0856-1965", "apps": 15, "goals": 4 },
+      { "season": "2000/01", "club": "c0856-1965", "apps": 19, "goals": 2 },
+      { "season": "2001", "club": "c0685-1912", "apps": 0, "goals": 0 },
+      { "season": "2002", "club": "c0685-1912" },
+      { "season": "2002", "club": "c0687-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U20", "from": 1985, "to": 1985 },
+      { "team": "BRA", "from": 1992, "to": 1992, "caps": 2, "goals": 0 },
+      { "team": "BRA", "from": 1993, "to": 1993, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OPA" }
+  }
+}

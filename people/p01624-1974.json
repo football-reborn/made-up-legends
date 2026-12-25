@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Tshepang Pienaar", "given": "Tshepang", "family": "Pienaar" },
+  "born": "1974",
+  "nationality": "RSA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2000,
+    "mainClub": "c1861-1942",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 99,
+        "heading": 250,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 137,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 250,
+        "reactions": 213,
+        "flexibility": 118,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 250,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1989/90", "club": "c1861-1942", "apps": 0, "goals": 0 },
+      { "season": "1990/91", "club": "c1861-1942", "apps": 1, "goals": 0 },
+      { "season": "1991/92", "club": "c1861-1942", "apps": 9, "goals": 0 },
+      { "season": "1992/93", "club": "c1861-1942", "apps": 12, "goals": 0 },
+      { "season": "1993/94", "club": "c1861-1942", "apps": 5, "goals": 1 },
+      { "season": "1994", "clubName": "Stade Raya", "apps": 11, "goals": 0 },
+      { "season": "1995", "clubName": "Dongtai City", "apps": 12, "goals": 1 },
+      { "season": "1996/97", "club": "c1861-1942", "apps": 23, "goals": 3 },
+      { "season": "1997/98", "club": "c1861-1942", "apps": 31, "goals": 4 },
+      { "season": "1998/99", "club": "c1861-1942", "apps": 23, "goals": 2 },
+      { "season": "1999/00", "club": "c1861-1942", "apps": 22, "goals": 0 },
+      { "season": "2000/01", "club": "c1861-1942", "apps": 31, "goals": 1 },
+      { "season": "2001/02", "club": "c1861-1942", "apps": 34, "goals": 3 },
+      { "season": "2002/03", "club": "c1861-1942", "apps": 31, "goals": 1 },
+      { "season": "2003/04", "club": "c1861-1942", "apps": 16, "goals": 1 },
+      { "season": "2004/05", "club": "c1861-1942", "apps": 14, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "RSA", "squad": "U18", "from": 1996, "to": 1996 },
+      { "team": "RSA", "from": 2000, "to": 2000, "caps": 2, "goals": 0 },
+      { "team": "RSA", "from": 2002, "to": 2002, "caps": 1, "goals": 0 },
+      { "team": "RSA", "from": 2003, "to": 2003, "caps": 1, "goals": 0 },
+      { "team": "RSA", "from": 2004, "to": 2004, "caps": 3, "goals": 0 },
+      { "team": "RSA", "from": 2005, "to": 2005, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MTY" }
+  }
+}

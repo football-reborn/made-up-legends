@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Eddy Venema", "given": "Eddy", "family": "Venema" },
+  "born": "1981",
+  "nationality": "NED",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 2013,
+    "mainClub": "c0352-1893",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 61,
+        "heading": 250,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 118,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 61,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 99,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 232,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1999", "club": "c0352-1893" },
+      { "season": "2000", "club": "c0352-1893" },
+      { "season": "2001", "club": "c0352-1893" },
+      { "season": "2002", "club": "c0352-1893" },
+      { "season": "2003", "club": "c0352-1893" },
+      { "season": "2004", "club": "c0352-1893" },
+      { "season": "2005", "club": "c0352-1893" },
+      { "season": "2006", "club": "c0352-1893" },
+      { "season": "2007", "club": "c0352-1893" },
+      { "season": "2008", "club": "c0352-1893" },
+      { "season": "2009", "club": "c0352-1893" },
+      { "season": "2010", "club": "c0352-1893" },
+      { "season": "2011", "club": "c0352-1893" },
+      { "season": "2012", "club": "c0352-1893" },
+      { "season": "2013", "club": "c0652-1928" },
+      { "season": "2014", "club": "c0652-1928" },
+      { "season": "2015", "club": "c0364-1900" },
+      { "season": "2016", "club": "c1211-1906" },
+      { "season": "2017", "club": "c1211-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2007, "to": 2007 },
+      { "team": "NED", "from": 2008, "to": 2008 },
+      { "team": "NED", "from": 2009, "to": 2009 },
+      { "team": "NED", "from": 2010, "to": 2010 },
+      { "team": "NED", "from": 2011, "to": 2011 },
+      { "team": "NED", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SNO" }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "name": { "known": "Gernot Mörtl", "given": "Gernot", "family": "Mörtl" },
+  "born": "1957",
+  "nationality": "AUT",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "LAM", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1984,
+    "mainClub": "c1717-1930",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 232,
+        "crossing": 213,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 250,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 232,
+        "flair": 213,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 232,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 232,
+        "injuryResistance": 175,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1975/76", "club": "c0528-1902", "apps": 29, "goals": 11 },
+      { "season": "1976/77", "club": "c0528-1902", "apps": 38, "goals": 7 },
+      { "season": "1977/78", "club": "c1551-1865", "apps": 33, "goals": 9 },
+      { "season": "1978/79", "club": "c1551-1865", "apps": 37, "goals": 37 },
+      { "season": "1979/80", "club": "c1510-1894", "apps": 31, "goals": 23 },
+      { "season": "1980/81", "club": "c1510-1894", "apps": 31, "goals": 18 },
+      { "season": "1981/82", "club": "c1510-1894", "apps": 32, "goals": 25 },
+      { "season": "1982/83", "club": "c1510-1894", "apps": 13, "goals": 9 },
+      { "season": "1983/84", "club": "c1510-1894", "apps": 30, "goals": 22 },
+      { "season": "1984/85", "club": "c1717-1930", "apps": 21, "goals": 3 },
+      { "season": "1985/86", "club": "c1717-1930", "apps": 29, "goals": 10 },
+      { "season": "1986/87", "club": "c1717-1930", "apps": 32, "goals": 14 },
+      { "season": "1987/88", "club": "c1717-1930", "apps": 30, "goals": 11 },
+      { "season": "1988/89", "club": "c1717-1930", "apps": 30, "goals": 7 },
+      { "season": "1989/90", "club": "c0791-1896", "apps": 33, "goals": 18 },
+      { "season": "1990/91", "club": "c0791-1896", "apps": 25, "goals": 6 },
+      { "season": "1991/92", "club": "c0010-1909", "apps": 30, "goals": 16 }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "squad": "U21", "from": 1976, "to": 1976 },
+      { "team": "AUT", "squad": "U21", "from": 1977, "to": 1977 },
+      { "team": "AUT", "squad": "U21", "from": 1978, "to": 1978 },
+      { "team": "AUT", "squad": "U21", "from": 1979, "to": 1979 },
+      { "team": "AUT", "squad": "B", "from": 1977, "to": 1977 },
+      { "team": "AUT", "from": 1979, "to": 1979, "caps": 2, "goals": 0 },
+      { "team": "AUT", "from": 1980, "to": 1980, "caps": 11, "goals": 6 },
+      { "team": "AUT", "from": 1981, "to": 1981, "caps": 11, "goals": 5 },
+      { "team": "AUT", "from": 1982, "to": 1982, "caps": 8, "goals": 3 },
+      { "team": "AUT", "from": 1983, "to": 1983, "caps": 10, "goals": 8 },
+      { "team": "AUT", "from": 1984, "to": 1984, "caps": 7, "goals": 2 },
+      { "team": "AUT", "from": 1985, "to": 1985, "caps": 10, "goals": 5 },
+      { "team": "AUT", "from": 1986, "to": 1986, "caps": 6, "goals": 2 },
+      { "team": "AUT", "from": 1987, "to": 1987, "caps": 13, "goals": 7 },
+      { "team": "AUT", "from": 1988, "to": 1988, "caps": 6, "goals": 3 },
+      { "team": "AUT", "from": 1989, "to": 1989, "caps": 6, "goals": 3 },
+      { "team": "AUT", "from": 1990, "to": 1990, "caps": 0, "goals": 0 },
+      { "team": "AUT", "from": 1991, "to": 1991, "caps": 6, "goals": 3 },
+      { "team": "AUT", "from": 1997, "to": 1997, "caps": 4, "goals": 0 },
+      { "team": "AUT", "from": 1998, "to": 1998, "caps": 10, "goals": 0 },
+      { "team": "AUT", "from": 1999, "to": 1999, "caps": 19, "goals": 0 },
+      { "team": "AUT", "from": 2000, "to": 2000, "caps": 10, "goals": 1 },
+      { "team": "AUT", "from": 2001, "to": 2001, "caps": 10, "goals": 0 },
+      { "team": "AUT", "from": 2020, "to": 2020, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CEA" }
+  }
+}

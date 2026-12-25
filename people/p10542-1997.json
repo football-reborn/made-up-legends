@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Roman Akhmetov", "given": "Roman", "family": "Akhmetov" },
+  "born": "1997",
+  "nationality": "RUS",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c0160-1993",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 118,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 80,
+        "flair": 137,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2016/17", "clubName": "Espérance Bab Rimal" },
+      { "season": "2016/17", "clubName": "Zalahalom FC" },
+      { "season": "2017/18", "club": "c0160-1993", "apps": 11, "goals": 1 },
+      { "season": "2018/19", "club": "c0160-1993", "apps": 17, "goals": 0 },
+      { "season": "2019", "club": "c0879-1915", "apps": 9, "goals": 1 },
+      { "season": "2020", "club": "c0879-1915", "apps": 4, "goals": 1 },
+      { "season": "2020", "club": "c1780-1990", "apps": 12, "goals": 6 },
+      { "season": "2021", "clubName": "FC Katdijk", "apps": 10, "goals": 4 },
+      { "season": "2022", "clubName": "FC Katdijk", "apps": 20, "goals": 7 },
+      { "season": "2023", "clubName": "FC Katdijk", "apps": 13, "goals": 8 },
+      { "season": "2023/24", "club": "c0159-1952", "apps": 16, "goals": 11 },
+      { "season": "2024/25", "club": "c0159-1952", "apps": 0, "goals": 0 },
+      { "season": "2024/25", "club": "c0978-1924", "apps": 30, "goals": 12 },
+      { "season": "2025/26", "club": "c0978-1924", "apps": 9, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PSC" }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "name": { "known": "Enrique Brítez", "given": "Enrique", "family": "Brítez" },
+  "born": "2005",
+  "nationality": "PAR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "c1240-1880",
+    "categories": {
+      "technical": 137,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 99,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2022/23", "club": "c0572-1995", "apps": 6, "goals": 0 },
+      { "season": "2023/24", "club": "c0572-1995", "apps": 11, "goals": 2 },
+      { "season": "2024/25", "club": "c0572-1995", "apps": 30, "goals": 2 },
+      { "season": "2025/26", "club": "c0572-1995", "apps": 2, "goals": 0 },
+      { "season": "2025/26", "club": "c1240-1880", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 2024, "to": 2024, "caps": 7, "goals": 0 },
+      { "team": "PAR", "from": 2025, "to": 2025, "caps": 6, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SKV" }
+  }
+}

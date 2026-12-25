@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Rafael Lozano", "given": "Rafael", "family": "Lozano" },
+  "born": "1996",
+  "nationality": "MEX",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2022,
+    "mainClub": "c0254-1920",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c0772-1931", "apps": 18, "goals": 5 },
+      { "season": "2015/16", "club": "c0558-1871", "apps": 17, "goals": 1 },
+      { "season": "2015/16", "club": "c1738-1907", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c1738-1907", "apps": 22, "goals": 9 },
+      { "season": "2017/18", "club": "c1738-1907", "apps": 20, "goals": 7 },
+      { "season": "2018/19", "club": "c1738-1907", "apps": 26, "goals": 11 },
+      { "season": "2019/20", "club": "c1738-1907", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "club": "c0254-1920", "apps": 31, "goals": 3 },
+      { "season": "2020/21", "club": "c0254-1920", "apps": 25, "goals": 2 },
+      { "season": "2021/22", "club": "c0254-1920", "apps": 19, "goals": 5 },
+      { "season": "2022/23", "club": "c0254-1920", "apps": 37, "goals": 16 },
+      { "season": "2023/24", "club": "c0254-1920", "apps": 33, "goals": 8 },
+      { "season": "2024/25", "club": "c0254-1920", "apps": 27, "goals": 4 },
+      { "season": "2025/26", "club": "c1354-1914", "apps": 26, "goals": 7 }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "squad": "U19", "from": 2014, "to": 2014 },
+      { "team": "MEX", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "MEX", "squad": "U20", "from": 2016, "to": 2016 },
+      { "team": "MEX", "squad": "U21", "from": 2016, "to": 2016 },
+      { "team": "MEX", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "MEX", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "MEX", "squad": "U23", "from": 2017, "to": 2017 },
+      { "team": "MEX", "from": 2019, "to": 2019, "caps": 2, "goals": 0 },
+      { "team": "MEX", "from": 2020, "to": 2020 },
+      { "team": "MEX", "from": 2021, "to": 2021 },
+      { "team": "MEX", "from": 2022, "to": 2022, "caps": 3, "goals": 2 },
+      { "team": "MEX", "from": 2023, "to": 2023, "caps": 12, "goals": 2 },
+      { "team": "MEX", "from": 2024, "to": 2024, "caps": 6, "goals": 3 },
+      { "team": "MEX", "from": 2025, "to": 2025, "caps": 3, "goals": 0 },
+      { "team": "MEX", "from": 2026, "to": 2026, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GXL" }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Pavel Novosad", "given": "Pavel", "family": "Novosad" },
+  "born": "1906",
+  "nationality": "CZE",
+  "appearance": { "height": 169 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1932,
+    "mainClub": "c0177-1917",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 80,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1927/28", "clubName": "Zalahely AC" },
+      { "season": "1927/28", "clubName": "Independiente Palaalta" },
+      { "season": "1927/28", "club": "c1495-1888", "apps": 19, "goals": 7 },
+      { "season": "1928/29", "club": "c1495-1888", "apps": 38, "goals": 6 },
+      { "season": "1929/30", "club": "c1495-1888", "apps": 39, "goals": 8 },
+      { "season": "1930/31", "club": "c0371-1915", "apps": 25, "goals": 11 },
+      { "season": "1931/32", "club": "c0371-1915", "apps": 25, "goals": 9 },
+      { "season": "1932/33", "club": "c0371-1915", "apps": 30, "goals": 7 },
+      { "season": "1933/34", "club": "c0177-1917", "apps": 39, "goals": 16 },
+      { "season": "1934/35", "club": "c0177-1917", "apps": 35, "goals": 7 },
+      { "season": "1935/36", "club": "c0370-1909" },
+      { "season": "1936/37", "club": "c0370-1909" },
+      { "season": "1937/38", "club": "c0370-1909" },
+      { "season": "1938/39", "club": "c0370-1909" },
+      { "season": "1939/40", "club": "c0370-1909" },
+      { "season": "1939/40", "club": "c1497-2004", "apps": 3, "goals": 0 },
+      { "season": "1939/40", "club": "c0640-1924" },
+      { "season": "1940/41", "club": "c0370-1909" },
+      { "season": "1941/42", "club": "c0370-1909" },
+      { "season": "1942/43", "club": "c0368-1946" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 1932, "to": 1932 },
+      { "team": "CZE", "from": 1933, "to": 1933 },
+      { "team": "CZE", "from": 1934, "to": 1934 },
+      { "team": "CZE", "from": 1935, "to": 1935 },
+      { "team": "CZE", "from": 1936, "to": 1936 },
+      { "team": "CZE", "from": 1937, "to": 1937 },
+      { "team": "CZE", "from": 1938, "to": 1938 },
+      { "team": "CZE", "from": 1939, "to": 1939 },
+      { "team": "CZE", "from": 1940, "to": 1940 },
+      { "team": "CZE", "from": 1941, "to": 1941 },
+      { "team": "CZE", "from": 1942, "to": 1942 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NAQ" }
+  }
+}

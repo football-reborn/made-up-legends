@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Illya Dovhan", "given": "Illya", "family": "Dovhan" },
+  "born": "1965",
+  "nationality": "UKR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1991,
+    "mainClub": "c1546-1908",
+    "categories": {
+      "technical": 7,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 7,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 194,
+        "vision": 42,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 175,
+        "parrying": 213,
+        "aerialCommand": 156,
+        "oneOnOnes": 213,
+        "gkPositioning": 194,
+        "distribution": 61,
+        "sweeping": 42,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1984/85", "club": "c1546-1908" },
+      { "season": "1985/86", "club": "c1546-1908" },
+      { "season": "1986/87", "club": "c1546-1908" },
+      { "season": "1987/88", "club": "c1546-1908" },
+      { "season": "1988/89", "club": "c1546-1908" },
+      { "season": "1989/90", "club": "c1546-1908" },
+      { "season": "1990/91", "club": "c1546-1908" },
+      { "season": "1991/92", "club": "c1546-1908" },
+      { "season": "1992/93", "club": "c1546-1908" },
+      { "season": "1993/94", "club": "c1546-1908" },
+      { "season": "1994/95", "club": "c1546-1908" },
+      { "season": "1995/96", "club": "c1647-1906" },
+      { "season": "1996/97", "club": "c1647-1906" },
+      { "season": "1997/98", "club": "c1647-1906" },
+      { "season": "1998/99", "club": "c1647-1906" },
+      { "season": "1999/00", "club": "c1647-1906" },
+      { "season": "2000/01", "club": "c1647-1906" },
+      { "season": "2001/02", "club": "c1546-1908" },
+      { "season": "2002/03", "club": "c1546-1908" }
+    ],
+    "nationalTeam": [
+      { "team": "UKR", "from": 1990, "to": 1990 },
+      { "team": "UKR", "from": 1991, "to": 1991 },
+      { "team": "UKR", "from": 1992, "to": 1992 },
+      { "team": "UKR", "from": 1993, "to": 1993 },
+      { "team": "UKR", "from": 1994, "to": 1994 },
+      { "team": "UKR", "from": 1995, "to": 1995 },
+      { "team": "UKR", "from": 1996, "to": 1996 },
+      { "team": "UKR", "from": 1997, "to": 1997 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TAK" }
+  }
+}

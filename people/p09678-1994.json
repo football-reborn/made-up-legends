@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Nikos Gkountis", "given": "Nikos", "family": "Gkountis" },
+  "born": "1994",
+  "nationality": "GRE",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2019,
+    "mainClub": "c1763-1904",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 232,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "c0424-1963" },
+      { "season": "2013/14", "club": "c0424-1963" },
+      { "season": "2014/15", "clubName": "Yeşilova Belediyespor", "apps": 35, "goals": 4 },
+      { "season": "2015/16", "clubName": "Yeşilova Belediyespor", "apps": 31, "goals": 4 },
+      { "season": "2016/17", "club": "c1763-1904" },
+      { "season": "2020/21", "club": "c1181-1894" }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "squad": "U16", "from": 2009, "to": 2009 },
+      { "team": "GRE", "squad": "U15", "from": 2009, "to": 2009 },
+      { "team": "GRE", "squad": "U19", "from": 2013, "to": 2013 },
+      { "team": "GRE", "squad": "U21", "from": 2014, "to": 2014 },
+      { "team": "GRE", "squad": "U21", "from": 2015, "to": 2015 },
+      { "team": "GRE", "from": 2022, "to": 2022, "caps": 0, "goals": 0 },
+      { "team": "GRE", "from": 2023, "to": 2023, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NYE" }
+  }
+}

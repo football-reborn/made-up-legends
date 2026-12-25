@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Anton Hinterleitner", "given": "Anton", "family": "Hinterleitner" },
+  "born": "1984",
+  "nationality": "AUT",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "CAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2010,
+    "mainClub": "c0382-1901",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2001", "club": "c0652-1928" },
+      { "season": "2002", "club": "c0652-1928" },
+      { "season": "2003", "club": "c0652-1928" },
+      { "season": "2004", "club": "c0652-1928" },
+      { "season": "2005", "club": "c0652-1928" },
+      { "season": "2006", "club": "c0652-1928" },
+      { "season": "2007", "club": "c0652-1928" },
+      { "season": "2008", "club": "c1207-1964" },
+      { "season": "2009", "club": "c1207-1964" },
+      { "season": "2009/10", "clubName": "FK Liposk" },
+      { "season": "2011", "club": "c0715-1999" },
+      { "season": "2013", "club": "c1207-1964" },
+      { "season": "2013", "club": "c0652-1928" },
+      { "season": "2013", "club": "c0691-1900" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BRK" }
+  }
+}

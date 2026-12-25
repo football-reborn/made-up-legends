@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Francisco Zárate", "given": "Francisco", "family": "Zárate" },
+  "born": "1930",
+  "nationality": "PAR",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1957,
+    "mainClub": "c1006",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 99,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 99,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "nationalTeam": [
+      { "team": "PAR", "from": 1957, "to": 1957, "caps": 4, "goals": 1 },
+      { "team": "PAR", "from": 1958, "to": 1958, "caps": 7, "goals": 2 },
+      { "team": "PAR", "from": 1960, "to": 1960, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HMF" }
+  }
+}

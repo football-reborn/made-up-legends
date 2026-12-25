@@ -1,0 +1,17 @@
+{
+  "name": "Sportul Huneţa",
+  "shortName": "HUN",
+  "country": "ROU",
+  "founded": "1925",
+  "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "quercus" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#3a72c8", "socks": "#7fbcdc" },
+      "away": { "shirt": "#3a72c8", "shorts": "#7fbcdc", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Cervona Cygnorum", "cloneShortName": "CRO" }
+  }
+}

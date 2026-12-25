@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Cedric Fournier", "given": "Cedric", "family": "Fournier" },
+  "born": "1909",
+  "nationality": "SUI",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1935,
+    "mainClub": "c0430-1860",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 118,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1927/28", "club": "c1354-1914" },
+      { "season": "1928/29", "club": "c1354-1914" },
+      { "season": "1929/30", "club": "c1354-1914" },
+      { "season": "1930/31", "club": "c1354-1914" },
+      { "season": "1931/32", "club": "c1354-1914" },
+      { "season": "1932/33", "club": "c1354-1914" },
+      { "season": "1933/34", "club": "c1354-1914" },
+      { "season": "1934/35", "club": "c0430-1860", "apps": 41, "goals": 2 },
+      { "season": "1935/36", "club": "c0430-1860", "apps": 40, "goals": 3 },
+      { "season": "1936/37", "club": "c1354-1914", "apps": 34, "goals": 0 },
+      { "season": "1937/38", "club": "c1354-1914", "apps": 42, "goals": 5 },
+      { "season": "1938/39", "club": "c1354-1914", "apps": 24, "goals": 4 },
+      { "season": "1939/40", "club": "c1354-1914", "apps": 39, "goals": 1 },
+      { "season": "1940/41", "club": "c1033-1876", "apps": 34, "goals": 4 },
+      { "season": "1941/42", "club": "c1033-1876", "apps": 38, "goals": 4 },
+      { "season": "1942/43", "club": "c1033-1876", "apps": 34, "goals": 0 },
+      { "season": "1943/44", "club": "c1033-1876", "apps": 40, "goals": 0 },
+      { "season": "1944/45", "club": "c0702-1880", "apps": 36, "goals": 1 },
+      { "season": "1945/46", "club": "c0702-1880", "apps": 43, "goals": 7 }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1931, "to": 1931, "caps": 2, "goals": 1 },
+      { "team": "SUI", "from": 1932, "to": 1932, "caps": 1, "goals": 1 },
+      { "team": "SUI", "from": 1933, "to": 1933, "caps": 1, "goals": 0 },
+      { "team": "SUI", "from": 1934, "to": 1934, "caps": 4, "goals": 0 },
+      { "team": "SUI", "from": 1935, "to": 1935, "caps": 2, "goals": 0 },
+      { "team": "SUI", "from": 1936, "to": 1936, "caps": 10, "goals": 1 },
+      { "team": "SUI", "from": 1937, "to": 1937, "caps": 10, "goals": 2 },
+      { "team": "SUI", "from": 1938, "to": 1938, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OGN" }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Roman Titov", "given": "Roman", "family": "Titov" },
+  "born": "1988",
+  "nationality": "RUS",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2014,
+    "mainClub": "c1543-1919",
+    "categories": {
+      "technical": 232,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 194,
+        "finishing": 250,
+        "longShots": 250,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 213,
+        "heading": 250,
+        "tackling": 232,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 250,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 250,
+        "bravery": 250,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 250,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2006", "club": "c1653-1930" },
+      { "season": "2007", "club": "c1653-1930" },
+      { "season": "2008", "club": "c1653-1930" },
+      { "season": "2009", "club": "c1653-1930" },
+      { "season": "2010", "club": "c1653-1930" },
+      { "season": "2011", "club": "c1653-1930" },
+      { "season": "2012", "club": "c1653-1930" },
+      { "season": "2013", "club": "c1543-1919" },
+      { "season": "2014", "club": "c1543-1919" },
+      { "season": "2015", "club": "c1543-1919" },
+      { "season": "2016", "club": "c1543-1919" },
+      { "season": "2017", "club": "c0754-1896" },
+      { "season": "2018", "club": "c0754-1896" },
+      { "season": "2019/20", "club": "c0760-1962" },
+      { "season": "2021", "club": "c1543-1919" },
+      { "season": "2022", "club": "c1543-1919" },
+      { "season": "2023", "club": "c1543-1919" },
+      { "season": "2024", "club": "c1543-1919" },
+      { "season": "2025", "club": "c1543-1919" },
+      { "season": "2026", "club": "c1543-1919" }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "from": 2015, "to": 2015, "caps": 2, "goals": 0 },
+      { "team": "RUS", "from": 2016, "to": 2016, "caps": 0, "goals": 0 },
+      { "team": "RUS", "from": 2017, "to": 2017, "caps": 2, "goals": 0 },
+      { "team": "RUS", "from": 2018, "to": 2018, "caps": 5, "goals": 0 },
+      { "team": "RUS", "from": 2019, "to": 2019, "caps": 6, "goals": 0 },
+      { "team": "RUS", "from": 2020, "to": 2020, "caps": 8, "goals": 2 },
+      { "team": "RUS", "from": 2021, "to": 2021, "caps": 9, "goals": 2 },
+      { "team": "RUS", "from": 2022, "to": 2022, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HEG" }
+  }
+}

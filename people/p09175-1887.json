@@ -1,0 +1,28 @@
+{
+  "name": { "known": "Sami Prokhorenko", "given": "Sami", "family": "Prokhorenko" },
+  "born": "1887",
+  "nationality": "FIN",
+  "coach": {
+    "stature": 232,
+    "formation": "2-3-2-3",
+    "characteristics": {
+      "tempo": 1,
+      "passingStyle": 1,
+      "mentality": 4,
+      "discipline": 1,
+      "reading": 2,
+      "developing": -1,
+      "motivating": 2
+    },
+    "spells": [
+      { "team": "c1195-1948", "from": 1922, "to": 1927 },
+      { "team": "c1692-1879", "from": 1927, "to": 1935 },
+      { "team": "c0539-1924", "from": 1935, "to": 1935 },
+      { "team": "c1727-1915", "from": 1935, "to": 1938 },
+      { "team": "FRA", "from": 1938, "to": 1945 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YER" }
+  }
+}

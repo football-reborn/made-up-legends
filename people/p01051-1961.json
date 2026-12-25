@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Stephan Nielsen", "given": "Stephan", "family": "Nielsen" },
+  "born": "1961",
+  "nationality": "DEN",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1987,
+    "mainClub": "c0580-1895",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 61,
+        "agility": 194,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 213,
+        "gkPositioning": 232,
+        "distribution": 118,
+        "sweeping": 80,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1979", "club": "c0580-1895" },
+      { "season": "1980", "club": "c0580-1895" },
+      { "season": "1981", "club": "c0580-1895" },
+      { "season": "1982", "club": "c0580-1895" },
+      { "season": "1983", "club": "c0580-1895" },
+      { "season": "1984", "club": "c0580-1895" },
+      { "season": "1985", "club": "c0580-1895" },
+      { "season": "1986", "club": "c0580-1895" },
+      { "season": "1987/88", "club": "c0580-1895" },
+      { "season": "1988/89", "club": "c0580-1895" },
+      { "season": "1989/90", "club": "c1363-1915", "apps": 32, "goals": 0 },
+      { "season": "1990/91", "club": "c1363-1915", "apps": 22, "goals": 0 },
+      { "season": "1991/92", "club": "c1363-1915", "apps": 32, "goals": 0 },
+      { "season": "1992/93", "club": "c1363-1915", "apps": 23, "goals": 0 },
+      { "season": "1993/94", "club": "c1363-1915", "apps": 33, "goals": 0 },
+      { "season": "1994/95", "club": "c1363-1915", "apps": 29, "goals": 2 },
+      { "season": "1995/96", "club": "c1363-1915", "apps": 31, "goals": 0 },
+      { "season": "1996/97", "club": "c1363-1915", "apps": 24, "goals": 0 },
+      { "season": "1997/98", "club": "c1586-1899", "apps": 5, "goals": 0 },
+      { "season": "1997/98", "club": "c0319-1900", "apps": 23, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "squad": "U21", "from": 1982, "to": 1982 },
+      { "team": "DEN", "squad": "U21", "from": 1983, "to": 1983 },
+      { "team": "DEN", "squad": "U21", "from": 1984, "to": 1984 },
+      { "team": "DEN", "from": 1991, "to": 1991 },
+      { "team": "DEN", "from": 1992, "to": 1992 },
+      { "team": "DEN", "from": 1993, "to": 1993 },
+      { "team": "DEN", "from": 1994, "to": 1994 },
+      { "team": "DEN", "from": 1995, "to": 1995 },
+      { "team": "DEN", "from": 1996, "to": 1996 },
+      { "team": "DEN", "from": 1997, "to": 1997, "caps": 3, "goals": 0, "conceded": 2 },
+      { "team": "DEN", "from": 1998, "to": 1998, "caps": 1, "goals": 0, "conceded": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "POR" }
+  }
+}

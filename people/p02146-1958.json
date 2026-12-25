@@ -1,0 +1,22 @@
+{
+  "name": { "known": "Dean Kingston-Hale", "given": "Dean", "family": "Kingston-Hale" },
+  "born": "1958",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "formation": "4-3-3",
+    "characteristics": { "mentality": 4, "developing": 0, "motivating": -1 },
+    "spells": [
+      { "teamName": "Union Lindenau", "from": 1992, "to": 1992 },
+      { "team": "c1038-1892", "from": 1993, "to": 1998 },
+      { "team": "c1545-1922", "from": 1998, "to": 1999 },
+      { "teamName": "Donghai FC", "from": 2001, "to": 2002 },
+      { "teamName": "Banvesa Stars", "from": 2011, "to": 2015 },
+      { "teamName": "Espérance Kelnima", "from": 2015, "to": 2016 },
+      { "teamName": "Banvesa Stars", "from": 2018, "to": 2020, "caretaker": true }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AXD" }
+  }
+}

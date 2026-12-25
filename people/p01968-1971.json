@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Júlio Lima", "given": "Júlio", "family": "Lima" },
+  "born": "1971",
+  "nationality": "BRA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CAM", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1997,
+    "mainClub": "c0552-1965",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 23,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 232,
+        "shortPassing": 250,
+        "longPassing": 232,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 194,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 232,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1993", "club": "c0552-1965", "apps": 9, "goals": 5 },
+      { "season": "1994", "club": "c0552-1965", "apps": 18, "goals": 15 },
+      { "season": "1995", "club": "c0552-1965", "apps": 18, "goals": 13 },
+      { "season": "1996", "club": "c0552-1965", "apps": 18, "goals": 6 },
+      { "season": "1997", "club": "c0552-1965", "apps": 16, "goals": 7 },
+      { "season": "1998", "club": "c0552-1965", "apps": 17, "goals": 7 },
+      { "season": "1999", "club": "c0552-1965", "apps": 18, "goals": 5 },
+      { "season": "2000", "club": "c0552-1965", "apps": 18, "goals": 7 },
+      { "season": "2001", "club": "c0552-1965", "apps": 18, "goals": 4 },
+      { "season": "2002", "club": "c0552-1965", "apps": 15, "goals": 10 },
+      { "season": "2003", "club": "c0552-1965", "apps": 18, "goals": 5 },
+      { "season": "2004", "club": "c0552-1965", "apps": 18, "goals": 2 },
+      { "season": "2005", "club": "c0552-1965", "apps": 17, "goals": 5 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2006, "to": 2006, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MLS" }
+  }
+}

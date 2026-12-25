@@ -1,0 +1,17 @@
+{
+  "name": "Sandborg BK",
+  "shortName": "SAB",
+  "country": "SWE",
+  "founded": "1905",
+  "colours": { "primary": "#a59c8c", "secondary": "#ec7820" },
+  "crest": { "partition": "quarterly", "charge": "rosa" },
+  "kits": [
+    {
+      "home": { "shirt": "#a59c8c", "shorts": "#ec7820", "socks": "#a59c8c" },
+      "away": { "shirt": "#ec7820", "shorts": "#a59c8c", "socks": "#ec7820" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Virum Pontium", "cloneShortName": "DZP" }
+  }
+}

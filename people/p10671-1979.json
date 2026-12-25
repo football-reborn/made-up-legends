@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Edgar Grootenboer", "given": "Edgar", "family": "Grootenboer" },
+  "born": "1979",
+  "nationality": "NED",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2005,
+    "mainClub": "c1864-1922",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 99,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1995/96", "club": "c1864-1922" },
+      { "season": "1996/97", "club": "c1864-1922" },
+      { "season": "1997/98", "club": "c1864-1922" },
+      { "season": "1998/99", "club": "c1864-1922" },
+      { "season": "1999/00", "club": "c1409-1966" },
+      { "season": "2000/01", "club": "c1864-1922" },
+      { "season": "2001/02", "club": "c1864-1922" },
+      { "season": "2002/03", "club": "c1864-1922" },
+      { "season": "2003/04", "club": "c1864-1922" },
+      { "season": "2004/05", "club": "c1864-1922" },
+      { "season": "2005/06", "club": "c1864-1922" },
+      { "season": "2006/07", "club": "c1864-1922" },
+      { "season": "2007/08", "club": "c1864-1922" },
+      { "season": "2008/09", "club": "c1864-1922" },
+      { "season": "2009/10", "club": "c1864-1922" },
+      { "season": "2010/11", "club": "c1230-1914", "apps": 12, "goals": 0 },
+      { "season": "2011/12", "club": "c1230-1914", "apps": 21, "goals": 3 },
+      { "season": "2012/13", "club": "c1230-1914", "apps": 29, "goals": 0 },
+      { "season": "2013/14", "club": "c1230-1914", "apps": 25, "goals": 0 },
+      { "season": "2014/15", "club": "c0939-1944", "apps": 27, "goals": 0 },
+      { "season": "2015/16", "clubName": "Espérance Zotador", "apps": 18, "goals": 0 },
+      { "season": "2016/17", "clubName": "Espérance Zotador", "apps": 15, "goals": 1 },
+      { "season": "2017/18", "clubName": "Espérance Zotador", "apps": 7, "goals": 0 },
+      { "season": "2018/19", "clubName": "Espérance Zotador", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2001, "to": 2001 },
+      { "team": "NED", "from": 2004, "to": 2004 },
+      { "team": "NED", "from": 2005, "to": 2005 },
+      { "team": "NED", "from": 2006, "to": 2006 },
+      { "team": "NED", "from": 2007, "to": 2007 },
+      { "team": "NED", "from": 2008, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KDF" }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "name": { "known": "Bertie Bell", "given": "Bertie", "family": "Bell" },
+  "born": "1927",
+  "nationality": "ENG",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1953,
+    "mainClub": "c0357-1966",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 23,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1944", "clubName": "Sporting Kemargo", "apps": 4, "goals": 1 },
+      { "season": "1945", "clubName": "Sporting Kemargo", "apps": 7, "goals": 1 },
+      { "season": "1946", "clubName": "Sporting Kemargo", "apps": 22, "goals": 2 },
+      { "season": "1946/47", "club": "c0925-2006", "apps": 5, "goals": 0 },
+      { "season": "1947", "clubName": "Operário de Camanema", "apps": 6, "goals": 1 },
+      { "season": "1947/48", "club": "c1113-2011", "apps": 27, "goals": 0 },
+      { "season": "1948/49", "club": "c1113-2011", "apps": 24, "goals": 1 },
+      { "season": "1949/50", "club": "c1113-2011", "apps": 14, "goals": 0 },
+      { "season": "1949/50", "club": "c0357-1966", "apps": 1, "goals": 0 },
+      { "season": "1950/51", "club": "c1113-2011", "apps": 24, "goals": 1 },
+      { "season": "1951/52", "club": "c0357-1966", "apps": 29, "goals": 0 },
+      { "season": "1952/53", "club": "c0357-1966", "apps": 26, "goals": 1 },
+      { "season": "1953/54", "club": "c0357-1966", "apps": 32, "goals": 0 },
+      { "season": "1954/55", "club": "c0357-1966", "apps": 31, "goals": 5 },
+      { "season": "1955/56", "club": "c0357-1966", "apps": 3, "goals": 0 },
+      { "season": "1955/56", "club": "c1802-1917", "apps": 4, "goals": 0 },
+      { "season": "1956/57", "club": "c0821-2019", "apps": 5, "goals": 0 },
+      { "season": "1957/58", "club": "c0453-1961", "apps": 34, "goals": 0 },
+      { "season": "1958/59", "clubName": "SC Wesbroek", "apps": 34, "goals": 0 },
+      { "season": "1959/60", "club": "c1568-1913", "apps": 31, "goals": 3 },
+      { "season": "1960/61", "club": "c1113-2011", "apps": 10, "goals": 0 },
+      { "season": "1960/61", "club": "c0989-1959", "apps": 0, "goals": 0 },
+      { "season": "1961/62", "club": "c1113-2011", "apps": 27, "goals": 2 },
+      { "season": "1962/63", "club": "c1113-2011", "apps": 25, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U23", "from": 1948, "to": 1948 },
+      { "team": "ENG", "squad": "U23", "from": 1949, "to": 1949 },
+      { "team": "ENG", "from": 1949, "to": 1949, "caps": 6, "goals": 2 },
+      { "team": "ENG", "from": 1950, "to": 1950, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 1951, "to": 1951, "caps": 2, "goals": 1 },
+      { "team": "ENG", "from": 1952, "to": 1952, "caps": 4, "goals": 0 },
+      { "team": "ENG", "from": 1953, "to": 1953, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 1954, "to": 1954, "caps": 7, "goals": 0 },
+      { "team": "ENG", "from": 1955, "to": 1955, "caps": 11, "goals": 0 },
+      { "team": "ENG", "from": 1956, "to": 1956, "caps": 9, "goals": 0 },
+      { "team": "ENG", "from": 1957, "to": 1957, "caps": 1, "goals": 0 },
+      { "team": "ENG", "from": 1958, "to": 1958, "caps": 9, "goals": 0 },
+      { "team": "ENG", "from": 1959, "to": 1959, "caps": 9, "goals": 0 },
+      { "team": "ENG", "from": 1960, "to": 1960, "caps": 6, "goals": 1 },
+      { "team": "ENG", "from": 1961, "to": 1961, "caps": 15, "goals": 1 },
+      { "team": "ENG", "from": 1962, "to": 1962, "caps": 5, "goals": 0 },
+      { "team": "ENG", "from": 1963, "to": 1963, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TNA" }
+  }
+}

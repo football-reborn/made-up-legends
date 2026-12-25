@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Robert Klampfl", "given": "Robert", "family": "Klampfl" },
+  "born": "1968",
+  "nationality": "AUT",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1994,
+    "mainClub": "c1028-1947",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1987/88", "club": "c1028-1947", "apps": 23, "goals": 0 },
+      { "season": "1988/89", "club": "c1028-1947", "apps": 21, "goals": 0 },
+      { "season": "1989/90", "club": "c1028-1947", "apps": 26, "goals": 0 },
+      { "season": "1990/91", "club": "c1028-1947", "apps": 16, "goals": 0 },
+      { "season": "1991/92", "club": "c1028-1947", "apps": 28, "goals": 0 },
+      { "season": "1992/93", "club": "c1028-1947", "apps": 28, "goals": 1 },
+      { "season": "1993/94", "club": "c1028-1947", "apps": 6, "goals": 0 },
+      { "season": "1994/95", "club": "c1028-1947", "apps": 30, "goals": 1 },
+      { "season": "1995/96", "club": "c1195-1948", "apps": 35, "goals": 0 },
+      { "season": "1996/97", "club": "c1195-1948", "apps": 37, "goals": 0 },
+      { "season": "1997/98", "club": "c1195-1948", "apps": 35, "goals": 0 },
+      { "season": "1998/99", "club": "c1195-1948", "apps": 28, "goals": 0 },
+      { "season": "1999/00", "club": "c1195-1948", "apps": 36, "goals": 0 },
+      { "season": "2000/01", "club": "c1195-1948", "apps": 24, "goals": 0 },
+      { "season": "2001/02", "club": "c1195-1948", "apps": 38, "goals": 1 },
+      { "season": "2004/05", "clubName": "Étoile Umm Nur" },
+      { "season": "2005/06", "clubName": "Étoile Umm Nur" }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 1991, "to": 1991 },
+      { "team": "AUT", "from": 1992, "to": 1992 },
+      { "team": "AUT", "from": 1993, "to": 1993 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FTS" }
+  }
+}

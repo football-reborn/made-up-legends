@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Stig Rasmussen", "given": "Stig", "family": "Rasmussen" },
+  "born": "1975",
+  "nationality": "DEN",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2002,
+    "mainClub": "c1544-1890",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1997", "club": "c1544-1890" },
+      { "season": "1998", "club": "c1544-1890" },
+      { "season": "1999", "club": "c1544-1890" },
+      { "season": "2000", "club": "c1544-1890" },
+      { "season": "2001", "club": "c1544-1890" },
+      { "season": "2002", "club": "c1544-1890" },
+      { "season": "2003", "club": "c1544-1890" },
+      { "season": "2004", "club": "c1544-1890" },
+      { "season": "2005", "club": "c1544-1890" },
+      { "season": "2006", "club": "c1544-1890" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "squad": "U21", "from": 1996, "to": 1996 },
+      { "team": "DEN", "squad": "U21", "from": 1997, "to": 1997 },
+      { "team": "DEN", "from": 1998, "to": 1998 },
+      { "team": "DEN", "from": 1999, "to": 1999 },
+      { "team": "DEN", "from": 2000, "to": 2000 },
+      { "team": "DEN", "from": 2001, "to": 2001 },
+      { "team": "DEN", "from": 2002, "to": 2002 },
+      { "team": "DEN", "from": 2003, "to": 2003 },
+      { "team": "DEN", "from": 2004, "to": 2004 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FNS" }
+  }
+}

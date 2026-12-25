@@ -1,0 +1,17 @@
+{
+  "name": "Sidi Nur SC",
+  "shortName": "SII",
+  "country": "QAT",
+  "founded": "1966",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "hasta" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#efe6d4", "socks": "#7fbcdc" },
+      "away": { "shirt": "#efe6d4", "shorts": "#7fbcdc", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Claretum Apium", "cloneShortName": "CTM" }
+  }
+}

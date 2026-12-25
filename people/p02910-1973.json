@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Milan Ivandić", "given": "Milan", "family": "Ivandić" },
+  "born": "1973",
+  "nationality": "CRO",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 1999,
+    "mainClub": "c0676-1901",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 194,
+        "strength": 250,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 232,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1993/94", "club": "c1270-1899" },
+      { "season": "1994/95", "club": "c1270-1899" },
+      { "season": "1995/96", "club": "c1270-1899" },
+      { "season": "1996/97", "club": "c1270-1899" },
+      { "season": "1997/98", "club": "c1270-1899" },
+      { "season": "1998/99", "club": "c1802-1917", "apps": 32, "goals": 0 },
+      { "season": "1999/00", "club": "c1802-1917", "apps": 24, "goals": 1 },
+      { "season": "2000/01", "club": "c1802-1917", "apps": 31, "goals": 0 },
+      { "season": "2001/02", "club": "c1802-1917", "apps": 28, "goals": 4 },
+      { "season": "2002/03", "club": "c0676-1901" },
+      { "season": "2003/04", "club": "c0676-1901" },
+      { "season": "2005/06", "club": "c1802-1917" },
+      { "season": "2006/07", "club": "c1802-1917" },
+      { "season": "2007/08", "club": "c1802-1917" },
+      { "season": "2008/09", "club": "c1802-1917" },
+      { "season": "2009/10", "club": "c1802-1917" }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "from": 2000, "to": 2000 },
+      { "team": "CRO", "from": 2001, "to": 2001 },
+      { "team": "CRO", "from": 2002, "to": 2002 },
+      { "team": "CRO", "from": 2003, "to": 2003 },
+      { "team": "CRO", "from": 2004, "to": 2004 },
+      { "team": "CRO", "from": 2005, "to": 2005 },
+      { "team": "CRO", "from": 2006, "to": 2006 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ASY" }
+  }
+}

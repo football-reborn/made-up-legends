@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Anfilogino Lima", "given": "Anfilogino", "family": "Lima" },
+  "born": "1982",
+  "nationality": "BRA",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 },
+      { "position": "CDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2008,
+    "mainClub": "c1562-1944",
+    "categories": {
+      "technical": 42,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 99,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 175,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 42,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "c1562-1944" },
+      { "season": "1999/00", "club": "c1562-1944" },
+      { "season": "2000/01", "club": "c1562-1944" },
+      { "season": "2001/02", "club": "c1562-1944" },
+      { "season": "2002/03", "club": "c1562-1944" },
+      { "season": "2003/04", "club": "c1562-1944" },
+      { "season": "2004/05", "club": "c1562-1944" },
+      { "season": "2005/06", "club": "c1562-1944" },
+      { "season": "2006/07", "club": "c1562-1944" },
+      { "season": "2007/08", "club": "c1562-1944" },
+      { "season": "2008/09", "club": "c1562-1944" },
+      { "season": "2009/10", "club": "c1561-1906", "apps": 30, "goals": 0 },
+      { "season": "2010/11", "club": "c1561-1906", "apps": 30, "goals": 0 },
+      { "season": "2011/12", "club": "c1561-1906", "apps": 30, "goals": 0 },
+      { "season": "2012/13", "clubName": "Entente Boisignac", "apps": 24, "goals": 0 },
+      { "season": "2013/14", "clubName": "Entente Boisignac", "apps": 21, "goals": 0 },
+      { "season": "2014/15", "club": "c1759-1898" },
+      { "season": "2014/15", "clubName": "Taştepe İdman Yurdu" },
+      { "season": "2015/16", "club": "c0176-1939" },
+      { "season": "2015/16", "club": "c0411-1912", "apps": 16, "goals": 0 },
+      { "season": "2016/17", "clubName": "Asteras Paliia", "apps": 5, "goals": 0 },
+      { "season": "2016/17", "club": "c0851-1900", "apps": 6, "goals": 0 },
+      { "season": "2017/18", "club": "c1562-1944" },
+      { "season": "2017/18", "clubName": "Asteras Paliia", "apps": 5, "goals": 0 },
+      { "season": "2018/19", "club": "c0846-1920", "apps": 5, "goals": 0 },
+      { "season": "2018/19", "club": "c0957-1952", "apps": 6, "goals": 0 },
+      { "season": "2019/20", "club": "c0957-1952", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2006, "to": 2006 },
+      { "team": "BRA", "from": 2007, "to": 2007 },
+      { "team": "BRA", "from": 2008, "to": 2008 },
+      { "team": "BRA", "from": 2009, "to": 2009 },
+      { "team": "BRA", "from": 2010, "to": 2010 },
+      { "team": "BRA", "from": 2011, "to": 2011 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CJQ" }
+  }
+}

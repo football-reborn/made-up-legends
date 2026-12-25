@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Kalidou Thiaw", "given": "Kalidou", "family": "Thiaw" },
+  "born": "1997",
+  "nationality": "SEN",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2023,
+    "mainClub": "c0852-1928",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 250,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2011/12", "club": "c0852-1928" },
+      { "season": "2014/15", "club": "c0852-1928", "apps": 3, "goals": 1 },
+      { "season": "2015/16", "club": "c0852-1928", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c0640-1924", "apps": 12, "goals": 2 },
+      { "season": "2017/18", "club": "c0772-1931", "apps": 25, "goals": 5 },
+      { "season": "2018", "clubName": "AS Coureux", "apps": 4, "goals": 0 },
+      { "season": "2019/20", "club": "c0109-1909" },
+      { "season": "2020/21", "club": "c0109-1909" },
+      { "season": "2021/22", "club": "c0479-1929" },
+      { "season": "2022/23", "club": "c0479-1929" },
+      { "season": "2023/24", "clubName": "Sporting Seonae" },
+      { "season": "2024/25", "club": "c0070-1921" },
+      { "season": "2025/26", "club": "c0925-2006" }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "squad": "U17", "from": 2012, "to": 2012 },
+      { "team": "SEN", "squad": "U17", "from": 2013, "to": 2013 },
+      { "team": "SEN", "squad": "U17", "from": 2014, "to": 2014 },
+      { "team": "SEN", "squad": "U19", "from": 2014, "to": 2014 },
+      { "team": "SEN", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "SEN", "squad": "U21", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZUI" }
+  }
+}

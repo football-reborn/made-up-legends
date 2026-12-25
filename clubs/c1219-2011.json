@@ -1,0 +1,17 @@
+{
+  "name": "Radnik Kamov",
+  "shortName": "KMO",
+  "country": "RUS",
+  "founded": "2011",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "stella" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" },
+      "away": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Terum Equorum", "cloneShortName": "TUM" }
+  }
+}

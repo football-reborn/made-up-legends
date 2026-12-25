@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Vincent Lucenay", "given": "Vincent", "family": "Lucenay" },
+  "born": "1959",
+  "nationality": "FRA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "CDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1985,
+    "mainClub": "c0367-1979",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 250,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 232,
+        "balance": 213,
+        "strength": 250,
+        "stamina": 250,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 175,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 250,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 194,
+        "anticipation": 250,
+        "vision": 232,
+        "decisions": 250,
+        "communication": 250,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 250,
+        "sportsmanship": 232,
+        "roleLearning": 250,
+        "consistency": 250,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1979/80", "club": "c0389-2003", "apps": 44, "goals": 3 },
+      { "season": "1980/81", "club": "c0306-1916", "apps": 28, "goals": 1 },
+      { "season": "1981/82", "club": "c0023-1948", "apps": 30, "goals": 0 },
+      { "season": "1982/83", "club": "c0370-1909", "apps": 39, "goals": 4 },
+      { "season": "1983/84", "club": "c0345-1930", "apps": 36, "goals": 3 },
+      { "season": "1984/85", "club": "c0345-1930", "apps": 29, "goals": 1 },
+      { "season": "1985/86", "club": "c0345-1930", "apps": 21, "goals": 1 },
+      { "season": "1986/87", "club": "c0367-1979", "apps": 31, "goals": 0 },
+      { "season": "1987/88", "club": "c0367-1979", "apps": 15, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "U19", "from": 1977, "to": 1977 },
+      { "team": "FRA", "squad": "U19", "from": 1978, "to": 1978 },
+      { "team": "FRA", "squad": "U20", "from": 1978, "to": 1978 },
+      { "team": "FRA", "squad": "U20", "from": 1979, "to": 1979 },
+      { "team": "FRA", "squad": "U21", "from": 1981, "to": 1981 },
+      { "team": "FRA", "from": 1984, "to": 1984, "caps": 1, "goals": 0 },
+      { "team": "FRA", "from": 1985, "to": 1985, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BID" }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Henrik Forsberg", "given": "Henrik", "family": "Forsberg" },
+  "born": "1971",
+  "nationality": "SWE",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1998,
+    "mainClub": "c0031-1920",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 156,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 156,
+        "oneOnOnes": 213,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 99,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1988/89", "club": "c0019-1899" },
+      { "season": "1989/90", "club": "c0873-1900", "apps": 0, "conceded": 0 },
+      { "season": "1990/91", "club": "c0122-2004", "apps": 1, "goals": 0, "conceded": 1 },
+      { "season": "1991/92", "clubName": "Pyeongryeong United", "apps": 0, "goals": 0, "conceded": 0 },
+      { "season": "1992/93", "club": "c1798-1905", "apps": 0, "goals": 0, "conceded": 22 },
+      { "season": "1993/94", "club": "c0122-2004", "apps": 4, "goals": 0, "conceded": 3 },
+      { "season": "1994/95", "club": "c0122-2004", "apps": 8, "goals": 0, "conceded": 12 },
+      { "season": "1995/96", "club": "c0122-2004", "apps": 43, "goals": 0, "conceded": 49 },
+      { "season": "1996/97", "club": "c0122-2004", "apps": 33, "goals": 0, "conceded": 22 },
+      { "season": "1997/98", "club": "c0031-1920", "apps": 25, "goals": 0, "conceded": 17 },
+      { "season": "1998/99", "club": "c0031-1920", "apps": 25, "goals": 0, "conceded": 23 },
+      { "season": "1999/00", "club": "c1495-1888", "apps": 38, "goals": 0, "conceded": 60 },
+      { "season": "2000/01", "club": "c1128-1926", "apps": 32, "goals": 0, "conceded": 40 },
+      { "season": "2001/02", "club": "c1128-1926", "apps": 37, "goals": 0, "conceded": 40 },
+      { "season": "2002/03", "club": "c1128-1926", "apps": 37, "goals": 0, "conceded": 39 },
+      { "season": "2003/04", "club": "c1128-1926", "apps": 37, "goals": 0, "conceded": 45 },
+      { "season": "2004/05", "club": "c1128-1926", "apps": 20, "goals": 0, "conceded": 33 },
+      { "season": "2004/05", "club": "c1795-1897", "apps": 15, "goals": 0 },
+      { "season": "2005/06", "club": "c1795-1897", "apps": 32, "goals": 0, "conceded": 16 },
+      { "season": "2006/07", "club": "c1795-1897", "apps": 35, "goals": 0, "conceded": 51 },
+      { "season": "2007/08", "club": "c1795-1897", "apps": 35, "goals": 0, "conceded": 58 },
+      { "season": "2008/09", "club": "c1128-1926", "apps": 34, "goals": 0, "conceded": 52 },
+      { "season": "2009/10", "club": "c1128-1926", "apps": 38, "goals": 0, "conceded": 59 },
+      { "season": "2010/11", "club": "c1128-1926", "apps": 31, "goals": 0, "conceded": 60 },
+      { "season": "2012", "clubName": "Sloboda Dobrsk", "apps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LGI" }
+  }
+}

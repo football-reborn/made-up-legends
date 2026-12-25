@@ -1,0 +1,23 @@
+{
+  "name": { "known": "Harry Bijlsma", "given": "Harry", "family": "Bijlsma" },
+  "born": "1921",
+  "nationality": "NED",
+  "coach": {
+    "stature": 137,
+    "formation": "4-4-1-1",
+    "otherFormations": ["4-5-1", "4-1-4-1"],
+    "characteristics": { "mentality": 2, "developing": 0, "motivating": -1 },
+    "spells": [
+      { "teamName": "Gloria Mierţa", "from": 1956, "to": 1957 },
+      { "team": "c0886-1910", "from": 1957, "to": 1966 },
+      { "teamName": "SC Lindeningen", "from": 1964, "to": 1969 },
+      { "team": "c0717-1877", "from": 1967, "to": 1971 },
+      { "teamName": "SV Hasselhausen", "from": 1967, "to": 1982 },
+      { "team": "c1240-1880", "from": 1973, "to": 1974 },
+      { "teamName": "SV Hasselhausen", "from": 1985, "to": 1986 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NUP" }
+  }
+}

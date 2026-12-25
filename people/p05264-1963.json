@@ -1,0 +1,30 @@
+{
+  "name": { "known": "Jørgen Sæbø", "given": "Jørgen", "family": "Sæbø" },
+  "born": "1963",
+  "nationality": "NOR",
+  "coach": {
+    "stature": 99,
+    "formation": "4-2-3-1",
+    "otherFormations": ["4-3-2-1", "5-4-1"],
+    "characteristics": { "mentality": 2, "developing": 0, "motivating": 0 },
+    "spells": [
+      { "team": "c1782-1950", "from": 2000, "to": 2004 },
+      { "team": "c0002-1898", "from": 2004, "to": 2008 },
+      { "team": "c1294-1891", "from": 2008, "to": 2010 },
+      { "teamName": "Strandköping IK", "from": 2011, "to": 2011 },
+      { "team": "c0672-1916", "from": 2011, "to": 2011 },
+      { "team": "c1640-1904", "from": 2011, "to": 2014 },
+      { "team": "c1782-1950", "from": 2014, "to": 2015 },
+      { "teamName": "Strandköping IK", "from": 2016, "to": 2016 },
+      { "team": "c0031-1920", "from": 2017, "to": 2018 },
+      { "team": "c1688-1900", "from": 2018, "to": 2020 },
+      { "team": "c1645-1911", "from": 2020, "to": 2020 },
+      { "team": "c1682-1899", "from": 2021, "to": 2021 },
+      { "team": "c0031-1920", "from": 2022, "to": 2022 },
+      { "teamName": "Atromitos Katoaki", "from": 2023, "to": 2024 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BRS" }
+  }
+}

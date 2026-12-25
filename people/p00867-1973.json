@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Tim Oosterveld", "given": "Tim", "family": "Oosterveld" },
+  "born": "1973",
+  "nationality": "NED",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1998,
+    "mainClub": "c1767-1931",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1990/91", "club": "c1147-1907" },
+      { "season": "1991/92", "club": "c1147-1907" },
+      { "season": "1992/93", "club": "c1147-1907" },
+      { "season": "1993/94", "club": "c1147-1907" },
+      { "season": "1994/95", "club": "c1147-1907" },
+      { "season": "1995/96", "club": "c0601-1897" },
+      { "season": "1996/97", "club": "c0601-1897" },
+      { "season": "1997/98", "club": "c0601-1897" },
+      { "season": "1998/99", "club": "c0601-1897" },
+      { "season": "1999/00", "club": "c1767-1931" },
+      { "season": "2000/01", "club": "c1767-1931" },
+      { "season": "2001/02", "club": "c1767-1931" },
+      { "season": "2002/03", "club": "c1767-1931" },
+      { "season": "2003/04", "club": "c1231-1943" },
+      { "season": "2004/05", "club": "c1231-1943" },
+      { "season": "2005/06", "club": "c1231-1943" },
+      { "season": "2007/08", "club": "c0601-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U21", "from": 1993, "to": 1993 },
+      { "team": "NED", "squad": "U21", "from": 1994, "to": 1994 },
+      { "team": "NED", "squad": "U21", "from": 1995, "to": 1995 },
+      { "team": "NED", "squad": "U21", "from": 1996, "to": 1996 },
+      { "team": "NED", "from": 1999, "to": 1999 },
+      { "team": "NED", "from": 2000, "to": 2000 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZZV" }
+  }
+}

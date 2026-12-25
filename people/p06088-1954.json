@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Tony Geraghty", "given": "Tony", "family": "Geraghty" },
+  "born": "1954",
+  "nationality": "IRL",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1980,
+    "mainClub": "c1156-1909",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1971/72", "club": "c1846-2022" },
+      { "season": "1972/73", "club": "c1846-2022" },
+      { "season": "1973/74", "club": "c1846-2022", "apps": 14, "goals": 0 },
+      { "season": "1974/75", "club": "c1846-2022", "apps": 0, "goals": 0 },
+      { "season": "1974/75", "club": "c1156-1909", "apps": 27, "goals": 1 },
+      { "season": "1975/76", "club": "c1156-1909", "apps": 36, "goals": 7 },
+      { "season": "1976/77", "club": "c1156-1909", "apps": 34, "goals": 2 },
+      { "season": "1977/78", "club": "c1156-1909", "apps": 33, "goals": 4 },
+      { "season": "1978/79", "club": "c1156-1909", "apps": 33, "goals": 4 },
+      { "season": "1979/80", "club": "c1156-1909", "apps": 33, "goals": 3 },
+      { "season": "1980/81", "club": "c1156-1909", "apps": 33, "goals": 4 },
+      { "season": "1981/82", "club": "c1156-1909", "apps": 33, "goals": 2 },
+      { "season": "1982/83", "club": "c1156-1909", "apps": 18, "goals": 0 },
+      { "season": "1983/84", "club": "c1156-1909", "apps": 0, "goals": 0 },
+      { "season": "1983/84", "club": "c1131-1917", "apps": 18, "goals": 2 },
+      { "season": "1984/85", "club": "c0122-2004", "apps": 4, "goals": 0 },
+      { "season": "1985/86", "club": "c0122-2004", "apps": 2, "goals": 0 },
+      { "season": "1986/87", "club": "c0122-2004", "apps": 1, "goals": 0 },
+      { "season": "1987/88", "club": "c0869-1908", "apps": 13, "goals": 2 },
+      { "season": "1988/89", "club": "c0869-1908", "apps": 15, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "IRL", "from": 1981, "to": 1981, "caps": 2, "goals": 0 },
+      { "team": "IRL", "from": 1982, "to": 1982, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ONN" }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Orlando Sabajo", "given": "Orlando", "family": "Sabajo" },
+  "born": "1943",
+  "nationality": "NED",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1969,
+    "mainClub": "c0522-1945",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 137,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1961/62", "club": "c1120-1989" },
+      { "season": "1962/63", "club": "c1120-1989" },
+      { "season": "1963/64", "club": "c0522-1945", "apps": 13, "goals": 0 },
+      { "season": "1964/65", "club": "c0522-1945", "apps": 23, "goals": 0 },
+      { "season": "1965/66", "club": "c1124-1971" },
+      { "season": "1966/67", "club": "c1124-1971" },
+      { "season": "1967/68", "club": "c1057-1949" },
+      { "season": "1968/69", "club": "c1057-1949" },
+      { "season": "1969/70", "club": "c1057-1949" },
+      { "season": "1970/71", "club": "c1057-1949" },
+      { "season": "1971/72", "club": "c1057-1949" },
+      { "season": "1972/73", "club": "c1057-1949" },
+      { "season": "1973/74", "club": "c1057-1949" },
+      { "season": "1974/75", "club": "c1057-1949" },
+      { "season": "1974/75", "clubName": "Metalist Vesovac" },
+      { "season": "1975/76", "clubName": "Metalist Vesovac" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1969, "to": 1969 },
+      { "team": "NED", "from": 1970, "to": 1970 },
+      { "team": "NED", "from": 1971, "to": 1971 },
+      { "team": "NED", "from": 1972, "to": 1972 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WDM" }
+  }
+}

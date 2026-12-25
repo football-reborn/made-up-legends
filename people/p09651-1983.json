@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Can Kar", "given": "Can", "family": "Kar" },
+  "born": "1983",
+  "nationality": "TUR",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2007,
+    "mainClub": "c1561-1906",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 250,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 250,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 80,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 232,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2001/02", "club": "c1563-1898" },
+      { "season": "2002/03", "club": "c1563-1898" },
+      { "season": "2003/04", "club": "c1563-1898" },
+      { "season": "2004", "club": "c1563-1898" },
+      { "season": "2005", "club": "c0959-1908", "apps": 25, "goals": 8 },
+      { "season": "2006", "club": "c0959-1908", "apps": 26, "goals": 9 },
+      { "season": "2007", "club": "c1561-1906", "apps": 25, "goals": 16 },
+      { "season": "2008", "club": "c1561-1906", "apps": 21, "goals": 10 },
+      { "season": "2009", "club": "c1561-1906", "apps": 21, "goals": 20 },
+      { "season": "2010", "club": "c1561-1906", "apps": 13, "goals": 12 },
+      { "season": "2010/11", "club": "c1717-1930" },
+      { "season": "2012/13", "club": "c0280-1902", "apps": 20, "goals": 7 },
+      { "season": "2013/14", "club": "c0280-1902", "apps": 10, "goals": 6 },
+      { "season": "2014/15", "club": "c0280-1902", "apps": 8, "goals": 4 },
+      { "season": "2015/16", "clubName": "US Kafi" },
+      { "season": "2015/16", "club": "c0132-1895", "apps": 10, "goals": 2 },
+      { "season": "2016/17", "club": "c0625-1890" },
+      { "season": "2016/17", "club": "c1555-1909", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "club": "c1555-1909", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 2003, "to": 2003 },
+      { "team": "TUR", "from": 2004, "to": 2004 },
+      { "team": "TUR", "from": 2005, "to": 2005 },
+      { "team": "TUR", "from": 2006, "to": 2006 },
+      { "team": "TUR", "from": 2007, "to": 2007 },
+      { "team": "TUR", "from": 2008, "to": 2008 },
+      { "team": "TUR", "from": 2009, "to": 2009 },
+      { "team": "TUR", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MZR" }
+  }
+}

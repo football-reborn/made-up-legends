@@ -1,0 +1,145 @@
+{
+  "name": { "known": "Víctor Maidana", "given": "Víctor", "family": "Maidana" },
+  "born": "1915",
+  "nationality": "URU",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "CMF", "level": 2 },
+      { "position": "CDF", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1941,
+    "mainClub": "c1031-1898",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 250,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1940", "club": "c1031-1898" },
+      { "season": "1941", "club": "c1031-1898" },
+      { "season": "1942", "club": "c1031-1898" },
+      { "season": "1943", "club": "c1031-1898" },
+      { "season": "1944", "club": "c1031-1898" },
+      { "season": "1945", "club": "c1031-1898" },
+      { "season": "1946", "club": "c1031-1898" },
+      { "season": "1946/47", "club": "c1268-1885", "apps": 26, "goals": 8 },
+      { "season": "1947/48", "club": "c1268-1885", "apps": 18, "goals": 4 },
+      { "season": "1948/49", "club": "c1268-1885", "apps": 27, "goals": 10 },
+      { "season": "1949", "club": "c1031-1898" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1939, "to": 1939 },
+      { "team": "URU", "from": 1940, "to": 1940 },
+      { "team": "URU", "from": 1941, "to": 1941 },
+      { "team": "URU", "from": 1942, "to": 1942 },
+      { "team": "URU", "from": 1943, "to": 1943 },
+      { "team": "URU", "from": 1944, "to": 1944 },
+      { "team": "URU", "from": 1945, "to": 1945 },
+      { "team": "URU", "from": 1946, "to": 1946 },
+      { "team": "URU", "from": 1947, "to": 1947 },
+      { "team": "URU", "from": 1948, "to": 1948 },
+      { "team": "URU", "from": 1949, "to": 1949 },
+      { "team": "URU", "from": 1950, "to": 1950 }
+    ]
+  },
+  "coach": {
+    "stature": 175,
+    "formation": "2-3-5",
+    "otherFormations": ["1-3-3-1-2", "2-3-2-3", "4-2-4", "1-3-3-3", "3-2-2-3"],
+    "characteristics": { "mentality": 4, "discipline": 1, "reading": 0, "developing": -2, "motivating": 2 },
+    "spells": [
+      { "teamName": "Skoholm AIF", "from": 1947, "to": 1947 },
+      { "teamName": "Lokomotiv Lipoograd", "from": 1949, "to": 1951 },
+      { "teamName": "Ain Hadid FC", "from": 1951, "to": 1955 },
+      { "team": "c1654-1906", "from": 1955, "to": 1961 },
+      { "team": "c0684-1895", "from": 1963, "to": 1964 },
+      { "teamName": "Ain Hadid FC", "from": 1965, "to": 1966 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TUJ" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Germania Falkeningen",
+  "shortName": "FAI",
+  "country": "GER",
+  "founded": "1948",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "piscis" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#3a72c8", "socks": "#dc3a2c" },
+      "away": { "shirt": "#3a72c8", "shorts": "#dc3a2c", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Arvacum Ventorum", "cloneShortName": "FJT" }
+  }
+}

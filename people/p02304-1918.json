@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Béla Pápai", "given": "Béla", "family": "Pápai" },
+  "born": "1918",
+  "nationality": "HUN",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1946,
+    "mainClub": "c1740-1932",
+    "categories": {
+      "technical": 23,
+      "physical": 99,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 175,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 137,
+        "vision": 42,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 175,
+        "gkPositioning": 213,
+        "distribution": 99,
+        "sweeping": 42,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1937/38", "club": "c1740-1932" },
+      { "season": "1938/39", "club": "c1740-1932" },
+      { "season": "1939/40", "club": "c1740-1932" },
+      { "season": "1940/41", "club": "c1740-1932" },
+      { "season": "1941/42", "club": "c1740-1932" },
+      { "season": "1942/43", "club": "c1740-1932" },
+      { "season": "1943/44", "club": "c1740-1932" },
+      { "season": "1944/45", "club": "c1740-1932" },
+      { "season": "1945/46", "club": "c1740-1932" },
+      { "season": "1946/47", "club": "c1740-1932" },
+      { "season": "1947/48", "club": "c1740-1932" },
+      { "season": "1948/49", "club": "c1740-1932" },
+      { "season": "1949/50", "club": "c1740-1932" },
+      { "season": "1950/51", "club": "c1740-1932" },
+      { "season": "1951/52", "club": "c1740-1932" },
+      { "season": "1952/53", "club": "c0539-1924", "apps": 38, "goals": 0 },
+      { "season": "1953/54", "club": "c0539-1924", "apps": 38, "goals": 0 },
+      { "season": "1954/55", "club": "c0539-1924", "apps": 37, "goals": 0 },
+      { "season": "1955/56", "club": "c0509-1919", "apps": 0, "goals": 0 },
+      { "season": "1956/57", "club": "c0509-1919", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "squad": "B", "from": 1941, "to": 1941 },
+      { "team": "HUN", "squad": "Olympic", "from": 1948, "to": 1948 },
+      { "team": "HUN", "squad": "Olympic", "from": 1949, "to": 1949 },
+      { "team": "HUN", "from": 1951, "to": 1951 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VRL" }
+  }
+}

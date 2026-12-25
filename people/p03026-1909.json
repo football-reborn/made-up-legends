@@ -1,0 +1,110 @@
+{
+  "name": { "known": "Santiago Arce", "given": "Santiago", "family": "Arce" },
+  "born": "1909",
+  "nationality": "PAR",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1932,
+    "mainClub": "c1332-1894",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 99,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "nationalTeam": [
+      { "team": "PAR", "from": 1933, "to": 1933 },
+      { "team": "PAR", "from": 1934, "to": 1934 },
+      { "team": "PAR", "from": 1935, "to": 1935 },
+      { "team": "PAR", "from": 1936, "to": 1936 },
+      { "team": "PAR", "from": 1937, "to": 1937 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IVT" }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Morgan Merlini", "given": "Morgan", "family": "Merlini" },
+  "born": "1985",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2012,
+    "mainClub": "c0836-1885",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2004/05", "clubName": "US Tolletino" },
+      { "season": "2005/06", "clubName": "US Tolletino" },
+      { "season": "2006/07", "club": "c0836-1885" },
+      { "season": "2007/08", "club": "c0836-1885" },
+      { "season": "2009/10", "clubName": "Juventud Salacillo" },
+      { "season": "2010/11", "clubName": "Juventud Salacillo" },
+      { "season": "2011/12", "clubName": "Juventud Salacillo" },
+      { "season": "2012/13", "clubName": "Juventud Salacillo" },
+      { "season": "2013", "clubName": "Yangri SC" },
+      { "season": "2014", "clubName": "Yangri SC" },
+      { "season": "2015", "clubName": "Yangri SC" },
+      { "season": "2016", "clubName": "Viknäs FF", "apps": 10, "goals": 3 },
+      { "season": "2016", "clubName": "Olimpia Florani" },
+      { "season": "2017", "clubName": "Olimpia Florani" },
+      { "season": "2018", "clubName": "Olimpia Florani" },
+      { "season": "2018", "clubName": "Nahda Tell Zahra" },
+      { "season": "2019", "clubName": "Nahda Tell Zahra" },
+      { "season": "2020", "clubName": "Nahda Tell Zahra" },
+      { "season": "2021", "clubName": "Nahda Tell Zahra" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2011, "to": 2011, "caps": 1, "goals": 2 },
+      { "team": "ITA", "from": 2012, "to": 2012 },
+      { "team": "ITA", "from": 2013, "to": 2013 },
+      { "team": "ITA", "from": 2014, "to": 2014 },
+      { "team": "ITA", "from": 2015, "to": 2015, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QIA" }
+  }
+}

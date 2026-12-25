@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Simone Zanardo", "given": "Simone", "family": "Zanardo" },
+  "born": "1942",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1966,
+    "mainClub": "c0597-1997",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1960/61", "clubName": "AS Valignac", "apps": 4, "goals": 0 },
+      { "season": "1960/61", "club": "c0937-1927", "apps": 12, "goals": 0 },
+      { "season": "1961/62", "club": "c0937-1927", "apps": 21, "goals": 0 },
+      { "season": "1962/63", "club": "c0937-1927", "apps": 26, "goals": 1 },
+      { "season": "1963/64", "club": "c0937-1927", "apps": 6, "goals": 0 },
+      { "season": "1963/64", "club": "c0558-1871", "apps": 0, "goals": 0 },
+      { "season": "1964/65", "club": "c0937-1927", "apps": 14, "goals": 2 },
+      { "season": "1964/65", "club": "c0558-1871", "apps": 0, "goals": 0 },
+      { "season": "1965/66", "club": "c0937-1927", "apps": 15, "goals": 1 },
+      { "season": "1965/66", "club": "c1231-1943", "apps": 13, "goals": 3 },
+      { "season": "1966/67", "club": "c1231-1943", "apps": 25, "goals": 3 },
+      { "season": "1967/68", "club": "c0597-1997", "apps": 28, "goals": 2 },
+      { "season": "1968/69", "club": "c0597-1997", "apps": 21, "goals": 0 },
+      { "season": "1969/70", "club": "c0597-1997", "apps": 18, "goals": 2 },
+      { "season": "1970", "clubName": "US Nudor", "apps": 30, "goals": 1 },
+      { "season": "1971", "clubName": "US Nudor", "apps": 18, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U19", "from": 1960, "to": 1960 },
+      { "team": "ITA", "squad": "U19", "from": 1961, "to": 1961 },
+      { "team": "ITA", "squad": "U21", "from": 1961, "to": 1961 },
+      { "team": "ITA", "squad": "U21", "from": 1962, "to": 1962 },
+      { "team": "ITA", "squad": "U21", "from": 1963, "to": 1963 },
+      { "team": "ITA", "from": 1966, "to": 1966, "caps": 3, "goals": 0 },
+      { "team": "ITA", "from": 1967, "to": 1967, "caps": 8, "goals": 1 },
+      { "team": "ITA", "from": 1968, "to": 1968, "caps": 3, "goals": 2 },
+      { "team": "ITA", "from": 1969, "to": 1969, "caps": 7, "goals": 0 },
+      { "team": "ITA", "from": 1970, "to": 1970, "caps": 3, "goals": 1 },
+      { "team": "ITA", "from": 1971, "to": 1971, "caps": 5, "goals": 0 },
+      { "team": "ITA", "from": 1972, "to": 1972, "caps": 4, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LNX" }
+  }
+}

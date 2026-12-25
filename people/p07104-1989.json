@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Giovanni Soro", "given": "Giovanni", "family": "Soro" },
+  "born": "1989",
+  "nationality": "CIV",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2015,
+    "mainClub": "c0683-1906",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 232,
+        "crossing": 213,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 232,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2007", "club": "c0919-1901" },
+      { "season": "2008", "club": "c1360-1910", "apps": 0, "goals": 0 },
+      { "season": "2009", "clubName": "Atlético Ubelândia", "apps": 12, "goals": 2 },
+      { "season": "2010", "clubName": "Atlético Ubelândia", "apps": 25, "goals": 5 },
+      { "season": "2011", "clubName": "Atlético Ubelândia", "apps": 30, "goals": 8 },
+      { "season": "2012", "club": "c0683-1906", "apps": 29, "goals": 1 },
+      { "season": "2013", "club": "c0683-1906", "apps": 29, "goals": 3 },
+      { "season": "2014", "club": "c0683-1906", "apps": 28, "goals": 1 },
+      { "season": "2015", "club": "c0683-1906", "apps": 8, "goals": 0 },
+      { "season": "2016", "club": "c0683-1906", "apps": 30, "goals": 0 },
+      { "season": "2017", "club": "c0683-1906", "apps": 27, "goals": 5 },
+      { "season": "2018", "club": "c0683-1906", "apps": 0, "goals": 0 },
+      { "season": "2018", "club": "c0684-1895", "apps": 25, "goals": 2 },
+      { "season": "2019", "club": "c0684-1895", "apps": 27, "goals": 4 },
+      { "season": "2020", "club": "c0523-2013", "apps": 16, "goals": 1 },
+      { "season": "2021", "club": "c0523-2013", "apps": 10, "goals": 2 },
+      { "season": "2022", "club": "c0684-1895", "apps": 13, "goals": 1 },
+      { "season": "2023", "club": "c0684-1895", "apps": 29, "goals": 5 },
+      { "season": "2024", "club": "c0684-1895", "apps": 23, "goals": 2 },
+      { "season": "2025", "club": "c0684-1895", "apps": 22, "goals": 1 },
+      { "season": "2026", "club": "c0684-1895", "apps": 8, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "squad": "U17", "from": 2006, "to": 2006 },
+      { "team": "CIV", "squad": "U19", "from": 2007, "to": 2007 },
+      { "team": "CIV", "from": 2019, "to": 2019, "caps": 2, "goals": 0 },
+      { "team": "CIV", "from": 2020, "to": 2020, "caps": 4, "goals": 1 },
+      { "team": "CIV", "from": 2021, "to": 2021, "caps": 9, "goals": 2 },
+      { "team": "CIV", "from": 2022, "to": 2022, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LFX" }
+  }
+}

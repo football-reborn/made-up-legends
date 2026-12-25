@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Álvaro Gallego", "given": "Álvaro", "family": "Gallego" },
+  "born": "1903",
+  "nationality": "ESP",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1928,
+    "mainClub": "c1377-1953",
+    "categories": {
+      "technical": 80,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 213,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 23,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 7,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 42,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 232,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 250,
+        "distribution": 156,
+        "sweeping": 156,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 61,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 61,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1923", "club": "c1377-1953" },
+      { "season": "1924", "club": "c1377-1953", "apps": 26, "goals": 0 },
+      { "season": "1925/26", "club": "c1377-1953", "apps": 26, "goals": 0 },
+      { "season": "1926/27", "club": "c1377-1953", "apps": 23, "goals": 0 },
+      { "season": "1927/28", "club": "c1377-1953", "apps": 16, "goals": 0 },
+      { "season": "1928/29", "club": "c1377-1953", "apps": 6, "goals": 0 },
+      { "season": "1929/30", "club": "c1377-1953", "apps": 20, "goals": 0 },
+      { "season": "1930/31", "club": "c1377-1953", "apps": 24, "goals": 0 },
+      { "season": "1931/32", "club": "c1377-1953", "apps": 9, "goals": 0 },
+      { "season": "1932/33", "club": "c1377-1953", "apps": 12, "goals": 0 },
+      { "season": "1933/34", "club": "c1377-1953", "apps": 9, "goals": 0 },
+      { "season": "1934/35", "club": "c1377-1953", "apps": 20, "goals": 0 },
+      { "season": "1935/36", "club": "c1377-1953", "apps": 12, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1925, "to": 1925 },
+      { "team": "ESP", "from": 1926, "to": 1926 },
+      { "team": "ESP", "from": 1927, "to": 1927 },
+      { "team": "ESP", "from": 1928, "to": 1928 },
+      { "team": "ESP", "from": 1929, "to": 1929 },
+      { "team": "ESP", "from": 1930, "to": 1930 },
+      { "team": "ESP", "from": 1931, "to": 1931 },
+      { "team": "ESP", "from": 1932, "to": 1932 },
+      { "team": "ESP", "from": 1933, "to": 1933 },
+      { "team": "ESP", "from": 1934, "to": 1934 },
+      { "team": "ESP", "from": 1935, "to": 1935 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OTL" }
+  }
+}

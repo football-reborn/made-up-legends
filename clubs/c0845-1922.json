@@ -1,0 +1,17 @@
+{
+  "name": "Kishalom FC",
+  "shortName": "KIV",
+  "country": "HUN",
+  "founded": "1922",
+  "colours": { "primary": "#8e5a2e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "porta" },
+  "kits": [
+    {
+      "home": { "shirt": "#8e5a2e", "shorts": "#efe6d4", "socks": "#8e5a2e" },
+      "away": { "shirt": "#efe6d4", "shorts": "#8e5a2e", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Arvacum Silvarum", "cloneShortName": "AVA" }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Gabriel Sánchez", "given": "Gabriel", "family": "Sánchez" },
+  "born": "1998",
+  "nationality": "MEX",
+  "appearance": { "height": 195 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2023,
+    "mainClub": "c1326-1901",
+    "categories": {
+      "technical": 42,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 23,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 42,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 213,
+        "gkPositioning": 213,
+        "distribution": 156,
+        "sweeping": 156,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "c1326-1901", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c1326-1901", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c1326-1901", "apps": 18, "goals": 0 },
+      { "season": "2018/19", "club": "c1326-1901", "apps": 8, "goals": 0 },
+      { "season": "2019/20", "club": "c1326-1901", "apps": 22, "goals": 0 },
+      { "season": "2020/21", "club": "c1326-1901", "apps": 7, "goals": 0, "conceded": 11 },
+      { "season": "2021/22", "club": "c1326-1901", "apps": 31, "goals": 0, "conceded": 46 },
+      { "season": "2022/23", "club": "c1326-1901", "apps": 32, "goals": 0 },
+      { "season": "2023/24", "club": "c1326-1901", "apps": 30, "goals": 0 },
+      { "season": "2024/25", "club": "c1326-1901", "apps": 25, "goals": 0 },
+      { "season": "2025/26", "club": "c1326-1901", "apps": 10, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 2021, "to": 2021, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RTP" }
+  }
+}

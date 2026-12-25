@@ -1,0 +1,17 @@
+{
+  "name": "Union Sportive Champcourt",
+  "shortName": "CHC",
+  "country": "BEL",
+  "founded": "1928",
+  "colours": { "primary": "#efe6d4", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#2e3d7a", "socks": "#efe6d4" },
+      "away": { "shirt": "#2e3d7a", "shorts": "#efe6d4", "socks": "#2e3d7a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Fontium Undarum", "cloneShortName": "NYC" }
+  }
+}

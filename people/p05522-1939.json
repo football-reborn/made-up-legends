@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Georgi Kolev", "given": "Georgi", "family": "Kolev" },
+  "born": "1939",
+  "nationality": "BUL",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1962,
+    "mainClub": "c1696-1946",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1956/57", "club": "c1696-1946" },
+      { "season": "1957/58", "club": "c1696-1946" },
+      { "season": "1958/59", "club": "c1696-1946" },
+      { "season": "1959/60", "club": "c1696-1946" },
+      { "season": "1960/61", "club": "c1696-1946" },
+      { "season": "1961/62", "club": "c1696-1946" },
+      { "season": "1962/63", "club": "c1696-1946" },
+      { "season": "1963/64", "club": "c1696-1946" },
+      { "season": "1964/65", "club": "c0553-1971" },
+      { "season": "1965/66", "club": "c0553-1971" },
+      { "season": "1966/67", "club": "c0553-1971" },
+      { "season": "1967/68", "club": "c0780-1929" },
+      { "season": "1968/69", "club": "c0539-1924" },
+      { "season": "1969/70", "club": "c0539-1924" },
+      { "season": "1970/71", "club": "c1195-1948" },
+      { "season": "1970/71", "club": "c0541-1984" },
+      { "season": "1971/72", "club": "c0780-1929" },
+      { "season": "1972/73", "club": "c0780-1929" },
+      { "season": "1973/74", "club": "c0493-1913" },
+      { "season": "1974/75", "club": "c0493-1913" }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 1962, "to": 1962 },
+      { "team": "BUL", "from": 1963, "to": 1963 },
+      { "team": "BUL", "from": 1964, "to": 1964 },
+      { "team": "BUL", "from": 1965, "to": 1965 },
+      { "team": "BUL", "from": 1966, "to": 1966 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SOY" }
+  }
+}

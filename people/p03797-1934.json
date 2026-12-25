@@ -1,0 +1,27 @@
+{
+  "name": { "known": "Grzegorz Gałka", "given": "Grzegorz", "family": "Gałka" },
+  "born": "1934",
+  "nationality": "POL",
+  "coach": {
+    "stature": 156,
+    "formation": "4-1-4-1",
+    "otherFormations": ["1-3-3-1-2"],
+    "characteristics": { "mentality": 2, "discipline": 1, "reading": 0, "developing": -1, "motivating": 2 },
+    "spells": [
+      { "team": "c0937-1927", "from": 1974, "to": 1976 },
+      { "teamName": "Wakel", "from": 1976, "to": 1976 },
+      { "team": "c0937-1927", "from": 1978, "to": 1981 },
+      { "teamName": "Torpedo Starava", "from": 1980, "to": 1982 },
+      { "teamName": "Csoregyház FC", "from": 1981, "to": 1983 },
+      { "team": "c1377-1953", "from": 1983, "to": 1984 },
+      { "team": "c1612-1902", "from": 1984, "to": 1986 },
+      { "teamName": "Jeunesse Sidi Khadra", "from": 1985, "to": 1986 },
+      { "team": "c0937-1927", "from": 1988, "to": 1989, "caretaker": true },
+      { "team": "c0937-1927", "from": 1990, "to": 1991, "caretaker": true },
+      { "teamName": "AS Rochebourg", "from": 1996, "to": 1998 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZHO" }
+  }
+}

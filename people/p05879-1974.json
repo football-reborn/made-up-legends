@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Alexi Fonseca do Nascimento", "given": "Alexi", "family": "Fonseca do Nascimento" },
+  "born": "1974",
+  "nationality": "BRA",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1993,
+    "mainClub": "c0173-1905",
+    "categories": {
+      "technical": 194,
+      "physical": 232,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 194,
+        "finishing": 250,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 250,
+        "tackling": 137,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 250,
+        "reactions": 232,
+        "flexibility": 232,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1991/92", "club": "c1270-1899", "apps": 2, "goals": 0 },
+      { "season": "1992/93", "club": "c1270-1899", "apps": 4, "goals": 3 },
+      { "season": "1992/93", "club": "c1095-1963" },
+      { "season": "1993/94", "club": "c1270-1899", "apps": 28, "goals": 16 },
+      { "season": "1993/94", "club": "c1095-1963" },
+      { "season": "1994/95", "club": "c1095-1963", "apps": 29, "goals": 11 },
+      { "season": "1995/96", "club": "c1095-1963", "apps": 20, "goals": 5 },
+      { "season": "1996/97", "club": "c1095-1963", "apps": 29, "goals": 10 },
+      { "season": "1997/98", "club": "c0173-1905", "apps": 25, "goals": 4 },
+      { "season": "1998/99", "club": "c0173-1905", "apps": 26, "goals": 13 },
+      { "season": "1999/00", "club": "c0173-1905", "apps": 18, "goals": 2 },
+      { "season": "2000/01", "club": "c0173-1905", "apps": 8, "goals": 1 },
+      { "season": "2001/02", "club": "c1831-1924", "apps": 12, "goals": 2 },
+      { "season": "2002/03", "club": "c0029-1893", "apps": 14, "goals": 1 },
+      { "season": "2003/04", "club": "c0173-1905" },
+      { "season": "2003/04", "club": "c0996-1930", "apps": 5, "goals": 0 },
+      { "season": "2004", "clubName": "Entente Vilières", "apps": 9, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1995, "to": 1995, "caps": 2, "goals": 0 },
+      { "team": "BRA", "from": 1996, "to": 1996, "caps": 1, "goals": 1 },
+      { "team": "BRA", "from": 1997, "to": 1997, "caps": 1, "goals": 1 },
+      { "team": "BRA", "from": 1998, "to": 1998, "caps": 1, "goals": 0 },
+      { "team": "BRA", "from": 1999, "to": 1999, "caps": 8, "goals": 2 },
+      { "team": "BRA", "from": 2000, "to": 2000, "caps": 5, "goals": 0 },
+      { "team": "BRA", "from": 2001, "to": 2001, "caps": 9, "goals": 3 },
+      { "team": "BRA", "from": 2002, "to": 2002, "caps": 8, "goals": 2 },
+      { "team": "BRA", "from": 2003, "to": 2003, "caps": 6, "goals": 0 },
+      { "team": "BRA", "from": 2004, "to": 2004 },
+      { "team": "BRA", "from": 2005, "to": 2005 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AHH" }
+  }
+}

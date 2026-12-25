@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Manuel Ridley", "given": "Manuel", "family": "Ridley" },
+  "born": "1945",
+  "nationality": "CHI",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1971,
+    "mainClub": "c0216-1939",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1960", "club": "c0465-1927" },
+      { "season": "1961/62", "club": "c0852-1928", "apps": 1, "goals": 0 },
+      { "season": "1962/63", "club": "c0852-1928", "apps": 1, "goals": 0 },
+      { "season": "1963/64", "club": "c0852-1928", "apps": 9, "goals": 3 },
+      { "season": "1964/65", "club": "c0852-1928", "apps": 26, "goals": 7 },
+      { "season": "1965/66", "club": "c0852-1928", "apps": 26, "goals": 6 },
+      { "season": "1966/67", "club": "c0852-1928", "apps": 17, "goals": 2 },
+      { "season": "1967/68", "club": "c0852-1928", "apps": 25, "goals": 12 },
+      { "season": "1968/69", "club": "c0216-1939", "apps": 8, "goals": 0 },
+      { "season": "1968/69", "club": "c0436-1891", "apps": 7, "goals": 0 },
+      { "season": "1969/70", "club": "c0216-1939", "apps": 4, "goals": 1 },
+      { "season": "1969/70", "club": "c0436-1891", "apps": 0, "goals": 0 },
+      { "season": "1969/70", "club": "c1226-1914", "apps": 3, "goals": 0 },
+      { "season": "1970/71", "club": "c1226-1914", "apps": 3, "goals": 0 },
+      { "season": "1971", "club": "c0885-1995", "apps": 8, "goals": 0 },
+      { "season": "1971/72", "club": "c0068-1919", "apps": 10, "goals": 2 },
+      { "season": "1972/73", "club": "c0068-1919", "apps": 20, "goals": 6 },
+      { "season": "1973/74", "club": "c0912-1900", "apps": 13, "goals": 1 },
+      { "season": "1973/74", "club": "c1684-1940", "apps": 7, "goals": 0 },
+      { "season": "1973/74", "club": "c0764-1922", "apps": 11, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "from": 1968, "to": 1968, "caps": 13, "goals": 5 },
+      { "team": "CHI", "from": 1969, "to": 1969, "caps": 2, "goals": 1 },
+      { "team": "CHI", "from": 1970, "to": 1970, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BKH" }
+  }
+}

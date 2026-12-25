@@ -1,0 +1,23 @@
+{
+  "name": { "known": "Chris Collins", "given": "Chris", "family": "Collins" },
+  "born": "1970",
+  "nationality": "WAL",
+  "coach": {
+    "stature": 137,
+    "formation": "4-3-3",
+    "otherFormations": ["4-1-4-1"],
+    "characteristics": { "mentality": 3, "developing": 0, "motivating": -1 },
+    "spells": [
+      { "team": "c0132-1895", "from": 2008, "to": 2010 },
+      { "team": "c0210-1888", "from": 2012, "to": 2013 },
+      { "team": "c0202-1880", "from": 2013, "to": 2018 },
+      { "team": "c0553-1971", "from": 2020, "to": 2020 },
+      { "team": "c0886-1910", "from": 2022, "to": 2022 },
+      { "team": "USA", "from": 2022, "to": 2023 },
+      { "team": "c0717-1877", "from": 2023, "to": 2023 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FSF" }
+  }
+}

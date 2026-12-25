@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Jean Bikoro", "given": "Jean", "family": "Bikoro" },
+  "born": "1989",
+  "nationality": "CMR",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2015,
+    "mainClub": "c1827-1901",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 232,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c1583-1968" },
+      { "season": "2009/10", "club": "c1583-1968" },
+      { "season": "2010/11", "club": "c1583-1968" },
+      { "season": "2011/12", "club": "c1583-1968" },
+      { "season": "2012/13", "club": "c1583-1968" },
+      { "season": "2013/14", "club": "c1827-1901" },
+      { "season": "2014/15", "club": "c1827-1901" },
+      { "season": "2015/16", "club": "c1827-1901" },
+      { "season": "2016/17", "club": "c1827-1901" },
+      { "season": "2017/18", "club": "c0161-1906", "apps": 30, "goals": 23 },
+      { "season": "2018/19", "club": "c0161-1906", "apps": 24, "goals": 27 },
+      { "season": "2018/19", "club": "c0058-1930", "apps": 21, "goals": 17 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 2010, "to": 2010, "caps": 0, "goals": 0 },
+      { "team": "CMR", "from": 2011, "to": 2011, "caps": 3, "goals": 2 },
+      { "team": "CMR", "from": 2012, "to": 2012, "caps": 3, "goals": 0 },
+      { "team": "CMR", "from": 2013, "to": 2013, "caps": 4, "goals": 2 },
+      { "team": "CMR", "from": 2014, "to": 2014, "caps": 4, "goals": 3 },
+      { "team": "CMR", "from": 2015, "to": 2015, "caps": 4, "goals": 0 },
+      { "team": "CMR", "from": 2016, "to": 2016, "caps": 4, "goals": 1 },
+      { "team": "CMR", "from": 2017, "to": 2017, "caps": 7, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DOB" }
+  }
+}

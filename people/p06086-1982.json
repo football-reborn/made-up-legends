@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Nolberto Reyna", "given": "Nolberto", "family": "Reyna" },
+  "born": "1982",
+  "nationality": "PER",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "c0808-1906",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 175,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 175,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2004", "club": "c0808-1906", "apps": 3, "goals": 0 },
+      { "season": "2005", "club": "c0808-1906", "apps": 6, "goals": 0 },
+      { "season": "2006", "club": "c0808-1906", "apps": 24, "goals": 0 },
+      { "season": "2007", "club": "c0808-1906", "apps": 8, "goals": 0 },
+      { "season": "2008", "club": "c0808-1906", "apps": 21, "goals": 0 },
+      { "season": "2009", "club": "c0808-1906", "apps": 19, "goals": 0 },
+      { "season": "2010", "club": "c0808-1906", "apps": 26, "goals": 0 },
+      { "season": "2011", "club": "c0808-1906", "apps": 26, "goals": 0 },
+      { "season": "2012", "club": "c0808-1906", "apps": 29, "goals": 0 },
+      { "season": "2013", "club": "c0808-1906", "apps": 21, "goals": 0 },
+      { "season": "2014", "club": "c0808-1906", "apps": 38, "goals": 0 },
+      { "season": "2015", "club": "c0808-1906", "apps": 17, "goals": 0 },
+      { "season": "2015", "club": "c0467-1896" },
+      { "season": "2016", "club": "c0467-1896" },
+      { "season": "2017", "club": "c0467-1896" },
+      { "season": "2018", "club": "c1441-1944" }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 2009, "to": 2009 },
+      { "team": "PER", "from": 2010, "to": 2010 },
+      { "team": "PER", "from": 2011, "to": 2011 },
+      { "team": "PER", "from": 2012, "to": 2012 },
+      { "team": "PER", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KMP" }
+  }
+}

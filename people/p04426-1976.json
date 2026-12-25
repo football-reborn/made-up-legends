@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Rifat Sukhanov", "given": "Rifat", "family": "Sukhanov" },
+  "born": "1976",
+  "nationality": "RUS",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "RDF", "level": 1 },
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2002,
+    "mainClub": "c1202-1922",
+    "categories": {
+      "technical": 80,
+      "physical": 118,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 213,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 80,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 213,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 194,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 232,
+        "oneOnOnes": 232,
+        "gkPositioning": 232,
+        "distribution": 175,
+        "sweeping": 175,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1995", "club": "c1202-1922" },
+      { "season": "1996", "club": "c1202-1922" },
+      { "season": "1997", "club": "c1202-1922" },
+      { "season": "1998", "club": "c1202-1922" },
+      { "season": "1999", "club": "c1202-1922" },
+      { "season": "2002", "club": "c0812-1900" },
+      { "season": "2003", "club": "c0812-1900" },
+      { "season": "2004", "club": "c0812-1900" },
+      { "season": "2005", "club": "c0812-1900" },
+      { "season": "2006", "club": "c0366-1891" },
+      { "season": "2007", "club": "c1479-1920" },
+      { "season": "2007/08", "club": "c0637-1911" },
+      { "season": "2008/09", "club": "c0637-1911" },
+      { "season": "2009/10", "clubName": "FC Weidental" },
+      { "season": "2012/13", "club": "c1485-1917" },
+      { "season": "2012/13", "club": "c1440-1947" }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "from": 1999, "to": 1999 },
+      { "team": "RUS", "from": 2000, "to": 2000 },
+      { "team": "RUS", "from": 2001, "to": 2001 },
+      { "team": "RUS", "from": 2002, "to": 2002 },
+      { "team": "RUS", "from": 2003, "to": 2003 },
+      { "team": "RUS", "from": 2004, "to": 2004 },
+      { "team": "RUS", "from": 2005, "to": 2005 },
+      { "team": "RUS", "from": 2006, "to": 2006 },
+      { "team": "RUS", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QCD" }
+  }
+}

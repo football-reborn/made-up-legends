@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Heinz Kalberer", "given": "Heinz", "family": "Kalberer" },
+  "born": "1929",
+  "nationality": "SUI",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1955,
+    "mainClub": "c0696-1930",
+    "categories": {
+      "technical": 80,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 175,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 61,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 194,
+        "flair": 23,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 80,
+        "offTheBall": 99,
+        "anticipation": 213,
+        "vision": 118,
+        "decisions": 194,
+        "communication": 250,
+        "gameReading": 213,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 213,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 137,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "nationalTeam": [
+      { "team": "SUI", "from": 1949, "to": 1949, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OGT" }
+  }
+}

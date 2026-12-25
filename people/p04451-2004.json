@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Vakoun Gnolou", "given": "Vakoun", "family": "Gnolou" },
+  "born": "2004",
+  "nationality": "CIV",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "c0566-1878",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 80,
+        "flair": 137,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 156,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 118,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 80,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 99,
+        "ambition": 156,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2022", "club": "c0340-2016", "apps": 9, "goals": 0 },
+      { "season": "2023", "club": "c0340-2016", "apps": 23, "goals": 3 },
+      { "season": "2023/24", "club": "c0566-1878", "apps": 1, "goals": 0 },
+      { "season": "2024/25", "club": "c0566-1878", "apps": 0, "goals": 0 },
+      { "season": "2025/26", "club": "c0566-1878", "apps": 0, "goals": 0 },
+      { "season": "2026/27", "club": "c0566-1878", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CIV", "squad": "U23", "from": 2023, "to": 2023 },
+      { "team": "CIV", "from": 2026, "to": 2026, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NEX" }
+  }
+}

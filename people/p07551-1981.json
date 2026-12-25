@@ -1,0 +1,117 @@
+{
+  "name": { "known": "René Fasolino", "given": "René", "family": "Fasolino" },
+  "born": "1981",
+  "nationality": "ARG",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "CDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2007,
+    "mainClub": "c0652-1928",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 194,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 250,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2007", "club": "c0652-1928" },
+      { "season": "2008", "club": "c0652-1928" },
+      { "season": "2009", "club": "c0652-1928" },
+      { "season": "2010", "club": "c0652-1928" },
+      { "season": "2011", "club": "c0652-1928" },
+      { "season": "2012", "club": "c0652-1928" },
+      { "season": "2013", "club": "c0652-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2008, "to": 2008 },
+      { "team": "ARG", "from": 2009, "to": 2009 },
+      { "team": "ARG", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZWC" }
+  }
+}

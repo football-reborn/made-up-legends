@@ -1,0 +1,141 @@
+{
+  "name": { "known": "Vintilă Dumitru", "given": "Vintilă", "family": "Dumitru" },
+  "born": "1899",
+  "nationality": "ROU",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1925,
+    "mainClub": "c0806-1910",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 232,
+        "flair": 232,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1917/18", "club": "c1687-1960", "apps": 27, "goals": 2 },
+      { "season": "1918/19", "club": "c0806-1910", "apps": 38, "goals": 3 },
+      { "season": "1919/20", "club": "c0806-1910", "apps": 34, "goals": 4 },
+      { "season": "1920/21", "club": "c0806-1910", "apps": 37, "goals": 9 },
+      { "season": "1921/22", "club": "c0806-1910", "apps": 36, "goals": 8 },
+      { "season": "1922/23", "club": "c0806-1910", "apps": 38, "goals": 5 },
+      { "season": "1923/24", "club": "c0806-1910", "apps": 35, "goals": 3 },
+      { "season": "1924/25", "club": "c0254-1920", "apps": 35, "goals": 5 },
+      { "season": "1925/26", "club": "c0254-1920", "apps": 34, "goals": 3 },
+      { "season": "1926/27", "club": "c0254-1920", "apps": 31, "goals": 4 },
+      { "season": "1927/28", "club": "c0254-1920", "apps": 28, "goals": 2 },
+      { "season": "1928/29", "club": "c0254-1920", "apps": 30, "goals": 4 },
+      { "season": "1929/30", "club": "c0283-1908", "apps": 23, "goals": 2 },
+      { "season": "1930/31", "club": "c0283-1908", "apps": 34, "goals": 4 },
+      { "season": "1931/32", "club": "c0979-1927", "apps": 26, "goals": 2 },
+      { "season": "1932/33", "club": "c0979-1927", "apps": 23, "goals": 2 },
+      { "season": "1933/34", "club": "c0806-1910", "apps": 30, "goals": 1 },
+      { "season": "1934/35", "club": "c0806-1910", "apps": 28, "goals": 3 },
+      { "season": "1935/36", "club": "c0806-1910", "apps": 35, "goals": 4 },
+      { "season": "1936/37", "club": "c0806-1910", "apps": 30, "goals": 6 },
+      { "season": "1937/38", "club": "c0806-1910", "apps": 34, "goals": 8 },
+      { "season": "1938/39", "club": "c0806-1910", "apps": 27, "goals": 2 },
+      { "season": "1939/40", "club": "c0806-1910", "apps": 21, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "squad": "U18", "from": 1917, "to": 1917 },
+      { "team": "ROU", "squad": "U18", "from": 1918, "to": 1918 },
+      { "team": "ROU", "squad": "U21", "from": 1919, "to": 1919 },
+      { "team": "ROU", "from": 1920, "to": 1920, "caps": 8, "goals": 1 },
+      { "team": "ROU", "from": 1921, "to": 1921, "caps": 7, "goals": 3 },
+      { "team": "ROU", "from": 1922, "to": 1922, "caps": 10, "goals": 0 },
+      { "team": "ROU", "from": 1923, "to": 1923, "caps": 10, "goals": 3 },
+      { "team": "ROU", "from": 1924, "to": 1924, "caps": 8, "goals": 0 },
+      { "team": "ROU", "from": 1925, "to": 1925, "caps": 10, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZSM" }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Lazaros Mylonas", "given": "Lazaros", "family": "Mylonas" },
+  "born": "1950",
+  "nationality": "GRE",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LIB", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1977,
+    "mainClub": "c1149-1908",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 175,
+        "gameReading": 137,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 99,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1970", "club": "c1419-1929" },
+      { "season": "1970", "clubName": "VV Nijsloot" },
+      { "season": "1971", "clubName": "VV Nijsloot" },
+      { "season": "1972", "club": "c1149-1908" },
+      { "season": "1973", "club": "c1149-1908" },
+      { "season": "1974", "club": "c1149-1908" },
+      { "season": "1975", "club": "c1149-1908" },
+      { "season": "1976", "club": "c1149-1908" },
+      { "season": "1977", "club": "c1149-1908" },
+      { "season": "1978", "club": "c1149-1908" },
+      { "season": "1979", "club": "c1149-1908" },
+      { "season": "1980", "club": "c1149-1908" },
+      { "season": "1981", "club": "c1866-1957" },
+      { "season": "1982", "club": "c1866-1957" }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 1973, "to": 1973 },
+      { "team": "GRE", "from": 1974, "to": 1974 },
+      { "team": "GRE", "from": 1975, "to": 1975 },
+      { "team": "GRE", "from": 1976, "to": 1976 },
+      { "team": "GRE", "from": 1977, "to": 1977 },
+      { "team": "GRE", "from": 1978, "to": 1978 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IWC" }
+  }
+}

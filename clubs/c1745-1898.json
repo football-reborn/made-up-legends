@@ -1,0 +1,17 @@
+{
+  "name": "Velocitas Hilburg",
+  "shortName": "HIB",
+  "country": "NED",
+  "founded": "1898",
+  "colours": { "primary": "#dc3a2c", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-bend", "charge": "pons" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#2e3d7a", "socks": "#dc3a2c" },
+      "away": { "shirt": "#2e3d7a", "shorts": "#dc3a2c", "socks": "#2e3d7a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Arvetum Undarum", "cloneShortName": "ATM" }
+  }
+}

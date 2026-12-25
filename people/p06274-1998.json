@@ -1,0 +1,136 @@
+{
+  "name": { "known": "George Eshun", "given": "George", "family": "Eshun" },
+  "born": "1998",
+  "nationality": "GHA",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2024,
+    "mainClub": "c1429-2010",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 175,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c0964-1884", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c0591-2000", "apps": 10, "goals": 0 },
+      { "season": "2018/19", "club": "c0591-2000", "apps": 27, "goals": 1 },
+      { "season": "2019/20", "club": "c0591-2000", "apps": 13, "goals": 1 },
+      { "season": "2020", "club": "c1364-1893", "apps": 29, "goals": 2 },
+      { "season": "2021", "club": "c1364-1893", "apps": 29, "goals": 5 },
+      { "season": "2021/22", "club": "c1429-2010", "apps": 6, "goals": 0 },
+      { "season": "2022/23", "club": "c1429-2010", "apps": 27, "goals": 1 },
+      { "season": "2023/24", "club": "c1429-2010", "apps": 26, "goals": 3 },
+      { "season": "2024/25", "club": "c0495-1913", "apps": 33, "goals": 0 },
+      { "season": "2025/26", "club": "c0591-2000", "apps": 24, "goals": 5 },
+      { "season": "2025/26", "club": "c0495-1913", "apps": 3, "goals": 0 },
+      { "season": "2026/27", "club": "c0591-2000", "apps": 13, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GHA", "squad": "U17", "from": 2013, "to": 2013 },
+      { "team": "GHA", "squad": "U17", "from": 2014, "to": 2014 },
+      { "team": "GHA", "squad": "U17", "from": 2015, "to": 2015 },
+      { "team": "GHA", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "GHA", "squad": "U19", "from": 2016, "to": 2016 },
+      { "team": "GHA", "squad": "U19", "from": 2017, "to": 2017 },
+      { "team": "GHA", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "GHA", "from": 2020, "to": 2020, "caps": 2, "goals": 0 },
+      { "team": "GHA", "from": 2021, "to": 2021, "caps": 4, "goals": 0 },
+      { "team": "GHA", "from": 2022, "to": 2022, "caps": 11, "goals": 0 },
+      { "team": "GHA", "from": 2023, "to": 2023, "caps": 6, "goals": 0 },
+      { "team": "GHA", "from": 2024, "to": 2024, "caps": 13, "goals": 0 },
+      { "team": "GHA", "from": 2025, "to": 2025, "caps": 7, "goals": 0 },
+      { "team": "GHA", "from": 2026, "to": 2026, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YUI" }
+  }
+}

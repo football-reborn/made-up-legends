@@ -1,0 +1,19 @@
+{
+  "name": { "known": "Terry Marshall", "given": "Terry", "family": "Marshall" },
+  "born": "1890",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 99,
+    "formation": "3-2-2-3",
+    "characteristics": { "mentality": 4, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "team": "c0472-1967", "from": 1925, "to": 1928 },
+      { "team": "c0280-1902", "from": 1928, "to": 1932 },
+      { "team": "c0002-1898", "from": 1932, "to": 1935 },
+      { "team": "c0436-1891", "from": 1935, "to": 1944 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MRH" }
+  }
+}

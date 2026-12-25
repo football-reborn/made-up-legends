@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Klaus Hackenberg", "given": "Klaus", "family": "Hackenberg" },
+  "born": "1963",
+  "nationality": "GER",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 4 },
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1989,
+    "mainClub": "c0467-1896",
+    "categories": {
+      "technical": 156,
+      "physical": 213,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 232,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 250,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1985", "club": "c0341-1902", "apps": 23, "goals": 16 },
+      { "season": "1986", "club": "c0341-1902", "apps": 30, "goals": 25 },
+      { "season": "1987", "club": "c0467-1896", "apps": 27, "goals": 25 },
+      { "season": "1988", "club": "c0467-1896", "apps": 23, "goals": 26 },
+      { "season": "1989", "club": "c0467-1896", "apps": 24, "goals": 15 },
+      { "season": "1990", "club": "c0467-1896", "apps": 7, "goals": 4 },
+      { "season": "1991", "club": "c0808-1906" },
+      { "season": "1992", "club": "c0808-1906" },
+      { "season": "1993", "club": "c0808-1906" },
+      { "season": "1993", "club": "c1101-1911" },
+      { "season": "1994", "club": "c1101-1911" },
+      { "season": "1994", "club": "c0633-1897" },
+      { "season": "1995", "club": "c0633-1897" },
+      { "season": "1996", "club": "c0633-1897" },
+      { "season": "1997", "club": "c0633-1897" },
+      { "season": "1997", "club": "c0062-1903" },
+      { "season": "1998", "club": "c0633-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1986, "to": 1986 },
+      { "team": "GER", "from": 1987, "to": 1987 },
+      { "team": "GER", "from": 1988, "to": 1988 },
+      { "team": "GER", "from": 1989, "to": 1989 },
+      { "team": "GER", "from": 1990, "to": 1990 },
+      { "team": "GER", "from": 1991, "to": 1991 },
+      { "team": "GER", "from": 1992, "to": 1992 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AUV" }
+  }
+}

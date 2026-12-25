@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Petar Bulić", "given": "Petar", "family": "Bulić" },
+  "born": "1999",
+  "nationality": "SRB",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2025,
+    "mainClub": "c0045-2003",
+    "categories": {
+      "technical": 42,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 213,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 232,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 61,
+        "offTheBall": 80,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 232,
+        "aerialCommand": 194,
+        "oneOnOnes": 213,
+        "gkPositioning": 213,
+        "distribution": 194,
+        "sweeping": 156,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c1825-1972", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c1825-1972", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c0045-2003", "apps": 8, "goals": 0 },
+      { "season": "2019/20", "club": "c1825-1972", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c1825-1972", "apps": 6, "goals": 0 },
+      { "season": "2021/22", "club": "c1825-1972", "apps": 20, "goals": 0 },
+      { "season": "2022/23", "club": "c1825-1972", "apps": 33, "goals": 0 },
+      { "season": "2023/24", "club": "c1825-1972", "apps": 38, "goals": 0 },
+      { "season": "2024/25", "club": "c1825-1972", "apps": 36, "goals": 0 },
+      { "season": "2025/26", "club": "c1825-1972", "apps": 31, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "squad": "U19", "from": 2016, "to": 2016 },
+      { "team": "SRB", "squad": "U19", "from": 2017, "to": 2017 },
+      { "team": "SRB", "squad": "U20", "from": 2017, "to": 2017 },
+      { "team": "SRB", "squad": "U20", "from": 2018, "to": 2018 },
+      { "team": "SRB", "from": 2022, "to": 2022, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "SRB", "from": 2023, "to": 2023, "caps": 3, "goals": 0, "conceded": 4 },
+      { "team": "SRB", "from": 2024, "to": 2024, "caps": 12, "goals": 0, "conceded": 23 },
+      { "team": "SRB", "from": 2025, "to": 2025, "caps": 6, "goals": 0, "conceded": 9 },
+      { "team": "SRB", "from": 2026, "to": 2026, "caps": 5, "goals": 0, "conceded": 4 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QFT" }
+  }
+}

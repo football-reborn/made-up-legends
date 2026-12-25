@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Timothy Goris", "given": "Timothy", "family": "Goris" },
+  "born": "1935",
+  "nationality": "BEL",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1961,
+    "mainClub": "c1476-1906",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1958", "club": "c0340-2016" },
+      { "season": "1959", "club": "c0340-2016" },
+      { "season": "1959", "club": "c0473-1891" },
+      { "season": "1960", "club": "c0473-1891" },
+      { "season": "1961", "club": "c0473-1891" },
+      { "season": "1962", "club": "c0473-1891" },
+      { "season": "1962", "club": "c0812-1900" },
+      { "season": "1963", "club": "c0812-1900" },
+      { "season": "1963", "club": "c1476-1906" },
+      { "season": "1964", "club": "c1476-1906" },
+      { "season": "1965", "club": "c1476-1906" },
+      { "season": "1966", "club": "c1476-1906" },
+      { "season": "1967", "club": "c1476-1906" },
+      { "season": "1968", "club": "c1476-1906" },
+      { "season": "1969", "club": "c1476-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1963, "to": 1963 },
+      { "team": "BEL", "from": 1964, "to": 1964 },
+      { "team": "BEL", "from": 1965, "to": 1965 },
+      { "team": "BEL", "from": 1966, "to": 1966 },
+      { "team": "BEL", "from": 1967, "to": 1967 },
+      { "team": "BEL", "from": 1968, "to": 1968 },
+      { "team": "BEL", "from": 1969, "to": 1969 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PNV" }
+  }
+}

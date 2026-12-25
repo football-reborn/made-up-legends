@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Mike Riber", "given": "Mike", "family": "Riber" },
+  "born": "1998",
+  "nationality": "DEN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "LMF", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2023,
+    "mainClub": "c1269-1909",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 99,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 232,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2018/19", "clubName": "Radnik Gorovo", "apps": 10, "goals": 5 },
+      { "season": "2019/20", "club": "c1274-1990", "apps": 24, "goals": 3 },
+      { "season": "2020/21", "club": "c1274-1990", "apps": 26, "goals": 15 },
+      { "season": "2021/22", "club": "c1274-1990", "apps": 3, "goals": 0 },
+      { "season": "2021", "club": "c0883-1916", "apps": 14, "goals": 15 },
+      { "season": "2021/22", "club": "c0387-2000", "apps": 4, "goals": 0 },
+      { "season": "2021/22", "club": "c1738-1907", "apps": 4, "goals": 0 },
+      { "season": "2022/23", "club": "c1738-1907", "apps": 17, "goals": 4 },
+      { "season": "2023/24", "club": "c1738-1907", "apps": 0, "goals": 0 },
+      { "season": "2023/24", "club": "c0870-1906", "apps": 25, "goals": 6 },
+      { "season": "2024/25", "club": "c1269-1909", "apps": 18, "goals": 3 },
+      { "season": "2025/26", "club": "c0504-1974", "apps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KAJ" }
+  }
+}

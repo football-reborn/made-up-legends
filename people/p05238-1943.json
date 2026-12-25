@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Lasse Sørensen", "given": "Lasse", "family": "Sørensen" },
+  "born": "1943",
+  "nationality": "DEN",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1969,
+    "mainClub": "c1536-1912",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1962", "clubName": "Operário de Camanema", "apps": 16, "goals": 2 },
+      { "season": "1962/63", "club": "c1658-1947", "apps": 5, "goals": 0 },
+      { "season": "1962/63", "club": "c1656-1920", "apps": 14, "goals": 0 },
+      { "season": "1963/64", "club": "c1747-1907", "apps": 6, "goals": 0 },
+      { "season": "1964/65", "club": "c1747-1907", "apps": 10, "goals": 0 },
+      { "season": "1965/66", "club": "c1747-1907", "apps": 30, "goals": 2 },
+      { "season": "1966/67", "club": "c0199-1874", "apps": 2, "goals": 0 },
+      { "season": "1967/68", "club": "c1536-1912", "apps": 27, "goals": 1 },
+      { "season": "1968/69", "club": "c0024-1966", "apps": 22, "goals": 0 },
+      { "season": "1969/70", "club": "c1385-1945", "apps": 0, "goals": 0 },
+      { "season": "1969/70", "club": "c0398-1906", "apps": 13, "goals": 1 },
+      { "season": "1970/71", "clubName": "Nufira SC", "apps": 28, "goals": 2 },
+      { "season": "1971", "club": "c1005-1985", "apps": 3, "goals": 0 },
+      { "season": "1972", "club": "c1005-1985", "apps": 4, "goals": 0 },
+      { "season": "1973/74", "club": "c0925-2006", "apps": 25, "goals": 1 },
+      { "season": "1974/75", "club": "c1331-1947", "apps": 33, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "squad": "U20", "from": 1961, "to": 1961 },
+      { "team": "DEN", "squad": "U20", "from": 1962, "to": 1962 },
+      { "team": "DEN", "squad": "U20", "from": 1963, "to": 1963 },
+      { "team": "DEN", "from": 1964, "to": 1964, "caps": 1, "goals": 1 },
+      { "team": "DEN", "from": 1965, "to": 1965, "caps": 3, "goals": 0 },
+      { "team": "DEN", "from": 1966, "to": 1966, "caps": 9, "goals": 0 },
+      { "team": "DEN", "from": 1967, "to": 1967, "caps": 10, "goals": 1 },
+      { "team": "DEN", "from": 1974, "to": 1974, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HPC" }
+  }
+}

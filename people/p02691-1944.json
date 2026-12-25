@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Gennady Morshchakov", "given": "Gennady", "family": "Morshchakov" },
+  "born": "1944",
+  "nationality": "URS",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1970,
+    "mainClub": "c1315-1953",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1963/64", "clubName": "Halköping IF" },
+      { "season": "1964/65", "club": "c1734-1949" },
+      { "season": "1965/66", "club": "c0502-1909", "apps": 11, "goals": 2 },
+      { "season": "1966/67", "club": "c0502-1909", "apps": 30, "goals": 7 },
+      { "season": "1967/68", "club": "c0165-1970", "apps": 27, "goals": 7 },
+      { "season": "1968/69", "club": "c0850-1964", "apps": 31, "goals": 19 },
+      { "season": "1969/70", "club": "c1429-2010", "apps": 6, "goals": 1 },
+      { "season": "1970", "club": "c1315-1953", "apps": 13, "goals": 12 },
+      { "season": "1971", "club": "c1315-1953", "apps": 28, "goals": 22 },
+      { "season": "1972", "club": "c1315-1953", "apps": 29, "goals": 22 },
+      { "season": "1973", "club": "c1315-1953", "apps": 32, "goals": 24 },
+      { "season": "1974", "clubName": "Linby SK", "apps": 21, "goals": 10 },
+      { "season": "1975", "clubName": "Linby SK", "apps": 27, "goals": 21 },
+      { "season": "1975/76", "club": "c1584-1924", "apps": 8, "goals": 0 },
+      { "season": "1976/77", "club": "c1584-1924", "apps": 1, "goals": 0 },
+      { "season": "1977", "club": "c1405-1969", "apps": 21, "goals": 8 }
+    ],
+    "nationalTeam": [
+      { "team": "URS", "squad": "Olympic", "from": 1966, "to": 1966 },
+      { "team": "URS", "squad": "Olympic", "from": 1967, "to": 1967 },
+      { "team": "URS", "squad": "Olympic", "from": 1968, "to": 1968 },
+      { "team": "URS", "squad": "Olympic", "from": 1969, "to": 1969 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KTB" }
+  }
+}

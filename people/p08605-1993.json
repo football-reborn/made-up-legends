@@ -1,0 +1,118 @@
+{
+  "name": { "known": "David Copestake", "given": "David", "family": "Copestake" },
+  "born": "1993",
+  "nationality": "ENG",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2019,
+    "mainClub": "c1728-1916",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 99,
+      "tactical": 99,
+      "goalkeeping": 175,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 99,
+        "strength": 80,
+        "stamina": 99,
+        "elevation": 80,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 23,
+        "determination": 99,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 137,
+        "vision": 42,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 118,
+        "sweeping": 80,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "c1729-1910", "apps": 0, "goals": 0 },
+      { "season": "2012/13", "clubName": "Petrolul Slaeşti", "apps": 23, "goals": 0, "conceded": 27 },
+      { "season": "2013/14", "clubName": "Nisoju FC", "apps": 20, "goals": 0, "conceded": 12 },
+      { "season": "2014/15", "club": "c1158-1903", "apps": 2, "goals": 0, "conceded": 3 },
+      { "season": "2015/16", "club": "c1158-1903", "apps": 0, "conceded": 0 },
+      { "season": "2016/17", "club": "c1729-1910", "apps": 13, "goals": 0, "conceded": 19 },
+      { "season": "2017/18", "club": "c1158-1903", "apps": 6, "goals": 0, "conceded": 7 },
+      { "season": "2018/19", "club": "c1728-1916", "apps": 33, "goals": 0, "conceded": 46 },
+      { "season": "2019/20", "club": "c1728-1916", "apps": 21, "goals": 0, "conceded": 27 },
+      { "season": "2020/21", "club": "c1598-1915", "apps": 3, "goals": 0, "conceded": 2 },
+      { "season": "2021/22", "club": "c1598-1915", "apps": 8, "goals": 0, "conceded": 10 },
+      { "season": "2021/22", "club": "c0979-1927", "apps": 2, "goals": 0 },
+      { "season": "2022/23", "club": "c0979-1927", "apps": 7, "goals": 0, "conceded": 3 },
+      { "season": "2023/24", "club": "c0979-1927", "apps": 4, "goals": 0, "conceded": 4 },
+      { "season": "2024/25", "club": "c0979-1927", "apps": 32, "goals": 0, "conceded": 43 },
+      { "season": "2025/26", "club": "c0979-1927", "apps": 29, "goals": 0, "conceded": 38 },
+      { "season": "2026/27", "club": "c0979-1927", "apps": 33, "goals": 0, "conceded": 35 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KGS" }
+  }
+}

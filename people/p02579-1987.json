@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Zakaria Kettani", "given": "Zakaria", "family": "Kettani" },
+  "born": "1987",
+  "nationality": "MAR",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LMF", "level": 1 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2013,
+    "mainClub": "c1767-1931",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 175,
+        "longShots": 232,
+        "shortPassing": 250,
+        "longPassing": 250,
+        "crossing": 213,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 250,
+        "determination": 232,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 194,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c1682-1899", "apps": 3, "goals": 0 },
+      { "season": "2006/07", "club": "c1635-1903" },
+      { "season": "2007/08", "club": "c1635-1903" },
+      { "season": "2008/09", "club": "c1292-1924" },
+      { "season": "2009/10", "club": "c1682-1899" },
+      { "season": "2010/11", "club": "c1767-1931" },
+      { "season": "2011/12", "club": "c1767-1931" },
+      { "season": "2012/13", "club": "c1767-1931" },
+      { "season": "2013/14", "club": "c1767-1931" },
+      { "season": "2014/15", "club": "c1767-1931" },
+      { "season": "2015/16", "club": "c1767-1931" },
+      { "season": "2016/17", "club": "c1767-1931" },
+      { "season": "2019/20", "club": "c1283-1915" },
+      { "season": "2020/21", "club": "c1283-1915" },
+      { "season": "2021/22", "club": "c1283-1915" },
+      { "season": "2022/23", "club": "c1767-1931" }
+    ],
+    "nationalTeam": [
+      { "team": "MAR", "from": 2011, "to": 2011, "caps": 7, "goals": 0 },
+      { "team": "MAR", "from": 2012, "to": 2012, "caps": 4, "goals": 1 },
+      { "team": "MAR", "from": 2013, "to": 2013, "caps": 2, "goals": 0 },
+      { "team": "MAR", "from": 2014, "to": 2014, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SCE" }
+  }
+}

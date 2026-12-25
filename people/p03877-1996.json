@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Wolfgang Klütsch", "given": "Wolfgang", "family": "Klütsch" },
+  "born": "1996",
+  "nationality": "GER",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2022,
+    "mainClub": "c1587-1889",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "c0978-1924", "apps": 7, "goals": 2 },
+      { "season": "2014/15", "club": "c1294-1891", "apps": 16, "goals": 1 },
+      { "season": "2015/16", "club": "c1186-1910", "apps": 34, "goals": 3 },
+      { "season": "2016/17", "club": "c0509-1919", "apps": 1, "goals": 0 },
+      { "season": "2016/17", "club": "c0494-1906", "apps": 30, "goals": 3 },
+      { "season": "2017/18", "club": "c0494-1906", "apps": 34, "goals": 6 },
+      { "season": "2018/19", "club": "c1587-1889", "apps": 26, "goals": 3 },
+      { "season": "2019/20", "club": "c1587-1889", "apps": 25, "goals": 3 },
+      { "season": "2020/21", "club": "c1587-1889", "apps": 35, "goals": 5 },
+      { "season": "2021/22", "club": "c1587-1889", "apps": 25, "goals": 1 },
+      { "season": "2022/23", "club": "c1349-1941", "apps": 30, "goals": 4 },
+      { "season": "2023/24", "club": "c0161-1906", "apps": 20, "goals": 4 },
+      { "season": "2024/25", "club": "c0637-1911", "apps": 16, "goals": 3 },
+      { "season": "2024/25", "club": "c0078-1908", "apps": 10, "goals": 3 },
+      { "season": "2025", "clubName": "Yeşilköygücü", "apps": 6, "goals": 1 },
+      { "season": "2026", "clubName": "Yeşilköygücü", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "U16", "from": 2012, "to": 2012 },
+      { "team": "GER", "squad": "U17", "from": 2012, "to": 2012 },
+      { "team": "GER", "squad": "U17", "from": 2013, "to": 2013 },
+      { "team": "GER", "squad": "U20", "from": 2015, "to": 2015 },
+      { "team": "GER", "squad": "U20", "from": 2016, "to": 2016 },
+      { "team": "GER", "squad": "U21", "from": 2016, "to": 2016 },
+      { "team": "GER", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "GER", "squad": "U21", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MFB" }
+  }
+}

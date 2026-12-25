@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Veljko Kovačević", "given": "Veljko", "family": "Kovačević" },
+  "born": "1997",
+  "nationality": "SRB",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "c1198-1924",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 99,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 156,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 99,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "c0772-1931" },
+      { "season": "2014/15", "club": "c0772-1931" },
+      { "season": "2014/15", "club": "c0376-1907" },
+      { "season": "2015/16", "club": "c0772-1931" },
+      { "season": "2015/16", "club": "c0376-1907" },
+      { "season": "2016/17", "club": "c0772-1931" },
+      { "season": "2016/17", "club": "c0376-1907" },
+      { "season": "2017/18", "club": "c0376-1907" },
+      { "season": "2017/18", "club": "c0132-1895" },
+      { "season": "2018/19", "club": "c0376-1907" },
+      { "season": "2019/20", "club": "c0376-1907" },
+      { "season": "2020/21", "club": "c0376-1907" },
+      { "season": "2021/22", "club": "c1666-1899", "apps": 12, "goals": 1 },
+      { "season": "2022/23", "club": "c0378-1895" },
+      { "season": "2023/24", "club": "c1198-1924", "apps": 33, "goals": 8 }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "squad": "U16", "from": 2013, "to": 2013 },
+      { "team": "SRB", "squad": "U18", "from": 2014, "to": 2014 },
+      { "team": "SRB", "squad": "U18", "from": 2015, "to": 2015 },
+      { "team": "SRB", "squad": "U18", "from": 2016, "to": 2016 },
+      { "team": "SRB", "squad": "U20", "from": 2015, "to": 2015 },
+      { "team": "SRB", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "SRB", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "SRB", "squad": "U21", "from": 2019, "to": 2019 },
+      { "team": "SRB", "squad": "U21", "from": 2020, "to": 2020 },
+      { "team": "SRB", "from": 2025, "to": 2025 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CHT" }
+  }
+}

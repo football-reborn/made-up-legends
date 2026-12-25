@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Arne Andersson", "given": "Arne", "family": "Andersson" },
+  "born": "1981",
+  "nationality": "SWE",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2009,
+    "mainClub": "c0014-1913",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2001/02", "club": "c1520-1949" },
+      { "season": "2002/03", "club": "c1520-1949" },
+      { "season": "2003/04", "club": "c0536-1897", "apps": 26, "goals": 2 },
+      { "season": "2004/05", "club": "c0536-1897", "apps": 31, "goals": 3 },
+      { "season": "2005/06", "club": "c0536-1897", "apps": 34, "goals": 2 },
+      { "season": "2006/07", "club": "c0014-1913", "apps": 30, "goals": 0 },
+      { "season": "2007/08", "club": "c0014-1913", "apps": 27, "goals": 1 },
+      { "season": "2008/09", "club": "c0014-1913", "apps": 20, "goals": 3 },
+      { "season": "2009/10", "club": "c0014-1913", "apps": 28, "goals": 1 },
+      { "season": "2010/11", "club": "c0014-1913", "apps": 29, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "from": 2003, "to": 2003, "caps": 5, "goals": 1 },
+      { "team": "SWE", "from": 2004, "to": 2004 },
+      { "team": "SWE", "from": 2005, "to": 2005, "caps": 0, "goals": 0 },
+      { "team": "SWE", "from": 2006, "to": 2006, "caps": 1, "goals": 1 },
+      { "team": "SWE", "from": 2007, "to": 2007, "caps": 3, "goals": 0 },
+      { "team": "SWE", "from": 2008, "to": 2008, "caps": 3, "goals": 0 },
+      { "team": "SWE", "from": 2009, "to": 2009, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FVD" }
+  }
+}

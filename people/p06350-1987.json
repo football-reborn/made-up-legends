@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Sander Agyeman", "given": "Sander", "family": "Agyeman" },
+  "born": "1987",
+  "nationality": "NED",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2013,
+    "mainClub": "c1638-1906",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 250,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 250,
+        "acceleration": 250,
+        "agility": 250,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 232,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006/07", "clubName": "Rosscombe Wanderers", "apps": 27, "goals": 5 },
+      { "season": "2007/08", "club": "c0823-1966", "apps": 1, "goals": 0 },
+      { "season": "2008/09", "club": "c0823-1966", "apps": 0, "goals": 0 },
+      { "season": "2008/09", "clubName": "Dorwijk", "apps": 5, "goals": 0 },
+      { "season": "2009/10", "club": "c0165-1970", "apps": 16, "goals": 2 },
+      { "season": "2010/11", "club": "c0356-1930", "apps": 31, "goals": 10 },
+      { "season": "2011/12", "club": "c0356-1930", "apps": 30, "goals": 6 },
+      { "season": "2012/13", "club": "c1638-1906", "apps": 32, "goals": 10 },
+      { "season": "2013/14", "club": "c1638-1906", "apps": 27, "goals": 3 },
+      { "season": "2014/15", "club": "c1287-1896", "apps": 33, "goals": 11 },
+      { "season": "2015/16", "club": "c1287-1896", "apps": 34, "goals": 16 },
+      { "season": "2016/17", "club": "c1287-1896", "apps": 33, "goals": 27 },
+      { "season": "2017/18", "club": "c0161-1906", "apps": 33, "goals": 15 },
+      { "season": "2018/19", "club": "c0161-1906", "apps": 18, "goals": 1 },
+      { "season": "2019/20", "club": "c0356-1930", "apps": 22, "goals": 3 },
+      { "season": "2019/20", "club": "c0161-1906", "apps": 7, "goals": 2 },
+      { "season": "2020/21", "club": "c1348-1967", "apps": 6, "goals": 3 },
+      { "season": "2021/22", "club": "c1348-1967", "apps": 6, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2017, "to": 2017, "caps": 3, "goals": 3 },
+      { "team": "NED", "from": 2018, "to": 2018, "caps": 7, "goals": 5 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FEN" }
+  }
+}

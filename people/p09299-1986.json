@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Ahmed Shams", "given": "Ahmed", "family": "Shams" },
+  "born": "1986",
+  "nationality": "EGY",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "RDF", "level": 1 },
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2012,
+    "mainClub": "c1666-1899",
+    "categories": {
+      "technical": 42,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 213,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 232,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 250,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 61,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 232,
+        "aerialCommand": 213,
+        "oneOnOnes": 232,
+        "gkPositioning": 194,
+        "distribution": 194,
+        "sweeping": 175,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c1741-1949" },
+      { "season": "2005/06", "club": "c1741-1949" },
+      { "season": "2006/07", "clubName": "Bessatino FC", "apps": 29, "goals": 0 },
+      { "season": "2007/08", "club": "c1741-1949" },
+      { "season": "2008/09", "club": "c1741-1949", "apps": 19, "goals": 0 },
+      { "season": "2009/10", "club": "c1741-1949", "apps": 18, "goals": 0 },
+      { "season": "2009/10", "club": "c0464-1924", "apps": 18, "goals": 0 },
+      { "season": "2010/11", "clubName": "FC Gorskerk", "apps": 23, "goals": 0 },
+      { "season": "2011/12", "club": "c1666-1899", "apps": 42, "goals": 0 },
+      { "season": "2012/13", "club": "c1666-1899", "apps": 41, "goals": 0 },
+      { "season": "2013/14", "club": "c1666-1899", "apps": 37, "goals": 0 },
+      { "season": "2014/15", "club": "c1666-1899", "apps": 38, "goals": 0 },
+      { "season": "2015/16", "club": "c1666-1899", "apps": 31, "goals": 0 },
+      { "season": "2016/17", "club": "c0370-1909", "apps": 32, "goals": 0 },
+      { "season": "2017/18", "club": "c0370-1909", "apps": 36, "goals": 0 },
+      { "season": "2018/19", "club": "c0370-1909", "apps": 10, "goals": 0 },
+      { "season": "2019/20", "club": "c0370-1909", "apps": 33, "goals": 0 },
+      { "season": "2020/21", "club": "c0370-1909", "apps": 20, "goals": 0 },
+      { "season": "2021/22", "club": "c0370-1909", "apps": 38, "goals": 0 },
+      { "season": "2022/23", "club": "c0647-1905", "apps": 17, "goals": 0 },
+      { "season": "2023/24", "club": "c0647-1905", "apps": 17, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "from": 2012, "to": 2012, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "EGY", "from": 2013, "to": 2013 },
+      { "team": "EGY", "from": 2014, "to": 2014 },
+      { "team": "EGY", "from": 2015, "to": 2015, "caps": 2, "goals": 0, "conceded": 1 },
+      { "team": "EGY", "from": 2016, "to": 2016, "caps": 4, "goals": 0, "conceded": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SEB" }
+  }
+}

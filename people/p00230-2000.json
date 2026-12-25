@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Dimitris Vlachakis", "given": "Dimitris", "family": "Vlachakis" },
+  "born": "2000",
+  "nationality": "GRE",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2023,
+    "mainClub": "c0989-1959",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 194,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2019", "club": "c0765-1990", "apps": 13, "goals": 1 },
+      { "season": "2020", "club": "c0765-1990", "apps": 24, "goals": 7 },
+      { "season": "2021", "club": "c0885-1995", "apps": 2, "goals": 0 },
+      { "season": "2021/22", "club": "c0720-1879", "apps": 12, "goals": 0 },
+      { "season": "2022/23", "club": "c0720-1879", "apps": 23, "goals": 5 },
+      { "season": "2023/24", "club": "c0720-1879", "apps": 20, "goals": 7 },
+      { "season": "2023/24", "club": "c0989-1959", "apps": 13, "goals": 8 },
+      { "season": "2024/25", "club": "c0161-1906", "apps": 10, "goals": 3 },
+      { "season": "2024/25", "club": "c1064-1927", "apps": 6, "goals": 1 },
+      { "season": "2025/26", "club": "c1738-1907", "apps": 9, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 2021, "to": 2021, "caps": 4, "goals": 1 },
+      { "team": "GRE", "from": 2022, "to": 2022, "caps": 4, "goals": 1 },
+      { "team": "GRE", "from": 2023, "to": 2023, "caps": 7, "goals": 2 },
+      { "team": "GRE", "from": 2024, "to": 2024, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FPA" }
+  }
+}

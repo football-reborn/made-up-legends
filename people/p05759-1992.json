@@ -1,0 +1,129 @@
+{
+  "name": { "known": "René Fournier", "given": "René", "family": "Fournier" },
+  "born": "1992",
+  "nationality": "SUI",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "LDM", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2018,
+    "mainClub": "c1033-1876",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2016/17", "clubName": "Club Calarosa", "apps": 22, "goals": 1 },
+      { "season": "2016", "club": "c0469-1911", "apps": 9, "goals": 0 },
+      { "season": "2017", "club": "c0469-1911", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c0257-1911", "apps": 8, "goals": 0 },
+      { "season": "2018/19", "club": "c0625-1890", "apps": 28, "goals": 2 },
+      { "season": "2019/20", "club": "c0625-1890", "apps": 3, "goals": 0 },
+      { "season": "2019/20", "club": "c1509-1887", "apps": 17, "goals": 0 },
+      { "season": "2020/21", "club": "c0254-1920", "apps": 29, "goals": 2 },
+      { "season": "2021/22", "club": "c0367-1979", "apps": 25, "goals": 1 },
+      { "season": "2022/23", "club": "c0367-1979", "apps": 31, "goals": 0 },
+      { "season": "2023/24", "club": "c0367-1979", "apps": 34, "goals": 1 },
+      { "season": "2024/25", "club": "c1033-1876", "apps": 33, "goals": 1 },
+      { "season": "2025/26", "club": "c1033-1876", "apps": 3, "goals": 0 },
+      { "season": "2026/27", "club": "c1033-1876", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 2017, "to": 2017, "caps": 1, "goals": 0 },
+      { "team": "SUI", "from": 2019, "to": 2019, "caps": 3, "goals": 0 },
+      { "team": "SUI", "from": 2020, "to": 2020, "caps": 6, "goals": 0 },
+      { "team": "SUI", "from": 2021, "to": 2021, "caps": 3, "goals": 1 },
+      { "team": "SUI", "from": 2022, "to": 2022, "caps": 3, "goals": 0 },
+      { "team": "SUI", "from": 2023, "to": 2023, "caps": 11, "goals": 2 },
+      { "team": "SUI", "from": 2024, "to": 2024, "caps": 7, "goals": 0 },
+      { "team": "SUI", "from": 2025, "to": 2025, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YOK" }
+  }
+}

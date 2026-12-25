@@ -1,0 +1,114 @@
+{
+  "name": { "known": "Eddy van Lier", "given": "Eddy", "family": "van Lier" },
+  "born": "1997",
+  "nationality": "NED",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2022,
+    "mainClub": "c1385-1945",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2019/20", "clubName": "Sandby", "apps": 10, "goals": 1 },
+      { "season": "2020/21", "clubName": "Sandby", "apps": 14, "goals": 7 },
+      { "season": "2021/22", "clubName": "Stade Raya", "apps": 29, "goals": 5 },
+      { "season": "2022/23", "clubName": "Stade Raya", "apps": 24, "goals": 7 },
+      { "season": "2023/24", "clubName": "Kitamoto FC", "apps": 33, "goals": 3 },
+      { "season": "2024/25", "clubName": "Kitamoto FC", "apps": 33, "goals": 11 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2025, "to": 2025, "caps": 5, "goals": 1 },
+      { "team": "NED", "from": 2026, "to": 2026, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GZP" }
+  }
+}

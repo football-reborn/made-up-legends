@@ -1,0 +1,136 @@
+{
+  "name": { "known": "José Villanueva", "given": "José", "family": "Villanueva" },
+  "born": "1914",
+  "nationality": "PER",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1939,
+    "mainClub": "c0720-1879",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 118,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1932/33", "clubName": "Atletico Tuwa", "apps": 14, "goals": 2 },
+      { "season": "1932/33", "club": "c0720-1879", "apps": 1, "goals": 0 },
+      { "season": "1933/34", "club": "c0720-1879", "apps": 19, "goals": 5 },
+      { "season": "1934/35", "club": "c0720-1879", "apps": 32, "goals": 4 },
+      { "season": "1935/36", "club": "c0720-1879", "apps": 29, "goals": 4 },
+      { "season": "1936/37", "club": "c0720-1879", "apps": 36, "goals": 12 },
+      { "season": "1937/38", "club": "c0720-1879", "apps": 41, "goals": 17 },
+      { "season": "1938/39", "club": "c0720-1879", "apps": 41, "goals": 13 },
+      { "season": "1939/40", "club": "c0720-1879", "apps": 41, "goals": 22 },
+      { "season": "1940/41", "club": "c0720-1879", "apps": 32, "goals": 10 },
+      { "season": "1941/42", "club": "c0720-1879", "apps": 21, "goals": 11 },
+      { "season": "1942/43", "club": "c0566-1878", "apps": 21, "goals": 10 },
+      { "season": "1943/44", "club": "c0099-1891" },
+      { "season": "1944/45", "clubName": "AS Qasr Rimal" },
+      { "season": "1945/46", "clubName": "AS Qasr Rimal" },
+      { "season": "1945/46", "club": "c1277-1930" },
+      { "season": "1946/47", "clubName": "AS Qasr Rimal" },
+      { "season": "1947", "clubName": "Dynamo Yaliha" },
+      { "season": "1948", "clubName": "Dynamo Yaliha" },
+      { "season": "1948/49", "clubName": "Mama Borough" },
+      { "season": "1949/50", "clubName": "Mama Borough" }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 1934, "to": 1934 },
+      { "team": "PER", "from": 1935, "to": 1935 },
+      { "team": "PER", "from": 1936, "to": 1936 },
+      { "team": "PER", "from": 1937, "to": 1937 },
+      { "team": "PER", "from": 1938, "to": 1938 },
+      { "team": "PER", "from": 1939, "to": 1939 },
+      { "team": "PER", "from": 1940, "to": 1940 },
+      { "team": "PER", "from": 1941, "to": 1941 },
+      { "team": "PER", "from": 1942, "to": 1942 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GFO" }
+  }
+}

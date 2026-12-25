@@ -1,0 +1,17 @@
+{
+  "name": "Lotunsa Albion",
+  "shortName": "LOT",
+  "country": "GHA",
+  "founded": "1954",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "taurus" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#3a72c8", "socks": "#dc3a2c" },
+      "away": { "shirt": "#3a72c8", "shorts": "#dc3a2c", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Velacum Ursorum", "cloneShortName": "UCM" }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Jan Kordík", "given": "Jan", "family": "Kordík" },
+  "born": "1976",
+  "nationality": "CZE",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2003,
+    "mainClub": "c0633-1897",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1997", "club": "c0465-1927" },
+      { "season": "1998", "club": "c0465-1927" },
+      { "season": "1999", "club": "c0633-1897" },
+      { "season": "2000", "club": "c0633-1897" },
+      { "season": "2001", "club": "c0633-1897" },
+      { "season": "2002", "club": "c0633-1897" },
+      { "season": "2003", "club": "c0633-1897" },
+      { "season": "2004", "club": "c0633-1897" },
+      { "season": "2005", "club": "c0633-1897" },
+      { "season": "2006", "club": "c0287-1911" },
+      { "season": "2007", "club": "c0287-1911" },
+      { "season": "2008", "clubName": "Çamtepespor" },
+      { "season": "2009", "clubName": "Çamtepespor" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2000, "to": 2000 },
+      { "team": "CZE", "from": 2001, "to": 2001 },
+      { "team": "CZE", "from": 2002, "to": 2002 },
+      { "team": "CZE", "from": 2003, "to": 2003 },
+      { "team": "CZE", "from": 2004, "to": 2004 },
+      { "team": "CZE", "from": 2005, "to": 2005 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RHL" }
+  }
+}

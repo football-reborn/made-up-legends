@@ -1,0 +1,123 @@
+{
+  "name": { "known": "José Bolado", "given": "José", "family": "Bolado" },
+  "born": "1988",
+  "nationality": "ESP",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2014,
+    "mainClub": "c1453-1925",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 194,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "c1453-1925" },
+      { "season": "2007/08", "club": "c1453-1925" },
+      { "season": "2008/09", "club": "c0023-1948" },
+      { "season": "2009/10", "club": "c1453-1925" },
+      { "season": "2010/11", "club": "c1453-1925" },
+      { "season": "2011/12", "club": "c0106-1891", "apps": 1, "goals": 0 },
+      { "season": "2012/13", "club": "c1487-1920", "apps": 23, "goals": 0 },
+      { "season": "2013/14", "club": "c1453-1925" },
+      { "season": "2014/15", "club": "c1453-1925" },
+      { "season": "2015/16", "clubName": "Atletico Yayani", "apps": 14, "goals": 0 },
+      { "season": "2016/17", "club": "c0023-1948", "apps": 27, "goals": 3 },
+      { "season": "2017/18", "club": "c0023-1948", "apps": 17, "goals": 0 },
+      { "season": "2018/19", "clubName": "Takagawa United", "apps": 23, "goals": 0 },
+      { "season": "2019/20", "clubName": "Takagawa United", "apps": 16, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U21", "from": 2008, "to": 2008 },
+      { "team": "ESP", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "ESP", "squad": "U21", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FHQ" }
+  }
+}

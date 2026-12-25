@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Roger Rohrbach", "given": "Roger", "family": "Rohrbach" },
+  "born": "1960",
+  "nationality": "SUI",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 2 },
+      { "position": "CFW", "level": 1 }
+    ],
+    "foot": "left",
+    "stature": 232,
+    "primeYear": 1986,
+    "mainClub": "c1377-1953",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 250,
+        "longPassing": 232,
+        "crossing": 213,
+        "heading": 194,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 250,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 250,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 194,
+        "roleLearning": 232,
+        "consistency": 213,
+        "ambition": 250,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1979/80", "club": "c1377-1953", "apps": 28, "goals": 0 },
+      { "season": "1980/81", "club": "c1377-1953", "apps": 29, "goals": 4 },
+      { "season": "1981/82", "club": "c1377-1953", "apps": 4, "goals": 0 },
+      { "season": "1982/83", "club": "c1377-1953", "apps": 16, "goals": 0 },
+      { "season": "1983/84", "club": "c1377-1953", "apps": 30, "goals": 1 },
+      { "season": "1984/85", "club": "c1377-1953", "apps": 30, "goals": 1 },
+      { "season": "1985/86", "club": "c1377-1953", "apps": 30, "goals": 1 },
+      { "season": "1986/87", "club": "c0446-1910", "apps": 37, "goals": 0 },
+      { "season": "1987/88", "club": "c0446-1910", "apps": 36, "goals": 0 },
+      { "season": "1988/89", "club": "c0446-1910", "apps": 37, "goals": 1 },
+      { "season": "1989/90", "club": "c0630-1886", "apps": 34, "goals": 1 },
+      { "season": "1990/91", "club": "c0630-1886", "apps": 35, "goals": 0 },
+      { "season": "1991/92", "club": "c0630-1886", "apps": 25, "goals": 0 },
+      { "season": "1992/93", "club": "c1681-1949", "apps": 35, "goals": 2 },
+      { "season": "1993/94", "clubName": "Fukahama FC" },
+      { "season": "1995/96", "club": "c1329-1905" },
+      { "season": "1996/97", "clubName": "VV Bersloot" },
+      { "season": "1997/98", "clubName": "VV Bersloot" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1979, "to": 1979, "caps": 1, "goals": 1 },
+      { "team": "SUI", "from": 1980, "to": 1980, "caps": 8, "goals": 1 },
+      { "team": "SUI", "from": 1981, "to": 1981, "caps": 6, "goals": 0 },
+      { "team": "SUI", "from": 1982, "to": 1982, "caps": 0, "goals": 0 },
+      { "team": "SUI", "from": 1983, "to": 1983, "caps": 9, "goals": 1 },
+      { "team": "SUI", "from": 1984, "to": 1984, "caps": 15, "goals": 0 },
+      { "team": "SUI", "from": 1985, "to": 1985, "caps": 8, "goals": 1 },
+      { "team": "SUI", "from": 1986, "to": 1986, "caps": 4, "goals": 0 },
+      { "team": "SUI", "from": 1987, "to": 1987, "caps": 1, "goals": 1 },
+      { "team": "SUI", "from": 1988, "to": 1988, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JKL" }
+  }
+}

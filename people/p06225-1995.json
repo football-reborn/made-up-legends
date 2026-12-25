@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Mame Kamara", "given": "Mame", "family": "Kamara" },
+  "born": "1995",
+  "nationality": "SEN",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "c0436-1891",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 213,
+        "strength": 250,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 250,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 175,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c0436-1891", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c0436-1891", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c0436-1891", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "club": "c0436-1891", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "c0194-1948", "apps": 16, "goals": 0 },
+      { "season": "2021/22", "club": "c0194-1948", "apps": 30, "goals": 3 },
+      { "season": "2022/23", "club": "c1286-1914", "apps": 20, "goals": 1 },
+      { "season": "2023/24", "club": "c1286-1914", "apps": 26, "goals": 4 },
+      { "season": "2024/25", "club": "c1286-1914", "apps": 29, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "from": 2022, "to": 2022, "caps": 1, "goals": 0 },
+      { "team": "SEN", "from": 2023, "to": 2023, "caps": 3, "goals": 0 },
+      { "team": "SEN", "from": 2024, "to": 2024, "caps": 4, "goals": 0 },
+      { "team": "SEN", "from": 2025, "to": 2025, "caps": 9, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TUK" }
+  }
+}

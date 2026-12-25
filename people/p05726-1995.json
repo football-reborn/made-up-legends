@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Guus Bakker", "given": "Guus", "family": "Bakker" },
+  "born": "1995",
+  "nationality": "NED",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "c0302-1906",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2014", "clubName": "Ain Baida FC" },
+      { "season": "2015", "clubName": "Ain Baida FC" },
+      { "season": "2016", "club": "c0062-1903", "apps": 0, "goals": 0 },
+      { "season": "2016", "club": "c0302-1906", "apps": 0, "goals": 0 },
+      { "season": "2017", "club": "c0062-1903", "apps": 14, "goals": 0 },
+      { "season": "2017/18", "club": "c1712-1908", "apps": 1, "goals": 0 },
+      { "season": "2018", "club": "c0062-1903", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c1712-1908", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c1717-1930", "apps": 9, "goals": 0 },
+      { "season": "2019/20", "club": "c1717-1930", "apps": 30, "goals": 0 },
+      { "season": "2020/21", "club": "c1717-1930", "apps": 34, "goals": 3 },
+      { "season": "2021/22", "club": "c1717-1930", "apps": 33, "goals": 3 },
+      { "season": "2022/23", "club": "c1349-1941", "apps": 30, "goals": 3 },
+      { "season": "2023/24", "club": "c1349-1941", "apps": 31, "goals": 5 },
+      { "season": "2024/25", "club": "c1349-1941", "apps": 28, "goals": 2 },
+      { "season": "2025/26", "club": "c1349-1941", "apps": 8, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 2021, "to": 2021, "caps": 2, "goals": 0 },
+      { "team": "NED", "from": 2022, "to": 2022, "caps": 3, "goals": 0 },
+      { "team": "NED", "from": 2025, "to": 2025, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DIY" }
+  }
+}

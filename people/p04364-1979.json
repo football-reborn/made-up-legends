@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Francisco Aguilar", "given": "Francisco", "family": "Aguilar" },
+  "born": "1979",
+  "nationality": "PAR",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2006,
+    "mainClub": "c1827-1901",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1992/93", "clubName": "Sarıova SK" },
+      { "season": "1997/98", "clubName": "Sarıova SK" },
+      { "season": "1998/99", "clubName": "Sarıova SK" },
+      { "season": "1999/00", "clubName": "Sarıova SK" },
+      { "season": "1999/00", "club": "c1827-1901" },
+      { "season": "2000/01", "clubName": "Sarıova SK" },
+      { "season": "2001/02", "club": "c1827-1901" },
+      { "season": "2002/03", "club": "c1827-1901" },
+      { "season": "2003/04", "club": "c1827-1901" },
+      { "season": "2004/05", "club": "c1827-1901" },
+      { "season": "2005/06", "club": "c1827-1901" },
+      { "season": "2006/07", "club": "c0356-1930" },
+      { "season": "2007/08", "club": "c0356-1930" },
+      { "season": "2008/09", "club": "c0161-1906" },
+      { "season": "2009/10", "club": "c0161-1906" },
+      { "season": "2010/11", "club": "c1827-1901" },
+      { "season": "2011/12", "club": "c1827-1901" },
+      { "season": "2012/13", "club": "c1827-1901" },
+      { "season": "2013/14", "club": "c1827-1901" },
+      { "season": "2014/15", "club": "c1827-1901" },
+      { "season": "2015/16", "club": "c1309-1927" },
+      { "season": "2016/17", "club": "c1309-1927" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 2001, "to": 2001 },
+      { "team": "PAR", "from": 2002, "to": 2002 },
+      { "team": "PAR", "from": 2003, "to": 2003 },
+      { "team": "PAR", "from": 2004, "to": 2004 },
+      { "team": "PAR", "from": 2005, "to": 2005 },
+      { "team": "PAR", "from": 2006, "to": 2006 },
+      { "team": "PAR", "from": 2007, "to": 2007 },
+      { "team": "PAR", "from": 2008, "to": 2008 },
+      { "team": "PAR", "from": 2009, "to": 2009 },
+      { "team": "PAR", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ODO" }
+  }
+}

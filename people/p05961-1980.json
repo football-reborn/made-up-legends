@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Fernando Lezeta", "given": "Fernando", "family": "Lezeta" },
+  "born": "1980",
+  "nationality": "ESP",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2008,
+    "mainClub": "c0717-1877",
+    "categories": {
+      "technical": 137,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2001/02", "club": "c0430-1860", "apps": 0, "goals": 0 },
+      { "season": "2002/03", "club": "c0430-1860", "apps": 35, "goals": 14 },
+      { "season": "2003/04", "club": "c0430-1860", "apps": 42, "goals": 12 },
+      { "season": "2004/05", "club": "c0430-1860", "apps": 9, "goals": 6 },
+      { "season": "2004/05", "club": "c0717-1877", "apps": 25, "goals": 0 },
+      { "season": "2005/06", "club": "c0717-1877", "apps": 33, "goals": 11 },
+      { "season": "2006/07", "club": "c0430-1860", "apps": 25, "goals": 7 },
+      { "season": "2007/08", "club": "c0430-1860", "apps": 34, "goals": 16 },
+      { "season": "2008/09", "club": "c0430-1860", "apps": 13, "goals": 2 },
+      { "season": "2009/10", "club": "c0430-1860", "apps": 25, "goals": 0 },
+      { "season": "2010/11", "club": "c0430-1860", "apps": 28, "goals": 14 },
+      { "season": "2011/12", "club": "c0309-1857", "apps": 43, "goals": 7 },
+      { "season": "2012/13", "club": "c0309-1857", "apps": 20, "goals": 2 },
+      { "season": "2013/14", "club": "c0619-1877", "apps": 38, "goals": 8 },
+      { "season": "2014/15", "club": "c0619-1877", "apps": 23, "goals": 1 },
+      { "season": "2015/16", "club": "c0619-1877", "apps": 8, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U21", "from": 2003, "to": 2003 },
+      { "team": "ESP", "squad": "U21", "from": 2004, "to": 2004 },
+      { "team": "ESP", "from": 2004, "to": 2004 },
+      { "team": "ESP", "squad": "B", "from": 2004, "to": 2004 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BMC" }
+  }
+}

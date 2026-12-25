@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Federico Rolón", "given": "Federico", "family": "Rolón" },
+  "born": "1914",
+  "nationality": "ARG",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1937,
+    "mainClub": "c0873-1900",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1933/34", "club": "c1752-1900", "apps": 23, "goals": 1 },
+      { "season": "1934/35", "club": "c1752-1900", "apps": 31, "goals": 0 },
+      { "season": "1935/36", "club": "c1752-1900", "apps": 35, "goals": 1 },
+      { "season": "1936/37", "club": "c1752-1900", "apps": 37, "goals": 4 },
+      { "season": "1937/38", "club": "c1712-1908", "apps": 31, "goals": 3 },
+      { "season": "1938/39", "club": "c1712-1908", "apps": 36, "goals": 3 },
+      { "season": "1939/40", "club": "c1712-1908", "apps": 36, "goals": 2 },
+      { "season": "1940/41", "club": "c1712-1908", "apps": 34, "goals": 2 },
+      { "season": "1941/42", "club": "c1712-1908", "apps": 19, "goals": 0 },
+      { "season": "1941/42", "club": "c0873-1900", "apps": 6, "goals": 1 },
+      { "season": "1942/43", "club": "c0873-1900", "apps": 20, "goals": 0 },
+      { "season": "1943/44", "club": "c0873-1900", "apps": 21, "goals": 1 },
+      { "season": "1944/45", "club": "c0873-1900", "apps": 25, "goals": 0 },
+      { "season": "1945/46", "club": "c0873-1900", "apps": 12, "goals": 1 },
+      { "season": "1946/47", "club": "c1131-1917", "apps": 31, "goals": 1 },
+      { "season": "1947/48", "club": "c1131-1917", "apps": 37, "goals": 1 },
+      { "season": "1948/49", "club": "c1131-1917", "apps": 30, "goals": 0 },
+      { "season": "1949/50", "club": "c1483-1902", "apps": 31, "goals": 0 },
+      { "season": "1950/51", "club": "c1483-1902", "apps": 1, "goals": 0 },
+      { "season": "1951/52", "club": "c1483-1902", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "squad": "U19", "from": 1932, "to": 1932 },
+      { "team": "ARG", "squad": "U19", "from": 1933, "to": 1933 },
+      { "team": "ARG", "squad": "U20", "from": 1933, "to": 1933 },
+      { "team": "ARG", "squad": "U20", "from": 1934, "to": 1934 },
+      { "team": "ARG", "squad": "U21", "from": 1936, "to": 1936 },
+      { "team": "ARG", "squad": "U21", "from": 1937, "to": 1937 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ETU" }
+  }
+}

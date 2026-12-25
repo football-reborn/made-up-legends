@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Andriy Bilyi", "given": "Andriy", "family": "Bilyi" },
+  "born": "1944",
+  "nationality": "UKR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1970,
+    "mainClub": "c0234",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 194,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 175,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 156,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    }
+  },
+  "coach": {
+    "stature": 213,
+    "otherFormations": ["4-4-2"],
+    "characteristics": {
+      "passingStyle": 1,
+      "mentality": 3,
+      "discipline": 1,
+      "reading": 2,
+      "developing": -1,
+      "motivating": 2
+    },
+    "spells": [
+      { "team": "c0382-1901", "from": 1979, "to": 1982 },
+      { "team": "c0347-1901", "from": 1983, "to": 1984 },
+      { "team": "c1479-1920", "from": 1984, "to": 1986 },
+      { "team": "c0469-1911", "from": 1987, "to": 1987 },
+      { "team": "c0382-1901", "from": 1989, "to": 1989 },
+      { "team": "c1476-1906", "from": 1989, "to": 1989 },
+      { "team": "c1479-1920", "from": 1989, "to": 1992 },
+      { "team": "c0989-1959", "from": 1992, "to": 1993 },
+      { "teamName": "FC Mokhwa", "from": 1993, "to": 1994 },
+      { "teamName": "Tayakel Wanderers", "from": 1996, "to": 1996 },
+      { "teamName": "Linfors AIF", "from": 1998, "to": 1998 },
+      { "teamName": "Tayakel Wanderers", "from": 1998, "to": 1999 },
+      { "teamName": "US Clairbourg", "from": 1999, "to": 1999 },
+      { "team": "c0347-1901", "from": 2001, "to": 2002 },
+      { "team": "c1683-1924", "from": 2003, "to": 2003 },
+      { "team": "BOL", "from": 2003, "to": 2005 },
+      { "team": "c0382-1901", "from": 2005, "to": 2007 },
+      { "team": "c0469-1911", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CSE" }
+  }
+}

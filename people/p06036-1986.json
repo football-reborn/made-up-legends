@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Rudolf Matuschek", "given": "Rudolf", "family": "Matuschek" },
+  "born": "1986",
+  "nationality": "GER",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2012,
+    "mainClub": "c1085-1930",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 175,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2003/04", "clubName": "CF Albarosa", "apps": 16, "goals": 23 },
+      { "season": "2004/05", "clubName": "CF Albarosa", "apps": 10, "goals": 17 },
+      { "season": "2005/06", "clubName": "CF Albarosa", "apps": 22, "goals": 22 },
+      { "season": "2006/07", "club": "c0494-1906", "apps": 24, "goals": 17 },
+      { "season": "2007/08", "club": "c0494-1906", "apps": 28, "goals": 20 },
+      { "season": "2008/09", "club": "c0494-1906", "apps": 17, "goals": 5 },
+      { "season": "2009/10", "club": "c1085-1930", "apps": 31, "goals": 30 },
+      { "season": "2010/11", "club": "c1085-1930", "apps": 26, "goals": 34 },
+      { "season": "2011/12", "club": "c1085-1930", "apps": 32, "goals": 24 },
+      { "season": "2012/13", "club": "c1085-1930", "apps": 28, "goals": 28 },
+      { "season": "2013/14", "club": "c1085-1930", "apps": 7, "goals": 4 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 2006, "to": 2006, "caps": 1, "goals": 3 },
+      { "team": "GER", "from": 2007, "to": 2007, "caps": 1, "goals": 0 },
+      { "team": "GER", "from": 2008, "to": 2008, "caps": 1, "goals": 0 },
+      { "team": "GER", "from": 2009, "to": 2009, "caps": 1, "goals": 0 },
+      { "team": "GER", "from": 2010, "to": 2010, "caps": 0, "goals": 0 },
+      { "team": "GER", "from": 2011, "to": 2011, "caps": 12, "goals": 18 },
+      { "team": "GER", "from": 2012, "to": 2012, "caps": 3, "goals": 8 },
+      { "team": "GER", "from": 2013, "to": 2013, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KOM" }
+  }
+}

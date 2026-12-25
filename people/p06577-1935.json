@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Ferenc Bera", "given": "Ferenc", "family": "Bera" },
+  "born": "1935",
+  "nationality": "HUN",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1959,
+    "mainClub": "c0192-1906",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1953/54", "club": "c0012-1915", "apps": 14, "goals": 0 },
+      { "season": "1954/55", "club": "c0012-1915", "apps": 20, "goals": 0 },
+      { "season": "1955/56", "club": "c0012-1915", "apps": 31, "goals": 1 },
+      { "season": "1956/57", "club": "c0012-1915", "apps": 33, "goals": 4 },
+      { "season": "1957/58", "club": "c0012-1915", "apps": 33, "goals": 7 },
+      { "season": "1958/59", "club": "c0012-1915", "apps": 30, "goals": 6 },
+      { "season": "1959/60", "club": "c0192-1906", "apps": 29, "goals": 2 },
+      { "season": "1960/61", "club": "c0192-1906", "apps": 32, "goals": 1 },
+      { "season": "1961/62", "club": "c0192-1906", "apps": 15, "goals": 2 },
+      { "season": "1961/62", "club": "c0823-1966", "apps": 15, "goals": 2 },
+      { "season": "1962/63", "clubName": "CS Târia", "apps": 20, "goals": 4 },
+      { "season": "1963/64", "clubName": "CS Târia", "apps": 28, "goals": 5 },
+      { "season": "1964/65", "clubName": "CS Târia", "apps": 27, "goals": 2 },
+      { "season": "1965/66", "clubName": "CS Târia", "apps": 10, "goals": 0 },
+      { "season": "1966/67", "club": "c0004-1913", "apps": 10, "goals": 0 },
+      { "season": "1966/67", "clubName": "FC Dorndorf", "apps": 15, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "squad": "U20", "from": 1954, "to": 1954 },
+      { "team": "HUN", "squad": "U19", "from": 1954, "to": 1954 },
+      { "team": "HUN", "squad": "U21", "from": 1955, "to": 1955 },
+      { "team": "HUN", "squad": "U21", "from": 1956, "to": 1956 },
+      { "team": "HUN", "from": 1960, "to": 1960, "caps": 5, "goals": 0 },
+      { "team": "HUN", "from": 1961, "to": 1961, "caps": 4, "goals": 0 },
+      { "team": "HUN", "from": 1962, "to": 1962, "caps": 3, "goals": 0 },
+      { "team": "HUN", "from": 1963, "to": 1963, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CUW" }
+  }
+}

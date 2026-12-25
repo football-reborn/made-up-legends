@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Davide Rezzonico", "given": "Davide", "family": "Rezzonico" },
+  "born": "1899",
+  "nationality": "SUI",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 1922,
+    "mainClub": "c1179-1928",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1919", "club": "c1202-1922" },
+      { "season": "1920", "club": "c1202-1922" },
+      { "season": "1921", "club": "c1202-1922" },
+      { "season": "1922", "club": "c1202-1922" },
+      { "season": "1923", "club": "c1202-1922" },
+      { "season": "1924", "club": "c1202-1922" },
+      { "season": "1925", "club": "c1202-1922" },
+      { "season": "1926", "club": "c1202-1922" },
+      { "season": "1927", "club": "c1202-1922" },
+      { "season": "1930", "club": "c1179-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "from": 1923, "to": 1923 },
+      { "team": "SUI", "from": 1924, "to": 1924 },
+      { "team": "SUI", "from": 1925, "to": 1925 },
+      { "team": "SUI", "from": 1926, "to": 1926 },
+      { "team": "SUI", "from": 1927, "to": 1927 },
+      { "team": "SUI", "from": 1928, "to": 1928 },
+      { "team": "SUI", "from": 1929, "to": 1929 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FEI" }
+  }
+}

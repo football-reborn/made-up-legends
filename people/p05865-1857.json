@@ -1,0 +1,24 @@
+{
+  "name": { "known": "Kevin Potter", "given": "Kevin", "family": "Potter" },
+  "born": "1857",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 175,
+    "formation": "2-3-5",
+    "characteristics": { "mentality": 5, "discipline": 0, "reading": -1, "developing": 1, "motivating": 2 },
+    "spells": [
+      { "team": "c0129-1930", "from": 1888, "to": 1889 },
+      { "teamName": "Balaegyház Vasutas", "from": 1889, "to": 1891 },
+      { "team": "c0129-1930", "from": 1891, "to": 1894 },
+      { "team": "c1254-1939", "from": 1894, "to": 1898 },
+      { "team": "c0914-1911", "from": 1898, "to": 1902 },
+      { "team": "c0914-1911", "from": 1904, "to": 1905 },
+      { "team": "ISR", "from": 1905, "to": 1912 },
+      { "teamName": "Associação Maranema", "from": 1913, "to": 1914 },
+      { "team": "c1263-1947", "from": 1914, "to": 1915 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XDV" }
+  }
+}

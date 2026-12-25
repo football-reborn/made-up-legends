@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Eduardo Carrillo", "given": "Eduardo", "family": "Carrillo" },
+  "born": "1901",
+  "nationality": "PER",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1927,
+    "mainClub": "c0812-1900",
+    "categories": {
+      "technical": 61,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 213,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 250,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 61,
+        "offTheBall": 80,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 250,
+        "parrying": 250,
+        "aerialCommand": 232,
+        "oneOnOnes": 175,
+        "gkPositioning": 250,
+        "distribution": 156,
+        "sweeping": 213,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1921/22", "club": "c0140-1904" },
+      { "season": "1922/23", "club": "c0140-1904" },
+      { "season": "1923/24", "club": "c0140-1904", "apps": 0, "conceded": 0 },
+      { "season": "1924/25", "club": "c0140-1904", "apps": 13, "conceded": 15 },
+      { "season": "1925/26", "club": "c0140-1904", "apps": 5, "conceded": 2 },
+      { "season": "1926/27", "club": "c0140-1904", "apps": 20, "conceded": 17 },
+      { "season": "1927/28", "club": "c0140-1904", "apps": 35, "conceded": 43 },
+      { "season": "1928/29", "club": "c0140-1904", "apps": 25, "conceded": 27 },
+      { "season": "1929/30", "club": "c0140-1904", "apps": 0, "conceded": 0 },
+      { "season": "1929/30", "club": "c0369-1902", "apps": 17, "conceded": 11 },
+      { "season": "1931/32", "club": "c0812-1900", "apps": 35, "conceded": 17 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 1931, "to": 1931, "caps": 1, "goals": 0, "conceded": 3 },
+      { "team": "PER", "from": 1932, "to": 1932, "caps": 1, "goals": 0, "conceded": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NUE" }
+  }
+}

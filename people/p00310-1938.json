@@ -1,0 +1,25 @@
+{
+  "name": { "known": "Alejandro Soler", "given": "Alejandro", "family": "Soler" },
+  "born": "1938",
+  "nationality": "ESP",
+  "coach": {
+    "stature": 137,
+    "formation": "4-1-4-1",
+    "otherFormations": ["4-3-2-1", "4-3-3"],
+    "characteristics": { "mentality": 3, "discipline": 2, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "team": "c0762-1910", "from": 1981, "to": 1981 },
+      { "team": "c1476-1906", "from": 1981, "to": 1983 },
+      { "team": "c0135-1965", "from": 1983, "to": 1984 },
+      { "team": "c0273-1906", "from": 1986, "to": 1989 },
+      { "team": "c0271-1945", "from": 1989, "to": 1989 },
+      { "teamName": "FC Nishizawa", "from": 1989, "to": 1990 },
+      { "team": "c1476-1906", "from": 1991, "to": 1991 },
+      { "teamName": "Nagyháza FC", "from": 1992, "to": 1992 },
+      { "team": "c0762-1910", "from": 1992, "to": 1994 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CJV" }
+  }
+}

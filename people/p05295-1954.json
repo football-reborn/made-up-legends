@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Eusebio Martínez", "given": "Eusebio", "family": "Martínez" },
+  "born": "1954",
+  "nationality": "ESP",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1980,
+    "mainClub": "c1018-1917",
+    "categories": {
+      "technical": 175,
+      "physical": 232,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 23,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 250,
+        "balance": 232,
+        "strength": 232,
+        "stamina": 250,
+        "elevation": 194,
+        "reactions": 250,
+        "flexibility": 213,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 213,
+        "leadership": 250,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 250,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 118,
+        "anticipation": 250,
+        "vision": 232,
+        "decisions": 250,
+        "communication": 232,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 250,
+        "versatility": 137,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1968/69", "clubName": "Atlético Gouela" },
+      { "season": "1969/70", "clubName": "Atlético Gouela" },
+      { "season": "1970/71", "clubName": "Atlético Gouela" },
+      { "season": "1971/72", "clubName": "Atlético Gouela" },
+      { "season": "1972/73", "clubName": "Atlético Gouela" },
+      { "season": "1973/74", "clubName": "Atlético Gouela" },
+      { "season": "1974/75", "clubName": "Apollon Neoona" },
+      { "season": "1975/76", "club": "c1018-1917", "apps": 28, "goals": 0 },
+      { "season": "1976/77", "club": "c1018-1917", "apps": 29, "goals": 0 },
+      { "season": "1977/78", "club": "c1018-1917", "apps": 27, "goals": 0 },
+      { "season": "1978/79", "club": "c1018-1917", "apps": 15, "goals": 1 },
+      { "season": "1979/80", "club": "c1018-1917", "apps": 32, "goals": 0 },
+      { "season": "1980/81", "club": "c1018-1917", "apps": 33, "goals": 0 },
+      { "season": "1981/82", "club": "c1018-1917", "apps": 28, "goals": 2 },
+      { "season": "1982/83", "club": "c1018-1917", "apps": 30, "goals": 2 },
+      { "season": "1983/84", "club": "c1018-1917", "apps": 23, "goals": 1 },
+      { "season": "1984/85", "club": "c1018-1917", "apps": 29, "goals": 2 },
+      { "season": "1985/86", "club": "c1018-1917", "apps": 18, "goals": 1 },
+      { "season": "1986/87", "club": "c1402-1922" },
+      { "season": "1987/88", "club": "c1402-1922" },
+      { "season": "1988/89", "club": "c1402-1922" },
+      { "season": "1989/90", "club": "c1402-1922" },
+      { "season": "1990/91", "club": "c1402-1922" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1976, "to": 1976 },
+      { "team": "ESP", "from": 1977, "to": 1977 },
+      { "team": "ESP", "from": 1978, "to": 1978 },
+      { "team": "ESP", "from": 1979, "to": 1979 },
+      { "team": "ESP", "from": 1980, "to": 1980 },
+      { "team": "ESP", "from": 1981, "to": 1981 },
+      { "team": "ESP", "from": 1982, "to": 1982 },
+      { "team": "ESP", "from": 1983, "to": 1983 },
+      { "team": "ESP", "from": 1984, "to": 1984 },
+      { "team": "ESP", "from": 1985, "to": 1985 },
+      { "team": "ESP", "from": 1986, "to": 1986 },
+      { "team": "ESP", "from": 1987, "to": 1987 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CVB" }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "name": { "known": "György Lázár", "given": "György", "family": "Lázár" },
+  "born": "1954",
+  "nationality": "HUN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1979,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1973/74", "club": "c0268-1881" },
+      { "season": "1974/75", "club": "c0268-1881" },
+      { "season": "1975/76", "club": "c0280-1902" },
+      { "season": "1976/77", "club": "c0280-1902", "apps": 17, "goals": 1 },
+      { "season": "1977/78", "club": "c0280-1902", "apps": 29, "goals": 9 },
+      { "season": "1978/79", "club": "c0280-1902", "apps": 23, "goals": 9 },
+      { "season": "1979/80", "club": "c0280-1902", "apps": 24, "goals": 3 },
+      { "season": "1980/81", "club": "c0280-1902", "apps": 22, "goals": 1 },
+      { "season": "1981/82", "club": "c0280-1902", "apps": 17, "goals": 0 },
+      { "season": "1982/83", "club": "c0280-1902", "apps": 29, "goals": 0 },
+      { "season": "1983/84", "club": "c0280-1902", "apps": 32, "goals": 0 },
+      { "season": "1984/85", "club": "c0280-1902", "apps": 33, "goals": 0 },
+      { "season": "1985/86", "club": "c0280-1902", "apps": 32, "goals": 0 },
+      { "season": "1986/87", "club": "c0280-1902", "apps": 27, "goals": 0 },
+      { "season": "1987/88", "club": "c0280-1902", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1980, "to": 1980 },
+      { "team": "HUN", "from": 1981, "to": 1981 },
+      { "team": "HUN", "from": 1982, "to": 1982 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BHF" }
+  }
+}

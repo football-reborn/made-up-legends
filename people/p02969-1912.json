@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Tom Bergersen", "given": "Tom", "family": "Bergersen" },
+  "born": "1912",
+  "nationality": "NOR",
+  "appearance": { "height": 169 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "CMF", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1938,
+    "mainClub": "c1385-1945",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 118,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1932/33", "clubName": "Sport Club Jacutuba", "apps": 27, "goals": 6 },
+      { "season": "1933/34", "club": "c1075-1908", "apps": 25, "goals": 1 },
+      { "season": "1934/35", "club": "c1075-1908", "apps": 13, "goals": 1 },
+      { "season": "1934/35", "club": "c1385-1945", "apps": 15, "goals": 1 },
+      { "season": "1935/36", "club": "c1385-1945", "apps": 26, "goals": 1 },
+      { "season": "1936/37", "club": "c1385-1945", "apps": 33, "goals": 2 },
+      { "season": "1937/38", "club": "c1385-1945", "apps": 29, "goals": 3 },
+      { "season": "1938/39", "club": "c1131-1917", "apps": 27, "goals": 0 },
+      { "season": "1939/40", "club": "c1075-1908", "apps": 9, "goals": 0 },
+      { "season": "1939/40", "club": "c1198-1924", "apps": 18, "goals": 0 },
+      { "season": "1940/41", "clubName": "Entente Wadi Nur", "apps": 25, "goals": 1 },
+      { "season": "1941/42", "club": "c1349-1941", "apps": 26, "goals": 2 },
+      { "season": "1942/43", "club": "c1349-1941" },
+      { "season": "1942/43", "clubName": "Okdong United", "apps": 12, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "squad": "U19", "from": 1930, "to": 1930 },
+      { "team": "NOR", "squad": "U21", "from": 1934, "to": 1934 },
+      { "team": "NOR", "from": 1936, "to": 1936, "caps": 1, "goals": 0 },
+      { "team": "NOR", "from": 1937, "to": 1937, "caps": 2, "goals": 1 },
+      { "team": "NOR", "from": 1938, "to": 1938, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZDM" }
+  }
+}

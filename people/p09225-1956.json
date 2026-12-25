@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Everton Rosa", "given": "Everton", "family": "Rosa" },
+  "born": "1956",
+  "nationality": "BRA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1986,
+    "mainClub": "c0122-2004",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1974/75", "club": "c0122-2004", "apps": 0, "goals": 0 },
+      { "season": "1975/76", "club": "c1735-1922", "apps": 28, "goals": 1 },
+      { "season": "1976/77", "club": "c1846-2022", "apps": 28, "goals": 0 },
+      { "season": "1977/78", "club": "c1265-1905", "apps": 28, "goals": 2 },
+      { "season": "1978/79", "club": "c1265-1905", "apps": 29, "goals": 5 },
+      { "season": "1979/80", "club": "c0122-2004", "apps": 30, "goals": 4 },
+      { "season": "1980/81", "club": "c0122-2004", "apps": 30, "goals": 3 },
+      { "season": "1981/82", "club": "c0122-2004", "apps": 30, "goals": 5 },
+      { "season": "1982/83", "club": "c0122-2004", "apps": 30, "goals": 5 },
+      { "season": "1983/84", "club": "c0122-2004", "apps": 28, "goals": 1 },
+      { "season": "1984/85", "club": "c0122-2004", "apps": 29, "goals": 2 },
+      { "season": "1985/86", "club": "c1796-1899", "apps": 28, "goals": 6 },
+      { "season": "1986/87", "club": "c0018-1943", "apps": 34, "goals": 5 },
+      { "season": "1987/88", "club": "c0018-1943", "apps": 34, "goals": 3 },
+      { "season": "1988/89", "club": "c0018-1943", "apps": 34, "goals": 1 },
+      { "season": "1988/89", "club": "c0150-1903", "apps": 26, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1979, "to": 1979, "caps": 6, "goals": 2 },
+      { "team": "BRA", "from": 1980, "to": 1980, "caps": 6, "goals": 0 },
+      { "team": "BRA", "from": 1981, "to": 1981, "caps": 5, "goals": 0 },
+      { "team": "BRA", "from": 1982, "to": 1982, "caps": 10, "goals": 0 },
+      { "team": "BRA", "from": 1983, "to": 1983, "caps": 2, "goals": 1 },
+      { "team": "BRA", "from": 1984, "to": 1984, "caps": 3, "goals": 0 },
+      { "team": "BRA", "from": 1985, "to": 1985, "caps": 7, "goals": 1 },
+      { "team": "BRA", "squad": "U21", "from": 1981, "to": 1981 },
+      { "team": "BRA", "squad": "U21", "from": 1982, "to": 1982 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DVJ" }
+  }
+}

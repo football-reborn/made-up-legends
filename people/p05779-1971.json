@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Miguel Arriaga", "given": "Miguel", "family": "Arriaga" },
+  "born": "1971",
+  "nationality": "MEX",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1998,
+    "mainClub": "c0899-1917",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 99,
+        "strength": 156,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 42,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 175,
+        "distribution": 99,
+        "sweeping": 61,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1989/90", "clubName": "Sazowa Town" },
+      { "season": "1990/91", "clubName": "Sazowa Town" },
+      { "season": "1991/92", "clubName": "Sazowa Town" },
+      { "season": "1992/93", "club": "c0899-1917" },
+      { "season": "1993/94", "club": "c0899-1917" },
+      { "season": "1994/95", "club": "c0899-1917" },
+      { "season": "1995/96", "club": "c0899-1917" },
+      { "season": "1996/97", "club": "c0899-1917" },
+      { "season": "1997/98", "club": "c0899-1917" },
+      { "season": "1999/00", "club": "c0901-1915", "apps": 15, "goals": 0 },
+      { "season": "2000/01", "club": "c0901-1915", "apps": 18, "goals": 0 },
+      { "season": "2001/02", "club": "c0606-1913" },
+      { "season": "2002/03", "club": "c0606-1913" },
+      { "season": "2004", "clubName": "Shabab Qasr Fajr" },
+      { "season": "2005", "clubName": "Shabab Qasr Fajr", "apps": 4, "goals": 0 },
+      { "season": "2005", "clubName": "Sporting Pyeongryeong" }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "from": 1993, "to": 1993 },
+      { "team": "MEX", "from": 1994, "to": 1994 },
+      { "team": "MEX", "from": 1995, "to": 1995 },
+      { "team": "MEX", "from": 1996, "to": 1996 },
+      { "team": "MEX", "from": 1997, "to": 1997 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NRD" }
+  }
+}

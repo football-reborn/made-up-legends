@@ -1,0 +1,17 @@
+{
+  "name": "Shabab Ras Sabah",
+  "shortName": "RAA",
+  "country": "KSA",
+  "founded": "1941",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "ancora" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" },
+      "away": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Calvetum Fontium", "cloneShortName": "UOU" }
+  }
+}

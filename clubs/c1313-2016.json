@@ -1,0 +1,17 @@
+{
+  "name": "Sárszeg SC",
+  "shortName": "SRV",
+  "country": "HUN",
+  "founded": "2016",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "fons" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#3a72c8", "socks": "#ecc42a" },
+      "away": { "shirt": "#3a72c8", "shorts": "#ecc42a", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Orvum Pontium", "cloneShortName": "OUM" }
+  }
+}

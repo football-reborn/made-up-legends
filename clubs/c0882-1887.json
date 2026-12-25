@@ -1,0 +1,17 @@
+{
+  "name": "Linholm SK",
+  "shortName": "LIH",
+  "country": "NOR",
+  "founded": "1887",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "noctua" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#efe6d4", "socks": "#3a72c8" },
+      "away": { "shirt": "#efe6d4", "shorts": "#3a72c8", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Quercacum Fulminum", "cloneShortName": "QAC" }
+  }
+}

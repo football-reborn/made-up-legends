@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Yury Lagunov", "given": "Yury", "family": "Lagunov" },
+  "born": "1983",
+  "nationality": "BLR",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2009,
+    "mainClub": "c1198-1924",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 175,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "c0467-1896", "apps": 13, "goals": 0 },
+      { "season": "2003/04", "club": "c0467-1896", "apps": 13, "goals": 2 },
+      { "season": "2004/05", "club": "c0467-1896", "apps": 31, "goals": 1 },
+      { "season": "2005/06", "club": "c0467-1896", "apps": 21, "goals": 0 },
+      { "season": "2006/07", "club": "c0467-1896", "apps": 1, "goals": 0 },
+      { "season": "2006/07", "club": "c0978-1924", "apps": 12, "goals": 1 },
+      { "season": "2007/08", "club": "c1484-1909", "apps": 29, "goals": 4 },
+      { "season": "2008/09", "club": "c1484-1909", "apps": 29, "goals": 7 },
+      { "season": "2009/10", "club": "c1198-1924", "apps": 36, "goals": 6 },
+      { "season": "2010/11", "club": "c1198-1924", "apps": 33, "goals": 2 },
+      { "season": "2011/12", "club": "c1198-1924", "apps": 30, "goals": 1 },
+      { "season": "2012/13", "club": "c1198-1924", "apps": 15, "goals": 1 },
+      { "season": "2012/13", "club": "c1666-1899", "apps": 13, "goals": 0 },
+      { "season": "2013/14", "club": "c1666-1899", "apps": 3, "goals": 0 },
+      { "season": "2014/15", "club": "c1666-1899", "apps": 5, "goals": 0 },
+      { "season": "2015", "clubName": "Calmore", "apps": 22, "goals": 2 },
+      { "season": "2016", "clubName": "Calmore", "apps": 11, "goals": 1 },
+      { "season": "2016/17", "club": "c0291-1909", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BLR", "from": 2008, "to": 2008, "caps": 1, "goals": 1 },
+      { "team": "BLR", "from": 2009, "to": 2009, "caps": 2, "goals": 0 },
+      { "team": "BLR", "from": 2010, "to": 2010, "caps": 4, "goals": 0 },
+      { "team": "BLR", "from": 2011, "to": 2011, "caps": 4, "goals": 1 },
+      { "team": "BLR", "from": 2013, "to": 2013, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FOR" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Montville FC",
+  "shortName": "MNT",
+  "country": "FRA",
+  "founded": "1924",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "leo" },
+  "kits": [
+    {
+      "home": { "shirt": "#ec7820", "shorts": "#1b1712", "socks": "#ec7820" },
+      "away": { "shirt": "#1b1712", "shorts": "#ec7820", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Teretum Undarum", "cloneShortName": "TTU" }
+  }
+}

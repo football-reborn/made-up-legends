@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Masahiro Tomioka", "given": "Masahiro", "family": "Tomioka" },
+  "born": "1999",
+  "nationality": "JPN",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2025,
+    "mainClub": "c1748-1911",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2017/18", "clubName": "FC Okhwa" },
+      { "season": "2018/19", "club": "c1748-1911", "apps": 11, "goals": 0 },
+      { "season": "2019/20", "club": "c1748-1911", "apps": 25, "goals": 1 },
+      { "season": "2020/21", "club": "c1748-1911", "apps": 8, "goals": 0 },
+      { "season": "2021", "club": "c1545-1922", "apps": 14, "goals": 0 },
+      { "season": "2022", "club": "c0678-1942", "apps": 30, "goals": 1 },
+      { "season": "2023", "club": "c1654-1906", "apps": 11, "goals": 0 },
+      { "season": "2023", "club": "c0678-1942", "apps": 14, "goals": 0 },
+      { "season": "2024", "club": "c1654-1906", "apps": 24, "goals": 2 },
+      { "season": "2025", "club": "c1654-1906", "apps": 10, "goals": 0 },
+      { "season": "2025/26", "club": "c1039-1884", "apps": 0, "goals": 0 },
+      { "season": "2026/27", "club": "c1039-1884", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "from": 2023, "to": 2023, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EKN" }
+  }
+}

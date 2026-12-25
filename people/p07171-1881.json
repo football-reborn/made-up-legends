@@ -1,0 +1,33 @@
+{
+  "name": { "known": "Michail Woods", "given": "Michail", "family": "Woods" },
+  "born": "1881",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 61,
+    "formation": "2-3-5",
+    "otherFormations": ["2-3-2-3", "3-2-2-3"],
+    "characteristics": { "mentality": 5, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "teamName": "Germania Eichberg", "from": 1914, "to": 1920 },
+      { "teamName": "Erpınar İdman Yurdu", "from": 1920, "to": 1920 },
+      { "teamName": "Koros FC", "from": 1920, "to": 1920 },
+      { "teamName": "Germania Eichberg", "from": 1920, "to": 1922 },
+      { "teamName": "SC Ain Nakhil", "from": 1922, "to": 1925 },
+      { "team": "c0129-1930", "from": 1925, "to": 1926 },
+      { "team": "c1824-1998", "from": 1926, "to": 1928 },
+      { "team": "c0129-1930", "from": 1928, "to": 1931 },
+      { "teamName": "Sporting Benamonte", "from": 1931, "to": 1933 },
+      { "team": "c0914-1911", "from": 1933, "to": 1937 },
+      { "team": "c1263-1947", "from": 1937, "to": 1940 },
+      { "team": "ISR", "from": 1941, "to": 1941 },
+      { "teamName": "Hanu City", "from": 1943, "to": 1944 },
+      { "team": "c1254-1939", "from": 1945, "to": 1945 },
+      { "team": "c0129-1930", "from": 1945, "to": 1946 },
+      { "teamName": "SpVgg Falkenau", "from": 1946, "to": 1946 },
+      { "team": "c1254-1939", "from": 1946, "to": 1951 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JBL" }
+  }
+}

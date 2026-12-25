@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Federico Urioste", "given": "Federico", "family": "Urioste" },
+  "born": "1905",
+  "nationality": "URU",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1927,
+    "mainClub": "c0495-1913",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1923/24", "club": "c1700-1885" },
+      { "season": "1924/25", "club": "c1700-1885" },
+      { "season": "1925/26", "club": "c1700-1885" },
+      { "season": "1926/27", "club": "c1700-1885" },
+      { "season": "1927/28", "club": "c1700-1885" },
+      { "season": "1928/29", "club": "c1700-1885" },
+      { "season": "1929/30", "club": "c1700-1885" },
+      { "season": "1930/31", "club": "c0495-1913", "apps": 33, "goals": 15 },
+      { "season": "1931/32", "club": "c0495-1913", "apps": 7, "goals": 0 },
+      { "season": "1932/33", "club": "c0542-1965", "apps": 28, "goals": 10 },
+      { "season": "1933/34", "club": "c0542-1965", "apps": 22, "goals": 6 },
+      { "season": "1934/35", "club": "c0542-1965", "apps": 15, "goals": 2 },
+      { "season": "1935/36", "club": "c0421-1941", "apps": 13, "goals": 4 },
+      { "season": "1935/36", "clubName": "Samar", "apps": 11, "goals": 2 },
+      { "season": "1936/37", "club": "c0421-1941" },
+      { "season": "1936/37", "clubName": "Racing Club Lanonne" },
+      { "season": "1936/37", "club": "c0084-1900", "apps": 26, "goals": 5 },
+      { "season": "1937/38", "club": "c0084-1900", "apps": 10, "goals": 0 },
+      { "season": "1938/39", "clubName": "Unione Sportiva Castrozzano" },
+      { "season": "1939/40", "clubName": "Unione Sportiva Castrozzano" },
+      { "season": "1940/41", "clubName": "Unione Sportiva Castrozzano" },
+      { "season": "1941/42", "clubName": "Unione Sportiva Castrozzano" }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1924, "to": 1924 },
+      { "team": "URU", "from": 1925, "to": 1925 },
+      { "team": "URU", "from": 1926, "to": 1926 },
+      { "team": "URU", "from": 1927, "to": 1927 },
+      { "team": "URU", "from": 1928, "to": 1928 },
+      { "team": "URU", "from": 1929, "to": 1929 },
+      { "team": "URU", "from": 1930, "to": 1930 },
+      { "team": "URU", "from": 1931, "to": 1931 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TUS" }
+  }
+}

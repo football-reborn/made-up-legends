@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Dario Brunelli", "given": "Dario", "family": "Brunelli" },
+  "born": "1955",
+  "nationality": "ITA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1981,
+    "mainClub": "c0256-1888",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 232,
+        "finishing": 213,
+        "longShots": 232,
+        "shortPassing": 232,
+        "longPassing": 250,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 250,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 250,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 156,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 213,
+        "roleLearning": 250,
+        "consistency": 213,
+        "ambition": 250,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1974", "club": "c0256-1888" },
+      { "season": "1975", "club": "c0256-1888" },
+      { "season": "1976", "club": "c0256-1888" },
+      { "season": "1977", "club": "c0256-1888" },
+      { "season": "1978", "club": "c0256-1888" },
+      { "season": "1979", "club": "c0256-1888" },
+      { "season": "1980", "club": "c0256-1888" },
+      { "season": "1981", "club": "c0256-1888" },
+      { "season": "1982", "club": "c0256-1888" },
+      { "season": "1983", "club": "c0256-1888" },
+      { "season": "1984", "club": "c0256-1888" },
+      { "season": "1985", "club": "c0256-1888" },
+      { "season": "1986", "club": "c0256-1888" },
+      { "season": "1987", "club": "c0256-1888" },
+      { "season": "1988", "club": "c0256-1888" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1976, "to": 1976 },
+      { "team": "ITA", "from": 1977, "to": 1977 },
+      { "team": "ITA", "from": 1978, "to": 1978 },
+      { "team": "ITA", "from": 1979, "to": 1979 },
+      { "team": "ITA", "from": 1980, "to": 1980 },
+      { "team": "ITA", "from": 1981, "to": 1981 },
+      { "team": "ITA", "from": 1982, "to": 1982 },
+      { "team": "ITA", "from": 1983, "to": 1983 },
+      { "team": "ITA", "from": 1984, "to": 1984 },
+      { "team": "ITA", "from": 1985, "to": 1985 },
+      { "team": "ITA", "from": 1986, "to": 1986 },
+      { "team": "ITA", "from": 1987, "to": 1987 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ILN" }
+  }
+}

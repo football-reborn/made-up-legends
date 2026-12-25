@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Laurențiu Bulea", "given": "Laurențiu", "family": "Bulea" },
+  "born": "1909",
+  "nationality": "ROU",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1931,
+    "mainClub": "c1666-1899",
+    "categories": {
+      "technical": 80,
+      "physical": 118,
+      "mental": 99,
+      "tactical": 99,
+      "goalkeeping": 7,
+      "intangibles": 99
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 80,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 156,
+        "tackling": 23,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 80,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 99,
+        "elevation": 175,
+        "reactions": 118,
+        "flexibility": 80,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 137,
+        "leadership": 61,
+        "flair": 61,
+        "determination": 80,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 80,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 118,
+        "communication": 42,
+        "gameReading": 99,
+        "tacticalDiscipline": 80,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 99,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 80,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 80,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1928/29", "club": "c0291-1909", "apps": 20, "goals": 7 },
+      { "season": "1928/29", "club": "c1666-1899" },
+      { "season": "1929/30", "club": "c1666-1899" },
+      { "season": "1929/30", "club": "c0379-1922" },
+      { "season": "1930/31", "club": "c1666-1899" },
+      { "season": "1931/32", "club": "c1666-1899" },
+      { "season": "1932/33", "club": "c1666-1899" },
+      { "season": "1933/34", "club": "c1666-1899" },
+      { "season": "1934/35", "club": "c1666-1899" },
+      { "season": "1935/36", "club": "c1666-1899" },
+      { "season": "1936/37", "club": "c1666-1899" },
+      { "season": "1937/38", "club": "c1666-1899" },
+      { "season": "1938/39", "club": "c1666-1899" },
+      { "season": "1939/40", "club": "c1666-1899" },
+      { "season": "1940/41", "club": "c1666-1899" },
+      { "season": "1941/42", "club": "c1666-1899" },
+      { "season": "1942/43", "club": "c1666-1899" },
+      { "season": "1943/44", "club": "c1666-1899" },
+      { "season": "1944/45", "club": "c0254-1920", "apps": 15, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ROU", "squad": "U18", "from": 1927, "to": 1927 },
+      { "team": "ROU", "squad": "B", "from": 1930, "to": 1930 },
+      { "team": "ROU", "squad": "B", "from": 1931, "to": 1931 },
+      { "team": "ROU", "squad": "B", "from": 1932, "to": 1932 },
+      { "team": "ROU", "squad": "B", "from": 1933, "to": 1933 },
+      { "team": "ROU", "squad": "B", "from": 1934, "to": 1934 },
+      { "team": "ROU", "from": 1930, "to": 1930 },
+      { "team": "ROU", "from": 1931, "to": 1931 },
+      { "team": "ROU", "from": 1932, "to": 1932 },
+      { "team": "ROU", "from": 1933, "to": 1933 },
+      { "team": "ROU", "from": 1934, "to": 1934 },
+      { "team": "ROU", "from": 1935, "to": 1935 },
+      { "team": "ROU", "from": 1936, "to": 1936 },
+      { "team": "ROU", "from": 1937, "to": 1937 },
+      { "team": "ROU", "from": 1938, "to": 1938 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TAX" }
+  }
+}

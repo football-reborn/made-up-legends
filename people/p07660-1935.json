@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Troels Lynggaard", "given": "Troels", "family": "Lynggaard" },
+  "born": "1935",
+  "nationality": "DEN",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1959,
+    "mainClub": "c0344-1921",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1954/55", "clubName": "Stade Ain Baida", "apps": 27, "goals": 9 },
+      { "season": "1955/56", "clubName": "Club Calarosa", "apps": 22, "goals": 5 },
+      { "season": "1956/57", "club": "c0812-1900", "apps": 27, "goals": 2 },
+      { "season": "1957/58", "club": "c0808-1906", "apps": 38, "goals": 7 },
+      { "season": "1958/59", "club": "c0257-1911", "apps": 19, "goals": 7 },
+      { "season": "1959/60", "club": "c0467-1896" },
+      { "season": "1960/61", "club": "c0467-1896" },
+      { "season": "1961/62", "club": "c0344-1921", "apps": 36, "goals": 2 },
+      { "season": "1962/63", "club": "c0766-1920", "apps": 35, "goals": 13 },
+      { "season": "1963/64", "club": "c0567-1871" },
+      { "season": "1964/65", "club": "c0567-1871" },
+      { "season": "1965", "club": "c0686-1898", "apps": 35, "goals": 14 },
+      { "season": "1965/66", "club": "c0806-1910" },
+      { "season": "1966/67", "club": "c0806-1910" },
+      { "season": "1967/68", "club": "c0647-1905", "apps": 39, "goals": 14 },
+      { "season": "1968/69", "clubName": "FC Gorskerk", "apps": 8, "goals": 0 },
+      { "season": "1968/69", "club": "c1667-1894", "apps": 19, "goals": 5 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SCM" }
+  }
+}

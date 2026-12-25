@@ -1,0 +1,112 @@
+{
+  "name": { "known": "Ricardo Lombi", "given": "Ricardo", "family": "Lombi" },
+  "born": "1989",
+  "nationality": "ARG",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2015,
+    "mainClub": "c1651-1929",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 99,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "c1651-1929" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2011, "to": 2011 },
+      { "team": "ARG", "from": 2012, "to": 2012 },
+      { "team": "ARG", "from": 2013, "to": 2013 },
+      { "team": "ARG", "from": 2014, "to": 2014 },
+      { "team": "ARG", "from": 2015, "to": 2015 },
+      { "team": "ARG", "from": 2016, "to": 2016 },
+      { "team": "ARG", "from": 2017, "to": 2017 },
+      { "team": "ARG", "from": 2018, "to": 2018 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ERL" }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Elin Stoyanov", "given": "Elin", "family": "Stoyanov" },
+  "born": "1935",
+  "nationality": "BUL",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1961,
+    "mainClub": "c1666-1899",
+    "categories": {
+      "technical": 23,
+      "physical": 99,
+      "mental": 137,
+      "tactical": 99,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 61,
+        "agility": 118,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 23,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 80,
+        "sweeping": 42,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1954/55", "club": "c1177-1932" },
+      { "season": "1955/56", "clubName": "Ypiranga de Jurucema" },
+      { "season": "1956/57", "clubName": "Ypiranga de Jurucema" },
+      { "season": "1957/58", "clubName": "Doxa Anoos" },
+      { "season": "1958/59", "clubName": "Doxa Anoos" },
+      { "season": "1959/60", "clubName": "Doxa Anoos" },
+      { "season": "1960/61", "clubName": "Doxa Anoos" },
+      { "season": "1961/62", "club": "c1666-1899" },
+      { "season": "1962/63", "club": "c1666-1899" },
+      { "season": "1963/64", "club": "c1666-1899" },
+      { "season": "1964/65", "club": "c1666-1899" },
+      { "season": "1965/66", "club": "c1666-1899" },
+      { "season": "1966/67", "club": "c1666-1899" },
+      { "season": "1967/68", "club": "c1666-1899" },
+      { "season": "1968/69", "club": "c1666-1899" },
+      { "season": "1969/70", "club": "c1666-1899" },
+      { "season": "1970/71", "club": "c0764-1922", "apps": 16, "goals": 0 },
+      { "season": "1971/72", "club": "c0764-1922", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 1966, "to": 1966 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZET" }
+  }
+}

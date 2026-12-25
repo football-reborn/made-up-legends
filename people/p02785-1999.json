@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Akgün Ünal", "given": "Akgün", "family": "Ünal" },
+  "born": "1999",
+  "nationality": "TUR",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "c1057-1949",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "c0509-1919" },
+      { "season": "2019/20", "club": "c1659-1920" },
+      { "season": "2020/21", "clubName": "FC Birkendorf", "apps": 10, "goals": 0 },
+      { "season": "2021/22", "clubName": "FC Birkendorf", "apps": 8, "goals": 0 },
+      { "season": "2022/23", "clubName": "FC Birkendorf", "apps": 21, "goals": 0 },
+      { "season": "2023", "clubName": "Szentháza VSC", "apps": 4, "goals": 0 },
+      { "season": "2024", "clubName": "Szentháza VSC", "apps": 14, "goals": 2 },
+      { "season": "2024/25", "club": "c0655-1999", "apps": 30, "goals": 4 },
+      { "season": "2025/26", "club": "c1057-1949", "apps": 35, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 2021, "to": 2021, "caps": 2, "goals": 0 },
+      { "team": "TUR", "from": 2022, "to": 2022, "caps": 6, "goals": 1 },
+      { "team": "TUR", "from": 2023, "to": 2023, "caps": 1, "goals": 1 },
+      { "team": "TUR", "from": 2024, "to": 2024, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FJP" }
+  }
+}

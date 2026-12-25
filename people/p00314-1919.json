@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Béla Vujičić", "given": "Béla", "family": "Vujičić" },
+  "born": "1919",
+  "nationality": "HUN",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 4 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1944,
+    "mainClub": "c1128-1926",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1938/39", "club": "c0868-1897" },
+      { "season": "1938/39", "club": "c0015-1912", "apps": 25, "goals": 1 },
+      { "season": "1939/40", "club": "c0122-2004", "apps": 8, "goals": 0 },
+      { "season": "1940/41", "club": "c1728-1916", "apps": 22, "goals": 0 },
+      { "season": "1941/42", "club": "c1728-1916", "apps": 3, "goals": 0 },
+      { "season": "1941/42", "club": "c1155-1909", "apps": 25, "goals": 0 },
+      { "season": "1942/43", "club": "c1155-1909", "apps": 27, "goals": 0 },
+      { "season": "1943/44", "club": "c1156-1909", "apps": 0, "goals": 0 },
+      { "season": "1943/44", "club": "c1128-1926", "apps": 8, "goals": 0 },
+      { "season": "1945/46", "club": "c1128-1926", "apps": 30, "goals": 1 },
+      { "season": "1946/47", "club": "c1128-1926", "apps": 29, "goals": 0 },
+      { "season": "1947/48", "club": "c1128-1926", "apps": 32, "goals": 0 },
+      { "season": "1948/49", "club": "c1128-1926", "apps": 27, "goals": 0 },
+      { "season": "1949/50", "club": "c1128-1926", "apps": 27, "goals": 0 },
+      { "season": "1950/51", "club": "c1128-1926", "apps": 19, "goals": 0 },
+      { "season": "1951/52", "club": "c1128-1926", "apps": 20, "goals": 2 },
+      { "season": "1952/53", "club": "c1128-1926", "apps": 5, "goals": 0 },
+      { "season": "1953/54", "club": "c1128-1926", "apps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UXO" }
+  }
+}

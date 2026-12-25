@@ -1,0 +1,153 @@
+{
+  "name": { "known": "Carlos Varela", "given": "Carlos", "family": "Varela" },
+  "born": "1899",
+  "nationality": "URU",
+  "appearance": { "height": 194 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 250,
+    "primeYear": 1930,
+    "mainClub": "c1156-1909",
+    "categories": {
+      "technical": 42,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 213,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 250,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 250,
+        "reactions": 250,
+        "flexibility": 250,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 213,
+        "leadership": 250,
+        "flair": 61,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 137,
+        "offTheBall": 99,
+        "anticipation": 250,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 232,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 250,
+        "gkPositioning": 232,
+        "distribution": 175,
+        "sweeping": 175,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 250,
+        "versatility": 99,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 232,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1918", "club": "c0685-1912", "apps": 0, "goals": 0 },
+      { "season": "1919", "club": "c0685-1912", "apps": 17, "goals": 0 },
+      { "season": "1920", "club": "c0685-1912", "apps": 19, "goals": 0 },
+      { "season": "1921", "club": "c0685-1912", "apps": 22, "goals": 0 },
+      { "season": "1922", "club": "c0685-1912", "apps": 15, "goals": 0 },
+      { "season": "1923", "club": "c0685-1912", "apps": 0, "goals": 0 },
+      { "season": "1923/24", "club": "c1156-1909", "apps": 34, "goals": 0, "conceded": 30 },
+      { "season": "1924/25", "club": "c1156-1909", "apps": 34, "goals": 0, "conceded": 28 },
+      { "season": "1925/26", "club": "c1156-1909", "apps": 6, "goals": 0, "conceded": 11 },
+      { "season": "1926/27", "club": "c0151-1915", "apps": 31, "goals": 0, "conceded": 31 },
+      { "season": "1928", "club": "c1838-1912", "apps": 22, "goals": 0 },
+      { "season": "1929", "club": "c1838-1912", "apps": 27, "goals": 0 },
+      { "season": "1930", "club": "c1838-1912", "apps": 25, "goals": 0 },
+      { "season": "1931", "club": "c1838-1912", "apps": 6 },
+      { "season": "1931/32", "club": "c1827-1901", "apps": 32, "goals": 0, "conceded": 28 },
+      { "season": "1932/33", "club": "c1827-1901", "apps": 30, "goals": 0, "conceded": 19 },
+      { "season": "1933/34", "club": "c1827-1901", "apps": 27, "goals": 0, "conceded": 29 },
+      { "season": "1934/35", "club": "c1156-1909", "apps": 5, "goals": 0, "conceded": 3 },
+      { "season": "1935/36", "club": "c1156-1909", "apps": 0, "goals": 0, "conceded": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1921, "to": 1921, "caps": 6, "goals": 0, "conceded": 4 },
+      { "team": "URU", "from": 1922, "to": 1922, "caps": 15, "goals": 0, "conceded": 4 },
+      { "team": "URU", "from": 1923, "to": 1923, "caps": 7, "goals": 0, "conceded": 7 },
+      { "team": "URU", "from": 1924, "to": 1924, "caps": 11, "goals": 0, "conceded": 12 },
+      { "team": "URU", "from": 1925, "to": 1925, "caps": 2, "goals": 0, "conceded": 2 },
+      { "team": "URU", "from": 1926, "to": 1926, "caps": 15, "goals": 0, "conceded": 10 },
+      { "team": "URU", "from": 1927, "to": 1927, "caps": 10, "goals": 0, "conceded": 6 },
+      { "team": "URU", "from": 1928, "to": 1928, "caps": 5, "goals": 0, "conceded": 3 },
+      { "team": "URU", "from": 1929, "to": 1929, "caps": 0, "goals": 0 },
+      { "team": "URU", "from": 1930, "to": 1930, "caps": 16, "goals": 0, "conceded": 14 },
+      { "team": "URU", "from": 1931, "to": 1931, "caps": 16, "goals": 0, "conceded": 13 }
+    ]
+  },
+  "coach": {
+    "stature": 137,
+    "formation": "2-3-5",
+    "otherFormations": ["2-3-2-3", "3-2-2-3"],
+    "characteristics": { "mentality": 5, "developing": -1, "motivating": 1 },
+    "spells": [
+      { "team": "c0002-1898", "from": 1933, "to": 1940 },
+      { "team": "c1505-1895", "from": 1940, "to": 1943 },
+      { "team": "c1286-1914", "from": 1943, "to": 1945 },
+      { "team": "c0280-1902", "from": 1945, "to": 1947 },
+      { "team": "c0002-1898", "from": 1947, "to": 1950 },
+      { "team": "c1782-1950", "from": 1955, "to": 1956 },
+      { "team": "c1553-1901", "from": 1956, "to": 1957 },
+      { "team": "c1286-1914", "from": 1965, "to": 1965 },
+      { "teamName": "Sporting Saduka" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CZY" }
+  }
+}

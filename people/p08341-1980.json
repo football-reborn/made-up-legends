@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Atınç Kar", "given": "Atınç", "family": "Kar" },
+  "born": "1980",
+  "nationality": "TUR",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2005,
+    "mainClub": "c0686-1898",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 61,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1997", "club": "c0471-1989", "apps": 24, "goals": 6 },
+      { "season": "1998", "club": "c0801-1947", "apps": 18, "goals": 4 },
+      { "season": "1998", "clubName": "Sloboda Krasava", "apps": 9, "goals": 1 },
+      { "season": "1999", "club": "c0333-1949", "apps": 22, "goals": 5 },
+      { "season": "2000", "club": "c0333-1949", "apps": 45, "goals": 18 },
+      { "season": "2001", "club": "c0333-1949", "apps": 19, "goals": 15 },
+      { "season": "2001/02", "club": "c1692-1879", "apps": 21, "goals": 1 },
+      { "season": "2002/03", "club": "c1692-1879", "apps": 17, "goals": 2 },
+      { "season": "2004", "club": "c0686-1898", "apps": 27, "goals": 9 },
+      { "season": "2005", "club": "c0686-1898", "apps": 13, "goals": 3 },
+      { "season": "2006/07", "club": "c1248-1950", "apps": 10, "goals": 0 },
+      { "season": "2007/08", "club": "c0475-1926", "apps": 22, "goals": 8 },
+      { "season": "2008", "clubName": "Entente Vilières", "apps": 12, "goals": 2 },
+      { "season": "2009", "club": "c0474-1917", "apps": 23, "goals": 4 },
+      { "season": "2009/10", "club": "c1561-1906", "apps": 6, "goals": 2 },
+      { "season": "2012", "club": "c1677-1931" },
+      { "season": "2013", "club": "c1677-1931" }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "squad": "U20", "from": 1997, "to": 1997 },
+      { "team": "TUR", "squad": "U20", "from": 1998, "to": 1998 },
+      { "team": "TUR", "squad": "U20", "from": 1999, "to": 1999 },
+      { "team": "TUR", "from": 2000, "to": 2000 },
+      { "team": "TUR", "from": 2001, "to": 2001 },
+      { "team": "TUR", "from": 2002, "to": 2002 },
+      { "team": "TUR", "from": 2003, "to": 2003 },
+      { "team": "TUR", "from": 2004, "to": 2004 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FDD" }
+  }
+}

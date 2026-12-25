@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Saša Bilobrk", "given": "Saša", "family": "Bilobrk" },
+  "born": "1996",
+  "nationality": "CRO",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 2 },
+      { "position": "RFW", "level": 2 },
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2020,
+    "mainClub": "c1510-1894",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 232,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 232,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2015/16", "clubName": "FC Dutunu", "apps": 4, "goals": 5 },
+      { "season": "2015/16", "club": "c1510-1894", "apps": 12, "goals": 1 },
+      { "season": "2016/17", "club": "c1510-1894", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "c1638-1906", "apps": 21, "goals": 6 },
+      { "season": "2017/18", "club": "c1640-1904", "apps": 24, "goals": 3 },
+      { "season": "2018/19", "club": "c1640-1904", "apps": 30, "goals": 14 },
+      { "season": "2018/19", "clubName": "Radnik Gorovo", "apps": 1, "goals": 0 },
+      { "season": "2019/20", "club": "c1294-1891", "apps": 27, "goals": 5 },
+      { "season": "2020/21", "club": "c1294-1891", "apps": 34, "goals": 14 },
+      { "season": "2021/22", "club": "c1294-1891", "apps": 14, "goals": 2 },
+      { "season": "2022/23", "club": "c1510-1894", "apps": 8, "goals": 4 },
+      { "season": "2023/24", "club": "c1510-1894", "apps": 19, "goals": 6 },
+      { "season": "2024/25", "club": "c1510-1894", "apps": 33, "goals": 19 },
+      { "season": "2025/26", "club": "c1510-1894", "apps": 28, "goals": 16 },
+      { "season": "2025/26", "club": "c1286-1914", "apps": 29, "goals": 12 }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "squad": "U18", "from": 2013, "to": 2013 },
+      { "team": "CRO", "squad": "U19", "from": 2014, "to": 2014 },
+      { "team": "CRO", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "CRO", "squad": "U20", "from": 2015, "to": 2015 },
+      { "team": "CRO", "squad": "U20", "from": 2016, "to": 2016 },
+      { "team": "CRO", "squad": "U20", "from": 2017, "to": 2017 },
+      { "team": "CRO", "from": 2025, "to": 2025, "caps": 5, "goals": 2 },
+      { "team": "CRO", "from": 2026, "to": 2026, "caps": 9, "goals": 8 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GDJ" }
+  }
+}

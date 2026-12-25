@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Youri Geukens", "given": "Youri", "family": "Geukens" },
+  "born": "1954",
+  "nationality": "BEL",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1980,
+    "mainClub": "c0883-1916",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 118,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 194,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1972", "club": "c1362-1901" },
+      { "season": "1973", "club": "c1362-1901" },
+      { "season": "1974", "club": "c1362-1901" },
+      { "season": "1975", "club": "c1362-1901" },
+      { "season": "1976", "club": "c1362-1901" },
+      { "season": "1977", "club": "c1043-1908" },
+      { "season": "1978", "club": "c1043-1908" },
+      { "season": "1979", "club": "c1043-1908" },
+      { "season": "1980", "club": "c0883-1916" },
+      { "season": "1981", "club": "c0883-1916" },
+      { "season": "1982", "club": "c0883-1916" },
+      { "season": "1983", "club": "c0883-1916" },
+      { "season": "1984", "club": "c0883-1916" },
+      { "season": "1985", "club": "c0883-1916" },
+      { "season": "1986", "club": "c0883-1916" },
+      { "season": "1987", "club": "c0056-1917" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1980, "to": 1980 },
+      { "team": "BEL", "from": 1981, "to": 1981 },
+      { "team": "BEL", "from": 1982, "to": 1982 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VTV" }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Zoltán Nagy", "given": "Zoltán", "family": "Nagy" },
+  "born": "1957",
+  "nationality": "HUN",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1982,
+    "mainClub": "c0161-1906",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1975/76", "club": "c1310-1944" },
+      { "season": "1976/77", "club": "c1310-1944" },
+      { "season": "1977/78", "club": "c1310-1944" },
+      { "season": "1978/79", "club": "c1310-1944" },
+      { "season": "1979/80", "club": "c0161-1906" },
+      { "season": "1980/81", "club": "c0161-1906" },
+      { "season": "1981/82", "club": "c0161-1906" },
+      { "season": "1982/83", "club": "c0161-1906" },
+      { "season": "1983/84", "club": "c0161-1906" },
+      { "season": "1984/85", "club": "c0361-1928" },
+      { "season": "1985/86", "club": "c0361-1928" },
+      { "season": "1986/87", "club": "c0361-1928" },
+      { "season": "1987/88", "club": "c0361-1928" },
+      { "season": "1988/89", "club": "c0161-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "squad": "U21", "from": 1979, "to": 1979 },
+      { "team": "HUN", "squad": "U21", "from": 1980, "to": 1980 },
+      { "team": "HUN", "from": 1981, "to": 1981 },
+      { "team": "HUN", "from": 1982, "to": 1982 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YZQ" }
+  }
+}

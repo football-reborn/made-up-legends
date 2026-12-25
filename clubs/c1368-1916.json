@@ -1,0 +1,17 @@
+{
+  "name": "Slavin",
+  "shortName": "SVI",
+  "country": "MNE",
+  "founded": "1916",
+  "colours": { "primary": "#ecc42a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "ancora" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#efe6d4", "socks": "#ecc42a" },
+      "away": { "shirt": "#efe6d4", "shorts": "#ecc42a", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Valvaria Portuum", "cloneShortName": "VVR" }
+  }
+}

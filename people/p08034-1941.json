@@ -1,0 +1,25 @@
+{
+  "name": { "known": "Otto Kessel", "given": "Otto", "family": "Kessel" },
+  "born": "1941",
+  "nationality": "GER",
+  "coach": {
+    "stature": 99,
+    "formation": "4-5-1",
+    "otherFormations": ["1-2-5-2"],
+    "characteristics": { "mentality": 2, "developing": -1, "motivating": -1 },
+    "spells": [
+      { "team": "c1085-1930", "from": 1978, "to": 1980 },
+      { "team": "c0494-1906", "from": 1981, "to": 1983 },
+      { "team": "c1484-1909", "from": 1984, "to": 1987 },
+      { "team": "c1717-1930", "from": 1987, "to": 1989 },
+      { "team": "c0812-1900", "from": 1991, "to": 1994 },
+      { "team": "c0812-1900", "from": 1994, "to": 1995 },
+      { "team": "c1666-1899", "from": 1996, "to": 1999 },
+      { "team": "c0812-1900", "from": 2006, "to": 2007 },
+      { "team": "c0553-1971" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RUC" }
+  }
+}

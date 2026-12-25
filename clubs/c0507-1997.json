@@ -1,0 +1,17 @@
+{
+  "name": "FC Changzhou",
+  "shortName": "CHN",
+  "country": "CHN",
+  "founded": "1997",
+  "colours": { "primary": "#ecc42a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "gladius" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#1b1712", "socks": "#ecc42a" },
+      "away": { "shirt": "#1b1712", "shorts": "#ecc42a", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Lunanum Montium", "cloneShortName": "ZTO" }
+  }
+}

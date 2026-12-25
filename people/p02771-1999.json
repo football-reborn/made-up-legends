@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Petar Vojvodić", "given": "Petar", "family": "Vojvodić" },
+  "born": "1999",
+  "nationality": "SRB",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c1767-1931",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 194,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2018/19", "clubName": "SC Rosenhof", "apps": 3, "goals": 0 },
+      { "season": "2019/20", "clubName": "SC Rosenhof", "apps": 6, "goals": 0 },
+      { "season": "2020/21", "clubName": "SC Rosenhof", "apps": 31, "goals": 3 },
+      { "season": "2021/22", "clubName": "SC Rosenhof", "apps": 36, "goals": 13 },
+      { "season": "2022/23", "club": "c1767-1931", "apps": 24, "goals": 5 },
+      { "season": "2023/24", "club": "c1767-1931", "apps": 22, "goals": 3 },
+      { "season": "2024/25", "club": "c1767-1931", "apps": 17, "goals": 9 },
+      { "season": "2024/25", "club": "c0019-1899", "apps": 8, "goals": 0 },
+      { "season": "2025/26", "club": "c0019-1899", "apps": 0, "goals": 0 },
+      { "season": "2025/26", "club": "c0647-1905", "apps": 1, "goals": 0 },
+      { "season": "2026/27", "club": "c0647-1905", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "squad": "U19", "from": 2020, "to": 2020 },
+      { "team": "SRB", "squad": "U19", "from": 2021, "to": 2021 },
+      { "team": "SRB", "squad": "U21", "from": 2021, "to": 2021 },
+      { "team": "SRB", "squad": "U21", "from": 2022, "to": 2022 },
+      { "team": "SRB", "from": 2022, "to": 2022, "caps": 0, "goals": 0 },
+      { "team": "SRB", "from": 2023, "to": 2023, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LIH" }
+  }
+}

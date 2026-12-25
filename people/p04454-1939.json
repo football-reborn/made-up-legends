@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Taison Vieira de Sousa", "given": "Taison", "family": "Vieira de Sousa" },
+  "born": "1939",
+  "nationality": "BRA",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1966,
+    "mainClub": "c1831-1924",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1956/57", "club": "c0994-1908" },
+      { "season": "1957/58", "club": "c0994-1908" },
+      { "season": "1958/59", "club": "c0994-1908" },
+      { "season": "1959/60", "club": "c0994-1908" },
+      { "season": "1960/61", "club": "c0994-1908" },
+      { "season": "1961/62", "club": "c0222-1969" },
+      { "season": "1962/63", "club": "c0222-1969" },
+      { "season": "1963/64", "clubName": "Dongtai SC" },
+      { "season": "1964/65", "clubName": "Dongtai SC" },
+      { "season": "1965/66", "clubName": "Dongtai SC" },
+      { "season": "1966/67", "club": "c1831-1924" },
+      { "season": "1967/68", "club": "c1831-1924" },
+      { "season": "1968/69", "club": "c1825-1972" },
+      { "season": "1969/70", "club": "c0994-1908", "apps": 9, "goals": 0 },
+      { "season": "1970/71", "club": "c0360-1921", "apps": 14, "goals": 0 },
+      { "season": "1970/71", "clubName": "FK Fjellholm", "apps": 19, "goals": 1 },
+      { "season": "1971/72", "club": "c1833-1948", "apps": 14, "goals": 0 },
+      { "season": "1972/73", "clubName": "Holbury City" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1960, "to": 1960 },
+      { "team": "BRA", "from": 1961, "to": 1961 },
+      { "team": "BRA", "from": 1962, "to": 1962 },
+      { "team": "BRA", "from": 1963, "to": 1963 },
+      { "team": "BRA", "from": 1964, "to": 1964 },
+      { "team": "BRA", "from": 1965, "to": 1965 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NAX" }
+  }
+}

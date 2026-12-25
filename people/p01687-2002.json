@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Ante Juras-Kos", "given": "Ante", "family": "Juras-Kos" },
+  "born": "2002",
+  "nationality": "CRO",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "CDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2026,
+    "mainClub": "c0553-1971",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 250,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 232,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2021", "clubName": "Alsu Belediyespor", "apps": 8, "goals": 0 },
+      { "season": "2022", "clubName": "Alsu Belediyespor", "apps": 17, "goals": 0 },
+      { "season": "2022/23", "club": "c1700-1885", "apps": 3, "goals": 0 },
+      { "season": "2023/24", "club": "c1700-1885", "apps": 39, "goals": 0 },
+      { "season": "2024/25", "club": "c1512-1898", "apps": 33, "goals": 0 },
+      { "season": "2025/26", "club": "c0553-1971", "apps": 28, "goals": 0 },
+      { "season": "2026/27", "club": "c0553-1971", "apps": 23, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "from": 2024, "to": 2024, "caps": 9, "goals": 3 },
+      { "team": "CRO", "from": 2025, "to": 2025, "caps": 13, "goals": 0 },
+      { "team": "CRO", "from": 2026, "to": 2026, "caps": 11, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PRG" }
+  }
+}

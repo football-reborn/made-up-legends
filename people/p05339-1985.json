@@ -1,0 +1,142 @@
+{
+  "name": { "known": "Daniele Pieraccini", "given": "Daniele", "family": "Pieraccini" },
+  "born": "1985",
+  "nationality": "ITA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "CFW", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2011,
+    "mainClub": "c1057-1949",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 232,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 137,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 250,
+        "agility": 232,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 250,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 232,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2003/04", "clubName": "Desportivo Gouoso", "apps": 5, "goals": 0 },
+      { "season": "2004/05", "clubName": "Desportivo Gouoso", "apps": 9, "goals": 0 },
+      { "season": "2004/05", "club": "c1059-1922", "apps": 2, "goals": 0 },
+      { "season": "2005/06", "club": "c1059-1922", "apps": 2, "goals": 0 },
+      { "season": "2006/07", "club": "c1059-1922", "apps": 7, "goals": 0 },
+      { "season": "2007/08", "club": "c1059-1922", "apps": 20, "goals": 0 },
+      { "season": "2008/09", "club": "c1059-1922", "apps": 2, "goals": 0 },
+      { "season": "2008/09", "club": "c1062-1926", "apps": 12, "goals": 0 },
+      { "season": "2009/10", "club": "c1057-1949", "apps": 27, "goals": 0 },
+      { "season": "2010/11", "club": "c1057-1949", "apps": 22, "goals": 1 },
+      { "season": "2011/12", "club": "c1057-1949", "apps": 24, "goals": 2 },
+      { "season": "2012/13", "club": "c1057-1949", "apps": 25, "goals": 3 },
+      { "season": "2013/14", "club": "c1057-1949", "apps": 12, "goals": 1 },
+      { "season": "2014/15", "club": "c1831-1924", "apps": 10, "goals": 0 },
+      { "season": "2015/16", "clubName": "Ras Rimal Club", "apps": 30, "goals": 3 },
+      { "season": "2016/17", "club": "c1827-1901", "apps": 10, "goals": 0 },
+      { "season": "2017/18", "club": "c0357-1966", "apps": 25, "goals": 3 },
+      { "season": "2018/19", "club": "c0357-1966", "apps": 14, "goals": 1 },
+      { "season": "2019/20", "club": "c0512-1903", "apps": 7, "goals": 0 },
+      { "season": "2020/21", "club": "c0512-1903", "apps": 5, "goals": 1 },
+      { "season": "2020/21", "club": "c0604-1949", "apps": 24, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "ITA", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "ITA", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "ITA", "from": 2010, "to": 2010, "caps": 3, "goals": 0 },
+      { "team": "ITA", "from": 2011, "to": 2011, "caps": 2, "goals": 0 },
+      { "team": "ITA", "from": 2012, "to": 2012, "caps": 4, "goals": 0 },
+      { "team": "ITA", "from": 2013, "to": 2013, "caps": 1, "goals": 0 },
+      { "team": "ITA", "from": 2014, "to": 2014, "caps": 0, "goals": 0 },
+      { "team": "ITA", "from": 2015, "to": 2015, "caps": 2, "goals": 1 },
+      { "team": "ITA", "from": 2016, "to": 2016, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HYO" }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Michael Petersmann", "given": "Michael", "family": "Petersmann" },
+  "born": "1947",
+  "nationality": "GER",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1973,
+    "mainClub": "c0370-1909",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1965/66", "club": "c0241-1952", "apps": 6, "goals": 2 },
+      { "season": "1966/67", "club": "c0263-1985", "apps": 36, "goals": 5 },
+      { "season": "1967/68", "club": "c0263-1985", "apps": 34, "goals": 2 },
+      { "season": "1967/68", "club": "c0132-1895", "apps": 0, "goals": 0 },
+      { "season": "1968/69", "club": "c0263-1985", "apps": 30, "goals": 5 },
+      { "season": "1968/69", "club": "c0132-1895", "apps": 6, "goals": 1 },
+      { "season": "1969/70", "club": "c0132-1895", "apps": 34, "goals": 0 },
+      { "season": "1970/71", "club": "c0132-1895", "apps": 32, "goals": 0 },
+      { "season": "1971/72", "club": "c0132-1895", "apps": 38, "goals": 4 },
+      { "season": "1972/73", "club": "c0370-1909", "apps": 38, "goals": 4 },
+      { "season": "1973/74", "club": "c0370-1909", "apps": 37, "goals": 3 },
+      { "season": "1974/75", "club": "c0370-1909", "apps": 37, "goals": 3 },
+      { "season": "1975/76", "club": "c0370-1909", "apps": 34, "goals": 3 },
+      { "season": "1976/77", "club": "c0370-1909", "apps": 36, "goals": 3 },
+      { "season": "1977/78", "club": "c0370-1909", "apps": 28, "goals": 2 },
+      { "season": "1978/79", "club": "c0370-1909", "apps": 32, "goals": 5 },
+      { "season": "1979/80", "club": "c0370-1909", "apps": 28, "goals": 4 },
+      { "season": "1980/81", "club": "c0370-1909", "apps": 24, "goals": 0 },
+      { "season": "1980/81", "club": "c0647-1905", "apps": 14, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "from": 1972, "to": 1972, "caps": 4, "goals": 0 },
+      { "team": "GER", "from": 1973, "to": 1973, "caps": 3, "goals": 0 },
+      { "team": "GER", "from": 1974, "to": 1974, "caps": 3, "goals": 1 },
+      { "team": "GER", "from": 1975, "to": 1975, "caps": 1, "goals": 1 },
+      { "team": "GER", "from": 1976, "to": 1976, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XWG" }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Ellyes Mejri", "given": "Ellyes", "family": "Mejri" },
+  "born": "1989",
+  "nationality": "TUN",
+  "appearance": { "height": 167 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2015,
+    "mainClub": "c1782-1950",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 213,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 250,
+        "leadership": 156,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 175,
+        "versatility": 232,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2007/08", "club": "c1586-1899" },
+      { "season": "2007/08", "clubName": "Zovesa Rovers" },
+      { "season": "2008/09", "club": "c1586-1899" },
+      { "season": "2009/10", "club": "c1586-1899" },
+      { "season": "2010/11", "club": "c1586-1899" },
+      { "season": "2011/12", "club": "c1586-1899" },
+      { "season": "2012/13", "club": "c1586-1899" },
+      { "season": "2013/14", "club": "c1586-1899" },
+      { "season": "2014/15", "club": "c1782-1950" },
+      { "season": "2015/16", "club": "c1782-1950" },
+      { "season": "2016/17", "clubName": "Sportul Bisia" }
+    ],
+    "nationalTeam": [
+      { "team": "TUN", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LCU" }
+  }
+}

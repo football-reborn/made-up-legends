@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Theodoros Kostakis", "given": "Theodoros", "family": "Kostakis" },
+  "born": "1987",
+  "nationality": "GRE",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2013,
+    "mainClub": "c1677-1931",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 213,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 232,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2004", "club": "c1677-1931" },
+      { "season": "2005", "club": "c1677-1931" },
+      { "season": "2006", "club": "c1677-1931" },
+      { "season": "2007", "club": "c1677-1931" },
+      { "season": "2008", "club": "c1677-1931" },
+      { "season": "2009", "club": "c1677-1931" },
+      { "season": "2010", "club": "c1677-1931" },
+      { "season": "2011", "club": "c1677-1931" },
+      { "season": "2012", "club": "c1677-1931" },
+      { "season": "2013", "club": "c1677-1931" },
+      { "season": "2014", "club": "c1677-1931" },
+      { "season": "2018", "club": "c1706-1910", "apps": 44, "goals": 1 },
+      { "season": "2019", "club": "c1677-1931", "apps": 30, "goals": 1 },
+      { "season": "2020", "club": "c1441-1944" },
+      { "season": "2020", "club": "c0650-1929", "apps": 25, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "from": 2009, "to": 2009 },
+      { "team": "GRE", "from": 2010, "to": 2010 },
+      { "team": "GRE", "from": 2011, "to": 2011 },
+      { "team": "GRE", "from": 2012, "to": 2012 },
+      { "team": "GRE", "from": 2013, "to": 2013 },
+      { "team": "GRE", "from": 2014, "to": 2014 },
+      { "team": "GRE", "from": 2015, "to": 2015 },
+      { "team": "GRE", "from": 2016, "to": 2016 },
+      { "team": "GRE", "from": 2017, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KNP" }
+  }
+}

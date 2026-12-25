@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Eric Moerman", "given": "Eric", "family": "Moerman" },
+  "born": "1994",
+  "nationality": "NGA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2020,
+    "mainClub": "c0345-1930",
+    "categories": {
+      "technical": 42,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 156,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 42,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 156,
+        "aerialCommand": 175,
+        "oneOnOnes": 156,
+        "gkPositioning": 194,
+        "distribution": 118,
+        "sweeping": 118,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c0772-1931", "apps": 13, "goals": 0, "conceded": 13 },
+      { "season": "2016/17", "club": "c0376-1907", "apps": 1, "goals": 0, "conceded": 2 },
+      { "season": "2017/18", "club": "c0772-1931", "apps": 28, "goals": 0, "conceded": 34 },
+      { "season": "2017/18", "club": "c0376-1907", "apps": 1, "goals": 0, "conceded": 2 },
+      { "season": "2018/19", "club": "c0371-1915", "apps": 33, "goals": 0, "conceded": 42 },
+      { "season": "2019/20", "club": "c0764-1922", "apps": 11, "goals": 0, "conceded": 8 },
+      { "season": "2020/21", "club": "c0764-1922", "apps": 8, "goals": 0, "conceded": 13 },
+      { "season": "2021/22", "club": "c0274-1945", "apps": 33, "goals": 0, "conceded": 25 },
+      { "season": "2022/23", "club": "c0274-1945", "apps": 28, "goals": 0, "conceded": 48 },
+      { "season": "2023/24", "club": "c0345-1930", "apps": 16, "goals": 0, "conceded": 22 },
+      { "season": "2024/25", "club": "c0345-1930", "apps": 26, "goals": 0, "conceded": 18 },
+      { "season": "2025/26", "club": "c0269-1925" },
+      { "season": "2026/27", "club": "c0269-1925" }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "squad": "U16", "from": 2013, "to": 2013 },
+      { "team": "NGA", "squad": "U17", "from": 2013, "to": 2013 },
+      { "team": "NGA", "squad": "U17", "from": 2014, "to": 2014 },
+      { "team": "NGA", "squad": "U18", "from": 2014, "to": 2014 },
+      { "team": "NGA", "squad": "U18", "from": 2015, "to": 2015 },
+      { "team": "NGA", "squad": "U19", "from": 2015, "to": 2015 },
+      { "team": "NGA", "squad": "U20", "from": 2017, "to": 2017 },
+      { "team": "NGA", "from": 2024, "to": 2024, "caps": 4, "goals": 0, "conceded": 1 },
+      { "team": "NGA", "from": 2025, "to": 2025, "caps": 7, "goals": 0, "conceded": 7 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TUL" }
+  }
+}

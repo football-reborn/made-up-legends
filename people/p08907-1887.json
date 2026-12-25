@@ -1,0 +1,23 @@
+{
+  "name": { "known": "Rod Henderson", "given": "Rod", "family": "Henderson" },
+  "born": "1887",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "formation": "2-3-5",
+    "otherFormations": ["2-3-2-3", "3-2-2-3"],
+    "characteristics": { "mentality": 5, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "team": "c1717-1930", "from": 1931, "to": 1932 },
+      { "teamName": "Sporting Yanggol", "from": 1934, "to": 1935 },
+      { "team": "c0979-1927", "from": 1935, "to": 1940 },
+      { "team": "c0019-1899", "from": 1940, "to": 1941 },
+      { "team": "c1265-1905", "from": 1943, "to": 1947 },
+      { "team": "c0018-1943", "from": 1948, "to": 1954 },
+      { "team": "ITA", "from": 1955, "to": 1957 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HDS" }
+  }
+}

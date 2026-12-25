@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Harrison Joshua", "given": "Harrison", "family": "Joshua" },
+  "born": "1991",
+  "nationality": "GHA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2017,
+    "mainClub": "c1093-1953",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c1093-1953" },
+      { "season": "2009/10", "club": "c1093-1953" },
+      { "season": "2010/11", "club": "c1093-1953" },
+      { "season": "2011/12", "club": "c1093-1953" },
+      { "season": "2012/13", "club": "c1093-1953" },
+      { "season": "2013/14", "club": "c1194-1904", "apps": 4, "goals": 0 },
+      { "season": "2014/15", "clubName": "Târova" },
+      { "season": "2015/16", "club": "c1093-1953" },
+      { "season": "2016/17", "club": "c1093-1953" },
+      { "season": "2017/18", "club": "c1093-1953" },
+      { "season": "2018/19", "club": "c1093-1953" },
+      { "season": "2019/20", "club": "c1093-1953" },
+      { "season": "2020/21", "club": "c1093-1953" },
+      { "season": "2021/22", "club": "c1093-1953" },
+      { "season": "2022/23", "club": "c0547-1943" },
+      { "season": "2023/24", "club": "c0547-1943" }
+    ],
+    "nationalTeam": [
+      { "team": "GHA", "from": 2017, "to": 2017 },
+      { "team": "GHA", "from": 2018, "to": 2018 },
+      { "team": "GHA", "from": 2019, "to": 2019 },
+      { "team": "GHA", "from": 2020, "to": 2020 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WBR" }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Hernán Ricotti", "given": "Hernán", "family": "Ricotti" },
+  "born": "1955",
+  "nationality": "ARG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1980,
+    "mainClub": "c0333-1949",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1974/75", "club": "c1668-1919" },
+      { "season": "1974", "club": "c1260-2004" },
+      { "season": "1975", "club": "c1260-2004" },
+      { "season": "1975", "club": "c0801-1947" },
+      { "season": "1976", "club": "c0801-1947", "apps": 28, "goals": 2 },
+      { "season": "1977", "club": "c0801-1947", "apps": 21, "goals": 0 },
+      { "season": "1977", "club": "c0201-1999", "apps": 1, "goals": 0 },
+      { "season": "1978", "club": "c0801-1947", "apps": 9, "goals": 0 },
+      { "season": "1978", "club": "c0763-1947", "apps": 16, "goals": 0 },
+      { "season": "1979", "club": "c0333-1949", "apps": 25, "goals": 4 },
+      { "season": "1980", "club": "c0333-1949", "apps": 30, "goals": 2 },
+      { "season": "1981", "club": "c0333-1949", "apps": 27, "goals": 0 },
+      { "season": "1982", "club": "c0333-1949", "apps": 33, "goals": 3 },
+      { "season": "1982/83", "club": "c0912-1900", "apps": 22, "goals": 0 },
+      { "season": "1983/84", "club": "c0912-1900", "apps": 4, "goals": 0 },
+      { "season": "1985/86", "club": "c0912-1900", "apps": 31, "goals": 0 },
+      { "season": "1986/87", "club": "c0912-1900", "apps": 26, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1983, "to": 1983, "caps": 8, "goals": 0 },
+      { "team": "ARG", "from": 1984, "to": 1984, "caps": 4, "goals": 0 },
+      { "team": "ARG", "from": 1985, "to": 1985, "caps": 3, "goals": 0 },
+      { "team": "ARG", "from": 1986, "to": 1986, "caps": 2, "goals": 0 },
+      { "team": "ARG", "from": 1988, "to": 1988, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LTK" }
+  }
+}

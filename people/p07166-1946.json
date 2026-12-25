@@ -1,0 +1,21 @@
+{
+  "name": { "known": "Michael Stuart", "given": "Michael", "family": "Stuart" },
+  "born": "1946",
+  "nationality": "ENG",
+  "coach": {
+    "stature": 137,
+    "formation": "4-4-1-1",
+    "otherFormations": ["3-5-2"],
+    "characteristics": { "mentality": 3, "developing": 1, "motivating": -1 },
+    "spells": [
+      { "team": "c0314-1874", "from": 1985, "to": 1988 },
+      { "team": "c1241-1862", "from": 1988, "to": 1993 },
+      { "team": "c0314-1874", "from": 1996, "to": 1996, "caretaker": true },
+      { "team": "c1587-1889", "from": 1996, "to": 1997 },
+      { "team": "IRL", "from": 1997, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PEW" }
+  }
+}

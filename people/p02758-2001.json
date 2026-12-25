@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Moussa Mbacke", "given": "Moussa", "family": "Mbacke" },
+  "born": "2001",
+  "nationality": "SEN",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "c1512-1898",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2019/20", "clubName": "Ethnikos Neochori", "apps": 2, "goals": 1 },
+      { "season": "2019/20", "club": "c1512-1898", "apps": 3, "goals": 0 },
+      { "season": "2020/21", "club": "c1512-1898", "apps": 12, "goals": 0 },
+      { "season": "2021/22", "club": "c0630-1886", "apps": 14, "goals": 1 },
+      { "season": "2021/22", "clubName": "Polisportiva Gavisate", "apps": 5, "goals": 4 },
+      { "season": "2022/23", "club": "c0630-1886", "apps": 21, "goals": 1 },
+      { "season": "2022/23", "clubName": "Polisportiva Gavisate", "apps": 1, "goals": 0 },
+      { "season": "2023/24", "club": "c0423-1903", "apps": 30, "goals": 9 },
+      { "season": "2024/25", "club": "c0423-1903", "apps": 22, "goals": 5 },
+      { "season": "2025/26", "club": "c1738-1907", "apps": 27, "goals": 7 },
+      { "season": "2025/26", "club": "c0194-1948", "apps": 14, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "SEN", "squad": "U16", "from": 2016, "to": 2016 },
+      { "team": "SEN", "squad": "U16", "from": 2017, "to": 2017 },
+      { "team": "SEN", "squad": "U17", "from": 2017, "to": 2017 },
+      { "team": "SEN", "squad": "U17", "from": 2018, "to": 2018 },
+      { "team": "SEN", "squad": "U19", "from": 2018, "to": 2018 },
+      { "team": "SEN", "squad": "U18", "from": 2019, "to": 2019 },
+      { "team": "SEN", "from": 2024, "to": 2024, "caps": 3, "goals": 0 },
+      { "team": "SEN", "from": 2025, "to": 2025, "caps": 3, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TFN" }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Frank Kaci", "given": "Frank", "family": "Kaci" },
+  "born": "1991",
+  "nationality": "FRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2017,
+    "mainClub": "c1844-1928",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2016", "club": "c0469-1911", "apps": 1, "goals": 0 },
+      { "season": "2017", "club": "c0469-1911", "apps": 0, "goals": 0 },
+      { "season": "2018", "clubName": "Atletico Moraago", "apps": 22, "goals": 7 },
+      { "season": "2019", "clubName": "Atletico Moraago", "apps": 0, "goals": 0 },
+      { "season": "2020", "clubName": "Progresul Dumbcea", "apps": 30, "goals": 24 },
+      { "season": "2021", "clubName": "Progresul Dumbcea", "apps": 35, "goals": 9 },
+      { "season": "2022", "clubName": "Progresul Dumbcea", "apps": 1, "goals": 1 },
+      { "season": "2023", "club": "c0243-1918", "apps": 31, "goals": 28 },
+      { "season": "2024", "club": "c1844-1928", "apps": 12, "goals": 3 },
+      { "season": "2025", "club": "c0243-1918", "apps": 10, "goals": 5 },
+      { "season": "2026", "club": "c0243-1918", "apps": 7, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 2023, "to": 2023, "caps": 9, "goals": 0 },
+      { "team": "FRA", "from": 2024, "to": 2024, "caps": 3, "goals": 2 },
+      { "team": "FRA", "from": 2025, "to": 2025, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YMM" }
+  }
+}

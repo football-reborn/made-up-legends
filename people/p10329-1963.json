@@ -1,0 +1,114 @@
+{
+  "name": { "known": "Arjen Brummel", "given": "Arjen", "family": "Brummel" },
+  "born": "1963",
+  "nationality": "NED",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1989,
+    "mainClub": "c0370-1909",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 175,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 61,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 99,
+        "agility": 156,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 213,
+        "handling": 175,
+        "parrying": 213,
+        "aerialCommand": 194,
+        "oneOnOnes": 175,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 118,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1983/84", "club": "c0371-1915" },
+      { "season": "1984/85", "club": "c0371-1915" },
+      { "season": "1985/86", "club": "c0371-1915" },
+      { "season": "1986/87", "club": "c0371-1915" },
+      { "season": "1987/88", "club": "c0371-1915" },
+      { "season": "1988/89", "club": "c0371-1915" },
+      { "season": "1989/90", "club": "c1492-1918", "apps": 38, "goals": 0 },
+      { "season": "1990/91", "club": "c0370-1909" },
+      { "season": "1991/92", "club": "c0370-1909" },
+      { "season": "1992/93", "club": "c0370-1909" },
+      { "season": "1993/94", "club": "c0370-1909" },
+      { "season": "1994/95", "club": "c0370-1909" },
+      { "season": "1995/96", "club": "c1252-1910" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PDR" }
+  }
+}

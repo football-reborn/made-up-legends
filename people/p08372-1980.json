@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Harrison Salisu", "given": "Harrison", "family": "Salisu" },
+  "born": "1980",
+  "nationality": "GHA",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2006,
+    "mainClub": "c0270-1925",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1999", "club": "c0270-1925" },
+      { "season": "2000", "club": "c0270-1925" },
+      { "season": "2001", "club": "c0270-1925" },
+      { "season": "2002", "club": "c0270-1925" },
+      { "season": "2003", "club": "c0270-1925" },
+      { "season": "2003", "club": "c0467-1896" },
+      { "season": "2004", "club": "c0467-1896" },
+      { "season": "2005", "club": "c0467-1896" },
+      { "season": "2006", "club": "c0467-1896" },
+      { "season": "2007", "club": "c0467-1896" },
+      { "season": "2008", "club": "c0270-1925" },
+      { "season": "2009", "club": "c0270-1925" },
+      { "season": "2010", "club": "c0270-1925" },
+      { "season": "2011", "club": "c0270-1925" },
+      { "season": "2012", "club": "c0270-1925" }
+    ],
+    "nationalTeam": [
+      { "team": "GHA", "from": 2001, "to": 2001 },
+      { "team": "GHA", "from": 2002, "to": 2002 },
+      { "team": "GHA", "from": 2003, "to": 2003 },
+      { "team": "GHA", "from": 2004, "to": 2004 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "COF" }
+  }
+}

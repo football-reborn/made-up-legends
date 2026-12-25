@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Ivo Llapashtica", "given": "Ivo", "family": "Llapashtica" },
+  "born": "1971",
+  "nationality": "SUI",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 1997,
+    "mainClub": "c0457-1947",
+    "categories": {
+      "technical": 194,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 232,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 175,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1991/92", "club": "c1692-1879", "apps": 38, "goals": 0 },
+      { "season": "1992/93", "club": "c1692-1879", "apps": 37, "goals": 0 },
+      { "season": "1993/94", "club": "c1692-1879", "apps": 32, "goals": 0 },
+      { "season": "1994/95", "club": "c0464-1924", "apps": 5, "goals": 0 },
+      { "season": "1994/95", "club": "c0457-1947", "apps": 17, "goals": 1 },
+      { "season": "1996/97", "club": "c0457-1947", "apps": 35, "goals": 0 },
+      { "season": "1997/98", "club": "c0457-1947", "apps": 38, "goals": 1 },
+      { "season": "1998/99", "club": "c0457-1947", "apps": 38, "goals": 1 },
+      { "season": "1999/00", "club": "c0457-1947", "apps": 19, "goals": 0 },
+      { "season": "2000/01", "club": "c0457-1947", "apps": 33, "goals": 1 },
+      { "season": "2001/02", "club": "c0457-1947", "apps": 30, "goals": 1 },
+      { "season": "2002/03", "club": "c0457-1947", "apps": 35, "goals": 0 },
+      { "season": "2003/04", "club": "c0457-1947", "apps": 18, "goals": 0 },
+      { "season": "2004/05", "club": "c0895-1889", "apps": 11, "goals": 0 },
+      { "season": "2011/12", "club": "c1692-1879", "apps": 3, "goals": 0 },
+      { "season": "2012/13", "club": "c1692-1879", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SUI", "squad": "U21", "from": 1991, "to": 1991 },
+      { "team": "SUI", "squad": "U21", "from": 1992, "to": 1992 },
+      { "team": "SUI", "squad": "U21", "from": 1993, "to": 1993 },
+      { "team": "SUI", "from": 1991, "to": 1991, "caps": 2, "goals": 0 },
+      { "team": "SUI", "from": 1992, "to": 1992, "caps": 2, "goals": 0 },
+      { "team": "SUI", "from": 1993, "to": 1993, "caps": 3, "goals": 0 },
+      { "team": "SUI", "from": 1994, "to": 1994, "caps": 0, "goals": 0 },
+      { "team": "SUI", "from": 1995, "to": 1995 },
+      { "team": "SUI", "from": 1996, "to": 1996 },
+      { "team": "SUI", "from": 1997, "to": 1997 },
+      { "team": "SUI", "from": 1998, "to": 1998 },
+      { "team": "SUI", "from": 1999, "to": 1999, "caps": 4, "goals": 0 },
+      { "team": "SUI", "from": 2000, "to": 2000 },
+      { "team": "SUI", "from": 2001, "to": 2001, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "DZE" }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Vilmos Bárány", "given": "Vilmos", "family": "Bárány" },
+  "born": "1947",
+  "nationality": "HUN",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1973,
+    "mainClub": "c0667-1930",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 232,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1964", "clubName": "Nadi Tell Baida" },
+      { "season": "1965", "clubName": "Nadi Tell Baida" },
+      { "season": "1966", "clubName": "Nadi Tell Baida" },
+      { "season": "1967", "clubName": "Nadi Tell Baida" },
+      { "season": "1968", "clubName": "Nadi Tell Baida" },
+      { "season": "1969", "clubName": "Nadi Tell Baida" },
+      { "season": "1969", "club": "c1410-1918" },
+      { "season": "1970", "club": "c1410-1918" },
+      { "season": "1971", "club": "c1410-1918" },
+      { "season": "1971", "club": "c0667-1930" },
+      { "season": "1972", "club": "c0667-1930" },
+      { "season": "1973", "club": "c0667-1930" },
+      { "season": "1974", "club": "c0667-1930" },
+      { "season": "1975", "club": "c0667-1930" },
+      { "season": "1976", "club": "c0667-1930" },
+      { "season": "1977", "club": "c0667-1930" },
+      { "season": "1978", "club": "c0667-1930" },
+      { "season": "1979", "club": "c0667-1930" }
+    ],
+    "nationalTeam": [
+      { "team": "HUN", "from": 1971, "to": 1971 },
+      { "team": "HUN", "from": 1972, "to": 1972 },
+      { "team": "HUN", "from": 1973, "to": 1973 },
+      { "team": "HUN", "from": 1974, "to": 1974 },
+      { "team": "HUN", "from": 1975, "to": 1975 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HOV" }
+  }
+}

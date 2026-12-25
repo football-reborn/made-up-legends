@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Argel da Silva", "given": "Argel", "family": "da Silva" },
+  "born": "1986",
+  "nationality": "BRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2011,
+    "mainClub": "c0216-1939",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2003/04", "clubName": "VV Veenloo" },
+      { "season": "2004/05", "clubName": "VV Veenloo" },
+      { "season": "2005/06", "clubName": "VV Veenloo" },
+      { "season": "2006/07", "clubName": "VV Veenloo" },
+      { "season": "2006/07", "clubName": "FC Hwanae", "apps": 10, "goals": 0 },
+      { "season": "2007/08", "clubName": "VV Veenloo" },
+      { "season": "2007/08", "clubName": "Viktoria Grünbach", "apps": 13, "goals": 0 },
+      { "season": "2008/09", "clubName": "VV Veenloo" },
+      { "season": "2009", "club": "c0943-1920" },
+      { "season": "2010", "club": "c0943-1920" },
+      { "season": "2010", "club": "c1145-1928" },
+      { "season": "2011", "club": "c1145-1928" },
+      { "season": "2011", "clubName": "Górnik Kamovo" },
+      { "season": "2012", "clubName": "Górnik Kamovo" },
+      { "season": "2012/13", "club": "c1396-1937", "apps": 10, "goals": 0 },
+      { "season": "2012/13", "club": "c0216-1939" },
+      { "season": "2013/14", "club": "c0216-1939" },
+      { "season": "2013/14", "club": "c1225-1931" },
+      { "season": "2014/15", "club": "c1226-1914" },
+      { "season": "2015/16", "club": "c1226-1914" },
+      { "season": "2016/17", "club": "c1226-1914" },
+      { "season": "2016/17", "clubName": "Eintracht Schönheim" },
+      { "season": "2017/18", "club": "c1226-1914" },
+      { "season": "2018/19", "club": "c1226-1914" },
+      { "season": "2018/19", "club": "c1416-1941" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2012, "to": 2012, "caps": 3, "goals": 1 },
+      { "team": "BRA", "from": 2013, "to": 2013, "caps": 10, "goals": 1 },
+      { "team": "BRA", "from": 2014, "to": 2014, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OCN" }
+  }
+}

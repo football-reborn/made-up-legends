@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Hugo Swart", "given": "Hugo", "family": "Swart" },
+  "born": "1969",
+  "nationality": "NED",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 2 },
+      { "position": "CAM", "level": 3 },
+      { "position": "RAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1995,
+    "mainClub": "c0221-1912",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 250,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1988", "club": "c0221-1912", "apps": 18, "goals": 3 },
+      { "season": "1989", "club": "c0221-1912", "apps": 14, "goals": 2 },
+      { "season": "1990", "club": "c0221-1912", "apps": 0, "goals": 0 },
+      { "season": "1990", "clubName": "Pro Caldetino", "apps": 10, "goals": 1 },
+      { "season": "1991", "club": "c0221-1912", "apps": 8, "goals": 0 },
+      { "season": "1992", "club": "c0221-1912", "apps": 17, "goals": 8 },
+      { "season": "1993", "club": "c0221-1912", "apps": 13, "goals": 7 },
+      { "season": "1994", "club": "c0221-1912", "apps": 21, "goals": 5 },
+      { "season": "1995", "club": "c0221-1912", "apps": 0, "goals": 0 },
+      { "season": "1995/96", "club": "c0254-1920", "apps": 30, "goals": 11 },
+      { "season": "1996", "club": "c1101-1911", "apps": 10, "goals": 5 },
+      { "season": "1997", "club": "c1101-1911", "apps": 26, "goals": 9 },
+      { "season": "1998", "club": "c0690-1915", "apps": 28, "goals": 21 },
+      { "season": "1999", "club": "c0690-1915", "apps": 0, "goals": 0 },
+      { "season": "1999", "club": "c0691-1900", "apps": 16, "goals": 4 },
+      { "season": "2000", "club": "c0691-1900", "apps": 19, "goals": 4 },
+      { "season": "2001", "club": "c0690-1915", "apps": 24, "goals": 12 },
+      { "season": "2001", "club": "c0691-1900", "apps": 0, "goals": 0 },
+      { "season": "2001/02", "club": "c1829-1972", "apps": 14, "goals": 4 },
+      { "season": "2002/03", "club": "c1829-1972", "apps": 32, "goals": 14 },
+      { "season": "2004", "club": "c1836-1916", "apps": 25, "goals": 10 },
+      { "season": "2005", "club": "c0462-1929", "apps": 8, "goals": 4 },
+      { "season": "2006", "clubName": "Virtus Dornatino", "apps": 0, "goals": 0 },
+      { "season": "2007", "clubName": "Sportul Dumbiu" },
+      { "season": "2008", "clubName": "Ertepegücü" },
+      { "season": "2009", "clubName": "Polonia Zlatov" },
+      { "season": "2009", "clubName": "SC Erlenheim" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1993, "to": 1993, "caps": 2, "goals": 0 },
+      { "team": "NED", "from": 1994, "to": 1994, "caps": 6, "goals": 2 },
+      { "team": "NED", "from": 1995, "to": 1995, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MTX" }
+  }
+}

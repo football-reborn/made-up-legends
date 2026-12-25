@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Sef van der Steen", "given": "Sef", "family": "van der Steen" },
+  "born": "1926",
+  "nationality": "NED",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 4 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 1951,
+    "mainClub": "c1120-1989",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 250,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1947/48", "clubName": "Olympique Fontainebourg" },
+      { "season": "1948/49", "clubName": "Olympique Fontainebourg" },
+      { "season": "1949/50", "club": "c1120-1989", "apps": 24, "goals": 4 },
+      { "season": "1950/51", "club": "c1120-1989", "apps": 29, "goals": 5 },
+      { "season": "1951/52", "club": "c1120-1989", "apps": 33, "goals": 21 },
+      { "season": "1952/53", "club": "c1120-1989", "apps": 31, "goals": 27 },
+      { "season": "1953/54", "club": "c0251-1913" },
+      { "season": "1954/55", "club": "c0251-1913" },
+      { "season": "1955/56", "club": "c0251-1913" },
+      { "season": "1956/57", "club": "c0464-1924", "apps": 35, "goals": 13 },
+      { "season": "1957/58", "club": "c0464-1924", "apps": 38, "goals": 8 },
+      { "season": "1958/59", "club": "c0464-1924", "apps": 30, "goals": 6 },
+      { "season": "1959/60", "club": "c0464-1924", "apps": 15, "goals": 1 },
+      { "season": "1960/61", "club": "c0367-1979", "apps": 37, "goals": 9 },
+      { "season": "1961/62", "club": "c0367-1979", "apps": 34, "goals": 5 },
+      { "season": "1962/63", "club": "c0367-1979", "apps": 35, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1951, "to": 1951, "caps": 1, "goals": 0 },
+      { "team": "NED", "from": 1952, "to": 1952, "caps": 1, "goals": 1 },
+      { "team": "NED", "from": 1953, "to": 1953, "caps": 2, "goals": 1 },
+      { "team": "NED", "from": 1954, "to": 1954, "caps": 3, "goals": 1 },
+      { "team": "NED", "from": 1955, "to": 1955, "caps": 7, "goals": 4 },
+      { "team": "NED", "from": 1956, "to": 1956, "caps": 3, "goals": 0 },
+      { "team": "NED", "from": 1957, "to": 1957, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RFF" }
+  }
+}

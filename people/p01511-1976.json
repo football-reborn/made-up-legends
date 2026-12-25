@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Tomáš Vyskočil", "given": "Tomáš", "family": "Vyskočil" },
+  "born": "1976",
+  "nationality": "CZE",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2003,
+    "mainClub": "c1269-1909",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "c0173-1905", "apps": 30, "goals": 4 },
+      { "season": "1999/00", "club": "c0173-1905", "apps": 34, "goals": 0 },
+      { "season": "2000/01", "club": "c0173-1905", "apps": 21, "goals": 0 },
+      { "season": "2001/02", "club": "c0173-1905", "apps": 31, "goals": 2 },
+      { "season": "2002/03", "club": "c1269-1909", "apps": 31, "goals": 1 },
+      { "season": "2003/04", "club": "c1269-1909", "apps": 17, "goals": 0 },
+      { "season": "2004/05", "club": "c1269-1909", "apps": 21, "goals": 0 },
+      { "season": "2005/06", "club": "c1269-1909", "apps": 14, "goals": 0 },
+      { "season": "2006/07", "club": "c0171-1885", "apps": 34, "goals": 0 },
+      { "season": "2007/08", "club": "c0171-1885", "apps": 9, "goals": 0 },
+      { "season": "2008/09", "club": "c0171-1885", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2001, "to": 2001 },
+      { "team": "CZE", "from": 2002, "to": 2002 },
+      { "team": "CZE", "from": 2003, "to": 2003 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PEM" }
+  }
+}

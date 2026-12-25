@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Salih Ölçer", "given": "Salih", "family": "Ölçer" },
+  "born": "1991",
+  "nationality": "TUR",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2017,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 175,
+        "strength": 250,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2011/12", "club": "c0772-1931" },
+      { "season": "2011/12", "club": "c0376-1907" },
+      { "season": "2012/13", "club": "c0772-1931" },
+      { "season": "2012/13", "club": "c0376-1907" },
+      { "season": "2013/14", "club": "c0376-1907" },
+      { "season": "2014/15", "club": "c0376-1907" },
+      { "season": "2015/16", "club": "c0376-1907" },
+      { "season": "2016/17", "club": "c0766-1920" },
+      { "season": "2017/18", "club": "c0766-1920" },
+      { "season": "2018/19", "club": "c0766-1920" },
+      { "season": "2019/20", "club": "c0264-1921" },
+      { "season": "2020/21", "club": "c0264-1921" },
+      { "season": "2021/22", "club": "c0264-1921" },
+      { "season": "2022/23", "club": "c0264-1921" }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "squad": "U18", "from": 2010, "to": 2010 },
+      { "team": "TUR", "squad": "U21", "from": 2012, "to": 2012 },
+      { "team": "TUR", "squad": "U21", "from": 2013, "to": 2013 },
+      { "team": "TUR", "from": 2013, "to": 2013 },
+      { "team": "TUR", "squad": "U23", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TDW" }
+  }
+}

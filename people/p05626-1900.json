@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Steven Williams", "given": "Steven", "family": "Williams" },
+  "born": "1900",
+  "nationality": "SCO",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1929,
+    "mainClub": "c0898-1928",
+    "categories": {
+      "technical": 61,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 42,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 118,
+        "crossing": 61,
+        "heading": 80,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 42,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 175,
+        "parrying": 213,
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 137,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 61,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 194,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1917", "club": "c1621-1942" },
+      { "season": "1918", "club": "c1621-1942" },
+      { "season": "1919", "club": "c1621-1942" },
+      { "season": "1920", "club": "c1621-1942" },
+      { "season": "1921", "club": "c1621-1942" },
+      { "season": "1922/23", "club": "c1621-1942" },
+      { "season": "1923/24", "club": "c1621-1942" },
+      { "season": "1924/25", "club": "c1621-1942" },
+      { "season": "1925/26", "club": "c1621-1942" },
+      { "season": "1926/27", "club": "c0898-1928" },
+      { "season": "1927/28", "club": "c0898-1928" },
+      { "season": "1928/29", "club": "c0898-1928" },
+      { "season": "1929/30", "club": "c0898-1928" },
+      { "season": "1930/31", "club": "c0898-1928" },
+      { "season": "1931/32", "club": "c0898-1928" },
+      { "season": "1932/33", "club": "c0898-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1927, "to": 1927 },
+      { "team": "SCO", "from": 1928, "to": 1928 },
+      { "team": "SCO", "from": 1929, "to": 1929 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CPR" }
+  }
+}

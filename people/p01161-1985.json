@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Milan Gligor", "given": "Milan", "family": "Gligor" },
+  "born": "1985",
+  "nationality": "SRB",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2011,
+    "mainClub": "c0652-1928",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2004", "club": "c1476-1906" },
+      { "season": "2005", "club": "c1476-1906" },
+      { "season": "2006", "club": "c1476-1906" },
+      { "season": "2007", "club": "c1476-1906" },
+      { "season": "2008", "club": "c1476-1906" },
+      { "season": "2009", "club": "c1476-1906" },
+      { "season": "2009", "club": "c0652-1928" },
+      { "season": "2010", "club": "c0652-1928" },
+      { "season": "2010", "clubName": "Penaela FC", "apps": 6, "goals": 1 },
+      { "season": "2010", "club": "c0340-2016" },
+      { "season": "2011", "club": "c0340-2016" },
+      { "season": "2012", "club": "c0340-2016" },
+      { "season": "2013", "club": "c0340-2016" },
+      { "season": "2014", "club": "c0340-2016" },
+      { "season": "2015", "club": "c0340-2016" },
+      { "season": "2015", "club": "c0229-1905" },
+      { "season": "2016", "clubName": "Sportul Floraşi" },
+      { "season": "2016", "clubName": "Esporte Clube Jacumirim" },
+      { "season": "2017", "clubName": "AS Ras Jadid" },
+      { "season": "2018", "clubName": "Grêmio Itauna" },
+      { "season": "2019", "clubName": "Étoile Ain Rimal" },
+      { "season": "2020", "clubName": "Grêmio Itauna" },
+      { "season": "2020", "club": "c0244-1914" },
+      { "season": "2021", "clubName": "FK Dobrnik" }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BPB" }
+  }
+}

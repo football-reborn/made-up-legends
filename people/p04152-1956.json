@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Jesús Elorza", "given": "Jesús", "family": "Elorza" },
+  "born": "1956",
+  "nationality": "ESP",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1980,
+    "mainClub": "c1692-1879",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1970/71", "club": "c0446-1910" },
+      { "season": "1971/72", "club": "c0446-1910" },
+      { "season": "1972/73", "club": "c0446-1910" },
+      { "season": "1973/74", "club": "c0446-1910" },
+      { "season": "1974/75", "club": "c0446-1910" },
+      { "season": "1975/76", "club": "c0446-1910" },
+      { "season": "1976/77", "club": "c0446-1910" },
+      { "season": "1977/78", "club": "c0446-1910" },
+      { "season": "1978/79", "club": "c0446-1910" },
+      { "season": "1979/80", "club": "c0446-1910" },
+      { "season": "1980/81", "club": "c1692-1879", "apps": 33, "goals": 3 },
+      { "season": "1981/82", "club": "c1692-1879", "apps": 34, "goals": 5 },
+      { "season": "1982/83", "club": "c1692-1879", "apps": 32, "goals": 6 },
+      { "season": "1983/84", "club": "c1692-1879", "apps": 36, "goals": 14 },
+      { "season": "1984/85", "club": "c1692-1879", "apps": 34, "goals": 6 },
+      { "season": "1985/86", "club": "c0446-1910", "apps": 26, "goals": 9 },
+      { "season": "1986/87", "club": "c0791-1896", "apps": 19, "goals": 2 },
+      { "season": "1987/88", "club": "c0072-1916", "apps": 16, "goals": 2 },
+      { "season": "1988/89", "club": "c0791-1896" },
+      { "season": "1990/91", "club": "c1526-1940", "apps": 31, "goals": 17 },
+      { "season": "1991/92", "club": "c1688-1900", "apps": 7, "goals": 0 },
+      { "season": "1991/92", "clubName": "FC Ningquan" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "from": 1976, "to": 1976, "caps": 2, "goals": 0 },
+      { "team": "ESP", "from": 1977, "to": 1977, "caps": 6, "goals": 2 },
+      { "team": "ESP", "from": 1978, "to": 1978, "caps": 4, "goals": 0 },
+      { "team": "ESP", "from": 1979, "to": 1979 },
+      { "team": "ESP", "from": 1980, "to": 1980, "caps": 9, "goals": 2 },
+      { "team": "ESP", "from": 1981, "to": 1981, "caps": 3, "goals": 1 },
+      { "team": "ESP", "from": 1982, "to": 1982, "caps": 4, "goals": 0 },
+      { "team": "ESP", "from": 1983, "to": 1983, "caps": 4, "goals": 1 },
+      { "team": "ESP", "from": 1984, "to": 1984, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RBY" }
+  }
+}

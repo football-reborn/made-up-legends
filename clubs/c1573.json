@@ -1,0 +1,16 @@
+{
+  "name": "Takahara FC",
+  "shortName": "TKH",
+  "country": "JPN",
+  "colours": { "primary": "#3a72c8", "secondary": "#ec7820" },
+  "crest": { "partition": "per-bend-sinister", "charge": "turris" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#ec7820", "socks": "#3a72c8" },
+      "away": { "shirt": "#ec7820", "shorts": "#3a72c8", "socks": "#ec7820" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Calvacum Apium", "cloneShortName": "TNY" }
+  }
+}

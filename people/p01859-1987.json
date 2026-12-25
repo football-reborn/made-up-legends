@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Hassan Mahmoud", "given": "Hassan", "family": "Mahmoud" },
+  "born": "1987",
+  "nationality": "EGY",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2016,
+    "mainClub": "c1377-1953",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2006/07", "clubName": "Mezőszeg SE" },
+      { "season": "2007/08", "clubName": "Mezőszeg SE" },
+      { "season": "2008/09", "clubName": "Mezőszeg SE" },
+      { "season": "2009/10", "clubName": "Mezőszeg SE" },
+      { "season": "2010/11", "club": "c1377-1953" },
+      { "season": "2011/12", "club": "c1377-1953" },
+      { "season": "2012/13", "club": "c1377-1953" },
+      { "season": "2013/14", "club": "c1377-1953" },
+      { "season": "2014/15", "club": "c0264-1921", "apps": 35, "goals": 8 },
+      { "season": "2015/16", "club": "c0264-1921", "apps": 34, "goals": 13 },
+      { "season": "2016/17", "club": "c0264-1921", "apps": 33, "goals": 12 },
+      { "season": "2017/18", "club": "c0264-1921", "apps": 32, "goals": 7 },
+      { "season": "2018/19", "club": "c0264-1921", "apps": 22, "goals": 5 },
+      { "season": "2020/21", "club": "c1251-1930" },
+      { "season": "2020/21", "club": "c1177-1932", "apps": 33, "goals": 6 },
+      { "season": "2021/22", "club": "c0513-1895", "apps": 19, "goals": 3 },
+      { "season": "2022/23", "club": "c1377-1953" }
+    ],
+    "nationalTeam": [
+      { "team": "EGY", "squad": "U20", "from": 2006, "to": 2006 },
+      { "team": "EGY", "from": 2010, "to": 2010, "caps": 10, "goals": 0 },
+      { "team": "EGY", "from": 2011, "to": 2011, "caps": 11, "goals": 0 },
+      { "team": "EGY", "from": 2012, "to": 2012, "caps": 11, "goals": 1 },
+      { "team": "EGY", "from": 2013, "to": 2013, "caps": 9, "goals": 1 },
+      { "team": "EGY", "from": 2014, "to": 2014, "caps": 7, "goals": 2 },
+      { "team": "EGY", "from": 2015, "to": 2015, "caps": 0, "goals": 0 },
+      { "team": "EGY", "from": 2016, "to": 2016, "caps": 8, "goals": 4 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LMG" }
+  }
+}

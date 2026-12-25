@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Jean-François Hoarau", "given": "Jean-François", "family": "Hoarau" },
+  "born": "1944",
+  "nationality": "FRA",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1971,
+    "mainClub": "c0202-1880",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1961/62", "club": "c0202-1880" },
+      { "season": "1962/63", "club": "c0202-1880" },
+      { "season": "1963/64", "club": "c0202-1880" },
+      { "season": "1964/65", "club": "c0202-1880" },
+      { "season": "1965/66", "club": "c0202-1880" },
+      { "season": "1966/67", "club": "c0202-1880" },
+      { "season": "1967/68", "club": "c0202-1880" },
+      { "season": "1968/69", "club": "c0202-1880" },
+      { "season": "1969/70", "club": "c0202-1880" },
+      { "season": "1970/71", "club": "c0202-1880" },
+      { "season": "1971/72", "club": "c0202-1880" },
+      { "season": "1972/73", "club": "c0202-1880" },
+      { "season": "1973/74", "club": "c0202-1880" },
+      { "season": "1974/75", "club": "c0202-1880" },
+      { "season": "1975/76", "club": "c0210-1888", "apps": 8, "goals": 1 },
+      { "season": "1976/77", "club": "c0210-1888", "apps": 1, "goals": 0 },
+      { "season": "1976/77", "club": "c0214-1895" },
+      { "season": "1980/81", "clubName": "FC Gorshorst" },
+      { "season": "1981/82", "clubName": "Polonia Slavnik" },
+      { "season": "1982/83", "clubName": "Polonia Slavnik" },
+      { "season": "1983/84", "clubName": "Polonia Slavnik" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KZS" }
+  }
+}

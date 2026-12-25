@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Kurt Kühl", "given": "Kurt", "family": "Kühl" },
+  "born": "1989",
+  "nationality": "GER",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2016,
+    "mainClub": "c1455-1872",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006/07", "clubName": "Grupo Desportivo Alvaar" },
+      { "season": "2007/08", "club": "c1571-1933" },
+      { "season": "2008/09", "club": "c1571-1933" },
+      { "season": "2009/10", "club": "c1571-1933" },
+      { "season": "2010/11", "club": "c0880-1880" },
+      { "season": "2011/12", "club": "c0621-1886" },
+      { "season": "2012/13", "club": "c0621-1886" },
+      { "season": "2013/14", "club": "c1567-1883" },
+      { "season": "2014/15", "club": "c1567-1883" },
+      { "season": "2015/16", "club": "c1455-1872", "apps": 20, "goals": 6 },
+      { "season": "2016/17", "club": "c1455-1872", "apps": 40, "goals": 13 },
+      { "season": "2017/18", "club": "c1455-1872", "apps": 28, "goals": 6 },
+      { "season": "2018/19", "club": "c1455-1872", "apps": 12, "goals": 0 },
+      { "season": "2019/20", "club": "c1455-1872", "apps": 30, "goals": 3 },
+      { "season": "2020/21", "club": "c0212-1894", "apps": 7, "goals": 0 },
+      { "season": "2020/21", "club": "c0204-1878" },
+      { "season": "2021/22", "club": "c1280-1905" },
+      { "season": "2021/22", "club": "c0319-1900" },
+      { "season": "2022/23", "club": "c0319-1900" },
+      { "season": "2023/24", "clubName": "Grupo Desportivo Alvaar" },
+      { "season": "2023/24", "club": "c0318-1884" },
+      { "season": "2024/25", "club": "c0967-1890" }
+    ],
+    "nationalTeam": [
+      { "team": "GER", "squad": "U21", "from": 2010, "to": 2010 },
+      { "team": "GER", "squad": "B", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WIN" }
+  }
+}

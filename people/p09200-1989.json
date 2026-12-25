@@ -1,0 +1,114 @@
+{
+  "name": { "known": "Edgar Romero", "given": "Edgar", "family": "Romero" },
+  "born": "1989",
+  "nationality": "PAR",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2015,
+    "mainClub": "c0280-1902",
+    "categories": {
+      "technical": 42,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 194,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 7,
+        "longShots": 42,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 194,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 118,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 42,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 175,
+        "parrying": 213,
+        "aerialCommand": 156,
+        "oneOnOnes": 213,
+        "gkPositioning": 175,
+        "distribution": 175,
+        "sweeping": 118,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c0248-1927" },
+      { "season": "2009/10", "club": "c0248-1927" },
+      { "season": "2010/11", "club": "c0280-1902" },
+      { "season": "2011/12", "club": "c0280-1902" },
+      { "season": "2012/13", "club": "c0280-1902" },
+      { "season": "2013/14", "club": "c0280-1902" },
+      { "season": "2014/15", "club": "c0280-1902" },
+      { "season": "2015/16", "club": "c0280-1902" },
+      { "season": "2019/20", "club": "c0280-1902" },
+      { "season": "2020/21", "club": "c0280-1902" }
+    ],
+    "nationalTeam": [
+      { "team": "PAR", "from": 2014, "to": 2014 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UCE" }
+  }
+}

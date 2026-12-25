@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Giorgos Lappas", "given": "Giorgos", "family": "Lappas" },
+  "born": "1985",
+  "nationality": "GRE",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CDM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2011,
+    "mainClub": "c0968-1989",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2003/04", "club": "c1267-1972", "apps": 1, "goals": 0 },
+      { "season": "2004/05", "club": "c1267-1972", "apps": 5, "goals": 1 },
+      { "season": "2005/06", "club": "c0026-1915", "apps": 9, "goals": 0 },
+      { "season": "2006/07", "club": "c0026-1915", "apps": 19, "goals": 0 },
+      { "season": "2007/08", "club": "c0026-1915", "apps": 16, "goals": 0 },
+      { "season": "2008/09", "club": "c0029-1893", "apps": 30, "goals": 0 },
+      { "season": "2009/10", "club": "c0026-1915", "apps": 29, "goals": 0 },
+      { "season": "2010", "club": "c0968-1989", "apps": 11, "goals": 0 },
+      { "season": "2011", "club": "c0968-1989", "apps": 32, "goals": 0 },
+      { "season": "2012", "club": "c0968-1989", "apps": 26, "goals": 1 },
+      { "season": "2013", "club": "c0968-1989", "apps": 15, "goals": 0 },
+      { "season": "2014", "club": "c0968-1989", "apps": 9, "goals": 0 },
+      { "season": "2015", "club": "c1014-1984", "apps": 33, "goals": 1 },
+      { "season": "2016", "club": "c0549-2001", "apps": 38, "goals": 1 },
+      { "season": "2017", "club": "c0549-2001", "apps": 34, "goals": 2 },
+      { "season": "2018", "club": "c0549-2001", "apps": 42, "goals": 0 },
+      { "season": "2019", "club": "c0549-2001", "apps": 5, "goals": 0 },
+      { "season": "2020", "club": "c0549-2001", "apps": 1, "goals": 0 },
+      { "season": "2020", "clubName": "SV Marieningen", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "GRE", "squad": "U21", "from": 2007, "to": 2007 },
+      { "team": "GRE", "squad": "Olympic", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WTO" }
+  }
+}

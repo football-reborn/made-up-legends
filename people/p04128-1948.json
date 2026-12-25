@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Domingo Vilcapoma", "given": "Domingo", "family": "Vilcapoma" },
+  "born": "1948",
+  "nationality": "PER",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1973,
+    "mainClub": "c1567-1883",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1966/67", "clubName": "CD Cerllana", "apps": 20, "goals": 1 },
+      { "season": "1967/68", "clubName": "Audace Zerbarano", "apps": 29, "goals": 4 },
+      { "season": "1968/69", "club": "c1752-1900", "apps": 6, "goals": 0 },
+      { "season": "1969/70", "club": "c1799-1910", "apps": 45, "goals": 1 },
+      { "season": "1970/71", "club": "c1587-1889" },
+      { "season": "1971/72", "club": "c1587-1889" },
+      { "season": "1972/73", "club": "c1587-1889" },
+      { "season": "1972/73", "club": "c1515-1911", "apps": 10, "goals": 0 },
+      { "season": "1973/74", "club": "c1567-1883" },
+      { "season": "1974/75", "club": "c1567-1883" },
+      { "season": "1975/76", "club": "c1567-1883" },
+      { "season": "1976/77", "club": "c1567-1883" },
+      { "season": "1977/78", "club": "c1567-1883" },
+      { "season": "1978/79", "club": "c1567-1883" },
+      { "season": "1979/80", "club": "c1567-1883" },
+      { "season": "1979/80", "club": "c1523-2006", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "squad": "U21", "from": 1968, "to": 1968 },
+      { "team": "PER", "squad": "U21", "from": 1969, "to": 1969 },
+      { "team": "PER", "squad": "U21", "from": 1970, "to": 1970 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BRO" }
+  }
+}

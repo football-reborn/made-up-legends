@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Simon Williams", "given": "Simon", "family": "Williams" },
+  "born": "1964",
+  "nationality": "WAL",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1990,
+    "mainClub": "c0192-1906",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 175,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1981/82", "club": "c1326-1901" },
+      { "season": "1982/83", "club": "c1326-1901" },
+      { "season": "1983/84", "club": "c1326-1901" },
+      { "season": "1984/85", "club": "c1292-1924" },
+      { "season": "1986", "club": "c0751-1919" },
+      { "season": "1987", "club": "c0751-1919" },
+      { "season": "1988", "club": "c0751-1919" },
+      { "season": "1988", "club": "c1360-1910" },
+      { "season": "1989", "club": "c0751-1919" },
+      { "season": "1990/91", "club": "c0192-1906" },
+      { "season": "1991/92", "club": "c0192-1906" },
+      { "season": "1992/93", "club": "c1555-1909" },
+      { "season": "1993/94", "club": "c1555-1909" },
+      { "season": "1994/95", "club": "c1555-1909" },
+      { "season": "1995/96", "club": "c0192-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "WAL", "squad": "U21", "from": 1986, "to": 1986 },
+      { "team": "WAL", "squad": "U21", "from": 1987, "to": 1987 },
+      { "team": "WAL", "from": 1987, "to": 1987, "caps": 5, "goals": 0 },
+      { "team": "WAL", "from": 1988, "to": 1988, "caps": 6, "goals": 2 },
+      { "team": "WAL", "from": 1991, "to": 1991, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KKO" }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "name": { "known": "Bruno Ezcurra", "given": "Bruno", "family": "Ezcurra" },
+  "born": "1981",
+  "nationality": "ARG",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "CAM", "level": 3 },
+      { "position": "LDM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2007,
+    "mainClub": "c1116-1915",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 250,
+        "shortPassing": 250,
+        "longPassing": 194,
+        "crossing": 213,
+        "heading": 213,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 213,
+        "strength": 250,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 232,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 232,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 250,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 213,
+        "ambition": 250,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "c0505-1946" },
+      { "season": "1999/00", "club": "c0505-1946" },
+      { "season": "2008/09", "club": "c1116-1915" },
+      { "season": "2009/10", "club": "c1116-1915" },
+      { "season": "2010/11", "clubName": "Clube Atlético Ipaópolis" },
+      { "season": "2010/11", "clubName": "Kumköygücü" },
+      { "season": "2011/12", "clubName": "Clube Atlético Ipaópolis" },
+      { "season": "2011/12", "clubName": "Kumköygücü" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1999, "to": 1999 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RCE" }
+  }
+}

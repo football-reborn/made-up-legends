@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Tor Fjeld", "given": "Tor", "family": "Fjeld" },
+  "born": "1912",
+  "nationality": "NOR",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1934,
+    "mainClub": "c1509-1887",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 213,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 80,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1931/32", "club": "c1018-1917", "apps": 24, "goals": 11 },
+      { "season": "1932/33", "club": "c1018-1917", "apps": 19, "goals": 15 },
+      { "season": "1933/34", "club": "c1018-1917", "apps": 13, "goals": 7 },
+      { "season": "1933/34", "club": "c1509-1887", "apps": 4, "goals": 1 },
+      { "season": "1934/35", "club": "c1509-1887", "apps": 25, "goals": 3 },
+      { "season": "1935/36", "club": "c1509-1887", "apps": 16, "goals": 0 },
+      { "season": "1936/37", "club": "c1509-1887", "apps": 20, "goals": 5 },
+      { "season": "1937/38", "club": "c1774-1898", "apps": 26, "goals": 2 },
+      { "season": "1938/39", "club": "c1774-1898", "apps": 13, "goals": 1 },
+      { "season": "1939/40", "club": "c0665-1916" },
+      { "season": "1940/41", "club": "c1018-1917", "apps": 29, "goals": 10 },
+      { "season": "1940/41", "club": "c0397-1950" },
+      { "season": "1941/42", "club": "c0480-1963", "apps": 11, "goals": 2 },
+      { "season": "1942/43", "club": "c0897-1916" },
+      { "season": "1943/44", "clubName": "Entente Bab Zahra" },
+      { "season": "1944/45", "club": "c1065-1923" }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "squad": "U21", "from": 1931, "to": 1931 },
+      { "team": "NOR", "squad": "U21", "from": 1932, "to": 1932 },
+      { "team": "NOR", "squad": "U21", "from": 1933, "to": 1933 },
+      { "team": "NOR", "from": 1932, "to": 1932 },
+      { "team": "NOR", "from": 1933, "to": 1933 },
+      { "team": "NOR", "from": 1934, "to": 1934 },
+      { "team": "NOR", "from": 1935, "to": 1935 },
+      { "team": "NOR", "from": 1936, "to": 1936 },
+      { "team": "NOR", "from": 1937, "to": 1937 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FHF" }
+  }
+}

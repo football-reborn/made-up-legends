@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Hernâni da Costa Araújo", "given": "Hernâni", "family": "da Costa Araújo" },
+  "born": "1957",
+  "nationality": "POR",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RAM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1983,
+    "mainClub": "c1075-1908",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1974/75", "club": "c1075-1908", "apps": 11, "goals": 0 },
+      { "season": "1975/76", "club": "c1075-1908", "apps": 29, "goals": 5 },
+      { "season": "1976/77", "club": "c1075-1908", "apps": 31, "goals": 0 },
+      { "season": "1977/78", "club": "c1075-1908", "apps": 30, "goals": 2 },
+      { "season": "1978/79", "club": "c1075-1908", "apps": 31, "goals": 0 },
+      { "season": "1979/80", "club": "c1075-1908", "apps": 29, "goals": 1 },
+      { "season": "1980/81", "club": "c1075-1908", "apps": 26, "goals": 0 },
+      { "season": "1981/82", "club": "c1075-1908", "apps": 24, "goals": 2 },
+      { "season": "1982/83", "club": "c1075-1908", "apps": 29, "goals": 0 },
+      { "season": "1983/84", "club": "c1075-1908", "apps": 25, "goals": 1 },
+      { "season": "1984/85", "club": "c1811-1904", "apps": 23, "goals": 0 },
+      { "season": "1985/86", "club": "c1811-1904", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 1978, "to": 1978, "caps": 5, "goals": 0 },
+      { "team": "POR", "from": 1979, "to": 1979, "caps": 6, "goals": 1 },
+      { "team": "POR", "from": 1980, "to": 1980, "caps": 9, "goals": 0 },
+      { "team": "POR", "from": 1981, "to": 1981, "caps": 6, "goals": 1 },
+      { "team": "POR", "from": 1982, "to": 1982, "caps": 4, "goals": 0 },
+      { "team": "POR", "from": 1983, "to": 1983, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MVL" }
+  }
+}

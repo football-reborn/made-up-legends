@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Elie Tsala", "given": "Elie", "family": "Tsala" },
+  "born": "2003",
+  "nationality": "CMR",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LMF", "level": 3 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2026,
+    "mainClub": "c0630-1886",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 118,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 137,
+        "balance": 118,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 99,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 232,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 213,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 213,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2021/22", "club": "c0495-1913", "apps": 7, "goals": 0 },
+      { "season": "2022/23", "club": "c0495-1913", "apps": 6, "goals": 0 },
+      { "season": "2023/24", "club": "c0495-1913", "apps": 23, "goals": 0 },
+      { "season": "2024/25", "club": "c0495-1913", "apps": 33, "goals": 3 },
+      { "season": "2025/26", "club": "c0964-1884", "apps": 19, "goals": 0 },
+      { "season": "2026/27", "club": "c0964-1884", "apps": 6, "goals": 0 },
+      { "season": "2026/27", "club": "c1305-1901", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "from": 2025, "to": 2025, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EGU" }
+  }
+}

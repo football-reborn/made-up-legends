@@ -1,0 +1,143 @@
+{
+  "name": { "known": "Giannis Gavalas", "given": "Giannis", "family": "Gavalas" },
+  "born": "1958",
+  "nationality": "GRE",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1985,
+    "mainClub": "c1018-1917",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1976/77", "club": "c0109-1909", "apps": 0, "goals": 0 },
+      { "season": "1977/78", "club": "c0109-1909", "apps": 0, "goals": 0 },
+      { "season": "1977/78", "club": "c0480-1963", "apps": 26, "goals": 5 },
+      { "season": "1978/79", "club": "c0109-1909", "apps": 0, "goals": 0 },
+      { "season": "1978/79", "club": "c0483-1930", "apps": 19, "goals": 0 },
+      { "season": "1979/80", "club": "c0109-1909", "apps": 0, "goals": 0 },
+      { "season": "1979/80", "club": "c1018-1917", "apps": 23, "goals": 1 },
+      { "season": "1980/81", "club": "c1018-1917", "apps": 10, "goals": 1 },
+      { "season": "1981/82", "club": "c1018-1917", "apps": 23, "goals": 2 },
+      { "season": "1982/83", "club": "c1018-1917", "apps": 27, "goals": 6 },
+      { "season": "1983/84", "club": "c1018-1917", "apps": 22, "goals": 1 },
+      { "season": "1984/85", "club": "c1018-1917", "apps": 32, "goals": 5 },
+      { "season": "1985/86", "club": "c1018-1917", "apps": 22, "goals": 5 },
+      { "season": "1986/87", "club": "c1018-1917", "apps": 7, "goals": 1 },
+      { "season": "1986/87", "club": "c1240-1880", "apps": 2, "goals": 0 },
+      { "season": "1987/88", "club": "c1240-1880", "apps": 14, "goals": 1 },
+      { "season": "1988/89", "club": "c0065-1916", "apps": 24, "goals": 1 },
+      { "season": "1989/90", "club": "c1614-1911", "apps": 9, "goals": 0 },
+      { "season": "1990/91", "club": "c1421-1916", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "GRE", "squad": "U21", "from": 1978, "to": 1978 },
+      { "team": "GRE", "squad": "U21", "from": 1979, "to": 1979 },
+      { "team": "GRE", "from": 1981, "to": 1981, "caps": 1, "goals": 1 },
+      { "team": "GRE", "from": 1982, "to": 1982, "caps": 5, "goals": 1 },
+      { "team": "GRE", "from": 1983, "to": 1983, "caps": 6, "goals": 1 },
+      { "team": "GRE", "from": 1984, "to": 1984, "caps": 10, "goals": 0 },
+      { "team": "GRE", "from": 1985, "to": 1985, "caps": 1, "goals": 1 },
+      { "team": "GRE", "from": 1986, "to": 1986 }
+    ]
+  },
+  "coach": {
+    "stature": 99,
+    "formation": "4-2-3-1",
+    "otherFormations": ["5-4-1", "4-4-1-1", "4-6-0", "4-3-2-1", "3-3-1-3"],
+    "characteristics": { "mentality": 3, "developing": 2, "motivating": 0 },
+    "spells": [
+      { "team": "c1240-1880", "from": 1996, "to": 2002 },
+      { "team": "c0210-1888", "from": 2002, "to": 2006 },
+      { "team": "c1038-1892", "from": 2006, "to": 2009 },
+      { "team": "c0314-1874", "from": 2009, "to": 2010 },
+      { "team": "SCO", "from": 2013, "to": 2019 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CFI" }
+  }
+}

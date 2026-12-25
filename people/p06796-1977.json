@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Vladimir Dimić", "given": "Vladimir", "family": "Dimić" },
+  "born": "1977",
+  "nationality": "SRB",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 1 },
+      { "position": "CDF", "level": 4 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2003,
+    "mainClub": "c1253-1903",
+    "categories": {
+      "technical": 61,
+      "physical": 61,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 42,
+        "agility": 23,
+        "balance": 61,
+        "strength": 61,
+        "stamina": 42,
+        "elevation": 42,
+        "reactions": 232,
+        "flexibility": 42,
+        "robustness": 23
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 23,
+        "determination": 232,
+        "aggression": 42,
+        "bravery": 61,
+        "stability": 42,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 232,
+        "vision": 61,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 61,
+        "adaptability": 23,
+        "injuryResistance": 156,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1994", "club": "c1253-1903" },
+      { "season": "1995", "club": "c1253-1903" },
+      { "season": "1996", "club": "c1253-1903" },
+      { "season": "1997", "club": "c1253-1903" },
+      { "season": "1998", "club": "c1253-1903" },
+      { "season": "1999", "club": "c1253-1903" },
+      { "season": "2000", "club": "c1253-1903" },
+      { "season": "2001", "club": "c1253-1903" },
+      { "season": "2002", "club": "c1253-1903" },
+      { "season": "2003", "club": "c1253-1903" },
+      { "season": "2004", "club": "c1253-1903" },
+      { "season": "2005", "club": "c1253-1903" },
+      { "season": "2006/07", "club": "c1253-1903" },
+      { "season": "2007/08", "club": "c1253-1903" },
+      { "season": "2008/09", "club": "c1253-1903" },
+      { "season": "2009/10", "club": "c0257-1911", "apps": 18, "goals": 2 },
+      { "season": "2010/11", "club": "c1253-1903" },
+      { "season": "2011/12", "club": "c1253-1903", "apps": 19, "goals": 0 },
+      { "season": "2012/13", "club": "c1253-1903", "apps": 31, "goals": 0 },
+      { "season": "2013/14", "club": "c1253-1903", "apps": 34, "goals": 3 },
+      { "season": "2014/15", "club": "c1253-1903", "apps": 27, "goals": 1 },
+      { "season": "2015/16", "club": "c0129-1930", "apps": 6, "goals": 0 },
+      { "season": "2016/17", "club": "c1263-1947" }
+    ],
+    "nationalTeam": [
+      { "team": "SRB", "from": 2004, "to": 2004 },
+      { "team": "SRB", "from": 2005, "to": 2005 },
+      { "team": "SRB", "from": 2006, "to": 2006 },
+      { "team": "SRB", "from": 2007, "to": 2007 },
+      { "team": "SRB", "from": 2008, "to": 2008 },
+      { "team": "SRB", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BVR" }
+  }
+}

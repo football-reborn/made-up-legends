@@ -1,0 +1,134 @@
+{
+  "name": { "known": "Luis Rojas", "given": "Luis", "family": "Rojas" },
+  "born": "1958",
+  "nationality": "PER",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1986,
+    "mainClub": "c0285-1903",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1970/71", "club": "c0177-1917" },
+      { "season": "1971/72", "club": "c0177-1917" },
+      { "season": "1972/73", "club": "c0177-1917" },
+      { "season": "1973/74", "club": "c0177-1917" },
+      { "season": "1974/75", "club": "c0177-1917" },
+      { "season": "1975/76", "club": "c0177-1917" },
+      { "season": "1976/77", "clubName": "Clube Louedo" },
+      { "season": "1977/78", "club": "c0177-1917", "apps": 20, "goals": 3 },
+      { "season": "1977/78", "clubName": "Clube Louedo", "apps": 16, "goals": 4 },
+      { "season": "1978/79", "clubName": "Achilles Nijbroek", "apps": 1, "goals": 0 },
+      { "season": "1978/79", "club": "c0285-1903", "apps": 19, "goals": 1 },
+      { "season": "1979", "clubName": "Achilles Nijbroek", "apps": 1, "goals": 0 },
+      { "season": "1979/80", "club": "c0285-1903", "apps": 13, "goals": 0 },
+      { "season": "1980/81", "club": "c0285-1903", "apps": 34, "goals": 4 },
+      { "season": "1981/82", "club": "c0285-1903", "apps": 36, "goals": 6 },
+      { "season": "1982/83", "club": "c0285-1903", "apps": 35, "goals": 5 },
+      { "season": "1983/84", "club": "c0285-1903", "apps": 35, "goals": 1 },
+      { "season": "1984/85", "club": "c0285-1903", "apps": 34, "goals": 1 },
+      { "season": "1985/86", "club": "c0285-1903", "apps": 27, "goals": 1 },
+      { "season": "1986/87", "club": "c0285-1903", "apps": 21, "goals": 1 },
+      { "season": "1987/88", "club": "c0285-1903", "apps": 30, "goals": 1 },
+      { "season": "1988/89", "club": "c0285-1903", "apps": 13, "goals": 0 },
+      { "season": "1989/90", "club": "c0285-1903", "apps": 25, "goals": 1 },
+      { "season": "1990/91", "club": "c0285-1903", "apps": 22, "goals": 1 },
+      { "season": "1991/92", "club": "c0285-1903", "apps": 37, "goals": 1 },
+      { "season": "1992/93", "club": "c0285-1903", "apps": 28, "goals": 1 },
+      { "season": "1993/94", "club": "c0285-1903", "apps": 21, "goals": 0 },
+      { "season": "1994/95", "club": "c0285-1903", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "squad": "U21", "from": 1978, "to": 1978 },
+      { "team": "PER", "squad": "U20", "from": 1978, "to": 1978 },
+      { "team": "PER", "squad": "U23", "from": 1981, "to": 1981 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IOA" }
+  }
+}

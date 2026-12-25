@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Blagoy Milanov", "given": "Blagoy", "family": "Milanov" },
+  "born": "1980",
+  "nationality": "BUL",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "CDM", "level": 2 },
+      { "position": "RDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2006,
+    "mainClub": "c1326-1901",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 61,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 232,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2000/01", "club": "c1326-1901", "apps": 5, "goals": 0 },
+      { "season": "2001/02", "club": "c1326-1901", "apps": 24, "goals": 5 },
+      { "season": "2002/03", "club": "c1326-1901", "apps": 28, "goals": 1 },
+      { "season": "2003/04", "club": "c1326-1901", "apps": 27, "goals": 4 },
+      { "season": "2004/05", "club": "c1326-1901", "apps": 31, "goals": 4 },
+      { "season": "2005/06", "club": "c1326-1901", "apps": 34, "goals": 4 },
+      { "season": "2006/07", "club": "c1705-1964", "apps": 29, "goals": 0 },
+      { "season": "2007/08", "club": "c1705-1964", "apps": 26, "goals": 1 },
+      { "season": "2008/09", "club": "c1705-1964", "apps": 33, "goals": 0 },
+      { "season": "2009/10", "club": "c1705-1964", "apps": 32, "goals": 1 },
+      { "season": "2010/11", "club": "c1705-1964", "apps": 32, "goals": 0 },
+      { "season": "2011/12", "club": "c1705-1964", "apps": 32, "goals": 0 },
+      { "season": "2012/13", "club": "c1705-1964", "apps": 31, "goals": 1 },
+      { "season": "2013/14", "club": "c1705-1964", "apps": 25, "goals": 2 },
+      { "season": "2014/15", "club": "c1705-1964", "apps": 25, "goals": 0 },
+      { "season": "2015/16", "club": "c1705-1964", "apps": 26, "goals": 0 },
+      { "season": "2016/17", "club": "c1705-1964", "apps": 25, "goals": 0 },
+      { "season": "2017/18", "club": "c1705-1964", "apps": 29, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BUL", "from": 2001, "to": 2001, "caps": 3, "goals": 1 },
+      { "team": "BUL", "from": 2002, "to": 2002, "caps": 1, "goals": 1 },
+      { "team": "BUL", "from": 2011, "to": 2011, "caps": 4, "goals": 0 },
+      { "team": "BUL", "from": 2012, "to": 2012, "caps": 3, "goals": 0 },
+      { "team": "BUL", "from": 2013, "to": 2013, "caps": 11, "goals": 1 },
+      { "team": "BUL", "from": 2014, "to": 2014, "caps": 6, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KEW" }
+  }
+}

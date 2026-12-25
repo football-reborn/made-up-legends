@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Johan Karakaya", "given": "Johan", "family": "Karakaya" },
+  "born": "1959",
+  "nationality": "NED",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1985,
+    "mainClub": "c1163-1925",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 232,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 175,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 232,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1980/81", "clubName": "Takayama SC" },
+      { "season": "1981/82", "club": "c1125-1912" },
+      { "season": "1982/83", "club": "c1125-1912" },
+      { "season": "1983/84", "club": "c1163-1925" },
+      { "season": "1984/85", "club": "c1163-1925" },
+      { "season": "1985/86", "club": "c0521-1931" },
+      { "season": "1986/87", "club": "c0521-1931" },
+      { "season": "1987/88", "club": "c1230-1914" },
+      { "season": "1988/89", "club": "c1230-1914" },
+      { "season": "1989/90", "club": "c0656-1928" },
+      { "season": "1990/91", "club": "c0656-1928" },
+      { "season": "1991/92", "club": "c0656-1928" },
+      { "season": "1992/93", "club": "c0656-1928" },
+      { "season": "1993/94", "club": "c0656-1928" }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1983, "to": 1983 },
+      { "team": "NED", "from": 1984, "to": 1984 },
+      { "team": "NED", "from": 1985, "to": 1985 },
+      { "team": "NED", "from": 1986, "to": 1986 },
+      { "team": "NED", "from": 1987, "to": 1987 },
+      { "team": "NED", "from": 1988, "to": 1988 },
+      { "team": "NED", "from": 1989, "to": 1989 },
+      { "team": "NED", "from": 1990, "to": 1990 },
+      { "team": "NED", "from": 1991, "to": 1991 },
+      { "team": "NED", "from": 1992, "to": 1992 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HSS" }
+  }
+}

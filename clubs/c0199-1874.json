@@ -1,0 +1,17 @@
+{
+  "name": "Brackdale Harriers",
+  "shortName": "BRC",
+  "country": "ENG",
+  "founded": "1874",
+  "colours": { "primary": "#a59c8c", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-pale", "charge": "hasta" },
+  "kits": [
+    {
+      "home": { "shirt": "#a59c8c", "shorts": "#dc3a2c", "socks": "#a59c8c" },
+      "away": { "shirt": "#dc3a2c", "shorts": "#a59c8c", "socks": "#dc3a2c" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Aurentum Cygnorum", "cloneShortName": "AEN" }
+  }
+}

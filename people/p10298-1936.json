@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Bas Hoefnagel", "given": "Bas", "family": "Hoefnagel" },
+  "born": "1936",
+  "nationality": "NED",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1960,
+    "mainClub": "c1563-1898",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 213,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1955/56", "club": "c0851-1900" },
+      { "season": "1956/57", "club": "c0851-1900" },
+      { "season": "1957/58", "club": "c1563-1898" },
+      { "season": "1958/59", "club": "c1563-1898" },
+      { "season": "1959/60", "club": "c1563-1898" },
+      { "season": "1960/61", "club": "c1563-1898" },
+      { "season": "1961/62", "club": "c1563-1898" },
+      { "season": "1962/63", "club": "c1563-1898" },
+      { "season": "1963/64", "club": "c0156-1883", "apps": 29, "goals": 11 },
+      { "season": "1964/65", "club": "c0156-1883", "apps": 30, "goals": 9 },
+      { "season": "1965/66", "club": "c0156-1883", "apps": 25, "goals": 7 },
+      { "season": "1966/67", "club": "c0156-1883", "apps": 27, "goals": 6 },
+      { "season": "1967/68", "clubName": "Viktoria Hasselberg" },
+      { "season": "1968/69", "clubName": "Viktoria Hasselberg" },
+      { "season": "1969/70", "club": "c0156-1883", "apps": 4, "goals": 0 },
+      { "season": "1970/71", "club": "c0156-1883", "apps": 4, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1956, "to": 1956 },
+      { "team": "NED", "from": 1957, "to": 1957 },
+      { "team": "NED", "from": 1958, "to": 1958 },
+      { "team": "NED", "from": 1959, "to": 1959 },
+      { "team": "NED", "from": 1960, "to": 1960 },
+      { "team": "NED", "from": 1961, "to": 1961 },
+      { "team": "NED", "from": 1962, "to": 1962 },
+      { "team": "NED", "from": 1963, "to": 1963 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HST" }
+  }
+}

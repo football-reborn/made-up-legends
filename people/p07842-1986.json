@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Kerim Erdem", "given": "Kerim", "family": "Erdem" },
+  "born": "1986",
+  "nationality": "TUR",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2012,
+    "mainClub": "c1477-1921",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 250,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 250,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 250,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2002", "club": "c0426-1907" },
+      { "season": "2003", "club": "c0426-1907" },
+      { "season": "2004", "club": "c0426-1907" },
+      { "season": "2004", "club": "c1654-1906" },
+      { "season": "2005", "club": "c1654-1906" },
+      { "season": "2006", "club": "c1654-1906" },
+      { "season": "2006/07", "club": "c1688-1900" },
+      { "season": "2007", "club": "c1654-1906" },
+      { "season": "2008", "club": "c1654-1906" },
+      { "season": "2008/09", "club": "c1738-1907" },
+      { "season": "2009/10", "club": "c1738-1907" },
+      { "season": "2010/11", "club": "c1738-1907" },
+      { "season": "2011/12", "club": "c1477-1921", "apps": 27, "goals": 0 },
+      { "season": "2012/13", "club": "c1477-1921", "apps": 21, "goals": 1 },
+      { "season": "2013/14", "club": "c1717-1930", "apps": 12, "goals": 0 },
+      { "season": "2014/15", "club": "c1717-1930", "apps": 22, "goals": 1 },
+      { "season": "2015/16", "club": "c1717-1930", "apps": 25, "goals": 2 },
+      { "season": "2016/17", "club": "c0567-1871", "apps": 23, "goals": 5 },
+      { "season": "2017/18", "club": "c0567-1871", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c0567-1871", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "TUR", "from": 2006, "to": 2006, "caps": 3, "goals": 0 },
+      { "team": "TUR", "from": 2007, "to": 2007, "caps": 9, "goals": 2 },
+      { "team": "TUR", "from": 2008, "to": 2008, "caps": 7, "goals": 2 },
+      { "team": "TUR", "from": 2009, "to": 2009, "caps": 5, "goals": 0 },
+      { "team": "TUR", "from": 2010, "to": 2010, "caps": 6, "goals": 2 },
+      { "team": "TUR", "from": 2011, "to": 2011, "caps": 9, "goals": 0 },
+      { "team": "TUR", "from": 2012, "to": 2012, "caps": 5, "goals": 1 },
+      { "team": "TUR", "from": 2013, "to": 2013, "caps": 12, "goals": 0 },
+      { "team": "TUR", "from": 2014, "to": 2014, "caps": 5, "goals": 1 },
+      { "team": "TUR", "from": 2015, "to": 2015, "caps": 8, "goals": 0 },
+      { "team": "TUR", "from": 2016, "to": 2016, "caps": 8, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NYC" }
+  }
+}

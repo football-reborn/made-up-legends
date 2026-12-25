@@ -1,0 +1,17 @@
+{
+  "name": "RKSV Zandveld",
+  "shortName": "ZAN",
+  "country": "NED",
+  "founded": "1899",
+  "colours": { "primary": "#7fbcdc", "secondary": "#2e3d7a" },
+  "crest": { "partition": "per-chevron", "charge": "gallus" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#2e3d7a", "socks": "#7fbcdc" },
+      "away": { "shirt": "#2e3d7a", "shorts": "#7fbcdc", "socks": "#2e3d7a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Lupina Leonum", "cloneShortName": "LPI" }
+  }
+}

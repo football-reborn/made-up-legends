@@ -1,0 +1,114 @@
+{
+  "name": { "known": "Juan Rennie", "given": "Juan", "family": "Rennie" },
+  "born": "1998",
+  "nationality": "ESP",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2025,
+    "mainClub": "c0776-1945",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2018", "club": "c0776-1945", "apps": 0, "goals": 0 },
+      { "season": "2019", "club": "c0776-1945", "apps": 0, "goals": 0 },
+      { "season": "2020", "club": "c0776-1945" },
+      { "season": "2020", "club": "c1098-1952" },
+      { "season": "2021", "club": "c0776-1945" },
+      { "season": "2021", "club": "c1098-1952" },
+      { "season": "2021", "clubName": "Zvezda Zlatany" },
+      { "season": "2022", "club": "c0776-1945" },
+      { "season": "2022", "clubName": "Sporting Akamoto" },
+      { "season": "2022/23", "clubName": "Thornport Albion" },
+      { "season": "2023/24", "clubName": "Penford Borough" },
+      { "season": "2024/25", "clubName": "Penford Borough" },
+      { "season": "2025/26", "clubName": "Real Nuban" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SCF" }
+  }
+}

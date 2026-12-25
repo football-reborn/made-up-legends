@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Zlatko Kranjec", "given": "Zlatko", "family": "Kranjec" },
+  "born": "1990",
+  "nationality": "SVN",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2016,
+    "mainClub": "c0737-1969",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 156,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2014", "club": "c0737-1969", "apps": 21, "goals": 10 },
+      { "season": "2015", "club": "c0737-1969", "apps": 17, "goals": 5 },
+      { "season": "2016", "club": "c0737-1969", "apps": 29, "goals": 12 },
+      { "season": "2017", "club": "c0737-1969", "apps": 16, "goals": 1 },
+      { "season": "2018", "club": "c0737-1969", "apps": 39, "goals": 4 },
+      { "season": "2019", "club": "c0737-1969", "apps": 19, "goals": 7 },
+      { "season": "2020", "club": "c0737-1969", "apps": 15, "goals": 4 },
+      { "season": "2021", "club": "c0737-1969", "apps": 13, "goals": 4 },
+      { "season": "2021", "clubName": "Yunhe SC" }
+    ],
+    "nationalTeam": [
+      { "team": "SVN", "from": 2011, "to": 2011, "caps": 2, "goals": 1 },
+      { "team": "SVN", "from": 2012, "to": 2012, "caps": 4, "goals": 1 },
+      { "team": "SVN", "from": 2013, "to": 2013 },
+      { "team": "SVN", "from": 2014, "to": 2014 },
+      { "team": "SVN", "from": 2015, "to": 2015 },
+      { "team": "SVN", "from": 2016, "to": 2016 },
+      { "team": "SVN", "from": 2017, "to": 2017 },
+      { "team": "SVN", "from": 2018, "to": 2018 },
+      { "team": "SVN", "from": 2019, "to": 2019, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RJC" }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "name": { "known": "José Leite", "given": "José", "family": "Leite" },
+  "born": "1945",
+  "nationality": "BRA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1969,
+    "mainClub": "c0633-1897",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 232,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 232,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 194,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1963", "club": "c0633-1897" },
+      { "season": "1964", "club": "c0633-1897" },
+      { "season": "1965", "club": "c0633-1897" },
+      { "season": "1966", "club": "c0633-1897" },
+      { "season": "1967", "club": "c0633-1897" },
+      { "season": "1968", "club": "c0633-1897" },
+      { "season": "1969", "club": "c0633-1897" },
+      { "season": "1970", "club": "c0633-1897" },
+      { "season": "1971", "club": "c0633-1897" },
+      { "season": "1972", "club": "c0633-1897" },
+      { "season": "1973", "club": "c0633-1897" },
+      { "season": "1974", "club": "c0633-1897" },
+      { "season": "1975", "club": "c0633-1897" },
+      { "season": "1976", "club": "c0633-1897" },
+      { "season": "1977", "club": "c0633-1897" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1968, "to": 1968 },
+      { "team": "BRA", "from": 1969, "to": 1969 },
+      { "team": "BRA", "from": 1970, "to": 1970 },
+      { "team": "BRA", "from": 1971, "to": 1971 },
+      { "team": "BRA", "from": 1972, "to": 1972 },
+      { "team": "BRA", "from": 1973, "to": 1973 },
+      { "team": "BRA", "from": 1974, "to": 1974 },
+      { "team": "BRA", "from": 1975, "to": 1975 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TVI" }
+  }
+}

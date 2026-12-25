@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Igor Zadorozhny", "given": "Igor", "family": "Zadorozhny" },
+  "born": "1988",
+  "nationality": "RUS",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2014,
+    "mainClub": "c1563-1898",
+    "categories": {
+      "technical": 118,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 118,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 80,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 99,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c1563-1898", "apps": 22, "goals": 1 },
+      { "season": "2009/10", "club": "c1563-1898", "apps": 22, "goals": 2 },
+      { "season": "2010/11", "club": "c1563-1898", "apps": 22, "goals": 0 },
+      { "season": "2011/12", "club": "c1563-1898", "apps": 22, "goals": 2 },
+      { "season": "2012/13", "club": "c1563-1898", "apps": 17, "goals": 0 },
+      { "season": "2013/14", "club": "c1563-1898", "apps": 24, "goals": 0 },
+      { "season": "2014/15", "club": "c1563-1898", "apps": 26, "goals": 3 },
+      { "season": "2015/16", "club": "c1563-1898", "apps": 23, "goals": 2 },
+      { "season": "2016/17", "club": "c1563-1898", "apps": 7, "goals": 0 },
+      { "season": "2017/18", "club": "c1563-1898", "apps": 26, "goals": 0 },
+      { "season": "2018/19", "club": "c1563-1898", "apps": 22, "goals": 0 },
+      { "season": "2019/20", "club": "c1563-1898", "apps": 11, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "RUS", "from": 2008, "to": 2008, "caps": 5, "goals": 0 },
+      { "team": "RUS", "from": 2009, "to": 2009, "caps": 8, "goals": 1 },
+      { "team": "RUS", "from": 2010, "to": 2010, "caps": 4, "goals": 1 },
+      { "team": "RUS", "from": 2011, "to": 2011, "caps": 5, "goals": 1 },
+      { "team": "RUS", "from": 2012, "to": 2012, "caps": 3, "goals": 0 },
+      { "team": "RUS", "from": 2013, "to": 2013, "caps": 5, "goals": 1 },
+      { "team": "RUS", "from": 2014, "to": 2014, "caps": 2, "goals": 0 },
+      { "team": "RUS", "from": 2015, "to": 2015, "caps": 5, "goals": 1 },
+      { "team": "RUS", "from": 2016, "to": 2016, "caps": 4, "goals": 0 },
+      { "team": "RUS", "from": 2017, "to": 2017, "caps": 5, "goals": 1 },
+      { "team": "RUS", "from": 2018, "to": 2018, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HJB" }
+  }
+}

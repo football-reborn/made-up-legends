@@ -1,0 +1,38 @@
+{
+  "name": { "known": "Kris Simpson", "given": "Kris", "family": "Simpson" },
+  "born": "1868",
+  "nationality": "SCO",
+  "coach": {
+    "stature": 137,
+    "formation": "2-3-2-3",
+    "otherFormations": ["3-2-2-3", "2-3-5"],
+    "characteristics": { "mentality": 4, "developing": 2, "motivating": 2 },
+    "spells": [
+      { "teamName": "Atromitos Kalaaki", "from": 1904, "to": 1905 },
+      { "team": "c0341-1902", "from": 1907, "to": 1907 },
+      { "teamName": "Clube Atlético Jurupetinga", "from": 1907, "to": 1909 },
+      { "teamName": "Polonia Gorec", "from": 1909, "to": 1910 },
+      { "teamName": "Académico de Louais", "from": 1910, "to": 1910 },
+      { "teamName": "Apollon Katoissa", "from": 1910, "to": 1910 },
+      { "team": "c1685-1936", "from": 1912, "to": 1912 },
+      { "teamName": "Gökpınar Gençlik", "from": 1913, "to": 1913 },
+      { "teamName": "FC Kitata", "from": 1913, "to": 1914 },
+      { "teamName": "Espérance Khor Fajr", "from": 1915, "to": 1915 },
+      { "teamName": "Académico de Louais", "from": 1916, "to": 1916 },
+      { "teamName": "Viktoria Erlenhof", "from": 1916, "to": 1918 },
+      { "teamName": "Ethnikos Kalakastro", "from": 1918, "to": 1919 },
+      { "teamName": "Sandbridge Athletic", "from": 1920, "to": 1920 },
+      { "teamName": "Sogo Rangers", "from": 1920, "to": 1925 },
+      { "team": "c0382-1901", "from": 1925, "to": 1926 },
+      { "teamName": "Dorha Borough", "from": 1927, "to": 1931 },
+      { "team": "c0369-1902", "from": 1931, "to": 1932 },
+      { "team": "c0808-1906", "from": 1933, "to": 1933 },
+      { "team": "c0633-1897", "from": 1933, "to": 1933 },
+      { "team": "c1668-1919", "from": 1933, "to": 1934 },
+      { "teamName": "Sogo Rangers", "from": 1935, "to": 1936 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SIM" }
+  }
+}

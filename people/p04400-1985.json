@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Néstor Ayala", "given": "Néstor", "family": "Ayala" },
+  "born": "1985",
+  "nationality": "ARG",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2012,
+    "mainClub": "c1868-1916",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2008", "club": "c1868-1916", "apps": 22, "goals": 6 },
+      { "season": "2009", "club": "c1868-1916", "apps": 22, "goals": 6 },
+      { "season": "2010/11", "club": "c1868-1916", "apps": 21, "goals": 16 },
+      { "season": "2011/12", "club": "c1868-1916", "apps": 21, "goals": 16 },
+      { "season": "2012/13", "club": "c1868-1916", "apps": 9, "goals": 3 },
+      { "season": "2013/14", "club": "c1868-1916", "apps": 26, "goals": 15 },
+      { "season": "2014/15", "club": "c1868-1916", "apps": 26, "goals": 10 },
+      { "season": "2015/16", "club": "c1868-1916", "apps": 25, "goals": 7 },
+      { "season": "2016/17", "club": "c1868-1916", "apps": 21, "goals": 12 },
+      { "season": "2017/18", "club": "c1868-1916", "apps": 16, "goals": 2 },
+      { "season": "2018/19", "club": "c1868-1916", "apps": 8, "goals": 1 },
+      { "season": "2019/20", "club": "c1868-1916", "apps": 9, "goals": 2 },
+      { "season": "2020/21", "club": "c0632-2008" },
+      { "season": "2021/22", "club": "c0007-1895" },
+      { "season": "2022/23", "club": "c0007-1895" },
+      { "season": "2023/24", "club": "c0007-1895" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2009, "to": 2009 },
+      { "team": "ARG", "from": 2010, "to": 2010 },
+      { "team": "ARG", "from": 2011, "to": 2011 },
+      { "team": "ARG", "from": 2012, "to": 2012 },
+      { "team": "ARG", "from": 2013, "to": 2013 },
+      { "team": "ARG", "from": 2014, "to": 2014 },
+      { "team": "ARG", "from": 2015, "to": 2015 },
+      { "team": "ARG", "from": 2016, "to": 2016 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GGC" }
+  }
+}

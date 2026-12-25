@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Bill Nwachukwu", "given": "Bill", "family": "Nwachukwu" },
+  "born": "1910",
+  "nationality": "ENG",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1936,
+    "mainClub": "c0199-1874",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 194,
+        "strength": 250,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 232,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 250,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 250,
+        "offTheBall": 194,
+        "anticipation": 250,
+        "vision": 194,
+        "decisions": 250,
+        "communication": 232,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 232,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1930", "clubName": "Namryeong City", "apps": 22, "goals": 0 },
+      { "season": "1931", "clubName": "Namryeong City", "apps": 22, "goals": 1 },
+      { "season": "1932", "clubName": "Namryeong City", "apps": 12, "goals": 0 },
+      { "season": "1932/33", "club": "c1800-1897", "apps": 34, "goals": 0 },
+      { "season": "1933/34", "club": "c1800-1897", "apps": 32, "goals": 2 },
+      { "season": "1934/35", "club": "c1800-1897", "apps": 27, "goals": 3 },
+      { "season": "1935/36", "club": "c0199-1874", "apps": 28, "goals": 2 },
+      { "season": "1936/37", "club": "c0199-1874", "apps": 43, "goals": 4 },
+      { "season": "1937/38", "club": "c0199-1874", "apps": 24, "goals": 1 },
+      { "season": "1938/39", "club": "c0199-1874", "apps": 33, "goals": 2 },
+      { "season": "1939/40", "club": "c0199-1874", "apps": 36, "goals": 0 },
+      { "season": "1940/41", "club": "c0199-1874", "apps": 32, "goals": 1 },
+      { "season": "1941/42", "club": "c0199-1874", "apps": 13, "goals": 1 },
+      { "season": "1942/43", "club": "c0199-1874", "apps": 28, "goals": 1 },
+      { "season": "1943/44", "club": "c0199-1874", "apps": 7, "goals": 0 },
+      { "season": "1944", "club": "c0684-1895", "apps": 22, "goals": 3 },
+      { "season": "1945", "club": "c0684-1895", "apps": 19, "goals": 0 },
+      { "season": "1945/46", "club": "c1571-1933", "apps": 3, "goals": 0 },
+      { "season": "1946/47", "club": "c1571-1933", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U21", "from": 1930, "to": 1930 },
+      { "team": "ENG", "squad": "U21", "from": 1931, "to": 1931 },
+      { "team": "ENG", "squad": "U21", "from": 1932, "to": 1932 },
+      { "team": "ENG", "from": 1937, "to": 1937, "caps": 2, "goals": 1 },
+      { "team": "ENG", "from": 1938, "to": 1938, "caps": 4, "goals": 0 },
+      { "team": "ENG", "from": 1939, "to": 1939, "caps": 12, "goals": 0 },
+      { "team": "ENG", "from": 1940, "to": 1940, "caps": 9, "goals": 0 },
+      { "team": "ENG", "from": 1941, "to": 1941, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 1942, "to": 1942, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NUB" }
+  }
+}

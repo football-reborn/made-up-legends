@@ -1,0 +1,17 @@
+{
+  "name": "Union Sportive Boisoux",
+  "shortName": "BOX",
+  "country": "FRA",
+  "founded": "1937",
+  "colours": { "primary": "#2e3d7a", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "porta" },
+  "kits": [
+    {
+      "home": { "shirt": "#2e3d7a", "shorts": "#efe6d4", "socks": "#2e3d7a" },
+      "away": { "shirt": "#efe6d4", "shorts": "#2e3d7a", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Clarina Leonum", "cloneShortName": "UVY" }
+  }
+}

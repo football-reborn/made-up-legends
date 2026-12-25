@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Albin Råberg", "given": "Albin", "family": "Råberg" },
+  "born": "1989",
+  "nationality": "SWE",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2015,
+    "mainClub": "c1509-1887",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 99,
+      "tactical": 99,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 137,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 137,
+        "determination": 99,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 80,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 61,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "c1319-1890", "apps": 18, "goals": 9 },
+      { "season": "2008/09", "club": "c0609-1896", "apps": 12, "goals": 0 },
+      { "season": "2009/10", "club": "c1319-1890", "apps": 5, "goals": 4 },
+      { "season": "2009/10", "club": "c0609-1896", "apps": 19, "goals": 3 },
+      { "season": "2010/11", "club": "c1640-1904", "apps": 29, "goals": 7 },
+      { "season": "2011/12", "club": "c0609-1896", "apps": 18, "goals": 3 },
+      { "season": "2012/13", "club": "c1286-1914", "apps": 23, "goals": 3 },
+      { "season": "2013/14", "club": "c1286-1914", "apps": 12, "goals": 0 },
+      { "season": "2013/14", "clubName": "Yeşilova Belediyespor", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "club": "c1509-1887", "apps": 16, "goals": 7 },
+      { "season": "2015/16", "club": "c1509-1887", "apps": 6, "goals": 0 },
+      { "season": "2016/17", "club": "c1509-1887", "apps": 18, "goals": 3 },
+      { "season": "2017/18", "club": "c1509-1887", "apps": 3, "goals": 0 },
+      { "season": "2017/18", "club": "c1557-1997", "apps": 1, "goals": 0 },
+      { "season": "2018/19", "clubName": "Spartak Radoograd", "apps": 9, "goals": 1 },
+      { "season": "2019/20", "clubName": "Spartak Radoograd", "apps": 2, "goals": 0 },
+      { "season": "2020/21", "clubName": "Spartak Radoograd" },
+      { "season": "2021/22", "clubName": "Spartak Radoograd" }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "U21", "from": 2009, "to": 2009 },
+      { "team": "SWE", "squad": "U21", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MNU" }
+  }
+}

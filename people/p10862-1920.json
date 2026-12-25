@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Viktor Tushin", "given": "Viktor", "family": "Tushin" },
+  "born": "1920",
+  "nationality": "URS",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 4 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1946,
+    "mainClub": "c0558-1871",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 99,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1934/35", "clubName": "Nadi Sidi Zahra" },
+      { "season": "1935/36", "clubName": "Nadi Sidi Zahra" },
+      { "season": "1936/37", "clubName": "Nadi Sidi Zahra" },
+      { "season": "1937/38", "clubName": "Nadi Sidi Zahra" },
+      { "season": "1938/39", "clubName": "Nagyháza Vasutas" },
+      { "season": "1939", "clubName": "Baishan City" },
+      { "season": "1940/41", "clubName": "Nagyháza Vasutas" },
+      { "season": "1940", "clubName": "Baishan City" },
+      { "season": "1941/42", "club": "c0564-1893" },
+      { "season": "1942/43", "club": "c0564-1893" },
+      { "season": "1943/44", "club": "c0564-1893" },
+      { "season": "1944/45", "clubName": "Fuzhou United" },
+      { "season": "1945/46", "clubName": "Jeunesse Marmont" },
+      { "season": "1946/47", "club": "c1302-1886" },
+      { "season": "1947/48", "club": "c0429-1889" },
+      { "season": "1948/49", "club": "c0558-1871" },
+      { "season": "1949/50", "club": "c0558-1871" },
+      { "season": "1950/51", "club": "c0558-1871" },
+      { "season": "1951/52", "club": "c0558-1871" },
+      { "season": "1952/53", "club": "c0558-1871" },
+      { "season": "1953/54", "club": "c1280-1905" },
+      { "season": "1954/55", "club": "c0098-1892" },
+      { "season": "1956", "clubName": "Zorya Dobrograd" },
+      { "season": "1957/58", "clubName": "Solotu Borough" },
+      { "season": "1961", "clubName": "Sarısu FK" },
+      { "season": "1962", "clubName": "Sarısu FK" }
+    ],
+    "nationalTeam": [
+      { "team": "URS", "from": 1950, "to": 1950, "caps": 4, "goals": 1 },
+      { "team": "URS", "from": 1951, "to": 1951, "caps": 5, "goals": 0 },
+      { "team": "URS", "from": 1952, "to": 1952, "caps": 1, "goals": 2 },
+      { "team": "URS", "from": 1953, "to": 1953, "caps": 3, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SOH" }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Gianpiero Cavalleri", "given": "Gianpiero", "family": "Cavalleri" },
+  "born": "1938",
+  "nationality": "ITA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1963,
+    "mainClub": "c1145-1928",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1956", "club": "c1626-2001", "apps": 0, "goals": 0 },
+      { "season": "1956", "club": "c1533-1918", "apps": 4, "goals": 1 },
+      { "season": "1957", "club": "c1533-1918", "apps": 13, "goals": 1 },
+      { "season": "1958", "club": "c1533-1918", "apps": 23, "goals": 3 },
+      { "season": "1959", "club": "c1533-1918", "apps": 18, "goals": 7 },
+      { "season": "1960", "club": "c1533-1918", "apps": 11, "goals": 1 },
+      { "season": "1961", "club": "c1533-1918", "apps": 17, "goals": 4 },
+      { "season": "1962", "club": "c1533-1918" },
+      { "season": "1962", "club": "c0943-1920", "apps": 6, "goals": 0 },
+      { "season": "1962/63", "club": "c0489-1930", "apps": 3, "goals": 0 },
+      { "season": "1964", "club": "c1145-1928" },
+      { "season": "1965", "club": "c1145-1928" },
+      { "season": "1966", "club": "c1145-1928" },
+      { "season": "1967", "club": "c1387-1931", "apps": 3, "goals": 0 },
+      { "season": "1968", "club": "c1387-1931", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1958, "to": 1958 },
+      { "team": "ITA", "from": 1959, "to": 1959, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TVY" }
+  }
+}

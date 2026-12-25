@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Cody Kuipers", "given": "Cody", "family": "Kuipers" },
+  "born": "1953",
+  "nationality": "NED",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1979,
+    "mainClub": "c1252-1910",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1971", "clubName": "RKSV Zandbroek", "apps": 7, "goals": 0 },
+      { "season": "1973", "club": "c1370-1935", "apps": 23, "goals": 0 },
+      { "season": "1974", "club": "c1370-1935", "apps": 41, "goals": 1 },
+      { "season": "1975", "club": "c1226-1914", "apps": 6, "goals": 1 },
+      { "season": "1976", "club": "c1068-1931", "apps": 34, "goals": 2 },
+      { "season": "1977", "club": "c0393-1920", "apps": 24, "goals": 10 },
+      { "season": "1978", "club": "c0393-1920", "apps": 29, "goals": 6 },
+      { "season": "1979", "club": "c0393-1920", "apps": 12, "goals": 5 },
+      { "season": "1979/80", "club": "c1252-1910", "apps": 23, "goals": 2 },
+      { "season": "1980/81", "club": "c1252-1910", "apps": 30, "goals": 8 },
+      { "season": "1981/82", "club": "c1252-1910", "apps": 36, "goals": 3 },
+      { "season": "1982/83", "club": "c1252-1910", "apps": 17, "goals": 4 },
+      { "season": "1983/84", "club": "c1252-1910", "apps": 20, "goals": 5 },
+      { "season": "1983", "club": "c0971-1962", "apps": 23, "goals": 15 },
+      { "season": "1984/85", "club": "c1252-1910", "apps": 29, "goals": 12 },
+      { "season": "1985/86", "club": "c1252-1910", "apps": 36, "goals": 6 },
+      { "season": "1986/87", "club": "c1252-1910", "apps": 18, "goals": 1 },
+      { "season": "1987/88", "club": "c0274-1945", "apps": 19, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "from": 1977, "to": 1977, "caps": 8, "goals": 0 },
+      { "team": "NED", "from": 1977, "to": 1977 },
+      { "team": "NED", "from": 1977, "to": 1977, "caps": 1, "goals": 1 },
+      { "team": "NED", "from": 1978, "to": 1978, "caps": 6, "goals": 0 },
+      { "team": "NED", "from": 1979, "to": 1979, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PCI" }
+  }
+}

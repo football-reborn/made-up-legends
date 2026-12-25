@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Juan Lucena", "given": "Juan", "family": "Lucena" },
+  "born": "1981",
+  "nationality": "ARG",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2007,
+    "mainClub": "c1667-1894",
+    "categories": {
+      "technical": 118,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 7,
+        "shortPassing": 99,
+        "longPassing": 118,
+        "crossing": 23,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 156,
+        "strength": 232,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 80,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 194,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1999", "club": "c0469-1911" },
+      { "season": "2000", "club": "c0469-1911" },
+      { "season": "2001", "club": "c0469-1911" },
+      { "season": "2002", "club": "c0469-1911" },
+      { "season": "2003", "club": "c0347-1901" },
+      { "season": "2003", "club": "c1836-1916" },
+      { "season": "2004", "club": "c0347-1901" },
+      { "season": "2004", "club": "c1836-1916" },
+      { "season": "2005", "club": "c0469-1911" },
+      { "season": "2006", "club": "c0469-1911" },
+      { "season": "2006/07", "club": "c1667-1894" },
+      { "season": "2007/08", "clubName": "União Barroela" },
+      { "season": "2008/09", "club": "c0382-1901" },
+      { "season": "2008/09", "club": "c0369-1902", "apps": 11, "goals": 0 },
+      { "season": "2010", "club": "c0469-1911" },
+      { "season": "2011", "club": "c0469-1911" },
+      { "season": "2011/12", "club": "c0366-1891" },
+      { "season": "2012/13", "club": "c0366-1891" },
+      { "season": "2012/13", "clubName": "SpVgg Birkenburg" },
+      { "season": "2013", "club": "c1257-1918" },
+      { "season": "2014", "club": "c1257-1918" },
+      { "season": "2014", "clubName": "US Rakadu", "apps": 13, "goals": 1 },
+      { "season": "2015", "club": "c1465-1914" },
+      { "season": "2016", "club": "c1465-1914" }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 2006, "to": 2006 },
+      { "team": "ARG", "from": 2007, "to": 2007 },
+      { "team": "ARG", "from": 2008, "to": 2008 },
+      { "team": "ARG", "from": 2009, "to": 2009 },
+      { "team": "ARG", "from": 2010, "to": 2010 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NKL" }
+  }
+}

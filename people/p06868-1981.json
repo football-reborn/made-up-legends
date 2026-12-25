@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Vincent Rémy", "given": "Vincent", "family": "Rémy" },
+  "born": "1981",
+  "nationality": "FRA",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2007,
+    "mainClub": "c0897-1916",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 213,
+        "distribution": 156,
+        "sweeping": 118,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1999/00", "club": "c0897-1916" },
+      { "season": "2000/01", "club": "c0897-1916" },
+      { "season": "2001/02", "club": "c0897-1916" },
+      { "season": "2002/03", "club": "c0897-1916" },
+      { "season": "2003/04", "club": "c0897-1916" },
+      { "season": "2004/05", "club": "c0897-1916" },
+      { "season": "2005/06", "club": "c0897-1916" },
+      { "season": "2006/07", "club": "c0897-1916" },
+      { "season": "2007/08", "club": "c0897-1916" },
+      { "season": "2009/10", "club": "c1372-1945" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1999, "to": 1999 },
+      { "team": "FRA", "from": 2000, "to": 2000 },
+      { "team": "FRA", "from": 2001, "to": 2001 },
+      { "team": "FRA", "from": 2002, "to": 2002 },
+      { "team": "FRA", "from": 2003, "to": 2003 },
+      { "team": "FRA", "from": 2004, "to": 2004 },
+      { "team": "FRA", "from": 2005, "to": 2005 },
+      { "team": "FRA", "from": 2006, "to": 2006 },
+      { "team": "FRA", "from": 2007, "to": 2007 },
+      { "team": "FRA", "from": 2008, "to": 2008 },
+      { "team": "FRA", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XSR" }
+  }
+}

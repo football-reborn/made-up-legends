@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Ulises Ruiz Arandia", "given": "Ulises", "family": "Ruiz Arandia" },
+  "born": "1897",
+  "nationality": "BOL",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1924,
+    "mainClub": "c0256-1888",
+    "categories": {
+      "technical": 137,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1912", "club": "c0288-1918" },
+      { "season": "1913", "club": "c0288-1918" },
+      { "season": "1914", "club": "c0288-1918" },
+      { "season": "1915", "club": "c0287-1911" },
+      { "season": "1916", "club": "c0287-1911" },
+      { "season": "1917", "club": "c0256-1888" },
+      { "season": "1918", "club": "c0256-1888" },
+      { "season": "1919", "club": "c0256-1888" },
+      { "season": "1920", "club": "c0256-1888" },
+      { "season": "1921", "club": "c0256-1888" },
+      { "season": "1922", "club": "c0256-1888" },
+      { "season": "1923/24", "club": "c0254-1920" },
+      { "season": "1924/25", "club": "c0254-1920" },
+      { "season": "1925/26", "club": "c0254-1920" },
+      { "season": "1926/27", "club": "c0254-1920" },
+      { "season": "1927/28", "club": "c1104-1901" },
+      { "season": "1928/29", "club": "c1104-1901" },
+      { "season": "1929/30", "clubName": "FC Gorskerk", "apps": 10, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BOL", "squad": "U20", "from": 1916, "to": 1916 },
+      { "team": "BOL", "from": 1920, "to": 1920 },
+      { "team": "BOL", "from": 1921, "to": 1921 },
+      { "team": "BOL", "from": 1922, "to": 1922 },
+      { "team": "BOL", "from": 1923, "to": 1923 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MLA" }
+  }
+}

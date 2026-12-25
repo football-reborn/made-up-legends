@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Vincent Kalfayan", "given": "Vincent", "family": "Kalfayan" },
+  "born": "1976",
+  "nationality": "FRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2002,
+    "mainClub": "c0106-1891",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 232,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1991/92", "clubName": "Atletico Yayani" },
+      { "season": "1992/93", "clubName": "Atletico Yayani" },
+      { "season": "1993/94", "clubName": "Atletico Yayani" },
+      { "season": "1994/95", "clubName": "Atletico Yayani" },
+      { "season": "1995/96", "clubName": "Atletico Yayani" },
+      { "season": "1996/97", "clubName": "Atletico Yayani" },
+      { "season": "1997/98", "club": "c0106-1891" },
+      { "season": "1998/99", "club": "c0106-1891" },
+      { "season": "1999/00", "club": "c0106-1891" },
+      { "season": "2000/01", "club": "c0106-1891" },
+      { "season": "2001/02", "club": "c0106-1891" },
+      { "season": "2002/03", "club": "c0106-1891" },
+      { "season": "2003/04", "club": "c0106-1891" },
+      { "season": "2004/05", "club": "c0106-1891" },
+      { "season": "2005/06", "clubName": "Atletico Yayani" },
+      { "season": "2006/07", "clubName": "Atletico Yayani" },
+      { "season": "2007/08", "clubName": "Atletico Yayani" },
+      { "season": "2008/09", "clubName": "Atletico Yayani" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 2000, "to": 2000 },
+      { "team": "FRA", "from": 2001, "to": 2001 },
+      { "team": "FRA", "from": 2002, "to": 2002 },
+      { "team": "FRA", "from": 2003, "to": 2003 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PEG" }
+  }
+}

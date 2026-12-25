@@ -1,0 +1,17 @@
+{
+  "name": "IK Bjørborg",
+  "shortName": "BJO",
+  "country": "NOR",
+  "founded": "1910",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-saltire", "charge": "hasta" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#1b1712", "socks": "#dc3a2c" },
+      "away": { "shirt": "#1b1712", "shorts": "#dc3a2c", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Orvanum Fontium", "cloneShortName": "OAU" }
+  }
+}

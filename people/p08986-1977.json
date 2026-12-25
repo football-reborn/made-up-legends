@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Carlos Pruitt", "given": "Carlos", "family": "Pruitt" },
+  "born": "1977",
+  "nationality": "USA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2003,
+    "mainClub": "c0161-1906",
+    "categories": {
+      "technical": 99,
+      "physical": 61,
+      "mental": 61,
+      "tactical": 80,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 80,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 61,
+        "agility": 23,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 61,
+        "elevation": 118,
+        "reactions": 80,
+        "flexibility": 42,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 61,
+        "leadership": 23,
+        "flair": 61,
+        "determination": 99,
+        "aggression": 23,
+        "bravery": 61,
+        "stability": 61,
+        "concentration": 80,
+        "thinkingSpeed": 23
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 99,
+        "offTheBall": 61,
+        "anticipation": 99,
+        "vision": 23,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1995/96", "club": "c1834-1942" },
+      { "season": "1996/97", "club": "c1834-1942" },
+      { "season": "1997/98", "club": "c1834-1942" },
+      { "season": "1998/99", "club": "c1829-1972" },
+      { "season": "1999/00", "club": "c0161-1906" },
+      { "season": "2000/01", "club": "c0161-1906" },
+      { "season": "2001/02", "club": "c0161-1906" },
+      { "season": "2002/03", "club": "c0161-1906" },
+      { "season": "2003/04", "club": "c0161-1906" },
+      { "season": "2004/05", "club": "c0161-1906" },
+      { "season": "2005/06", "club": "c0161-1906" },
+      { "season": "2006/07", "club": "c0161-1906" },
+      { "season": "2007/08", "club": "c0161-1906" },
+      { "season": "2008/09", "club": "c0161-1906" },
+      { "season": "2009/10", "club": "c0165-1970" },
+      { "season": "2010/11", "club": "c0166-1955" },
+      { "season": "2011/12", "club": "c0166-1955" }
+    ],
+    "nationalTeam": [
+      { "team": "USA", "squad": "U21", "from": 1998, "to": 1998 },
+      { "team": "USA", "squad": "U21", "from": 1999, "to": 1999 },
+      { "team": "USA", "squad": "U21", "from": 2000, "to": 2000 },
+      { "team": "USA", "from": 1998, "to": 1998, "caps": 1, "goals": 0 },
+      { "team": "USA", "from": 1999, "to": 1999 },
+      { "team": "USA", "from": 2000, "to": 2000, "caps": 4, "goals": 0 },
+      { "team": "USA", "from": 2001, "to": 2001, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XCP" }
+  }
+}

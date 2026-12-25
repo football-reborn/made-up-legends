@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Jackie Mawhinney", "given": "Jackie", "family": "Mawhinney" },
+  "born": "1939",
+  "nationality": "NIR",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1965,
+    "mainClub": "c1522-1927",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 194,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 42,
+        "tackling": 7,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 118,
+        "balance": 80,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 7,
+        "offTheBall": 42,
+        "anticipation": 194,
+        "vision": 80,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 232,
+        "oneOnOnes": 213,
+        "gkPositioning": 194,
+        "distribution": 137,
+        "sweeping": 118,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1956", "club": "c0972-1960" },
+      { "season": "1957", "club": "c0972-1960" },
+      { "season": "1958", "club": "c0972-1960" },
+      { "season": "1959", "club": "c0972-1960" },
+      { "season": "1960", "club": "c0972-1960" },
+      { "season": "1962/63", "clubName": "Jinyang United" },
+      { "season": "1963/64", "club": "c1522-1927", "apps": 1, "goals": 0 },
+      { "season": "1964/65", "club": "c1522-1927", "apps": 5, "goals": 0 },
+      { "season": "1965/66", "club": "c1522-1927", "apps": 0, "goals": 0 },
+      { "season": "1966/67", "club": "c1522-1927", "apps": 0, "goals": 0 },
+      { "season": "1967/68", "club": "c1091-1930" },
+      { "season": "1968/69", "club": "c1091-1930" },
+      { "season": "1969/70", "club": "c1406-1898", "apps": 12, "goals": 0 },
+      { "season": "1970/71", "club": "c0124-1905", "apps": 26, "goals": 0 },
+      { "season": "1971/72", "club": "c0124-1905", "apps": 23, "goals": 0 },
+      { "season": "1972/73", "club": "c0124-1905", "apps": 13, "goals": 0 },
+      { "season": "1973/74", "club": "c0344-1921" },
+      { "season": "1973/74", "club": "c0370-1909", "apps": 8, "goals": 0 },
+      { "season": "1974/75", "club": "c0370-1909", "apps": 1, "goals": 0 },
+      { "season": "1975/76", "club": "c1659-1920", "apps": 1, "goals": 0 },
+      { "season": "1976/77", "club": "c1659-1920", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NIR", "from": 1959, "to": 1959 },
+      { "team": "NIR", "from": 1960, "to": 1960 },
+      { "team": "NIR", "from": 1961, "to": 1961 },
+      { "team": "NIR", "from": 1962, "to": 1962 },
+      { "team": "NIR", "from": 1963, "to": 1963 },
+      { "team": "NIR", "from": 1964, "to": 1964 },
+      { "team": "NIR", "from": 1965, "to": 1965 },
+      { "team": "NIR", "from": 1966, "to": 1966 },
+      { "team": "NIR", "from": 1967, "to": 1967 },
+      { "team": "NIR", "from": 1968, "to": 1968 },
+      { "team": "NIR", "from": 1969, "to": 1969 },
+      { "team": "NIR", "from": 1970, "to": 1970 },
+      { "team": "NIR", "from": 1971, "to": 1971 },
+      { "team": "NIR", "from": 1972, "to": 1972 },
+      { "team": "NIR", "from": 1973, "to": 1973 },
+      { "team": "NIR", "from": 1974, "to": 1974 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "WRM" }
+  }
+}

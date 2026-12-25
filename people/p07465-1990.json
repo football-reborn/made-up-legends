@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Roger Hjelmeland", "given": "Roger", "family": "Hjelmeland" },
+  "born": "1990",
+  "nationality": "NOR",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2017,
+    "mainClub": "c0002-1898",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2009/10", "clubName": "Be Quick Dorburg" },
+      { "season": "2010/11", "clubName": "Be Quick Dorburg" },
+      { "season": "2010/11", "club": "c1774-1898" },
+      { "season": "2011/12", "club": "c1774-1898" },
+      { "season": "2012/13", "club": "c1774-1898" },
+      { "season": "2013/14", "club": "c1774-1898" },
+      { "season": "2014/15", "club": "c0002-1898" },
+      { "season": "2015/16", "club": "c0002-1898" },
+      { "season": "2016/17", "club": "c1294-1891" },
+      { "season": "2017/18", "club": "c1294-1891" },
+      { "season": "2018/19", "club": "c1510-1894" },
+      { "season": "2019/20", "club": "c1510-1894" },
+      { "season": "2021/22", "clubName": "Sárszeg SE" },
+      { "season": "2022/23", "clubName": "Sárszeg SE" },
+      { "season": "2023/24", "clubName": "Sárszeg SE" },
+      { "season": "2024/25", "clubName": "Zalafalva Vasutas" }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "squad": "amateur", "from": 2010, "to": 2010 },
+      { "team": "NOR", "squad": "amateur", "from": 2011, "to": 2011 },
+      { "team": "NOR", "squad": "amateur", "from": 2012, "to": 2012 },
+      { "team": "NOR", "squad": "Olympic", "from": 2010, "to": 2010 },
+      { "team": "NOR", "squad": "Olympic", "from": 2011, "to": 2011 },
+      { "team": "NOR", "squad": "Olympic", "from": 2012, "to": 2012 },
+      { "team": "NOR", "squad": "U23", "from": 2012, "to": 2012 },
+      { "team": "NOR", "squad": "U23", "from": 2013, "to": 2013 },
+      { "team": "NOR", "squad": "U21", "from": 2012, "to": 2012 },
+      { "team": "NOR", "squad": "U21", "from": 2013, "to": 2013 },
+      { "team": "NOR", "squad": "B", "from": 2012, "to": 2012 },
+      { "team": "NOR", "squad": "B", "from": 2013, "to": 2013 },
+      { "team": "NOR", "squad": "B", "from": 2014, "to": 2014 },
+      { "team": "NOR", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BNF" }
+  }
+}

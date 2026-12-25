@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Gabriel Moreno", "given": "Gabriel", "family": "Moreno" },
+  "born": "1985",
+  "nationality": "CHI",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2011,
+    "mainClub": "c0264-1921",
+    "categories": {
+      "technical": 42,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 175,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 80,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 118,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2004/05", "club": "c0303-1927" },
+      { "season": "2004/05", "clubName": "FC Longzhou", "apps": 19, "goals": 0 },
+      { "season": "2005/06", "club": "c0303-1927" },
+      { "season": "2006/07", "club": "c0303-1927" },
+      { "season": "2008/09", "club": "c0370-1909" },
+      { "season": "2009/10", "club": "c0370-1909" },
+      { "season": "2009/10", "clubName": "Riha Harriers" },
+      { "season": "2010/11", "club": "c0370-1909" },
+      { "season": "2010/11", "clubName": "Riha Harriers" },
+      { "season": "2011/12", "club": "c0370-1909" },
+      { "season": "2011/12", "club": "c0264-1921", "apps": 33, "goals": 0 },
+      { "season": "2012/13", "club": "c0370-1909" },
+      { "season": "2013/14", "club": "c0106-1891" },
+      { "season": "2014/15", "club": "c0106-1891" },
+      { "season": "2016", "club": "c1145-1928" },
+      { "season": "2017", "club": "c1145-1928" },
+      { "season": "2017/18", "clubName": "Clube Louar", "apps": 15, "goals": 0 },
+      { "season": "2018/19", "club": "c0106-1891" },
+      { "season": "2019/20", "club": "c0106-1891" },
+      { "season": "2020/21", "club": "c0106-1891" }
+    ],
+    "nationalTeam": [
+      { "team": "CHI", "squad": "U21", "from": 2005, "to": 2005 },
+      { "team": "CHI", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "CHI", "squad": "U21", "from": 2007, "to": 2007 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MJX" }
+  }
+}

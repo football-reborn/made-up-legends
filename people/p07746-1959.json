@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Rogério Dias", "given": "Rogério", "family": "Dias" },
+  "born": "1959",
+  "nationality": "BRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1983,
+    "mainClub": "c1712-1908",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 42,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1978/79", "club": "c1712-1908", "apps": 5, "goals": 0 },
+      { "season": "1979/80", "club": "c1794-1915", "apps": 38, "goals": 3 },
+      { "season": "1980/81", "club": "c0873-1900", "apps": 6, "goals": 0 },
+      { "season": "1981/82", "club": "c0873-1900", "apps": 23, "goals": 2 },
+      { "season": "1982/83", "club": "c0873-1900", "apps": 29, "goals": 1 },
+      { "season": "1983/84", "club": "c0873-1900", "apps": 28, "goals": 3 },
+      { "season": "1984/85", "club": "c0873-1900", "apps": 15, "goals": 0 },
+      { "season": "1985/86", "club": "c1712-1908" },
+      { "season": "1986/87", "club": "c1712-1908" },
+      { "season": "1987/88", "club": "c1712-1908" },
+      { "season": "1988/89", "club": "c1712-1908" },
+      { "season": "1989/90", "club": "c1712-1908" },
+      { "season": "1990/91", "club": "c0017-1925", "apps": 5, "goals": 0 },
+      { "season": "1991/92", "club": "c0017-1925", "apps": 5, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U21", "from": 1980, "to": 1980 },
+      { "team": "BRA", "squad": "U21", "from": 1981, "to": 1981 },
+      { "team": "BRA", "from": 1983, "to": 1983, "caps": 2, "goals": 0 },
+      { "team": "BRA", "from": 1984, "to": 1984, "caps": 3, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VUC" }
+  }
+}

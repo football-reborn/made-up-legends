@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Piotr Stawarz", "given": "Piotr", "family": "Stawarz" },
+  "born": "1995",
+  "nationality": "POL",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2021,
+    "mainClub": "c0430-1860",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 250,
+        "balance": 213,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 175,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2015/16", "clubName": "Nambong SC", "apps": 3, "goals": 1 },
+      { "season": "2016/17", "clubName": "Nambong SC", "apps": 7, "goals": 5 },
+      { "season": "2017/18", "club": "c0632-2008", "apps": 15, "goals": 6 },
+      { "season": "2018/19", "club": "c0632-2008", "apps": 30, "goals": 4 },
+      { "season": "2019/20", "club": "c0494-1906", "apps": 28, "goals": 1 },
+      { "season": "2020/21", "club": "c0494-1906", "apps": 3, "goals": 0 },
+      { "season": "2020/21", "club": "c0625-1890", "apps": 29, "goals": 2 },
+      { "season": "2021/22", "clubName": "Desportivo Amaoso", "apps": 32, "goals": 4 },
+      { "season": "2022/23", "clubName": "Desportivo Amaoso", "apps": 2, "goals": 1 },
+      { "season": "2022/23", "club": "c1265-1905", "apps": 32, "goals": 1 },
+      { "season": "2023/24", "club": "c1265-1905", "apps": 30, "goals": 8 },
+      { "season": "2024/25", "club": "c0430-1860", "apps": 24, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "squad": "U18", "from": 2016, "to": 2016 },
+      { "team": "POL", "squad": "U19", "from": 2017, "to": 2017 },
+      { "team": "POL", "squad": "U19", "from": 2018, "to": 2018 },
+      { "team": "POL", "squad": "U21", "from": 2018, "to": 2018 },
+      { "team": "POL", "from": 2021, "to": 2021, "caps": 2, "goals": 0 },
+      { "team": "POL", "from": 2022, "to": 2022, "caps": 5, "goals": 0 },
+      { "team": "POL", "from": 2023, "to": 2023, "caps": 12, "goals": 0 },
+      { "team": "POL", "from": 2024, "to": 2024, "caps": 9, "goals": 3 },
+      { "team": "POL", "from": 2025, "to": 2025, "caps": 14, "goals": 6 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FOH" }
+  }
+}

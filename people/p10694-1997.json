@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Javier Cruz", "given": "Javier", "family": "Cruz" },
+  "born": "1997",
+  "nationality": "MEX",
+  "appearance": { "height": 194 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2023,
+    "mainClub": "c0964-1884",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 232,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 137,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2014", "club": "c0527-1977", "apps": 0, "goals": 0 },
+      { "season": "2015", "club": "c0527-1977", "apps": 10, "goals": 0 },
+      { "season": "2016", "club": "c0527-1977", "apps": 35, "goals": 1 },
+      { "season": "2016/17", "club": "c0190-1919", "apps": 0, "goals": 0 },
+      { "season": "2017/18", "club": "c0190-1919", "apps": 27, "goals": 1 },
+      { "season": "2018/19", "club": "c1265-1905", "apps": 29, "goals": 1 },
+      { "season": "2019/20", "club": "c1265-1905", "apps": 31, "goals": 2 },
+      { "season": "2020/21", "club": "c1265-1905", "apps": 1, "goals": 0 },
+      { "season": "2020/21", "club": "c0964-1884", "apps": 21, "goals": 0 },
+      { "season": "2021/22", "club": "c0964-1884", "apps": 21, "goals": 0 },
+      { "season": "2022/23", "club": "c0964-1884", "apps": 22, "goals": 2 },
+      { "season": "2023/24", "club": "c0964-1884", "apps": 1, "goals": 0 },
+      { "season": "2024/25", "club": "c0173-1905", "apps": 7, "goals": 0 },
+      { "season": "2025/26", "club": "c1305-1901", "apps": 3, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "MEX", "squad": "Olympic", "from": 2016, "to": 2016 },
+      { "team": "MEX", "squad": "Olympic", "from": 2017, "to": 2017 },
+      { "team": "MEX", "squad": "Olympic", "from": 2018, "to": 2018 },
+      { "team": "MEX", "squad": "Olympic", "from": 2019, "to": 2019 },
+      { "team": "MEX", "squad": "Olympic", "from": 2020, "to": 2020 },
+      { "team": "MEX", "from": 2017, "to": 2017, "caps": 2, "goals": 1 },
+      { "team": "MEX", "from": 2018, "to": 2018, "caps": 16, "goals": 1 },
+      { "team": "MEX", "from": 2019, "to": 2019, "caps": 2, "goals": 0 },
+      { "team": "MEX", "from": 2020, "to": 2020, "caps": 8, "goals": 0 },
+      { "team": "MEX", "from": 2021, "to": 2021, "caps": 3, "goals": 0 },
+      { "team": "MEX", "from": 2022, "to": 2022, "caps": 5, "goals": 0 },
+      { "team": "MEX", "from": 2023, "to": 2023, "caps": 6, "goals": 0 },
+      { "team": "MEX", "from": 2025, "to": 2025, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "KCX" }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": { "known": "Diego Valdivielso", "given": "Diego", "family": "Valdivielso" },
+  "born": "1964",
+  "nationality": "ESP",
+  "coach": {
+    "stature": 99,
+    "formation": "5-3-2",
+    "otherFormations": ["3-4-2-1"],
+    "characteristics": { "mentality": 2, "reading": 2, "developing": -1, "motivating": -1 },
+    "spells": [
+      { "teamName": "Velocitas Weshoven", "from": 1997, "to": 2001 },
+      { "team": "c0937-1927", "from": 2001, "to": 2004 },
+      { "team": "c1856-1951", "from": 2004, "to": 2008 },
+      { "team": "c0902-1920", "from": 2011, "to": 2014 },
+      { "team": "c1856-1951", "from": 2014, "to": 2016 },
+      { "team": "c0902-1920", "from": 2016, "to": 2020 },
+      { "team": "c1856-1951", "from": 2020, "to": 2023 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SNB" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Deportivo Almelejo",
+  "shortName": "AML",
+  "country": "MEX",
+  "founded": "1919",
+  "colours": { "primary": "#ecc42a", "secondary": "#2e3d7a" },
+  "crest": { "partition": "plain", "charge": "gladius" },
+  "kits": [
+    {
+      "home": { "shirt": "#ecc42a", "shorts": "#2e3d7a", "socks": "#ecc42a" },
+      "away": { "shirt": "#2e3d7a", "shorts": "#ecc42a", "socks": "#2e3d7a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Galventum Fontium", "cloneShortName": "GVN" }
+  }
+}

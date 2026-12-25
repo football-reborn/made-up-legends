@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Fábio Ferreira de Souza", "given": "Fábio", "family": "Ferreira de Souza" },
+  "born": "1985",
+  "nationality": "BRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 213,
+    "primeYear": 2011,
+    "mainClub": "c0760-1962",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2003", "club": "c0340-2016" },
+      { "season": "2004", "club": "c0340-2016" },
+      { "season": "2005", "clubName": "AS Bir Tawil" },
+      { "season": "2005", "clubName": "Mokri SC" },
+      { "season": "2006", "clubName": "Mokri SC" },
+      { "season": "2007", "club": "c0340-2016" },
+      { "season": "2008", "club": "c0340-2016" },
+      { "season": "2009", "club": "c0340-2016" },
+      { "season": "2010", "club": "c0340-2016" },
+      { "season": "2010/11", "club": "c0264-1921", "apps": 6, "goals": 0 },
+      { "season": "2011", "club": "c0340-2016" },
+      { "season": "2011/12", "club": "c0760-1962" },
+      { "season": "2012", "club": "c1476-1906" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2008, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "UJK" }
+  }
+}

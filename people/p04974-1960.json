@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Samuel Santos da Silva", "given": "Samuel", "family": "Santos da Silva" },
+  "born": "1960",
+  "nationality": "BRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1985,
+    "mainClub": "c1332-1894",
+    "categories": {
+      "technical": 156,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1979/80", "clubName": "Sarıova FK" },
+      { "season": "1980/81", "clubName": "Sarıova FK" },
+      { "season": "1981/82", "clubName": "Sarıova FK" },
+      { "season": "1982/83", "clubName": "Sarıova FK" },
+      { "season": "1983/84", "clubName": "Sarıova FK" },
+      { "season": "1984/85", "clubName": "Sarıova FK" },
+      { "season": "1985/86", "clubName": "Sarıova FK" },
+      { "season": "1986/87", "clubName": "Sarıova FK" },
+      { "season": "1987/88", "clubName": "Sarıova FK" },
+      { "season": "1988/89", "clubName": "Sarıova FK" },
+      { "season": "1989/90", "clubName": "Sarıova FK" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1987, "to": 1987 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LNA" }
+  }
+}

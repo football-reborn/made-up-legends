@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Franco Hurtado", "given": "Franco", "family": "Hurtado" },
+  "born": "1998",
+  "nationality": "PER",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "LFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "c1278-2008",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 137,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2017", "clubName": "FC Namnae", "apps": 1, "goals": 0 },
+      { "season": "2017", "clubName": "Kızılyurt SK", "apps": 7, "goals": 8 },
+      { "season": "2018", "clubName": "FC Namnae", "apps": 15, "goals": 2 },
+      { "season": "2018", "club": "c1278-2008", "apps": 10, "goals": 0 },
+      { "season": "2019", "clubName": "FC Namnae", "apps": 5, "goals": 0 },
+      { "season": "2019", "club": "c1278-2008", "apps": 4, "goals": 0 },
+      { "season": "2020", "clubName": "FC Namnae", "apps": 20, "goals": 3 },
+      { "season": "2020", "club": "c1278-2008", "apps": 19, "goals": 3 },
+      { "season": "2021", "club": "c1278-2008", "apps": 13, "goals": 0 },
+      { "season": "2021", "clubName": "AC Albignano", "apps": 8, "goals": 2 },
+      { "season": "2022", "clubName": "AC Albignano", "apps": 28, "goals": 3 },
+      { "season": "2023", "clubName": "AC Albignano", "apps": 23, "goals": 2 },
+      { "season": "2024", "clubName": "AC Albignano", "apps": 23, "goals": 4 },
+      { "season": "2025", "club": "c1594-2009", "apps": 19, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "from": 2019, "to": 2019, "caps": 0, "goals": 0 },
+      { "team": "PER", "from": 2020, "to": 2020, "caps": 2, "goals": 1 },
+      { "team": "PER", "from": 2021, "to": 2021, "caps": 1, "goals": 0 },
+      { "team": "PER", "from": 2022, "to": 2022, "caps": 2, "goals": 1 },
+      { "team": "PER", "from": 2023, "to": 2023, "caps": 14, "goals": 5 },
+      { "team": "PER", "from": 2024, "to": 2024, "caps": 11, "goals": 1 },
+      { "team": "PER", "from": 2025, "to": 2025, "caps": 8, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MWI" }
+  }
+}

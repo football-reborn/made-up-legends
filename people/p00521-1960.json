@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Cristian Puccinelli", "given": "Cristian", "family": "Puccinelli" },
+  "born": "1960",
+  "nationality": "ITA",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1986,
+    "mainClub": "c1857-1933",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 250,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1976", "club": "c1533-1918" },
+      { "season": "1977", "club": "c1533-1918" },
+      { "season": "1978", "club": "c1533-1918", "apps": 0, "goals": 0 },
+      { "season": "1979", "club": "c1533-1918" },
+      { "season": "1980/81", "club": "c1533-1918", "apps": 0, "goals": 0 },
+      { "season": "1980/81", "club": "c1857-1933", "apps": 7, "goals": 0 },
+      { "season": "1981/82", "club": "c1857-1933", "apps": 17, "goals": 3 },
+      { "season": "1982/83", "club": "c1857-1933", "apps": 27, "goals": 1 },
+      { "season": "1983/84", "club": "c1857-1933", "apps": 20, "goals": 4 },
+      { "season": "1984/85", "club": "c1857-1933", "apps": 30, "goals": 7 },
+      { "season": "1985/86", "club": "c1857-1933", "apps": 26, "goals": 7 },
+      { "season": "1986/87", "club": "c1064-1927", "apps": 19, "goals": 1 },
+      { "season": "1987/88", "club": "c1076-1956", "apps": 27, "goals": 5 },
+      { "season": "1988/89", "clubName": "Sportul Târţa", "apps": 24, "goals": 5 },
+      { "season": "1989/90", "club": "c1857-1933", "apps": 26, "goals": 6 },
+      { "season": "1989/90", "clubName": "Sportul Târţa", "apps": 3, "goals": 1 },
+      { "season": "1990/91", "club": "c1857-1933", "apps": 27, "goals": 14 },
+      { "season": "1991/92", "club": "c1857-1933", "apps": 11, "goals": 6 },
+      { "season": "1992/93", "club": "c1857-1933", "apps": 14, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U21", "from": 1980, "to": 1980 },
+      { "team": "ITA", "from": 1983, "to": 1983 },
+      { "team": "ITA", "from": 1984, "to": 1984 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CAF" }
+  }
+}

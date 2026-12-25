@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Lee Maguire", "given": "Lee", "family": "Maguire" },
+  "born": "1939",
+  "nationality": "ENG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1966,
+    "mainClub": "c1763-1904",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1958/59", "clubName": "Espérance Ain Tawil" },
+      { "season": "1959/60", "clubName": "Espérance Ain Tawil" },
+      { "season": "1963/64", "club": "c1763-1904" },
+      { "season": "1964/65", "club": "c1763-1904" },
+      { "season": "1965/66", "club": "c1763-1904" },
+      { "season": "1966/67", "club": "c1763-1904" },
+      { "season": "1967/68", "club": "c1763-1904" },
+      { "season": "1968/69", "club": "c1763-1904" },
+      { "season": "1968/69", "club": "c0039-1888" },
+      { "season": "1968/69", "clubName": "Jacuópolis FC" },
+      { "season": "1969/70", "clubName": "Germania Lindenstadt" },
+      { "season": "1970/71", "club": "c1763-1904", "apps": 16, "goals": 8 },
+      { "season": "1971/72", "club": "c1763-1904", "apps": 29, "goals": 20 },
+      { "season": "1972/73", "club": "c1763-1904", "apps": 35, "goals": 18 },
+      { "season": "1973/74", "club": "c1763-1904", "apps": 21, "goals": 7 },
+      { "season": "1974/75", "club": "c1763-1904", "apps": 24, "goals": 4 },
+      { "season": "1975/76", "clubName": "FK Volany" },
+      { "season": "1976/77", "clubName": "FK Volany" },
+      { "season": "1977/78", "clubName": "FK Volany" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1959, "to": 1959, "caps": 6, "goals": 6 },
+      { "team": "ENG", "from": 1960, "to": 1960, "caps": 8, "goals": 9 },
+      { "team": "ENG", "from": 1961, "to": 1961, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 1962, "to": 1962, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 1963, "to": 1963, "caps": 1, "goals": 1 },
+      { "team": "ENG", "from": 1964, "to": 1964, "caps": 3, "goals": 3 },
+      { "team": "ENG", "from": 1965, "to": 1965, "caps": 5, "goals": 7 },
+      { "team": "ENG", "from": 1966, "to": 1966, "caps": 2, "goals": 2 },
+      { "team": "ENG", "from": 1967, "to": 1967, "caps": 4, "goals": 0 },
+      { "team": "ENG", "from": 1968, "to": 1968 },
+      { "team": "ENG", "from": 1969, "to": 1969 },
+      { "team": "ENG", "from": 1970, "to": 1970 },
+      { "team": "ENG", "from": 1971, "to": 1971 },
+      { "team": "ENG", "from": 1972, "to": 1972 },
+      { "team": "ENG", "from": 1973, "to": 1973 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VUL" }
+  }
+}

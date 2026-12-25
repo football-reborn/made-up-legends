@@ -1,0 +1,131 @@
+{
+  "name": { "known": "Léo Bourdichon", "given": "Léo", "family": "Bourdichon" },
+  "born": "1965",
+  "nationality": "FRA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 1989,
+    "mainClub": "c0435-1886",
+    "categories": {
+      "technical": 137,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 118,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 118,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 99,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 99,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1982/83", "club": "c0886-1910" },
+      { "season": "1983/84", "club": "c0886-1910" },
+      { "season": "1984/85", "club": "c0886-1910" },
+      { "season": "1985/86", "club": "c0886-1910" },
+      { "season": "1986/87", "club": "c0886-1910" },
+      { "season": "1987/88", "club": "c0886-1910" },
+      { "season": "1988/89", "club": "c0886-1910" },
+      { "season": "1989/90", "club": "c0886-1910" },
+      { "season": "1990/91", "club": "c0886-1910" },
+      { "season": "1991/92", "club": "c1038-1892" },
+      { "season": "1992/93", "club": "c1038-1892" },
+      { "season": "1993/94", "club": "c0435-1886", "apps": 18, "goals": 5 },
+      { "season": "1994/95", "club": "c0435-1886", "apps": 24, "goals": 2 },
+      { "season": "1995/96", "club": "c0435-1886", "apps": 11, "goals": 0 },
+      { "season": "1996/97", "club": "c0435-1886", "apps": 20, "goals": 3 },
+      { "season": "1997/98", "club": "c1044-1894" },
+      { "season": "1998/99", "club": "c1238-1879" },
+      { "season": "1998/99", "clubName": "Taumirim FC" },
+      { "season": "1999/00", "clubName": "Taumirim FC" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1989, "to": 1989, "caps": 6, "goals": 0 },
+      { "team": "FRA", "from": 1990, "to": 1990, "caps": 10, "goals": 1 },
+      { "team": "FRA", "from": 1991, "to": 1991, "caps": 9, "goals": 0 },
+      { "team": "FRA", "from": 1992, "to": 1992, "caps": 6, "goals": 2 },
+      { "team": "FRA", "from": 1993, "to": 1993, "caps": 6, "goals": 0 },
+      { "team": "FRA", "from": 1994, "to": 1994, "caps": 4, "goals": 1 },
+      { "team": "FRA", "from": 1995, "to": 1995, "caps": 4, "goals": 0 },
+      { "team": "FRA", "from": 1996, "to": 1996 },
+      { "team": "FRA", "from": 1997, "to": 1997, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PLM" }
+  }
+}

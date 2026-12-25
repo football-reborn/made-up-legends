@@ -1,0 +1,17 @@
+{
+  "name": "Rot-Weiss Grünau",
+  "shortName": "GUN",
+  "country": "GER",
+  "founded": "1914",
+  "colours": { "primary": "#3a72c8", "secondary": "#2e3d7a" },
+  "crest": { "partition": "plain", "charge": "ancora" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#2e3d7a", "socks": "#3a72c8" },
+      "away": { "shirt": "#2e3d7a", "shorts": "#3a72c8", "socks": "#2e3d7a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Velum Falconum", "cloneShortName": "VEM" }
+  }
+}

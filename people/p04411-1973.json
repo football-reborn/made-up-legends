@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Danilo Gavrilović", "given": "Danilo", "family": "Gavrilović" },
+  "born": "1973",
+  "nationality": "YUG",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2000,
+    "mainClub": "c0567-1871",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1992/93", "club": "c0567-1871" },
+      { "season": "1993/94", "club": "c0567-1871" },
+      { "season": "1994/95", "club": "c0567-1871" },
+      { "season": "1995/96", "club": "c0567-1871" },
+      { "season": "1996/97", "club": "c0567-1871" },
+      { "season": "1997/98", "club": "c0567-1871" },
+      { "season": "1998/99", "club": "c0567-1871" },
+      { "season": "1999/00", "club": "c0567-1871" },
+      { "season": "2000/01", "club": "c0567-1871" },
+      { "season": "2001/02", "club": "c0567-1871" },
+      { "season": "2002/03", "club": "c0567-1871" },
+      { "season": "2003/04", "club": "c0567-1871" },
+      { "season": "2004/05", "club": "c0567-1871" },
+      { "season": "2005/06", "clubName": "Olympique Velowa" },
+      { "season": "2007/08", "clubName": "SV Marienbrück" }
+    ],
+    "nationalTeam": [
+      { "team": "YUG", "from": 1996, "to": 1996, "caps": 8, "goals": 1 },
+      { "team": "YUG", "from": 1997, "to": 1997, "caps": 8, "goals": 0 },
+      { "team": "YUG", "from": 1998, "to": 1998, "caps": 6, "goals": 0 },
+      { "team": "YUG", "from": 1999, "to": 1999, "caps": 7, "goals": 2 },
+      { "team": "YUG", "from": 2000, "to": 2000, "caps": 9, "goals": 0 },
+      { "team": "YUG", "from": 2001, "to": 2001, "caps": 3, "goals": 3 },
+      { "team": "YUG", "from": 2002, "to": 2002, "caps": 2, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EGH" }
+  }
+}

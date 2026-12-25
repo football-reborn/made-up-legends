@@ -1,0 +1,20 @@
+{
+  "name": { "known": "Vladimir Milovac", "given": "Vladimir", "family": "Milovac" },
+  "born": "1942",
+  "nationality": "YUG",
+  "coach": {
+    "stature": 137,
+    "formation": "4-2-3-1",
+    "otherFormations": ["4-3-1-2", "4-2-2-2", "4-6-0"],
+    "characteristics": { "mentality": 3, "developing": -1, "motivating": 0 },
+    "spells": [
+      { "team": "c0994-1908", "from": 1998, "to": 1998 },
+      { "teamName": "AE Anoissa", "from": 2010, "to": 2012 },
+      { "teamName": "FC Longhe", "from": 2012, "to": 2013 },
+      { "teamName": "Namdong FC" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VOC" }
+  }
+}

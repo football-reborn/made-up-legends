@@ -1,0 +1,49 @@
+{
+  "name": { "known": "Gérard Clavreul", "given": "Gérard", "family": "Clavreul" },
+  "born": "1955",
+  "nationality": "FRA",
+  "coach": {
+    "stature": 137,
+    "formation": "4-3-3",
+    "otherFormations": ["4-3-1-2", "4-2-3-1"],
+    "characteristics": {
+      "width": 5,
+      "pressing": 5,
+      "lineHeight": 5,
+      "passingStyle": 1,
+      "mentality": 4,
+      "discipline": -2,
+      "reading": 1,
+      "developing": -1,
+      "motivating": -1
+    },
+    "spells": [
+      { "teamName": "Changling City", "from": 1989, "to": 1990 },
+      { "team": "c0522-1945", "from": 1990, "to": 1991 },
+      { "team": "c1723-1953", "from": 1992, "to": 1992 },
+      { "teamName": "Ittihad Bab Baida", "from": 1992, "to": 1995 },
+      { "team": "c0522-1945", "from": 1995, "to": 1996 },
+      { "team": "ROU", "from": 1996, "to": 1996 },
+      { "teamName": "Jeunesse Montbourg", "from": 1996, "to": 1998 },
+      { "team": "c1723-1953", "from": 1998, "to": 1999 },
+      { "team": "ROU", "from": 1999, "to": 2000 },
+      { "teamName": "Libertas Gavirate", "from": 2000, "to": 2001 },
+      { "teamName": "Libertas Gavirate", "from": 2002, "to": 2002 },
+      { "team": "c0604-1949", "from": 2003, "to": 2004 },
+      { "team": "c0161-1906", "from": 2004, "to": 2004 },
+      { "team": "c1739-1965", "from": 2004, "to": 2005 },
+      { "team": "c1057-1949", "from": 2007, "to": 2009 },
+      { "teamName": "Zorya Lipoava", "from": 2009, "to": 2009 },
+      { "team": "c1501-2018", "from": 2009, "to": 2011 },
+      { "teamName": "Gimnasia Vegador", "from": 2011, "to": 2012 },
+      { "team": "c1739-1965", "from": 2012, "to": 2014 },
+      { "teamName": "Ittihad Bab Baida", "from": 2016, "to": 2018 },
+      { "teamName": "Sport Club Pirajaí", "from": 2018, "to": 2018 },
+      { "team": "c1501-2018", "from": 2019, "to": 2020 },
+      { "teamName": "Shanyang United", "from": 2020, "to": 2020 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MWO" }
+  }
+}

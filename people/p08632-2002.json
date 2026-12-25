@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Giuseppe Spina", "given": "Giuseppe", "family": "Spina" },
+  "born": "2002",
+  "nationality": "ITA",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2026,
+    "mainClub": "c1509-1887",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 175,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "c1557-1997", "apps": 10, "goals": 3 },
+      { "season": "2020/21", "club": "c1509-1887", "apps": 3, "goals": 0 },
+      { "season": "2021/22", "club": "c1557-1997", "apps": 7, "goals": 0 },
+      { "season": "2021/22", "club": "c1509-1887", "apps": 12, "goals": 0 },
+      { "season": "2022/23", "club": "c1557-1997", "apps": 6, "goals": 1 },
+      { "season": "2022/23", "club": "c1509-1887", "apps": 11, "goals": 0 },
+      { "season": "2023/24", "club": "c1557-1997", "apps": 1, "goals": 0 },
+      { "season": "2023/24", "club": "c1509-1887", "apps": 25, "goals": 1 },
+      { "season": "2024/25", "club": "c1509-1887", "apps": 26, "goals": 1 },
+      { "season": "2025/26", "club": "c1509-1887", "apps": 27, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U18", "from": 2019, "to": 2019 },
+      { "team": "ITA", "squad": "U18", "from": 2020, "to": 2020 },
+      { "team": "ITA", "squad": "U19", "from": 2020, "to": 2020 },
+      { "team": "ITA", "squad": "U19", "from": 2021, "to": 2021 },
+      { "team": "ITA", "squad": "U20", "from": 2021, "to": 2021 },
+      { "team": "ITA", "squad": "U20", "from": 2022, "to": 2022 },
+      { "team": "ITA", "squad": "U20", "from": 2023, "to": 2023 },
+      { "team": "ITA", "squad": "U21", "from": 2023, "to": 2023 },
+      { "team": "ITA", "squad": "U21", "from": 2024, "to": 2024 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PLF" }
+  }
+}

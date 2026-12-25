@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Anton Bachmann", "given": "Anton", "family": "Bachmann" },
+  "born": "1925",
+  "nationality": "AUT",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1947,
+    "mainClub": "c0808-1906",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1947", "clubName": "Huneia" },
+      { "season": "1948", "clubName": "Huneia" },
+      { "season": "1949", "clubName": "Huneia" },
+      { "season": "1950", "clubName": "Huneia" },
+      { "season": "1951", "clubName": "Huneia" },
+      { "season": "1952", "clubName": "Huneia" },
+      { "season": "1953", "clubName": "Huneia" },
+      { "season": "1954", "club": "c1433-1950" },
+      { "season": "1955", "club": "c1433-1950" },
+      { "season": "1956", "club": "c1433-1950" }
+    ],
+    "nationalTeam": [
+      { "team": "AUT", "from": 1949, "to": 1949 },
+      { "team": "AUT", "from": 1950, "to": 1950 },
+      { "team": "AUT", "from": 1951, "to": 1951 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JRD" }
+  }
+}

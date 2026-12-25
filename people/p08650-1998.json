@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Matúš Matušek", "given": "Matúš", "family": "Matušek" },
+  "born": "1998",
+  "nationality": "SVK",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2023,
+    "mainClub": "c0173-1905",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 250
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 232,
+        "flair": 156,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 250,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2018/19", "clubName": "Nornäs FF", "apps": 4, "goals": 0 },
+      { "season": "2018/19", "club": "c0672-1916", "apps": 4, "goals": 0 },
+      { "season": "2019/20", "clubName": "Nornäs FF", "apps": 6, "goals": 0 },
+      { "season": "2019/20", "club": "c0672-1916", "apps": 3, "goals": 0 },
+      { "season": "2019/20", "club": "c1610-1964", "apps": 22, "goals": 0 },
+      { "season": "2020/21", "club": "c0672-1916", "apps": 28, "goals": 2 },
+      { "season": "2021/22", "club": "c0672-1916", "apps": 27, "goals": 2 },
+      { "season": "2022/23", "club": "c0672-1916", "apps": 3, "goals": 0 },
+      { "season": "2022/23", "club": "c0173-1905", "apps": 23, "goals": 1 },
+      { "season": "2023/24", "club": "c0173-1905", "apps": 29, "goals": 2 },
+      { "season": "2024/25", "club": "c0173-1905", "apps": 24, "goals": 0 },
+      { "season": "2024/25", "club": "c0019-1899", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "SVK", "from": 2021, "to": 2021, "caps": 5, "goals": 0 },
+      { "team": "SVK", "from": 2022, "to": 2022, "caps": 9, "goals": 0 },
+      { "team": "SVK", "from": 2023, "to": 2023, "caps": 11, "goals": 0 },
+      { "team": "SVK", "from": 2024, "to": 2024, "caps": 6, "goals": 1 },
+      { "team": "SVK", "from": 2025, "to": 2025, "caps": 10, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "SNZ" }
+  }
+}

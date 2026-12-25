@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Shuhei Ukai", "given": "Shuhei", "family": "Ukai" },
+  "born": "1985",
+  "nationality": "JPN",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2011,
+    "mainClub": "c1740-1932",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2003/04", "clubName": "Atlético Ceride", "apps": 10, "goals": 1 },
+      { "season": "2004/05", "clubName": "Atlético Ceride", "apps": 25, "goals": 4 },
+      { "season": "2005/06", "clubName": "Atlético Ceride", "apps": 26, "goals": 0 },
+      { "season": "2006/07", "clubName": "Atlético Ceride", "apps": 26, "goals": 2 },
+      { "season": "2007/08", "clubName": "Atlético Ceride", "apps": 15, "goals": 1 },
+      { "season": "2007/08", "club": "c1429-2010", "apps": 5, "goals": 0 },
+      { "season": "2008/09", "clubName": "Atlético Ceride", "apps": 11, "goals": 0 },
+      { "season": "2008/09", "club": "c1225-1931", "apps": 10, "goals": 0 },
+      { "season": "2009/10", "club": "c1225-1931", "apps": 11, "goals": 0 },
+      { "season": "2009/10", "club": "c1413-1947", "apps": 1, "goals": 0 },
+      { "season": "2010/11", "club": "c1740-1932", "apps": 27, "goals": 1 },
+      { "season": "2011/12", "club": "c1740-1932", "apps": 20, "goals": 1 },
+      { "season": "2012/13", "club": "c1740-1932", "apps": 26, "goals": 2 },
+      { "season": "2013/14", "club": "c0986-1938" },
+      { "season": "2013/14", "club": "c1740-1932" }
+    ],
+    "nationalTeam": [
+      { "team": "JPN", "squad": "U20", "from": 2004, "to": 2004 },
+      { "team": "JPN", "squad": "U23", "from": 2006, "to": 2006 },
+      { "team": "JPN", "from": 2011, "to": 2011, "caps": 5, "goals": 0 },
+      { "team": "JPN", "from": 2012, "to": 2012, "caps": 16, "goals": 0 },
+      { "team": "JPN", "from": 2013, "to": 2013, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZIW" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Spartak Bregovac",
+  "shortName": "BGV",
+  "country": "POL",
+  "founded": "1913",
+  "colours": { "primary": "#dc3a2c", "secondary": "#50b04a" },
+  "crest": { "partition": "per-bend-sinister", "charge": "aquila" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#50b04a", "socks": "#dc3a2c" },
+      "away": { "shirt": "#50b04a", "shorts": "#dc3a2c", "socks": "#50b04a" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Beletum Stellarum", "cloneShortName": "VGH" }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "name": { "known": "José Ottonello", "given": "José", "family": "Ottonello" },
+  "born": "1961",
+  "nationality": "ARG",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1985,
+    "mainClub": "c1695-1898",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1982/83", "club": "c1183-1888" },
+      { "season": "1983/84", "club": "c0503-1900", "apps": 36, "goals": 20 },
+      { "season": "1984/85", "club": "c1183-1888", "apps": 14, "goals": 1 },
+      { "season": "1985/86", "club": "c1183-1888", "apps": 13, "goals": 1 },
+      { "season": "1985/86", "club": "c0503-1900", "apps": 12, "goals": 2 },
+      { "season": "1986/87", "club": "c1695-1898", "apps": 38, "goals": 18 },
+      { "season": "1987/88", "club": "c1695-1898", "apps": 28, "goals": 8 },
+      { "season": "1987/88", "club": "c1358-1966" },
+      { "season": "1988/89", "club": "c0781-1915", "apps": 16, "goals": 2 },
+      { "season": "1989", "club": "c0888-1912" },
+      { "season": "1990", "club": "c0888-1912" },
+      { "season": "1990/91", "clubName": "Achilles Oostveld", "apps": 18, "goals": 13 },
+      { "season": "1992/93", "clubName": "Beauange FC" },
+      { "season": "1992", "clubName": "Lefkos FC" },
+      { "season": "1993", "clubName": "Lefkos FC" },
+      { "season": "1993", "clubName": "Çampınar FK" },
+      { "season": "1994", "clubName": "Çampınar FK" },
+      { "season": "1995", "clubName": "Tiszakút AC", "apps": 4, "goals": 0 },
+      { "season": "1996", "clubName": "Tiszakút AC", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ARG", "from": 1983, "to": 1983 },
+      { "team": "ARG", "from": 1984, "to": 1984 },
+      { "team": "ARG", "from": 1985, "to": 1985 },
+      { "team": "ARG", "from": 1986, "to": 1986 },
+      { "team": "ARG", "from": 1987, "to": 1987 },
+      { "team": "ARG", "from": 1988, "to": 1988 },
+      { "team": "ARG", "from": 1993, "to": 1993 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AIK" }
+  }
+}

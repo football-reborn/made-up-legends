@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Martin Kvernmo", "given": "Martin", "family": "Kvernmo" },
+  "born": "1978",
+  "nationality": "NOR",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2004,
+    "mainClub": "c0667-1930",
+    "categories": {
+      "technical": 61,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 194,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 99,
+        "crossing": 23,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 213,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 232,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 232,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 232,
+        "stability": 250,
+        "concentration": 232,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 250,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 213,
+        "handling": 213,
+        "parrying": 175,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 194,
+        "sweeping": 156,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 61,
+        "adaptability": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 250,
+        "ambition": 194,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1996", "club": "c0216-1939" },
+      { "season": "1997", "club": "c0216-1939" },
+      { "season": "1998", "club": "c0216-1939" },
+      { "season": "1999", "club": "c0216-1939" },
+      { "season": "2000", "club": "c0216-1939" },
+      { "season": "2001", "club": "c0667-1930" },
+      { "season": "2002", "club": "c0667-1930" },
+      { "season": "2003", "club": "c0667-1930" },
+      { "season": "2004", "club": "c0667-1930" },
+      { "season": "2005", "club": "c0667-1930" },
+      { "season": "2006", "club": "c0667-1930" },
+      { "season": "2007", "club": "c0667-1930" },
+      { "season": "2008", "club": "c0667-1930" },
+      { "season": "2009", "club": "c0667-1930" },
+      { "season": "2009/10", "club": "c0914-1911" },
+      { "season": "2010/11", "club": "c0914-1911" },
+      { "season": "2011/12", "club": "c0914-1911" },
+      { "season": "2012/13", "club": "c1254-1939" },
+      { "season": "2012/13", "clubName": "FK Novoec" },
+      { "season": "2012/13", "club": "c1396-1937" }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "from": 2001, "to": 2001, "caps": 0, "goals": 0, "conceded": 0 },
+      { "team": "NOR", "from": 2002, "to": 2002 },
+      { "team": "NOR", "from": 2003, "to": 2003 },
+      { "team": "NOR", "from": 2004, "to": 2004 },
+      { "team": "NOR", "from": 2005, "to": 2005, "caps": 3, "goals": 0, "conceded": 0 },
+      { "team": "NOR", "from": 2006, "to": 2006, "caps": 1, "goals": 0, "conceded": 0 },
+      { "team": "NOR", "from": 2007, "to": 2007, "caps": 8, "goals": 0, "conceded": 1 },
+      { "team": "NOR", "from": 2008, "to": 2008, "caps": 4, "goals": 0, "conceded": 2 },
+      { "team": "NOR", "from": 2009, "to": 2009, "caps": 5, "goals": 0, "conceded": 5 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CPJ" }
+  }
+}

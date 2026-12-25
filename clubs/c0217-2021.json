@@ -1,0 +1,17 @@
+{
+  "name": "Brodsk",
+  "shortName": "KTW",
+  "country": "RUS",
+  "founded": "2021",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "stella" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#1b1712", "socks": "#efe6d4" },
+      "away": { "shirt": "#1b1712", "shorts": "#efe6d4", "socks": "#1b1712" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Cervum Aquilarum", "cloneShortName": "AAT" }
+  }
+}

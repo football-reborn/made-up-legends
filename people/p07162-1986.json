@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Marco Ghibaudo", "given": "Marco", "family": "Ghibaudo" },
+  "born": "1986",
+  "nationality": "ITA",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2012,
+    "mainClub": "c1628-1900",
+    "categories": {
+      "technical": 99,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 213,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 232,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 137,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 61,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 175,
+        "sweeping": 175,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2005", "club": "c0754-1896" },
+      { "season": "2006", "club": "c1540-1925" },
+      { "season": "2007", "club": "c1540-1925" },
+      { "season": "2008", "club": "c0754-1896" },
+      { "season": "2009", "club": "c0754-1896" },
+      { "season": "2010/11", "club": "c1505-1895" },
+      { "season": "2011", "club": "c1628-1900" },
+      { "season": "2012", "club": "c1628-1900" },
+      { "season": "2013/14", "club": "c0202-1880" },
+      { "season": "2014/15", "club": "c0202-1880" },
+      { "season": "2015/16", "club": "c0202-1880" },
+      { "season": "2016/17", "club": "c0202-1880" },
+      { "season": "2017/18", "club": "c0202-1880" },
+      { "season": "2018/19", "club": "c0202-1880" },
+      { "season": "2019/20", "club": "c0202-1880" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "squad": "U21", "from": 2006, "to": 2006 },
+      { "team": "ITA", "from": 2006, "to": 2006, "caps": 1, "goals": 0, "conceded": 2 },
+      { "team": "ITA", "from": 2007, "to": 2007, "caps": 7, "goals": 0, "conceded": 7 },
+      { "team": "ITA", "from": 2008, "to": 2008, "caps": 15, "goals": 0, "conceded": 11 },
+      { "team": "ITA", "from": 2009, "to": 2009, "caps": 9, "goals": 0, "conceded": 11 },
+      { "team": "ITA", "from": 2010, "to": 2010, "caps": 5, "goals": 0, "conceded": 1 },
+      { "team": "ITA", "from": 2011, "to": 2011, "caps": 7, "goals": 0, "conceded": 4 },
+      { "team": "ITA", "from": 2012, "to": 2012, "caps": 7, "goals": 0, "conceded": 10 },
+      { "team": "ITA", "from": 2013, "to": 2013, "caps": 6, "goals": 0, "conceded": 8 },
+      { "team": "ITA", "from": 2014, "to": 2014, "caps": 6, "goals": 0, "conceded": 7 },
+      { "team": "ITA", "from": 2015, "to": 2015, "caps": 7, "goals": 0, "conceded": 7 },
+      { "team": "ITA", "from": 2016, "to": 2016, "caps": 3, "goals": 0, "conceded": 3 },
+      { "team": "ITA", "from": 2017, "to": 2017, "caps": 7, "goals": 0, "conceded": 4 },
+      { "team": "ITA", "from": 2018, "to": 2018, "caps": 8, "goals": 0, "conceded": 3 },
+      { "team": "ITA", "from": 2019, "to": 2019, "caps": 9, "goals": 0, "conceded": 5 },
+      { "team": "ITA", "from": 2020, "to": 2020, "caps": 1, "goals": 0, "conceded": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NKJ" }
+  }
+}

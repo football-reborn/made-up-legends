@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Bernie Quinlan", "given": "Bernie", "family": "Quinlan" },
+  "born": "1945",
+  "nationality": "SCO",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "LDF", "level": 3 },
+      { "position": "CDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1973,
+    "mainClub": "c1145-1928",
+    "categories": {
+      "technical": 175,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 250,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 213,
+        "leadership": 250,
+        "flair": 156,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 156,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 232,
+        "gameReading": 250,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 232,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1961", "clubName": "Holgate Rangers" },
+      { "season": "1962", "clubName": "Holgate Rangers" },
+      { "season": "1963", "clubName": "Holgate Rangers", "apps": 36, "goals": 1 },
+      { "season": "1964", "club": "c1370-1935", "apps": 23, "goals": 0 },
+      { "season": "1965", "club": "c1370-1935", "apps": 38, "goals": 0 },
+      { "season": "1966", "club": "c1857-1933", "apps": 38, "goals": 1 },
+      { "season": "1967", "club": "c1857-1933", "apps": 23, "goals": 0 },
+      { "season": "1968", "club": "c1857-1933", "apps": 3, "goals": 0 },
+      { "season": "1968", "club": "c1145-1928", "apps": 27, "goals": 1 },
+      { "season": "1969", "club": "c1145-1928", "apps": 22, "goals": 2 },
+      { "season": "1970", "club": "c1145-1928", "apps": 25, "goals": 0 },
+      { "season": "1971", "club": "c1145-1928", "apps": 26, "goals": 1 },
+      { "season": "1972", "club": "c1145-1928", "apps": 28, "goals": 0 },
+      { "season": "1973", "club": "c1145-1928", "apps": 28, "goals": 1 },
+      { "season": "1974", "club": "c0393-1920", "apps": 26, "goals": 2 },
+      { "season": "1975", "club": "c0393-1920", "apps": 17, "goals": 1 },
+      { "season": "1975", "club": "c1382-2008", "apps": 1, "goals": 0 },
+      { "season": "1976", "club": "c0393-1920", "apps": 26, "goals": 1 },
+      { "season": "1977", "club": "c0393-1920", "apps": 16, "goals": 1 },
+      { "season": "1978", "club": "c0393-1920", "apps": 23, "goals": 2 },
+      { "season": "1979", "club": "c0393-1920", "apps": 14, "goals": 0 },
+      { "season": "1980", "club": "c0393-1920", "apps": 0, "goals": 0 },
+      { "season": "1981", "club": "c0943-1920", "apps": 26, "goals": 5 },
+      { "season": "1982", "club": "c0943-1920", "apps": 3, "goals": 0 },
+      { "season": "1986/87", "clubName": "Strandvang SK" },
+      { "season": "1987/88", "clubName": "Strandvang SK" }
+    ],
+    "nationalTeam": [
+      { "team": "SCO", "from": 1969, "to": 1969 },
+      { "team": "SCO", "from": 1970, "to": 1970 },
+      { "team": "SCO", "from": 1971, "to": 1971 },
+      { "team": "SCO", "from": 1972, "to": 1972 },
+      { "team": "SCO", "from": 1973, "to": 1973 },
+      { "team": "SCO", "from": 1974, "to": 1974 },
+      { "team": "SCO", "from": 1975, "to": 1975 },
+      { "team": "SCO", "from": 1976, "to": 1976 },
+      { "team": "SCO", "from": 1977, "to": 1977 },
+      { "team": "SCO", "from": 1978, "to": 1978 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "OZT" }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "name": { "known": "Andrej Vavřička", "given": "Andrej", "family": "Vavřička" },
+  "born": "1942",
+  "nationality": "TCH",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1967,
+    "mainClub": "c1533-1918",
+    "categories": {
+      "technical": 213,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 232,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 250,
+        "flexibility": 232,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 250,
+        "concentration": 232,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 194,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 250,
+        "decisions": 232,
+        "communication": 232,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 232,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "1960", "club": "c0393-1920" },
+      { "season": "1961", "club": "c0671-1958", "apps": 4, "goals": 0 },
+      { "season": "1962", "club": "c0671-1958", "apps": 24, "goals": 1 },
+      { "season": "1963", "club": "c0671-1958", "apps": 26, "goals": 1 },
+      { "season": "1964", "club": "c1613-1999", "apps": 25, "goals": 2 },
+      { "season": "1965", "club": "c1533-1918", "apps": 26, "goals": 1 },
+      { "season": "1966/67", "club": "c1533-1918", "apps": 9, "goals": 1 },
+      { "season": "1967/68", "club": "c1533-1918", "apps": 18, "goals": 2 },
+      { "season": "1968/69", "club": "c1533-1918", "apps": 17, "goals": 4 },
+      { "season": "1969/70", "club": "c1533-1918", "apps": 14, "goals": 0 },
+      { "season": "1970/71", "club": "c1533-1918", "apps": 23, "goals": 0 },
+      { "season": "1971/72", "club": "c1533-1918", "apps": 12, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "squad": "U21", "from": 1962, "to": 1962 },
+      { "team": "TCH", "squad": "U21", "from": 1963, "to": 1963 },
+      { "team": "TCH", "from": 1968, "to": 1968, "caps": 3, "goals": 1 },
+      { "team": "TCH", "from": 1969, "to": 1969, "caps": 1, "goals": 1 },
+      { "team": "TCH", "from": 1970, "to": 1970, "caps": 1, "goals": 1 },
+      { "team": "TCH", "from": 1971, "to": 1971, "caps": 3, "goals": 0 },
+      { "team": "TCH", "from": 1972, "to": 1972, "caps": 5, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BSJ" }
+  }
+}

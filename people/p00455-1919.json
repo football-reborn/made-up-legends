@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Stefano Bertolazzi", "given": "Stefano", "family": "Bertolazzi" },
+  "born": "1919",
+  "nationality": "ITA",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1944,
+    "mainClub": "c0333-1949",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 194,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1940/41", "club": "c0333-1949" },
+      { "season": "1941", "club": "c0333-1949" },
+      { "season": "1942", "club": "c0333-1949" },
+      { "season": "1943/44", "club": "c0140-1904" },
+      { "season": "1944", "club": "c0333-1949" },
+      { "season": "1945", "club": "c0333-1949" },
+      { "season": "1946", "club": "c0333-1949" },
+      { "season": "1947", "club": "c0333-1949" },
+      { "season": "1948", "club": "c0333-1949" },
+      { "season": "1948/49", "club": "c1472-1908" },
+      { "season": "1949", "clubName": "Guaraquara FC" },
+      { "season": "1950/51", "club": "c1472-1908" },
+      { "season": "1950", "club": "c1706-1910" },
+      { "season": "1952/53", "club": "c0808-1906" },
+      { "season": "1953", "club": "c0765-1990" },
+      { "season": "1953", "club": "c0650-1929" },
+      { "season": "1955", "club": "c0763-1947" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1943, "to": 1943 },
+      { "team": "ITA", "from": 1944, "to": 1944 },
+      { "team": "ITA", "from": 1945, "to": 1945 },
+      { "team": "ITA", "from": 1946, "to": 1946 },
+      { "team": "ITA", "from": 1947, "to": 1947 },
+      { "team": "ITA", "from": 1948, "to": 1948 },
+      { "team": "ITA", "from": 1949, "to": 1949 },
+      { "team": "ITA", "from": 1950, "to": 1950 },
+      { "team": "ITA", "from": 1951, "to": 1951 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "QPI" }
+  }
+}

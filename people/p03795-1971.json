@@ -1,0 +1,133 @@
+{
+  "name": { "known": "Martin Krebs", "given": "Martin", "family": "Krebs" },
+  "born": "1971",
+  "nationality": "DEN",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1999,
+    "mainClub": "c0019-1899",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1989/90", "club": "c0873-1900", "apps": 0, "goals": 0 },
+      { "season": "1990/91", "club": "c1735-1922", "apps": 14, "goals": 1 },
+      { "season": "1991/92", "clubName": "Real Monzal", "apps": 32, "goals": 3 },
+      { "season": "1992/93", "clubName": "VV Berkburg", "apps": 30, "goals": 2 },
+      { "season": "1993/94", "clubName": "Balsu FK", "apps": 26, "goals": 3 },
+      { "season": "1994/95", "clubName": "Akderespor", "apps": 32, "goals": 4 },
+      { "season": "1995", "clubName": "Akderespor", "apps": 0, "goals": 0 },
+      { "season": "1995/96", "club": "c1444-1898", "apps": 25, "goals": 2 },
+      { "season": "1996/97", "club": "c1128-1926", "apps": 36, "goals": 7 },
+      { "season": "1997/98", "club": "c1128-1926", "apps": 28, "goals": 2 },
+      { "season": "1998/99", "club": "c0019-1899", "apps": 3, "goals": 0 },
+      { "season": "1998/99", "club": "c0264-1921", "apps": 11, "goals": 1 },
+      { "season": "1999/00", "club": "c0979-1927", "apps": 10, "goals": 1 },
+      { "season": "1999/00", "club": "c0150-1903", "apps": 14, "goals": 0 },
+      { "season": "2000/01", "club": "c0019-1899", "apps": 16, "goals": 1 },
+      { "season": "2001/02", "club": "c0019-1899", "apps": 26, "goals": 2 },
+      { "season": "2002/03", "club": "c0019-1899", "apps": 25, "goals": 2 },
+      { "season": "2003/04", "club": "c0019-1899", "apps": 23, "goals": 0 },
+      { "season": "2004/05", "club": "c0019-1899", "apps": 8, "goals": 0 },
+      { "season": "2005/06", "club": "c0019-1899", "apps": 0, "goals": 0 },
+      { "season": "2006/07", "club": "c0019-1899", "apps": 0, "goals": 0 },
+      { "season": "2007/08", "clubName": "Kelworth Town", "apps": 11, "goals": 0 },
+      { "season": "2008", "clubName": "Real Albazal", "apps": 2, "goals": 0 },
+      { "season": "2009", "clubName": "Metalist Slavsk", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 2002, "to": 2002, "caps": 2, "goals": 0 },
+      { "team": "DEN", "from": 2003, "to": 2003 },
+      { "team": "DEN", "from": 2004, "to": 2004, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RGP" }
+  }
+}

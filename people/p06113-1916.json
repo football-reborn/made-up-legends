@@ -1,0 +1,112 @@
+{
+  "name": { "known": "Benjamin Vigouroux", "given": "Benjamin", "family": "Vigouroux" },
+  "born": "1916",
+  "nationality": "FRA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1940,
+    "mainClub": "c1202-1922",
+    "categories": {
+      "technical": 175,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 232,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1935", "club": "c1202-1922" },
+      { "season": "1936", "club": "c1202-1922" },
+      { "season": "1937", "club": "c1202-1922" },
+      { "season": "1938", "club": "c1202-1922" },
+      { "season": "1939", "club": "c1202-1922" },
+      { "season": "1940", "club": "c1202-1922" },
+      { "season": "1941", "club": "c1202-1922" },
+      { "season": "1942", "club": "c1202-1922" },
+      { "season": "1943", "club": "c1202-1922" },
+      { "season": "1944", "club": "c1202-1922" },
+      { "season": "1945", "club": "c1202-1922" }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LFJ" }
+  }
+}

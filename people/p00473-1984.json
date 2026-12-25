@@ -1,0 +1,123 @@
+{
+  "name": { "known": "Erjon Tafilaj", "given": "Erjon", "family": "Tafilaj" },
+  "born": "1984",
+  "nationality": "ALB",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2012,
+    "mainClub": "c0129-1930",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 250
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 250,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 213,
+        "tacticalDiscipline": 250,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "2004", "club": "c0843-1997" },
+      { "season": "2005", "club": "c0843-1997" },
+      { "season": "2006/07", "club": "c1824-1998", "apps": 27, "goals": 1 },
+      { "season": "2006", "club": "c0843-1997" },
+      { "season": "2007/08", "club": "c1824-1998", "apps": 30, "goals": 3 },
+      { "season": "2008/09", "club": "c0129-1930", "apps": 29, "goals": 3 },
+      { "season": "2009/10", "club": "c0129-1930", "apps": 30, "goals": 1 },
+      { "season": "2010/11", "clubName": "AJ Wadi Baida", "apps": 25, "goals": 0 },
+      { "season": "2011/12", "clubName": "AJ Wadi Baida", "apps": 20, "goals": 0 },
+      { "season": "2012/13", "club": "c1045-1927", "apps": 4, "goals": 0 },
+      { "season": "2013/14", "club": "c0843-1997" },
+      { "season": "2013/14", "clubName": "Petrolul Corncea" }
+    ],
+    "nationalTeam": [
+      { "team": "ALB", "from": 2005, "to": 2005 },
+      { "team": "ALB", "from": 2006, "to": 2006 },
+      { "team": "ALB", "from": 2007, "to": 2007 },
+      { "team": "ALB", "from": 2008, "to": 2008 },
+      { "team": "ALB", "from": 2009, "to": 2009 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "RNF" }
+  }
+}

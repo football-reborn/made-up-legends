@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Karl Jacobsen", "given": "Karl", "family": "Jacobsen" },
+  "born": "1965",
+  "nationality": "DEN",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1991,
+    "mainClub": "c1762-1888",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1987/88", "club": "c1762-1888" },
+      { "season": "1988/89", "club": "c1762-1888" },
+      { "season": "1989/90", "club": "c1762-1888" },
+      { "season": "1990/91", "club": "c1762-1888" },
+      { "season": "1991/92", "club": "c1762-1888" },
+      { "season": "1992/93", "club": "c1762-1888" },
+      { "season": "1993/94", "club": "c1762-1888" },
+      { "season": "1994/95", "club": "c1762-1888" },
+      { "season": "1995/96", "club": "c1762-1888" },
+      { "season": "1996/97", "clubName": "Stade Courières" },
+      { "season": "1997/98", "clubName": "Stade Courières" },
+      { "season": "1998/99", "clubName": "Stade Courières" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 1989, "to": 1989 },
+      { "team": "DEN", "from": 1990, "to": 1990 },
+      { "team": "DEN", "from": 1991, "to": 1991 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZPR" }
+  }
+}

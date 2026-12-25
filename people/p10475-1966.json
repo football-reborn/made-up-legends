@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Zezé de Oliveira", "given": "Zezé", "family": "de Oliveira" },
+  "born": "1966",
+  "nationality": "BRA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1992,
+    "mainClub": "c0521-1931",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 175,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 7,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 42,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 194,
+        "parrying": 213,
+        "aerialCommand": 156,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 137,
+        "sweeping": 80,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1987/88", "club": "c1125-1912" },
+      { "season": "1988/89", "club": "c1125-1912" },
+      { "season": "1989/90", "club": "c0521-1931" },
+      { "season": "1990/91", "club": "c0521-1931" },
+      { "season": "1991/92", "club": "c0521-1931" },
+      { "season": "1992/93", "club": "c0521-1931" },
+      { "season": "1993/94", "club": "c0521-1931" },
+      { "season": "1994/95", "club": "c0521-1931" },
+      { "season": "1995/96", "club": "c0521-1931" },
+      { "season": "1996/97", "club": "c0521-1931" },
+      { "season": "1997/98", "club": "c0521-1931" },
+      { "season": "2005/06", "club": "c1059-1922" },
+      { "season": "2006/07", "club": "c1059-1922" },
+      { "season": "2007/08", "club": "c1059-1922" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 1986, "to": 1986 },
+      { "team": "BRA", "from": 1987, "to": 1987 },
+      { "team": "BRA", "from": 1988, "to": 1988 },
+      { "team": "BRA", "from": 1989, "to": 1989 },
+      { "team": "BRA", "from": 1990, "to": 1990 },
+      { "team": "BRA", "from": 1991, "to": 1991 },
+      { "team": "BRA", "from": 1992, "to": 1992 },
+      { "team": "BRA", "from": 1993, "to": 1993 },
+      { "team": "BRA", "from": 1994, "to": 1994 },
+      { "team": "BRA", "from": 1995, "to": 1995 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VHR" }
+  }
+}

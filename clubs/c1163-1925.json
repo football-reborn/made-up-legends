@@ -1,0 +1,17 @@
+{
+  "name": "Progresul Valeeşti",
+  "shortName": "VAT",
+  "country": "ROU",
+  "founded": "1925",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "mons" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#3a72c8", "socks": "#dc3a2c" },
+      "away": { "shirt": "#3a72c8", "shorts": "#dc3a2c", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Palanum Corvorum", "cloneShortName": "PNM" }
+  }
+}

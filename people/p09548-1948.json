@@ -1,0 +1,138 @@
+{
+  "name": { "known": "Rory Tormey", "given": "Rory", "family": "Tormey" },
+  "born": "1948",
+  "nationality": "IRL",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1974,
+    "mainClub": "c1360-1910",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 61,
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 99,
+        "balance": 137,
+        "strength": 250,
+        "stamina": 175,
+        "elevation": 232,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 250,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 175,
+        "tacticalDiscipline": 232,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 194,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1970/71", "club": "c1360-1910" },
+      { "season": "1971/72", "club": "c1360-1910" },
+      { "season": "1972/73", "club": "c1360-1910" },
+      { "season": "1973/74", "club": "c1360-1910" },
+      { "season": "1974/75", "club": "c1360-1910" },
+      { "season": "1975/76", "club": "c1360-1910" },
+      { "season": "1976/77", "club": "c1360-1910" },
+      { "season": "1977/78", "club": "c1360-1910" },
+      { "season": "1978/79", "club": "c1360-1910" },
+      { "season": "1979/80", "club": "c1360-1910" },
+      { "season": "1980/81", "club": "c1360-1910" },
+      { "season": "1981/82", "club": "c1360-1910" },
+      { "season": "1982/83", "club": "c1360-1910" },
+      { "season": "1983/84", "club": "c1360-1910" },
+      { "season": "1984/85", "club": "c1360-1910" },
+      { "season": "1985/86", "club": "c1360-1910" },
+      { "season": "1986/87", "clubName": "Szenthely SC" },
+      { "season": "1987/88", "clubName": "Szenthely SC" },
+      { "season": "1988/89", "clubName": "Szenthely SC" },
+      { "season": "1989/90", "clubName": "Szenthely SC" }
+    ],
+    "nationalTeam": [
+      { "team": "IRL", "from": 1971, "to": 1971 },
+      { "team": "IRL", "from": 1972, "to": 1972 },
+      { "team": "IRL", "from": 1973, "to": 1973 },
+      { "team": "IRL", "from": 1974, "to": 1974 },
+      { "team": "IRL", "from": 1975, "to": 1975 },
+      { "team": "IRL", "from": 1976, "to": 1976 },
+      { "team": "IRL", "from": 1977, "to": 1977 },
+      { "team": "IRL", "from": 1978, "to": 1978 },
+      { "team": "IRL", "from": 1979, "to": 1979 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "EZZ" }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Bertus Verheijen", "given": "Bertus", "family": "Verheijen" },
+  "born": "2002",
+  "nationality": "NED",
+  "appearance": { "height": 196 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 },
+      { "position": "CDF", "level": 1 },
+      { "position": "CDM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2026,
+    "mainClub": "c1696-1946",
+    "categories": {
+      "technical": 42,
+      "physical": 194,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 213,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 99,
+        "crossing": 7,
+        "heading": 99,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 213,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 213,
+        "flair": 99,
+        "determination": 250,
+        "aggression": 156,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 250
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 99,
+        "anticipation": 232,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 194,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 232,
+        "aerialCommand": 213,
+        "oneOnOnes": 250,
+        "gkPositioning": 232,
+        "distribution": 194,
+        "sweeping": 194,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 213,
+        "versatility": 99,
+        "adaptability": 250,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 250
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c0504-1974", "apps": 12, "goals": 0, "conceded": 12 },
+      { "season": "2018/19", "club": "c0504-1974", "apps": 12, "goals": 0, "conceded": 15 },
+      { "season": "2019/20", "club": "c0504-1974", "apps": 36, "goals": 0, "conceded": 41 },
+      { "season": "2020/21", "club": "c0504-1974", "apps": 38, "goals": 0, "conceded": 54 },
+      { "season": "2021/22", "club": "c0979-1927", "apps": 34, "goals": 0, "conceded": 40 },
+      { "season": "2022/23", "club": "c1696-1946", "apps": 27, "goals": 0, "conceded": 29 },
+      { "season": "2023/24", "club": "c1696-1946", "apps": 38, "goals": 0, "conceded": 55 },
+      { "season": "2024/25", "club": "c1696-1946", "apps": 38, "goals": 0, "conceded": 48 },
+      { "season": "2025/26", "club": "c1696-1946", "apps": 37, "goals": 0, "conceded": 54 },
+      { "season": "2026/27", "club": "c1696-1946", "apps": 28, "goals": 0, "conceded": 43 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U16", "from": 2016, "to": 2016 },
+      { "team": "NED", "squad": "U16", "from": 2017, "to": 2017 },
+      { "team": "NED", "squad": "U17", "from": 2018, "to": 2018 },
+      { "team": "NED", "squad": "U20", "from": 2020, "to": 2020 },
+      { "team": "NED", "squad": "U20", "from": 2021, "to": 2021 },
+      { "team": "NED", "squad": "U20", "from": 2022, "to": 2022 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CTP" }
+  }
+}

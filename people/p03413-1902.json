@@ -1,0 +1,144 @@
+{
+  "name": { "known": "Paul Stevens", "given": "Paul", "family": "Stevens" },
+  "born": "1902",
+  "nationality": "NED",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1927,
+    "mainClub": "c0202-1880",
+    "categories": {
+      "technical": 99,
+      "physical": 118,
+      "mental": 118,
+      "tactical": 99,
+      "goalkeeping": 7,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 99,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 80,
+        "concentration": 99,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 99,
+        "vision": 61,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 118,
+        "tacticalDiscipline": 80,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 137,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1920/21", "club": "c0430-1860" },
+      { "season": "1921/22", "club": "c0430-1860" },
+      { "season": "1922/23", "club": "c0430-1860" },
+      { "season": "1923/24", "club": "c0430-1860" },
+      { "season": "1924/25", "club": "c0430-1860" },
+      { "season": "1925/26", "club": "c0720-1879" },
+      { "season": "1926/27", "club": "c0202-1880", "apps": 19, "goals": 4 },
+      { "season": "1927/28", "club": "c0202-1880", "apps": 26, "goals": 3 },
+      { "season": "1928/29", "club": "c0430-1860", "apps": 34, "goals": 7 },
+      { "season": "1929/30", "club": "c0430-1860", "apps": 34, "goals": 10 },
+      { "season": "1930/31", "club": "c0430-1860", "apps": 14, "goals": 3 },
+      { "season": "1931/32", "club": "c1354-1914", "apps": 23, "goals": 7 },
+      { "season": "1932/33", "club": "c1354-1914", "apps": 23, "goals": 2 },
+      { "season": "1933/34", "club": "c1354-1914", "apps": 8, "goals": 1 },
+      { "season": "1934/35", "club": "c0435-1886", "apps": 10, "goals": 2 },
+      { "season": "1934/35", "club": "c0434-1878", "apps": 15, "goals": 0 },
+      { "season": "1935/36", "club": "c0316-1877", "apps": 2, "goals": 0 },
+      { "season": "1937/38", "club": "c0724-1883", "apps": 1, "goals": 0 },
+      { "season": "1938/39", "club": "c0724-1883", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "NED", "squad": "U21", "from": 1922, "to": 1922 },
+      { "team": "NED", "squad": "U21", "from": 1923, "to": 1923 },
+      { "team": "NED", "squad": "U21", "from": 1924, "to": 1924 },
+      { "team": "NED", "squad": "U21", "from": 1925, "to": 1925 },
+      { "team": "NED", "squad": "B", "from": 1924, "to": 1924 },
+      { "team": "NED", "squad": "B", "from": 1925, "to": 1925 },
+      { "team": "NED", "squad": "B", "from": 1926, "to": 1926 },
+      { "team": "NED", "squad": "B", "from": 1927, "to": 1927 },
+      { "team": "NED", "squad": "B", "from": 1928, "to": 1928 },
+      { "team": "NED", "squad": "B", "from": 1929, "to": 1929 },
+      { "team": "NED", "squad": "B", "from": 1930, "to": 1930 },
+      { "team": "NED", "squad": "B", "from": 1931, "to": 1931 },
+      { "team": "NED", "from": 1926, "to": 1926 },
+      { "team": "NED", "from": 1927, "to": 1927 },
+      { "team": "NED", "from": 1928, "to": 1928 },
+      { "team": "NED", "from": 1929, "to": 1929 },
+      { "team": "NED", "from": 1930, "to": 1930 },
+      { "team": "NED", "from": 1931, "to": 1931 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CBZ" }
+  }
+}

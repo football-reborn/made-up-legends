@@ -1,0 +1,17 @@
+{
+  "name": "FC Beauignac",
+  "shortName": "BAC",
+  "country": "FRA",
+  "founded": "1900",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "ancora" },
+  "kits": [
+    {
+      "home": { "shirt": "#dc3a2c", "shorts": "#efe6d4", "socks": "#dc3a2c" },
+      "away": { "shirt": "#efe6d4", "shorts": "#dc3a2c", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Castona Taurorum", "cloneShortName": "MLO" }
+  }
+}

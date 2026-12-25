@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Guillaume De Rycke", "given": "Guillaume", "family": "De Rycke" },
+  "born": "1958",
+  "nationality": "BEL",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1984,
+    "mainClub": "c1253-1903",
+    "categories": {
+      "technical": 23,
+      "physical": 118,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 23,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 61,
+        "agility": 80,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 42,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 156,
+        "gkPositioning": 213,
+        "distribution": 80,
+        "sweeping": 42,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 42,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1975", "clubName": "Dornasano Calcio" },
+      { "season": "1976", "clubName": "Dornasano Calcio" },
+      { "season": "1977", "clubName": "Dornasano Calcio" },
+      { "season": "1978", "clubName": "Dornasano Calcio" },
+      { "season": "1979", "clubName": "Dornasano Calcio" },
+      { "season": "1980", "clubName": "Dornasano Calcio" },
+      { "season": "1980", "club": "c1253-1903", "apps": 4 },
+      { "season": "1981", "clubName": "Dornasano Calcio" },
+      { "season": "1982", "clubName": "Dornasano Calcio" },
+      { "season": "1983", "clubName": "Dornasano Calcio" },
+      { "season": "1984", "clubName": "Dornasano Calcio" }
+    ],
+    "nationalTeam": [
+      { "team": "BEL", "from": 1983, "to": 1983 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NOK" }
+  }
+}

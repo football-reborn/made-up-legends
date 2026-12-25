@@ -1,0 +1,17 @@
+{
+  "name": "Sloboda Belaino",
+  "shortName": "BLI",
+  "country": "RUS",
+  "founded": "1951",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "leo" },
+  "kits": [
+    {
+      "home": { "shirt": "#7fbcdc", "shorts": "#efe6d4", "socks": "#7fbcdc" },
+      "away": { "shirt": "#efe6d4", "shorts": "#7fbcdc", "socks": "#efe6d4" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Arvona Draconum", "cloneShortName": "DUA" }
+  }
+}

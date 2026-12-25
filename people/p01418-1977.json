@@ -1,0 +1,130 @@
+{
+  "name": { "known": "Jiří Polák", "given": "Jiří", "family": "Polák" },
+  "born": "1977",
+  "nationality": "CZE",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 2003,
+    "mainClub": "c0902-1920",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 232
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 232,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 213,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 118,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "c1144-1914" },
+      { "season": "1999/00", "club": "c1144-1914" },
+      { "season": "2000/01", "club": "c1144-1914" },
+      { "season": "2001/02", "club": "c0902-1920" },
+      { "season": "2002/03", "club": "c0902-1920" },
+      { "season": "2003/04", "club": "c0902-1920" },
+      { "season": "2004/05", "club": "c0902-1920" },
+      { "season": "2005/06", "club": "c0902-1920" },
+      { "season": "2006/07", "club": "c0446-1910" },
+      { "season": "2007/08", "club": "c0446-1910" },
+      { "season": "2008/09", "club": "c0446-1910" },
+      { "season": "2009/10", "club": "c0446-1910" },
+      { "season": "2010/11", "club": "c0902-1920" }
+    ],
+    "nationalTeam": [
+      { "team": "CZE", "from": 2000, "to": 2000, "caps": 3, "goals": 1 },
+      { "team": "CZE", "from": 2001, "to": 2001, "caps": 5, "goals": 1 },
+      { "team": "CZE", "from": 2002, "to": 2002, "caps": 0, "goals": 0 },
+      { "team": "CZE", "from": 2003, "to": 2003, "caps": 11, "goals": 1 },
+      { "team": "CZE", "from": 2004, "to": 2004, "caps": 15, "goals": 1 },
+      { "team": "CZE", "from": 2005, "to": 2005, "caps": 5, "goals": 0 },
+      { "team": "CZE", "from": 2006, "to": 2006, "caps": 11, "goals": 1 },
+      { "team": "CZE", "from": 2007, "to": 2007, "caps": 3, "goals": 0 },
+      { "team": "CZE", "from": 2008, "to": 2008, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BGV" }
+  }
+}

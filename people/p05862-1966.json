@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Artur da Silva Monteiro", "given": "Artur", "family": "da Silva Monteiro" },
+  "born": "1966",
+  "nationality": "POR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 3 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1995,
+    "mainClub": "c1354-1914",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 213
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 99,
+        "determination": 232,
+        "aggression": 156,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1986/87", "club": "c0192-1906" },
+      { "season": "1987/88", "club": "c1644-2006" },
+      { "season": "1987/88", "club": "c1767-1931" },
+      { "season": "1988/89", "club": "c1644-2006" },
+      { "season": "1988/89", "club": "c1767-1931" },
+      { "season": "1989/90", "club": "c0192-1906" },
+      { "season": "1990/91", "club": "c1326-1901", "apps": 20, "goals": 0 },
+      { "season": "1991/92", "club": "c1354-1914" },
+      { "season": "1992/93", "club": "c1354-1914" },
+      { "season": "1993/94", "club": "c1555-1909", "apps": 32, "goals": 0 },
+      { "season": "1994/95", "club": "c1555-1909", "apps": 35, "goals": 2 },
+      { "season": "1995/96", "club": "c1555-1909", "apps": 15, "goals": 0 },
+      { "season": "1996/97", "club": "c1326-1901" },
+      { "season": "1997/98", "club": "c1326-1901" },
+      { "season": "1998/99", "club": "c1326-1901" },
+      { "season": "1999/00", "club": "c1326-1901" },
+      { "season": "2001/02", "club": "c1326-1901", "apps": 4, "goals": 0 },
+      { "season": "2001/02", "clubName": "Çamdere İdman Yurdu" },
+      { "season": "2002/03", "clubName": "Çamdere İdman Yurdu", "apps": 11, "goals": 1 },
+      { "season": "2003/04", "club": "c1767-1931", "apps": 21, "goals": 2 }
+    ],
+    "nationalTeam": [
+      { "team": "POR", "from": 1991, "to": 1991, "caps": 8, "goals": 0 },
+      { "team": "POR", "from": 1992, "to": 1992, "caps": 1, "goals": 1 },
+      { "team": "POR", "from": 1993, "to": 1993, "caps": 2, "goals": 0 },
+      { "team": "POR", "from": 1994, "to": 1994, "caps": 8, "goals": 0 },
+      { "team": "POR", "from": 1995, "to": 1995, "caps": 4, "goals": 1 },
+      { "team": "POR", "from": 1996, "to": 1996, "caps": 3, "goals": 0 },
+      { "team": "POR", "from": 1997, "to": 1997, "caps": 8, "goals": 0 },
+      { "team": "POR", "from": 1998, "to": 1998, "caps": 1, "goals": 0 },
+      { "team": "POR", "from": 1999, "to": 1999, "caps": 6, "goals": 1 },
+      { "team": "POR", "from": 2000, "to": 2000, "caps": 10, "goals": 1 },
+      { "team": "POR", "from": 2001, "to": 2001, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "LTA" }
+  }
+}

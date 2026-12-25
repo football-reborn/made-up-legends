@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Teddy Eriksson", "given": "Teddy", "family": "Eriksson" },
+  "born": "1973",
+  "nationality": "SWE",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1999,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 250,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 213,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 175,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1992/93", "club": "c0772-1931", "apps": 35, "goals": 5 },
+      { "season": "1992/93", "club": "c0376-1907", "apps": 0, "goals": 0 },
+      { "season": "1993/94", "club": "c0772-1931", "apps": 37, "goals": 13 },
+      { "season": "1993/94", "club": "c0376-1907", "apps": 0, "goals": 0 },
+      { "season": "1994/95", "club": "c0376-1907", "apps": 26, "goals": 2 },
+      { "season": "1995/96", "club": "c0376-1907", "apps": 31, "goals": 7 },
+      { "season": "1996/97", "club": "c0376-1907", "apps": 44, "goals": 5 },
+      { "season": "1997/98", "club": "c0376-1907", "apps": 35, "goals": 14 },
+      { "season": "1998/99", "club": "c0376-1907", "apps": 36, "goals": 13 },
+      { "season": "1999/00", "club": "c0376-1907", "apps": 37, "goals": 8 },
+      { "season": "2000/01", "club": "c0376-1907", "apps": 36, "goals": 8 },
+      { "season": "2001/02", "club": "c0376-1907", "apps": 38, "goals": 11 },
+      { "season": "2002/03", "club": "c0376-1907", "apps": 37, "goals": 9 },
+      { "season": "2003/04", "club": "c0376-1907", "apps": 37, "goals": 11 },
+      { "season": "2004/05", "club": "c0376-1907", "apps": 13, "goals": 2 },
+      { "season": "2005/06", "club": "c0376-1907", "apps": 33, "goals": 6 },
+      { "season": "2006", "clubName": "Minaoka City", "apps": 17, "goals": 6 },
+      { "season": "2007", "clubName": "Minaoka City", "apps": 17, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "SWE", "squad": "U16", "from": 1990, "to": 1990 },
+      { "team": "SWE", "squad": "U18", "from": 1990, "to": 1990 },
+      { "team": "SWE", "squad": "U18", "from": 1991, "to": 1991 },
+      { "team": "SWE", "squad": "U21", "from": 1993, "to": 1993 },
+      { "team": "SWE", "squad": "U21", "from": 1994, "to": 1994 },
+      { "team": "SWE", "squad": "amateur", "from": 1994, "to": 1994 },
+      { "team": "SWE", "from": 1995, "to": 1995, "caps": 1, "goals": 2 },
+      { "team": "SWE", "from": 1996, "to": 1996, "caps": 12, "goals": 2 },
+      { "team": "SWE", "from": 1997, "to": 1997, "caps": 8, "goals": 2 },
+      { "team": "SWE", "from": 1998, "to": 1998, "caps": 13, "goals": 3 },
+      { "team": "SWE", "from": 1999, "to": 1999, "caps": 7, "goals": 6 },
+      { "team": "SWE", "from": 2000, "to": 2000, "caps": 10, "goals": 4 },
+      { "team": "SWE", "from": 2001, "to": 2001, "caps": 7, "goals": 1 },
+      { "team": "SWE", "from": 2002, "to": 2002, "caps": 7, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "VEP" }
+  }
+}

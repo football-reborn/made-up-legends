@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Nabil Medjahed", "given": "Nabil", "family": "Medjahed" },
+  "born": "1999",
+  "nationality": "ALG",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2022,
+    "mainClub": "c1149-1908",
+    "categories": {
+      "technical": 175,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 232,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 137,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c1533-1918", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c1533-1918", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "club": "c1219-2011", "apps": 2, "goals": 1 },
+      { "season": "2019/20", "club": "c1533-1918", "apps": 10, "goals": 0 },
+      { "season": "2019/20", "club": "c1219-2011", "apps": 8, "goals": 0 },
+      { "season": "2020/21", "club": "c1149-1908", "apps": 26, "goals": 0 },
+      { "season": "2021/22", "club": "c1149-1908", "apps": 17, "goals": 1 },
+      { "season": "2022/23", "club": "c1149-1908", "apps": 12, "goals": 2 },
+      { "season": "2023/24", "club": "c1149-1908", "apps": 0, "goals": 0 },
+      { "season": "2024/25", "clubName": "Sportul Târţa", "apps": 20, "goals": 1 },
+      { "season": "2024/25", "club": "c1857-1933", "apps": 7, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ALG", "from": 2020, "to": 2020, "caps": 5, "goals": 0 },
+      { "team": "ALG", "from": 2022, "to": 2022, "caps": 1, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FIS" }
+  }
+}

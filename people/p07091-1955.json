@@ -1,0 +1,33 @@
+{
+  "name": { "known": "Ernesto Gómez", "given": "Ernesto", "family": "Gómez" },
+  "born": "1955",
+  "nationality": "URU",
+  "coach": {
+    "stature": 99,
+    "formation": "3-4-2-1",
+    "otherFormations": ["5-4-1"],
+    "characteristics": { "mentality": 2, "developing": 0, "motivating": 1 },
+    "spells": [
+      { "team": "c0383-1955", "from": 1989, "to": 1995 },
+      { "team": "MEX", "from": 1995, "to": 1998 },
+      { "team": "c1796-1899", "from": 1998, "to": 1999 },
+      { "teamName": "Erdere Belediyespor", "from": 1999, "to": 1999 },
+      { "team": "c0271-1945", "from": 1999, "to": 2000 },
+      { "teamName": "Juventud Loracillo", "from": 2000, "to": 2000 },
+      { "team": "CRC", "from": 2000, "to": 2001 },
+      { "team": "USA", "from": 2002, "to": 2006 },
+      { "team": "MEX", "from": 2006, "to": 2007 },
+      { "team": "NGA", "from": 2007, "to": 2010 },
+      { "team": "c0622-1990", "from": 2010, "to": 2010 },
+      { "team": "CHN", "from": 2010, "to": 2013 },
+      { "teamName": "Denizköy İdman Yurdu", "from": 2014, "to": 2015 },
+      { "teamName": "Ipauna FC", "from": 2015, "to": 2017 },
+      { "team": "JAM", "from": 2018, "to": 2019 },
+      { "team": "IRQ", "from": 2019, "to": 2020 },
+      { "teamName": "Unione Sportiva Fontamonte", "from": 2024, "to": 2026 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZAX" }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "name": { "known": "John Tregear", "given": "John", "family": "Tregear" },
+  "born": "1977",
+  "nationality": "AUS",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2004,
+    "mainClub": "c1553-1901",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 232
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 213,
+        "flair": 99,
+        "determination": 232,
+        "aggression": 232,
+        "bravery": 250,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 232,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "1994/95", "clubName": "Desportivo Caloso", "apps": 12, "goals": 0 },
+      { "season": "1995/96", "club": "c0979-1927", "apps": 25, "goals": 2 },
+      { "season": "1996/97", "club": "c0979-1927", "apps": 1, "goals": 0 },
+      { "season": "1996/97", "club": "c0436-1891", "apps": 21, "goals": 0 },
+      { "season": "1997/98", "club": "c0436-1891", "apps": 13, "goals": 0 },
+      { "season": "1998/99", "club": "c0436-1891", "apps": 0, "goals": 0 },
+      { "season": "1998/99", "club": "c1553-1901", "apps": 16, "goals": 0 },
+      { "season": "1999/00", "club": "c1553-1901", "apps": 1, "goals": 0 },
+      { "season": "2000/01", "club": "c1553-1901", "apps": 22, "goals": 0 },
+      { "season": "2001/02", "club": "c1553-1901", "apps": 24, "goals": 0 },
+      { "season": "2002/03", "club": "c1553-1901", "apps": 28, "goals": 1 },
+      { "season": "2003/04", "club": "c1553-1901", "apps": 16, "goals": 0 },
+      { "season": "2004/05", "club": "c1553-1901", "apps": 15, "goals": 0 },
+      { "season": "2005/06", "club": "c0979-1927", "apps": 5, "goals": 0 },
+      { "season": "2006/07", "club": "c0979-1927", "apps": 0, "goals": 0 },
+      { "season": "2006/07", "club": "c0766-1920", "apps": 14, "goals": 1 },
+      { "season": "2007/08", "club": "c0766-1920", "apps": 26, "goals": 2 },
+      { "season": "2008/09", "club": "c0269-1925", "apps": 15, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "AUS", "squad": "U17", "from": 1993, "to": 1993 },
+      { "team": "AUS", "squad": "U17", "from": 1994, "to": 1994 },
+      { "team": "AUS", "squad": "U19", "from": 1994, "to": 1994 },
+      { "team": "AUS", "squad": "U19", "from": 1995, "to": 1995 },
+      { "team": "AUS", "squad": "U21", "from": 1995, "to": 1995 },
+      { "team": "AUS", "squad": "U21", "from": 1996, "to": 1996 },
+      { "team": "AUS", "squad": "U21", "from": 1997, "to": 1997 },
+      { "team": "AUS", "from": 1996, "to": 1996, "caps": 5, "goals": 1 },
+      { "team": "AUS", "from": 1997, "to": 1997, "caps": 7, "goals": 1 },
+      { "team": "AUS", "from": 1998, "to": 1998, "caps": 4, "goals": 0 },
+      { "team": "AUS", "from": 1999, "to": 1999, "caps": 4, "goals": 1 },
+      { "team": "AUS", "from": 2000, "to": 2000, "caps": 3, "goals": 0 },
+      { "team": "AUS", "from": 2001, "to": 2001, "caps": 4, "goals": 0 },
+      { "team": "AUS", "from": 2002, "to": 2002, "caps": 1, "goals": 1 },
+      { "team": "AUS", "from": 2003, "to": 2003, "caps": 1, "goals": 0 },
+      { "team": "AUS", "from": 2004, "to": 2004, "caps": 1, "goals": 0 },
+      { "team": "AUS", "from": 2005, "to": 2005, "caps": 5, "goals": 0 },
+      { "team": "AUS", "from": 2006, "to": 2006, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "TWM" }
+  }
+}

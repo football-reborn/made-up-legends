@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Władysław Brodaty", "given": "Władysław", "family": "Brodaty" },
+  "born": "2000",
+  "nationality": "POL",
+  "appearance": { "height": 195 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "CDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2022,
+    "mainClub": "c1113-2011",
+    "categories": {
+      "technical": 61,
+      "physical": 213,
+      "mental": 213,
+      "tactical": 194,
+      "goalkeeping": 213,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 232,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 232,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 250,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 99,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 213,
+        "tacticalDiscipline": 250,
+        "gameManagement": 232
+      },
+      "goalkeeping": {
+        "reflexes": 213,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 250,
+        "oneOnOnes": 232,
+        "gkPositioning": 213,
+        "distribution": 194,
+        "sweeping": 175,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 80,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "c1451-2001", "apps": 0, "goals": 0 },
+      { "season": "2021/22", "club": "c1113-2011", "apps": 1, "goals": 0, "conceded": 0 },
+      { "season": "2022", "clubName": "Körkút VSC", "apps": 15, "goals": 0 },
+      { "season": "2022/23", "club": "c1113-2011", "apps": 5, "goals": 0, "conceded": 25 },
+      { "season": "2024/25", "club": "c1113-2011", "apps": 24, "goals": 0, "conceded": 32 },
+      { "season": "2025/26", "club": "c0541-1984", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "POL", "squad": "U23", "from": 2022, "to": 2022, "caps": 3, "goals": 0 },
+      { "team": "POL", "squad": "U23", "from": 2023, "to": 2023, "caps": 5, "goals": 0 },
+      { "team": "POL", "squad": "U23", "from": 2024, "to": 2024, "caps": 6, "goals": 0 },
+      { "team": "POL", "from": 2024, "to": 2024, "caps": 1, "goals": 0, "conceded": 2 },
+      { "team": "POL", "from": 2025, "to": 2025, "caps": 6, "goals": 0, "conceded": 10 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "MNY" }
+  }
+}

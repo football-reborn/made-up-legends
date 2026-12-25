@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Crisant Garrote", "given": "Crisant", "family": "Garrote" },
+  "born": "1909",
+  "nationality": "ESP",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1934,
+    "mainClub": "c0254-1920",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 232,
+      "tactical": 232,
+      "goalkeeping": 7,
+      "intangibles": 232
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 250,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 232,
+        "leadership": 232,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 250,
+        "marking": 213,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 250,
+        "gameManagement": 250
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 250,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 213,
+        "injuryResistance": 232,
+        "sportsmanship": 232,
+        "roleLearning": 232,
+        "consistency": 250,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1927/28", "club": "c0809-1924", "apps": 16, "goals": 0 },
+      { "season": "1927/28", "club": "c0254-1920", "apps": 2, "goals": 0 },
+      { "season": "1928/29", "club": "c0254-1920", "apps": 20, "goals": 2 },
+      { "season": "1929/30", "club": "c0254-1920", "apps": 13, "goals": 1 },
+      { "season": "1930/31", "club": "c0254-1920", "apps": 34, "goals": 0 },
+      { "season": "1931/32", "club": "c0254-1920", "apps": 30, "goals": 1 },
+      { "season": "1932/33", "club": "c0254-1920", "apps": 30, "goals": 10 },
+      { "season": "1933/34", "club": "c0254-1920", "apps": 37, "goals": 7 },
+      { "season": "1934/35", "club": "c0254-1920", "apps": 33, "goals": 13 },
+      { "season": "1935/36", "club": "c0254-1920", "apps": 31, "goals": 10 },
+      { "season": "1936/37", "club": "c0019-1899", "apps": 20, "goals": 0 },
+      { "season": "1937/38", "club": "c0280-1902", "apps": 33, "goals": 4 },
+      { "season": "1938/39", "club": "c0314-1874", "apps": 31, "goals": 2 },
+      { "season": "1939/40", "club": "c0314-1874", "apps": 7, "goals": 0 },
+      { "season": "1940/41", "club": "c0314-1874", "apps": 17, "goals": 2 },
+      { "season": "1941/42", "club": "c0314-1874", "apps": 7, "goals": 0 },
+      { "season": "1942/43", "club": "c0314-1874" },
+      { "season": "1943/44", "club": "c0314-1874" }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U18", "from": 1926, "to": 1926 },
+      { "team": "ESP", "squad": "U21", "from": 1927, "to": 1927 },
+      { "team": "ESP", "squad": "U21", "from": 1928, "to": 1928 },
+      { "team": "ESP", "squad": "U21", "from": 1929, "to": 1929 },
+      { "team": "ESP", "squad": "U21", "from": 1930, "to": 1930 },
+      { "team": "ESP", "squad": "U21", "from": 1931, "to": 1931 },
+      { "team": "ESP", "squad": "U20", "from": 1928, "to": 1928 },
+      { "team": "ESP", "squad": "U23", "from": 1931, "to": 1931 },
+      { "team": "ESP", "from": 1934, "to": 1934, "caps": 9, "goals": 1 },
+      { "team": "ESP", "from": 1935, "to": 1935, "caps": 14, "goals": 2 },
+      { "team": "ESP", "from": 1936, "to": 1936, "caps": 9, "goals": 2 },
+      { "team": "ESP", "from": 1937, "to": 1937, "caps": 11, "goals": 2 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NET" }
+  }
+}

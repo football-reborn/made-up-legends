@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Samuel Uche", "given": "Samuel", "family": "Uche" },
+  "born": "1989",
+  "nationality": "NGA",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "c0899-1917",
+    "categories": {
+      "technical": 137,
+      "physical": 194,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 232,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 118,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2007", "club": "c1021-1915" },
+      { "season": "2007", "club": "c1028-1947" },
+      { "season": "2008/09", "club": "c1028-1947" },
+      { "season": "2009/10", "club": "c0899-1917", "apps": 11, "goals": 1 },
+      { "season": "2010/11", "club": "c0899-1917", "apps": 26, "goals": 7 },
+      { "season": "2011/12", "club": "c0899-1917", "apps": 24, "goals": 10 },
+      { "season": "2012/13", "club": "c0899-1917", "apps": 26, "goals": 13 },
+      { "season": "2013/14", "club": "c0899-1917", "apps": 26, "goals": 14 },
+      { "season": "2014/15", "club": "c0899-1917", "apps": 19, "goals": 6 },
+      { "season": "2015/16", "club": "c0899-1917", "apps": 20, "goals": 10 },
+      { "season": "2016/17", "club": "c0899-1917", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "club": "c1028-1947", "apps": 9, "goals": 1 },
+      { "season": "2018/19", "club": "c1373-1943", "apps": 11, "goals": 2 },
+      { "season": "2019/20", "club": "c0192-1906" },
+      { "season": "2020/21", "club": "c0625-1890" },
+      { "season": "2021/22", "club": "c0625-1890" }
+    ],
+    "nationalTeam": [
+      { "team": "NGA", "from": 2013, "to": 2013, "caps": 2, "goals": 0 },
+      { "team": "NGA", "from": 2014, "to": 2014, "caps": 4, "goals": 0 },
+      { "team": "NGA", "from": 2015, "to": 2015, "caps": 0, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ADX" }
+  }
+}

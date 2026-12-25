@@ -1,0 +1,17 @@
+{
+  "name": "Rot-Weiss Hagenheim",
+  "shortName": "HAH",
+  "country": "GER",
+  "founded": "1896",
+  "colours": { "primary": "#88282e", "secondary": "#7fbcdc" },
+  "crest": { "partition": "quarterly", "charge": "piscis" },
+  "kits": [
+    {
+      "home": { "shirt": "#88282e", "shorts": "#7fbcdc", "socks": "#88282e" },
+      "away": { "shirt": "#7fbcdc", "shorts": "#88282e", "socks": "#7fbcdc" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Fontona Fulminum", "cloneShortName": "FOO" }
+  }
+}

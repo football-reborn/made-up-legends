@@ -1,0 +1,17 @@
+{
+  "name": "FC Lindenstedt",
+  "shortName": "LIE",
+  "country": "GER",
+  "founded": "1902",
+  "colours": { "primary": "#efe6d4", "secondary": "#3a72c8" },
+  "crest": { "partition": "plain", "charge": "cygnus" },
+  "kits": [
+    {
+      "home": { "shirt": "#efe6d4", "shorts": "#3a72c8", "socks": "#efe6d4" },
+      "away": { "shirt": "#3a72c8", "shorts": "#efe6d4", "socks": "#3a72c8" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Sabentum Luporum", "cloneShortName": "SBE" }
+  }
+}

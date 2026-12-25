@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Per Rønning", "given": "Per", "family": "Rønning" },
+  "born": "1997",
+  "nationality": "NOR",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2020,
+    "mainClub": "c1684-1940",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2021/22", "club": "c0476-1948", "apps": 3, "goals": 0 },
+      { "season": "2022/23", "club": "c0476-1948", "apps": 1, "goals": 0 },
+      { "season": "2022", "clubName": "Operário de Jacujaí", "apps": 2, "goals": 1 },
+      { "season": "2023/24", "club": "c1684-1940" },
+      { "season": "2023/24", "club": "c0476-1948", "apps": 36, "goals": 17 },
+      { "season": "2024/25", "club": "c1684-1940", "apps": 28, "goals": 1 },
+      { "season": "2025/26", "club": "c0911-1905", "apps": 13, "goals": 1 },
+      { "season": "2025/26", "clubName": "Slovan Krasany", "apps": 4, "goals": 0 },
+      { "season": "2026/27", "clubName": "Slovan Krasany", "apps": 7, "goals": 1 },
+      { "season": "2026/27", "clubName": "Dynamo Kedu", "apps": 13, "goals": 3 }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "from": 2024, "to": 2024, "caps": 7, "goals": 0 },
+      { "team": "NOR", "from": 2025, "to": 2025, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "CCG" }
+  }
+}

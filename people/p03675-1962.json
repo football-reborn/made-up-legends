@@ -1,0 +1,119 @@
+{
+  "name": { "known": "Marc Wackermann", "given": "Marc", "family": "Wackermann" },
+  "born": "1962",
+  "nationality": "FRA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1987,
+    "mainClub": "c1684-1940",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1981/82", "clubName": "Stade Marange", "apps": 7, "goals": 0 },
+      { "season": "1983/84", "club": "c0912-1900", "apps": 11, "goals": 1 },
+      { "season": "1984/85", "club": "c0912-1900", "apps": 19, "goals": 2 },
+      { "season": "1985/86", "club": "c0912-1900", "apps": 29, "goals": 3 },
+      { "season": "1986/87", "club": "c0912-1900", "apps": 18, "goals": 1 },
+      { "season": "1987/88", "club": "c0912-1900", "apps": 17, "goals": 0 },
+      { "season": "1987/88", "club": "c1684-1940" },
+      { "season": "1988/89", "club": "c0912-1900" },
+      { "season": "1988/89", "club": "c1684-1940" },
+      { "season": "1989/90", "club": "c1684-1940" }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "from": 1989, "to": 1989, "caps": 8, "goals": 3 },
+      { "team": "FRA", "from": 1990, "to": 1990, "caps": 4, "goals": 2 },
+      { "team": "FRA", "from": 1991, "to": 1991, "caps": 6, "goals": 0 },
+      { "team": "FRA", "from": 1992, "to": 1992, "caps": 1, "goals": 0 },
+      { "team": "FRA", "from": 1993, "to": 1993, "caps": 0, "goals": 0 },
+      { "team": "FRA", "from": 1995, "to": 1995, "caps": 6, "goals": 3 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZAN" }
+  }
+}

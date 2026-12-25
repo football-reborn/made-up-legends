@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Lorenzo Morabito", "given": "Lorenzo", "family": "Morabito" },
+  "born": "1974",
+  "nationality": "ITA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1998,
+    "mainClub": "c0256-1888",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 61,
+        "anticipation": 175,
+        "vision": 80,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1995", "club": "c0256-1888" },
+      { "season": "1996", "club": "c0256-1888" },
+      { "season": "1997", "club": "c0256-1888" },
+      { "season": "1998", "club": "c0256-1888" },
+      { "season": "1999", "club": "c0256-1888" },
+      { "season": "1999", "club": "c0467-1896" },
+      { "season": "2000", "club": "c0467-1896" },
+      { "season": "2001", "club": "c0467-1896" },
+      { "season": "2002", "club": "c0467-1896" },
+      { "season": "2003", "club": "c0256-1888", "apps": 24, "goals": 1 },
+      { "season": "2004", "club": "c0256-1888", "apps": 22, "goals": 3 },
+      { "season": "2005", "club": "c0256-1888", "apps": 22, "goals": 2 },
+      { "season": "2006", "club": "c0256-1888", "apps": 14, "goals": 0 },
+      { "season": "2006/07", "clubName": "FC Jingol" },
+      { "season": "2007", "club": "c0256-1888" },
+      { "season": "2007/08", "clubName": "FC Jingol" },
+      { "season": "2008/09", "club": "c0641-1920" },
+      { "season": "2009/10", "club": "c0641-1920" },
+      { "season": "2010", "clubName": "Pro Castronese" },
+      { "season": "2011", "clubName": "Pro Castronese" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 1997, "to": 1997 },
+      { "team": "ITA", "from": 1998, "to": 1998 },
+      { "team": "ITA", "from": 1999, "to": 1999 },
+      { "team": "ITA", "from": 2000, "to": 2000 },
+      { "team": "ITA", "from": 2001, "to": 2001 },
+      { "team": "ITA", "from": 2002, "to": 2002 },
+      { "team": "ITA", "from": 2003, "to": 2003 },
+      { "team": "ITA", "from": 2004, "to": 2004 },
+      { "team": "ITA", "from": 2005, "to": 2005 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ICD" }
+  }
+}

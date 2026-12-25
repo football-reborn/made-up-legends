@@ -1,0 +1,135 @@
+{
+  "name": { "known": "Luis Flores", "given": "Luis", "family": "Flores" },
+  "born": "1953",
+  "nationality": "PER",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 1979,
+    "mainClub": "c0722-1966",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 232,
+        "tackling": 118,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1972/73", "club": "c0495-1913", "apps": 1, "goals": 0 },
+      { "season": "1973/74", "club": "c0169-1939", "apps": 23, "goals": 2 },
+      { "season": "1974/75", "club": "c0169-1939", "apps": 22, "goals": 6 },
+      { "season": "1975/76", "club": "c0722-1966", "apps": 31, "goals": 10 },
+      { "season": "1976/77", "club": "c0722-1966", "apps": 7, "goals": 0 },
+      { "season": "1977/78", "club": "c0722-1966", "apps": 32, "goals": 7 },
+      { "season": "1978/79", "club": "c0722-1966", "apps": 31, "goals": 5 },
+      { "season": "1979/80", "club": "c0722-1966", "apps": 24, "goals": 6 },
+      { "season": "1980/81", "club": "c0722-1966", "apps": 15, "goals": 4 },
+      { "season": "1981/82", "club": "c0722-1966", "apps": 6, "goals": 1 },
+      { "season": "1982/83", "club": "c0722-1966", "apps": 17, "goals": 1 },
+      { "season": "1982/83", "club": "c0148-1929", "apps": 5, "goals": 0 },
+      { "season": "1982/83", "club": "c0088-1902", "apps": 8, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "PER", "squad": "youth", "from": 1969, "to": 1969 },
+      { "team": "PER", "squad": "youth", "from": 1972, "to": 1972 },
+      { "team": "PER", "squad": "U17", "from": 1969, "to": 1969 },
+      { "team": "PER", "squad": "U18", "from": 1970, "to": 1970 },
+      { "team": "PER", "squad": "U18", "from": 1971, "to": 1971 },
+      { "team": "PER", "squad": "U19", "from": 1971, "to": 1971 },
+      { "team": "PER", "squad": "U19", "from": 1972, "to": 1972 },
+      { "team": "PER", "squad": "U21", "from": 1972, "to": 1972 },
+      { "team": "PER", "squad": "U21", "from": 1973, "to": 1973 },
+      { "team": "PER", "squad": "U21", "from": 1974, "to": 1974 },
+      { "team": "PER", "squad": "U21", "from": 1975, "to": 1975 },
+      { "team": "PER", "squad": "U21", "from": 1976, "to": 1976 },
+      { "team": "PER", "from": 1976, "to": 1976, "caps": 4, "goals": 0 },
+      { "team": "PER", "from": 1977, "to": 1977, "caps": 0, "goals": 0 },
+      { "team": "PER", "from": 1978, "to": 1978, "caps": 3, "goals": 1 },
+      { "team": "PER", "from": 1979, "to": 1979, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "BJA" }
+  }
+}

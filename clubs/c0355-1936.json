@@ -1,0 +1,17 @@
+{
+  "name": "Denizabad FK",
+  "shortName": "DEI",
+  "country": "AZE",
+  "founded": "1936",
+  "colours": { "primary": "#3a72c8", "secondary": "#7fbcdc" },
+  "crest": { "partition": "bordure", "charge": "corona" },
+  "kits": [
+    {
+      "home": { "shirt": "#3a72c8", "shorts": "#7fbcdc", "socks": "#3a72c8" },
+      "away": { "shirt": "#7fbcdc", "shorts": "#3a72c8", "socks": "#7fbcdc" }
+    }
+  ],
+  "extensions": {
+    "footballReborn": { "cloneName": "Cervum Pontium", "cloneShortName": "CRU" }
+  }
+}

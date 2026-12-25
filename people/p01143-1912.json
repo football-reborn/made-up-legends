@@ -1,0 +1,129 @@
+{
+  "name": { "known": "Jimmy Moore", "given": "Jimmy", "family": "Moore" },
+  "born": "1912",
+  "nationality": "ENG",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1938,
+    "mainClub": "c0474-1917",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 99,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1931", "club": "c0474-1917", "apps": 5, "goals": 0 },
+      { "season": "1932", "club": "c0474-1917", "apps": 3, "goals": 0 },
+      { "season": "1933", "club": "c0474-1917", "apps": 20, "goals": 3 },
+      { "season": "1933", "club": "c1261-1986", "apps": 15, "goals": 0 },
+      { "season": "1934", "club": "c0474-1917", "apps": 43, "goals": 0 },
+      { "season": "1935", "club": "c0474-1917", "apps": 33, "goals": 1 },
+      { "season": "1935/36", "club": "c0080-1889", "apps": 11, "goals": 0 },
+      { "season": "1936/37", "club": "c0080-1889", "apps": 5, "goals": 0 },
+      { "season": "1937", "club": "c0333-1949", "apps": 35, "goals": 1 },
+      { "season": "1938", "club": "c0333-1949", "apps": 42, "goals": 0 },
+      { "season": "1939", "club": "c0333-1949", "apps": 15, "goals": 0 },
+      { "season": "1939/40", "club": "c0640-1924", "apps": 11, "goals": 0 },
+      { "season": "1940/41", "club": "c0640-1924", "apps": 26, "goals": 0 },
+      { "season": "1941/42", "club": "c0640-1924", "apps": 24, "goals": 0 },
+      { "season": "1942", "clubName": "VV Veenhout", "apps": 9, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "squad": "U20", "from": 1932, "to": 1932 },
+      { "team": "ENG", "from": 1934, "to": 1934, "caps": 2, "goals": 0 },
+      { "team": "ENG", "from": 1937, "to": 1937, "caps": 3, "goals": 0 },
+      { "team": "ENG", "from": 1938, "to": 1938, "caps": 1, "goals": 1 },
+      { "team": "ENG", "from": 1941, "to": 1941, "caps": 2, "goals": 1 },
+      { "team": "ENG", "squad": "Olympic", "from": 1935, "to": 1935 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NPD" }
+  }
+}

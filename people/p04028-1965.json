@@ -1,0 +1,126 @@
+{
+  "name": { "known": "David Gaunt", "given": "David", "family": "Gaunt" },
+  "born": "1965",
+  "nationality": "ENG",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1991,
+    "mainClub": "c1555-1909",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 250,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 118,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1987/88", "club": "c1682-1899" },
+      { "season": "1987/88", "club": "c1555-1909" },
+      { "season": "1988/89", "club": "c1555-1909" },
+      { "season": "1989/90", "club": "c1555-1909" },
+      { "season": "1990/91", "club": "c1555-1909" },
+      { "season": "1991/92", "club": "c1555-1909" },
+      { "season": "1992/93", "club": "c1767-1931" },
+      { "season": "1993/94", "club": "c1767-1931" },
+      { "season": "1994/95", "club": "c0787-1907" },
+      { "season": "1995/96", "club": "c0444-1910" },
+      { "season": "1996/97", "club": "c1782-1950" },
+      { "season": "1997/98", "club": "c1782-1950" },
+      { "season": "1998/99", "club": "c1638-1906" },
+      { "season": "1999/00", "club": "c1638-1906" },
+      { "season": "2000/01", "clubName": "Viktoria Steinbrück" },
+      { "season": "2001/02", "clubName": "Viktoria Steinbrück" }
+    ],
+    "nationalTeam": [
+      { "team": "ENG", "from": 1986, "to": 1986, "caps": 1, "goals": 1 },
+      { "team": "ENG", "from": 1987, "to": 1987 },
+      { "team": "ENG", "from": 1988, "to": 1988, "caps": 0, "goals": 0 },
+      { "team": "ENG", "from": 1989, "to": 1989 },
+      { "team": "ENG", "from": 1990, "to": 1990, "caps": 5, "goals": 2 },
+      { "team": "ENG", "from": 1991, "to": 1991 },
+      { "team": "ENG", "from": 1992, "to": 1992, "caps": 1, "goals": 1 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ACO" }
+  }
+}

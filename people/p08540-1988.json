@@ -1,0 +1,117 @@
+{
+  "name": { "known": "Vedran Vidović", "given": "Vedran", "family": "Vidović" },
+  "born": "1988",
+  "nationality": "CRO",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDM", "level": 2 },
+      { "position": "CDM", "level": 2 },
+      { "position": "LDM", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2011,
+    "mainClub": "c1522-1927",
+    "categories": {
+      "technical": 194,
+      "physical": 213,
+      "mental": 194,
+      "tactical": 194,
+      "goalkeeping": 23,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 250,
+        "tackling": 250,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 156,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 250,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 232,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 232,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2007/08", "club": "c0542-1965", "apps": 0, "goals": 0 },
+      { "season": "2008/09", "club": "c0088-1902" },
+      { "season": "2009/10", "club": "c0088-1902" },
+      { "season": "2010/11", "club": "c0088-1902" },
+      { "season": "2011/12", "club": "c1522-1927" }
+    ],
+    "nationalTeam": [
+      { "team": "CRO", "squad": "U19", "from": 2006, "to": 2006 },
+      { "team": "CRO", "squad": "U19", "from": 2007, "to": 2007 },
+      { "team": "CRO", "squad": "U21", "from": 2008, "to": 2008 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "IUO" }
+  }
+}

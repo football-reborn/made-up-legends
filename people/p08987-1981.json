@@ -1,0 +1,137 @@
+{
+  "name": { "known": "Francisco Pozzobon", "given": "Francisco", "family": "Pozzobon" },
+  "born": "1981",
+  "nationality": "BRA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LMF", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2007,
+    "mainClub": "c1505-1895",
+    "categories": {
+      "technical": 194,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 213,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 250,
+        "finishing": 175,
+        "longShots": 250,
+        "shortPassing": 250,
+        "longPassing": 232,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 232,
+        "balance": 232,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 250,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 250,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 250,
+        "decisions": 213,
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 213,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 213,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2000/01", "club": "c1505-1895", "apps": 30, "goals": 2 },
+      { "season": "2001/02", "club": "c1505-1895", "apps": 24, "goals": 3 },
+      { "season": "2002/03", "club": "c1505-1895", "apps": 31, "goals": 14 },
+      { "season": "2003/04", "club": "c1505-1895", "apps": 34, "goals": 14 },
+      { "season": "2004/05", "club": "c1505-1895", "apps": 28, "goals": 9 },
+      { "season": "2005/06", "club": "c1505-1895", "apps": 31, "goals": 24 },
+      { "season": "2006/07", "club": "c1505-1895", "apps": 25, "goals": 12 },
+      { "season": "2007/08", "club": "c1505-1895", "apps": 10, "goals": 0 },
+      { "season": "2007/08", "club": "c1782-1950", "apps": 20, "goals": 7 },
+      { "season": "2008/09", "club": "c1782-1950", "apps": 23, "goals": 6 },
+      { "season": "2009/10", "club": "c1509-1887", "apps": 21, "goals": 5 },
+      { "season": "2010/11", "club": "c0530-1891", "apps": 15, "goals": 5 },
+      { "season": "2011/12", "club": "c1512-1898", "apps": 12, "goals": 3 },
+      { "season": "2012", "club": "c0518-1953", "apps": 7, "goals": 1 },
+      { "season": "2013", "club": "c0518-1953", "apps": 0, "goals": 0 },
+      { "season": "2014", "club": "c0518-1953", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "squad": "U21", "from": 2001, "to": 2001 },
+      { "team": "BRA", "squad": "U21", "from": 2002, "to": 2002 },
+      { "team": "BRA", "squad": "U21", "from": 2003, "to": 2003 },
+      { "team": "BRA", "squad": "Olympic", "from": 2003, "to": 2003 },
+      { "team": "BRA", "from": 2003, "to": 2003 },
+      { "team": "BRA", "from": 2004, "to": 2004 },
+      { "team": "BRA", "from": 2005, "to": 2005 },
+      { "team": "BRA", "from": 2006, "to": 2006 },
+      { "team": "BRA", "from": 2003, "to": 2003, "caps": 2, "goals": 2 },
+      { "team": "BRA", "from": 2004, "to": 2004, "caps": 8, "goals": 3 },
+      { "team": "BRA", "from": 2005, "to": 2005, "caps": 1, "goals": 2 },
+      { "team": "BRA", "from": 2006, "to": 2006, "caps": 4, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NKF" }
+  }
+}

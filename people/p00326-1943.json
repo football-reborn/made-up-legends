@@ -1,0 +1,132 @@
+{
+  "name": { "known": "Julio Zalazar", "given": "Julio", "family": "Zalazar" },
+  "born": "1943",
+  "nationality": "URU",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "LAM", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1969,
+    "mainClub": "c0994-1908",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 213
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1961/62", "club": "c0994-1908" },
+      { "season": "1962/63", "club": "c0994-1908" },
+      { "season": "1963/64", "club": "c0994-1908" },
+      { "season": "1964/65", "club": "c0994-1908" },
+      { "season": "1965/66", "club": "c0994-1908" },
+      { "season": "1966/67", "club": "c0994-1908" },
+      { "season": "1967/68", "club": "c0994-1908" },
+      { "season": "1968/69", "club": "c0994-1908" },
+      { "season": "1969/70", "club": "c0994-1908" },
+      { "season": "1970/71", "club": "c0994-1908" },
+      { "season": "1971/72", "club": "c1776-1910", "apps": 1, "goals": 0 },
+      { "season": "1972/73", "club": "c0999-1908" },
+      { "season": "1972/73", "clubName": "Kumköy İdman Yurdu" },
+      { "season": "1973/74", "clubName": "Holbury City", "apps": 4, "goals": 0 },
+      { "season": "1975/76", "clubName": "CF Navacillo", "apps": 2, "goals": 0 },
+      { "season": "1975/76", "club": "c0997-1978" },
+      { "season": "1975/76", "club": "c0981-1927", "apps": 6, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "URU", "from": 1963, "to": 1963, "caps": 1, "goals": 0 },
+      { "team": "URU", "from": 1964, "to": 1964, "caps": 2, "goals": 1 },
+      { "team": "URU", "from": 1965, "to": 1965, "caps": 5, "goals": 5 },
+      { "team": "URU", "from": 1966, "to": 1966, "caps": 2, "goals": 0 },
+      { "team": "URU", "from": 1968, "to": 1968, "caps": 2, "goals": 0 },
+      { "team": "URU", "from": 1969, "to": 1969, "caps": 2, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "PPV" }
+  }
+}

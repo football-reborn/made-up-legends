@@ -1,0 +1,134 @@
+{
+  "name": { "known": "André-Frank Ndzana", "given": "André-Frank", "family": "Ndzana" },
+  "born": "1995",
+  "nationality": "CMR",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDM", "level": 2 },
+      { "position": "CDM", "level": 3 },
+      { "position": "RDM", "level": 3 },
+      { "position": "LMF", "level": 1 },
+      { "position": "RMF", "level": 1 },
+      { "position": "RDF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2021,
+    "mainClub": "c0911-1905",
+    "categories": {
+      "technical": 175,
+      "physical": 194,
+      "mental": 175,
+      "tactical": 194,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 232,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 250,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 194,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 232,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2016", "club": "c1300-2001", "apps": 12, "goals": 1 },
+      { "season": "2016/17", "club": "c0911-1905", "apps": 20, "goals": 1 },
+      { "season": "2017/18", "club": "c0911-1905", "apps": 32, "goals": 0 },
+      { "season": "2018/19", "club": "c0911-1905", "apps": 3, "goals": 0 },
+      { "season": "2018/19", "club": "c0979-1927", "apps": 18, "goals": 0 },
+      { "season": "2019/20", "club": "c1512-1898", "apps": 20, "goals": 0 },
+      { "season": "2020/21", "club": "c1512-1898", "apps": 6, "goals": 0 },
+      { "season": "2020/21", "club": "c0135-1965", "apps": 15, "goals": 1 },
+      { "season": "2021/22", "club": "c0135-1965", "apps": 21, "goals": 1 },
+      { "season": "2022/23", "club": "c0135-1965", "apps": 32, "goals": 1 },
+      { "season": "2023/24", "club": "c0135-1965", "apps": 17, "goals": 3 },
+      { "season": "2024", "club": "c1278-2008", "apps": 13, "goals": 0 },
+      { "season": "2024/25", "clubName": "Slovan Krasany", "apps": 31, "goals": 0 },
+      { "season": "2025/26", "club": "c0475-1926", "apps": 33, "goals": 0 },
+      { "season": "2026/27", "clubName": "Olympique Liso", "apps": 13, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "CMR", "squad": "U23", "from": 2017, "to": 2017 },
+      { "team": "CMR", "from": 2017, "to": 2017, "caps": 3, "goals": 1 },
+      { "team": "CMR", "from": 2018, "to": 2018, "caps": 1, "goals": 1 },
+      { "team": "CMR", "from": 2019, "to": 2019, "caps": 10, "goals": 0 },
+      { "team": "CMR", "from": 2020, "to": 2020, "caps": 8, "goals": 1 },
+      { "team": "CMR", "from": 2021, "to": 2021, "caps": 9, "goals": 0 },
+      { "team": "CMR", "from": 2022, "to": 2022, "caps": 3, "goals": 0 },
+      { "team": "CMR", "from": 2023, "to": 2023, "caps": 12, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "JEE" }
+  }
+}

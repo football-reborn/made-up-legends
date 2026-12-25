@@ -1,0 +1,140 @@
+{
+  "name": { "known": "Ronaldo de Jesus Silva", "given": "Ronaldo", "family": "de Jesus Silva" },
+  "born": "1985",
+  "nationality": "BRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RAM", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RFW", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2011,
+    "mainClub": "c1509-1887",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 194,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 194,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 194,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2004/05", "clubName": "SV Hagenfeld" },
+      { "season": "2006/07", "club": "c0580-1895", "apps": 12, "goals": 6 },
+      { "season": "2006/07", "club": "c0428-1884" },
+      { "season": "2007/08", "club": "c0428-1884" },
+      { "season": "2008/09", "club": "c0428-1884" },
+      { "season": "2009/10", "club": "c0812-1900" },
+      { "season": "2010/11", "club": "c0812-1900" },
+      { "season": "2011/12", "club": "c0428-1884" },
+      { "season": "2011/12", "club": "c1509-1887" },
+      { "season": "2012/13", "club": "c1509-1887" },
+      { "season": "2013/14", "club": "c1246-1977" },
+      { "season": "2014/15", "club": "c1568-1913", "apps": 3, "goals": 0 },
+      { "season": "2014/15", "club": "c0494-1906" },
+      { "season": "2015/16", "club": "c0494-1906", "apps": 6, "goals": 1 },
+      { "season": "2015", "clubName": "Sporting Dongshan" },
+      { "season": "2016", "clubName": "Sporting Dongshan" },
+      { "season": "2016", "clubName": "AC Riparate" },
+      { "season": "2017", "clubName": "AC Riparate" },
+      { "season": "2017/18", "clubName": "Sárkút VSC" },
+      { "season": "2018/19", "club": "c0083" }
+    ],
+    "nationalTeam": [
+      { "team": "BRA", "from": 2002, "to": 2002 },
+      { "team": "BRA", "from": 2003, "to": 2003 },
+      { "team": "BRA", "from": 2004, "to": 2004 },
+      { "team": "BRA", "from": 2005, "to": 2005 },
+      { "team": "BRA", "from": 2006, "to": 2006 },
+      { "team": "BRA", "from": 2007, "to": 2007 },
+      { "team": "BRA", "from": 2008, "to": 2008 },
+      { "team": "BRA", "from": 2009, "to": 2009 },
+      { "team": "BRA", "from": 2010, "to": 2010 },
+      { "team": "BRA", "from": 2011, "to": 2011 },
+      { "team": "BRA", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "XUR" }
+  }
+}

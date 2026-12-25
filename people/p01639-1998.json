@@ -1,0 +1,127 @@
+{
+  "name": { "known": "Yu-min Han", "given": "Yu-min", "family": "Han" },
+  "born": "1998",
+  "nationality": "KOR",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2024,
+    "mainClub": "c0873-1900",
+    "categories": {
+      "technical": 156,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "c0542-1965", "apps": 33, "goals": 12 },
+      { "season": "2018/19", "club": "c0542-1965", "apps": 27, "goals": 18 },
+      { "season": "2019/20", "club": "c0457-1947", "apps": 37, "goals": 13 },
+      { "season": "2020/21", "club": "c0457-1947", "apps": 38, "goals": 15 },
+      { "season": "2021/22", "club": "c0457-1947", "apps": 37, "goals": 24 },
+      { "season": "2022/23", "club": "c0457-1947", "apps": 34, "goals": 19 },
+      { "season": "2023/24", "club": "c0457-1947", "apps": 31, "goals": 16 },
+      { "season": "2024/25", "club": "c0873-1900", "apps": 35, "goals": 6 },
+      { "season": "2025/26", "club": "c0873-1900", "apps": 1, "goals": 0 },
+      { "season": "2025/26", "club": "c1666-1899", "apps": 5, "goals": 3 },
+      { "season": "2026/27", "club": "c1666-1899", "apps": 1, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "KOR", "from": 2017, "to": 2017, "caps": 3, "goals": 4 },
+      { "team": "KOR", "from": 2018, "to": 2018, "caps": 9, "goals": 9 },
+      { "team": "KOR", "from": 2019, "to": 2019, "caps": 1, "goals": 0 },
+      { "team": "KOR", "from": 2020, "to": 2020, "caps": 12, "goals": 6 },
+      { "team": "KOR", "from": 2021, "to": 2021, "caps": 13, "goals": 5 },
+      { "team": "KOR", "from": 2022, "to": 2022, "caps": 8, "goals": 5 },
+      { "team": "KOR", "from": 2023, "to": 2023, "caps": 15, "goals": 5 },
+      { "team": "KOR", "from": 2024, "to": 2024, "caps": 13, "goals": 6 },
+      { "team": "KOR", "from": 2025, "to": 2025, "caps": 11, "goals": 6 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "NPY" }
+  }
+}

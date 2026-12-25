@@ -1,0 +1,128 @@
+{
+  "name": { "known": "Jesper Holk", "given": "Jesper", "family": "Holk" },
+  "born": "1958",
+  "nationality": "DEN",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1983,
+    "mainClub": "c0712-1922",
+    "categories": {
+      "technical": 23,
+      "physical": 137,
+      "mental": 137,
+      "tactical": 118,
+      "goalkeeping": 156,
+      "intangibles": 118
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 23,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 156,
+        "vision": 42,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 213,
+        "handling": 175,
+        "parrying": 194,
+        "aerialCommand": 156,
+        "oneOnOnes": 175,
+        "gkPositioning": 213,
+        "distribution": 42,
+        "sweeping": 23,
+        "penaltySaving": 175
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 42,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 99,
+        "consistency": 175,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1983", "club": "c0712-1922" },
+      { "season": "1983", "clubName": "AJ Rosac" },
+      { "season": "1984", "clubName": "AJ Rosac" },
+      { "season": "1985", "clubName": "AJ Rosac" },
+      { "season": "1985", "clubName": "Fukazawa United" },
+      { "season": "1986", "clubName": "Fukazawa United" },
+      { "season": "1987", "clubName": "Fukazawa United" },
+      { "season": "1987", "clubName": "Viknäs FF" },
+      { "season": "1988", "clubName": "Viknäs FF" },
+      { "season": "1988", "clubName": "Fendale Town" },
+      { "season": "1988", "club": "c0862-1897" },
+      { "season": "1989", "clubName": "Viknäs FF" },
+      { "season": "1989", "club": "c0862-1897" },
+      { "season": "1989", "club": "c1593-1931" },
+      { "season": "1990", "clubName": "Fukazawa United" },
+      { "season": "1990", "club": "c1593-1931" },
+      { "season": "1991", "clubName": "Asteras Megaaki" },
+      { "season": "1992", "clubName": "Asteras Megaaki" }
+    ],
+    "nationalTeam": [
+      { "team": "DEN", "from": 1984, "to": 1984, "caps": 5, "goals": 0, "conceded": 9 },
+      { "team": "DEN", "from": 1985, "to": 1985, "caps": 1, "goals": 0, "conceded": 2 },
+      { "team": "DEN", "from": 1986, "to": 1986 },
+      { "team": "DEN", "from": 1987, "to": 1987 },
+      { "team": "DEN", "from": 1988, "to": 1988 },
+      { "team": "DEN", "from": 1989, "to": 1989 },
+      { "team": "DEN", "from": 1990, "to": 1990, "caps": 5, "goals": 0, "conceded": 11 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GSX" }
+  }
+}

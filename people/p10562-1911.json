@@ -1,0 +1,125 @@
+{
+  "name": { "known": "Ján Rybár", "given": "Ján", "family": "Rybár" },
+  "born": "1911",
+  "nationality": "TCH",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1937,
+    "mainClub": "c0376-1907",
+    "categories": {
+      "technical": 118,
+      "physical": 137,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 23,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 175,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1926/27", "club": "c0376-1907" },
+      { "season": "1927/28", "club": "c0376-1907" },
+      { "season": "1928/29", "club": "c0376-1907" },
+      { "season": "1929/30", "club": "c0772-1931" },
+      { "season": "1930/31", "club": "c0772-1931" },
+      { "season": "1930/31", "club": "c0344-1921", "apps": 18, "goals": 5 },
+      { "season": "1931/32", "club": "c0772-1931" },
+      { "season": "1931/32", "club": "c0379-1922", "apps": 11, "goals": 5 },
+      { "season": "1932/33", "club": "c0376-1907" },
+      { "season": "1933/34", "club": "c0376-1907" },
+      { "season": "1934/35", "club": "c0376-1907" },
+      { "season": "1935/36", "club": "c0376-1907" },
+      { "season": "1936/37", "club": "c0376-1907" },
+      { "season": "1936/37", "club": "c0647-1905", "apps": 12, "goals": 1 },
+      { "season": "1937/38", "club": "c0376-1907" },
+      { "season": "1937/38", "club": "c0772-1931", "apps": 18, "goals": 4 },
+      { "season": "1938/39", "club": "c0376-1907" },
+      { "season": "1938/39", "club": "c0772-1931", "apps": 8, "goals": 2 },
+      { "season": "1939/40", "club": "c0379-1922" },
+      { "season": "1940/41", "club": "c0379-1922" },
+      { "season": "1940/41", "clubName": "Clube Barrooso" }
+    ],
+    "nationalTeam": [
+      { "team": "TCH", "from": 1935, "to": 1935 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GJW" }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "name": { "known": "Michel Rémy", "given": "Michel", "family": "Rémy" },
+  "born": "1994",
+  "nationality": "FRA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2020,
+    "mainClub": "c0609-1896",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "c1319-1890", "apps": 16, "goals": 2 },
+      { "season": "2013/14", "club": "c0609-1896", "apps": 20, "goals": 0 },
+      { "season": "2014/15", "club": "c1319-1890", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "club": "c0609-1896", "apps": 19, "goals": 0 },
+      { "season": "2015/16", "club": "c0609-1896", "apps": 29, "goals": 1 },
+      { "season": "2016/17", "club": "c0609-1896", "apps": 29, "goals": 0 },
+      { "season": "2017/18", "club": "c1319-1890", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "club": "c0609-1896", "apps": 18, "goals": 1 },
+      { "season": "2018/19", "club": "c1802-1917", "apps": 13, "goals": 1 },
+      { "season": "2019/20", "club": "c1802-1917", "apps": 8, "goals": 0 },
+      { "season": "2020/21", "club": "c1705-1964", "apps": 25, "goals": 1 },
+      { "season": "2021/22", "club": "c1705-1964", "apps": 8, "goals": 0 },
+      { "season": "2022/23", "club": "c1553-1901", "apps": 12, "goals": 0 },
+      { "season": "2023/24", "club": "c1553-1901", "apps": 0, "goals": 0 },
+      { "season": "2024", "club": "c0730-2014", "apps": 22, "goals": 0 },
+      { "season": "2025", "club": "c0730-2014", "apps": 33, "goals": 1 }
+    ],
+    "nationalTeam": [
+      { "team": "FRA", "squad": "U15", "from": 2010, "to": 2010 },
+      { "team": "FRA", "squad": "U18", "from": 2012, "to": 2012 },
+      { "team": "FRA", "squad": "U18", "from": 2013, "to": 2013 },
+      { "team": "FRA", "squad": "U19", "from": 2013, "to": 2013 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "FUD" }
+  }
+}

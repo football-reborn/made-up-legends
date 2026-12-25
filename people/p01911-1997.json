@@ -1,0 +1,115 @@
+{
+  "name": { "known": "Gregg Iannelli", "given": "Gregg", "family": "Iannelli" },
+  "born": "1997",
+  "nationality": "USA",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "c0357-1966",
+    "categories": {
+      "technical": 137,
+      "physical": 156,
+      "mental": 137,
+      "tactical": 137,
+      "goalkeeping": 7,
+      "intangibles": 137
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 118,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "c1326-1901" },
+      { "season": "2018/19", "club": "c1326-1901" },
+      { "season": "2019/20", "club": "c1829-1972" },
+      { "season": "2020/21", "club": "c1829-1972" },
+      { "season": "2021/22", "club": "c0357-1966", "apps": 11, "goals": 0 },
+      { "season": "2022/23", "club": "c0357-1966", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "club": "c0850-1964" },
+      { "season": "2022/23", "club": "c1767-1931" }
+    ],
+    "nationalTeam": [
+      { "team": "USA", "squad": "U20", "from": 2016, "to": 2016 },
+      { "team": "USA", "squad": "U19", "from": 2016, "to": 2016 },
+      { "team": "USA", "squad": "U21", "from": 2017, "to": 2017 },
+      { "team": "USA", "from": 2017, "to": 2017 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "GOX" }
+  }
+}

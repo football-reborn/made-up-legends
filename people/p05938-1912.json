@@ -1,0 +1,120 @@
+{
+  "name": { "known": "Ki-joo Kim", "given": "Ki-joo", "family": "Kim" },
+  "born": "1912",
+  "nationality": "KOR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "otherPositions": [
+      { "position": "LDF", "level": 1 },
+      { "position": "RDF", "level": 1 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1939,
+    "mainClub": "c0990-1975",
+    "categories": {
+      "technical": 61,
+      "physical": 156,
+      "mental": 175,
+      "tactical": 175,
+      "goalkeeping": 213,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 7,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 232,
+        "aerialCommand": 250,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 194,
+        "sweeping": 194,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 61,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1933/34", "clubName": "Union Sportive Qasr Sabah" },
+      { "season": "1934/35", "clubName": "Union Sportive Qasr Sabah" },
+      { "season": "1935/36", "club": "c0999-1908" },
+      { "season": "1936/37", "club": "c0999-1908" },
+      { "season": "1937/38", "club": "c0999-1908" },
+      { "season": "1937/38", "club": "c0990-1975" },
+      { "season": "1938/39", "club": "c0999-1908" },
+      { "season": "1939/40", "club": "c0990-1975" },
+      { "season": "1939/40", "clubName": "Académico de Santoso" },
+      { "season": "1940/41", "clubName": "Académico de Santoso" }
+    ],
+    "nationalTeam": [
+      { "team": "KOR", "from": 1933, "to": 1933 },
+      { "team": "KOR", "from": 1934, "to": 1934 },
+      { "team": "KOR", "from": 1935, "to": 1935 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "YHU" }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Jørgen Dahle", "given": "Jørgen", "family": "Dahle" },
+  "born": "2001",
+  "nationality": "NOR",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2022,
+    "mainClub": "c0873-1900",
+    "categories": {
+      "technical": 137,
+      "physical": 175,
+      "mental": 156,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 156
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 232,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 213,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2021/22", "clubName": "SC Umm Fajr", "apps": 7, "goals": 0 },
+      { "season": "2022/23", "clubName": "SC Umm Fajr", "apps": 7, "goals": 2 },
+      { "season": "2022/23", "club": "c0873-1900", "apps": 27, "goals": 2 },
+      { "season": "2023/24", "club": "c0873-1900", "apps": 35, "goals": 7 },
+      { "season": "2024/25", "club": "c0873-1900", "apps": 36, "goals": 10 }
+    ],
+    "nationalTeam": [
+      { "team": "NOR", "squad": "U21", "from": 2021, "to": 2021 },
+      { "team": "NOR", "squad": "U21", "from": 2022, "to": 2022 },
+      { "team": "NOR", "squad": "U21", "from": 2023, "to": 2023 },
+      { "team": "NOR", "squad": "U21", "from": 2024, "to": 2024 },
+      { "team": "NOR", "squad": "U21", "from": 2025, "to": 2025 },
+      { "team": "NOR", "from": 2022, "to": 2022, "caps": 2, "goals": 0 },
+      { "team": "NOR", "from": 2023, "to": 2023, "caps": 15, "goals": 0 },
+      { "team": "NOR", "from": 2024, "to": 2024, "caps": 10, "goals": 2 },
+      { "team": "NOR", "from": 2025, "to": 2025, "caps": 5, "goals": 0 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "ASG" }
+  }
+}

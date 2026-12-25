@@ -1,0 +1,124 @@
+{
+  "name": { "known": "Federico Furlan", "given": "Federico", "family": "Furlan" },
+  "born": "1986",
+  "nationality": "ITA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2011,
+    "mainClub": "c1586-1899",
+    "categories": {
+      "technical": 156,
+      "physical": 156,
+      "mental": 156,
+      "tactical": 175,
+      "goalkeeping": 23,
+      "intangibles": 175
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2004/05", "clubName": "Operário de Camanema", "apps": 22, "goals": 2 },
+      { "season": "2004/05", "club": "c1312-1962" },
+      { "season": "2005/06", "club": "c1312-1962" },
+      { "season": "2006/07", "club": "c1312-1962" },
+      { "season": "2007/08", "clubName": "Jeunesse Valerre", "apps": 13, "goals": 1 },
+      { "season": "2007/08", "club": "c0166-1955" },
+      { "season": "2008/09", "club": "c0166-1955" },
+      { "season": "2009/10", "club": "c0166-1955" },
+      { "season": "2009/10", "club": "c1586-1899", "apps": 10, "goals": 0 },
+      { "season": "2010/11", "club": "c1586-1899" },
+      { "season": "2011/12", "club": "c1586-1899" },
+      { "season": "2012/13", "club": "c1586-1899" },
+      { "season": "2013/14", "club": "c1586-1899" },
+      { "season": "2014/15", "club": "c1586-1899" },
+      { "season": "2015", "club": "c0733-2005" }
+    ],
+    "nationalTeam": [
+      { "team": "ITA", "from": 2006, "to": 2006 },
+      { "team": "ITA", "squad": "U23", "from": 2006, "to": 2006 },
+      { "team": "ITA", "squad": "U23", "from": 2007, "to": 2007 },
+      { "team": "ITA", "squad": "U23", "from": 2008, "to": 2008 },
+      { "team": "ITA", "squad": "U23", "from": 2009, "to": 2009 },
+      { "team": "ITA", "from": 2012, "to": 2012 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "HJU" }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "name": { "known": "Carlos Pallarès", "given": "Carlos", "family": "Pallarès" },
+  "born": "1992",
+  "nationality": "ESP",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RFW", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2018,
+    "mainClub": "c0097-1960",
+    "categories": {
+      "technical": 156,
+      "physical": 194,
+      "mental": 194,
+      "tactical": 156,
+      "goalkeeping": 7,
+      "intangibles": 194
+    },
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 194,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2012/13", "clubName": "Nufira SC", "apps": 18, "goals": 2 },
+      { "season": "2013/14", "clubName": "Nufira SC", "apps": 20, "goals": 9 },
+      { "season": "2014/15", "club": "c0097-1960", "apps": 25, "goals": 20 },
+      { "season": "2015/16", "club": "c0097-1960", "apps": 28, "goals": 20 },
+      { "season": "2016/17", "club": "c1287-1896", "apps": 7, "goals": 0 },
+      { "season": "2016/17", "clubName": "Paratinga FC", "apps": 15, "goals": 8 },
+      { "season": "2017/18", "clubName": "Paratinga FC", "apps": 12, "goals": 1 },
+      { "season": "2017/18", "club": "c1113-2011", "apps": 9, "goals": 5 },
+      { "season": "2018/19", "club": "c1113-2011", "apps": 25, "goals": 23 },
+      { "season": "2019/20", "club": "c1113-2011", "apps": 24, "goals": 25 },
+      { "season": "2020/21", "club": "c1113-2011", "apps": 27, "goals": 16 },
+      { "season": "2021/22", "club": "c1113-2011", "apps": 29, "goals": 24 },
+      { "season": "2022/23", "club": "c1113-2011", "apps": 28, "goals": 10 },
+      { "season": "2023/24", "clubName": "Parababa FC", "apps": 25, "goals": 12 },
+      { "season": "2024/25", "clubName": "Parababa FC", "apps": 13, "goals": 10 },
+      { "season": "2025/26", "clubName": "Parababa FC", "apps": 0, "goals": 0 }
+    ],
+    "nationalTeam": [
+      { "team": "ESP", "squad": "U19", "from": 2010, "to": 2010 },
+      { "team": "ESP", "squad": "U20", "from": 2011, "to": 2011 },
+      { "team": "ESP", "squad": "U20", "from": 2012, "to": 2012 },
+      { "team": "ESP", "squad": "U23", "from": 2013, "to": 2013 },
+      { "team": "ESP", "from": 2015, "to": 2015, "caps": 1, "goals": 1 },
+      { "team": "ESP", "from": 2016, "to": 2016, "caps": 2, "goals": 0 },
+      { "team": "ESP", "from": 2017, "to": 2017, "caps": 4, "goals": 0 },
+      { "team": "ESP", "from": 2018, "to": 2018, "caps": 7, "goals": 5 },
+      { "team": "ESP", "from": 2020, "to": 2020, "caps": 5, "goals": 2 },
+      { "team": "ESP", "from": 2021, "to": 2021, "caps": 10, "goals": 1 },
+      { "team": "ESP", "from": 2022, "to": 2022, "caps": 2, "goals": 4 }
+    ]
+  },
+  "extensions": {
+    "footballReborn": { "dnaCode": "AHO" }
+  }
+}
